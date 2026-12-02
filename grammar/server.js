@@ -3,9 +3,11 @@
 // With --dist it serves the built dist/ folder instead (npm run preview).
 import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
+import { promisify } from 'node:util';
+import { gzip, constants } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { assembleContent } from './scripts/assemble-content.js';
+import { assembleContent, SAMPLE_AUDIO_URL, sampleAudioFile } from './scripts/assemble-content.js';
 import { createListeningApi, isLocalListeningRequest, streamListeningAudio } from './listening-library.js';
 import { readSeriesPack, seriesDirectory } from './scripts/series-pack.js';
 
@@ -13,6 +15,7 @@ const root = path.dirname(fileURLToPath(import.meta.url));
 const srcRoot = path.join(root, 'src');
 const defaultMediaRoots = [path.resolve(root, '../media-player/media'), path.resolve(root, '../media')];
 const listeningAudioDir = path.join(root, 'listening-audio');
+const gzipContent = promisify(gzip);
 const types = {
   '.html': 'text/html; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
@@ -37,14 +40,27 @@ export function safePath(base, requestPath) {
   return file === base || file.startsWith(base + path.sep) ? file : null;
 }
 
+function acceptsGzip(header = '') {
+  let wildcard = false;
+  for (const coding of header.split(',')) {
+    const [name, ...parameters] = coding.toLowerCase().split(';').map(part => part.trim());
+    const weight = parameters.find(parameter => parameter.startsWith('q='));
+    const quality = weight === undefined ? 1 : Number(weight.slice(2));
+    const accepted = quality > 0 && quality <= 1;
+    if (name === 'gzip') return accepted;
+    if (name === '*') wildcard = accepted;
+  }
+  return wildcard;
+}
+
 export function createApp({ dist = false, listeningMediaRoots = defaultMediaRoots, seriesPackDirectory = seriesDirectory } = {}) {
   const localListening = createListeningApi(listeningMediaRoots);
   const base = dist ? path.join(root, 'dist') : srcRoot;
   const home = dist ? '/Deutsch-Grammatik-B1.html' : '/index.html';
   return createServer(async (req, res) => {
-    const send = (status, body, type = 'text/plain; charset=utf-8') => {
-      res.writeHead(status, { 'Content-Type': type, 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' });
-      res.end(body);
+    const send = (status, body, type = 'text/plain; charset=utf-8', headers = {}) => {
+      res.writeHead(status, { 'Content-Type': type, 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', ...headers });
+      res.end(req.method === 'HEAD' ? undefined : body);
     };
     try {
       if (req.method !== 'GET' && req.method !== 'HEAD') return send(405, 'Method not allowed');
@@ -55,18 +71,25 @@ export function createApp({ dist = false, listeningMediaRoots = defaultMediaRoot
       if (series || recording) {
         if (series && !isLocalListeningRequest(req)) return send(403, 'Local listening library.');
         if (series && !seriesPackDirectory) return send(404, 'Not found');
-        const file = path.join(series ? seriesPackDirectory : listeningAudioDir, `${(series ?? recording)[1]}.mp3`);
+        const file = pathname === '/' + SAMPLE_AUDIO_URL ? sampleAudioFile
+          : path.join(series ? seriesPackDirectory : listeningAudioDir, `${(series ?? recording)[1]}.mp3`);
         const info = await stat(file).catch(() => null);
         if (!info?.isFile()) return send(404, 'Not found');
         return await streamListeningAudio(req, res, file);
       }
       if (!dist && pathname === '/content.json') {
-        const original = await assembleContent();
         const local = isLocalListeningRequest(req);
-        const listeningSeries = local ? await readSeriesPack(seriesPackDirectory) : null;
+        const [original, listeningSeries] = await Promise.all([
+          assembleContent(), local ? readSeriesPack(seriesPackDirectory) : null
+        ]);
         const listeningEpisodeLibrary = local && listeningMediaRoots.length > 0;
-        return send(200, JSON.stringify({ ...original, ...(listeningSeries && { listeningSeries }),
-          ...(listeningEpisodeLibrary && { listeningEpisodeLibrary }) }), types['.json']);
+        const content = Buffer.from(JSON.stringify({ ...original, ...(listeningSeries && { listeningSeries }),
+          ...(listeningEpisodeLibrary && { listeningEpisodeLibrary }) }));
+        const compress = acceptsGzip(req.headers['accept-encoding']);
+        const body = compress ? await gzipContent(content, { level: constants.Z_BEST_SPEED }) : content;
+        return send(200, body, types['.json'], {
+          'Vary': 'Accept-Encoding', 'Content-Length': body.length, ...(compress && { 'Content-Encoding': 'gzip' })
+        });
       }
       const file = safePath(base, pathname === '/' ? home : pathname);
       const privatePreview = dist && file?.startsWith(path.join(base, 'mit-serien') + path.sep);

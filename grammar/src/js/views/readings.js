@@ -1,9 +1,10 @@
 import { t, getLang } from '../i18n/index.js';
 import { lessonTitle } from '../content.js';
-import { esc, de, prose, link, crumbs } from '../components/html.js';
+import { button, esc, de, prose, link, crumbs } from '../components/html.js';
 import { readingWords } from '../reading-words.js';
 import { levelSoonCard } from '../components/widgets.js';
 import { currentLevel, levelHasContent } from '../engine/areas.js';
+import { rememberMistake } from '../engine/mistakes.js';
 
 export const title = (app, route) => app.ctx.readings.get(route.key)?.title[getLang()] ?? t('readingsTitle');
 
@@ -37,7 +38,10 @@ export function render(app, route) {
       }).join('')}
     </article>
     <section class="panel study-page study-followup"><h2>${t('readingCheck')}</h2>
-      ${reading.checks.map(item => `<details class="result-row"><summary>${prose(item.prompt[lang])}</summary><p>${prose(item.answer[lang])}</p></details>`).join('')}
+      ${reading.checks.map((item, index) => `<details class="result-row"><summary>${prose(item.prompt[lang])}</summary><div class="mistake-details">
+        <p>${prose(item.answer[lang])}</p><div class="actions">
+        ${button('reading-rate', t('selfYes'), 'secondary', `data-check-index="${index}" data-right="true"`)}
+        ${button('reading-rate', t('selfNo'), 'quiet', `data-check-index="${index}"`)}</div></div></details>`).join('')}
     </section>
     <section class="panel study-page study-followup"><h2>${t('readingRules')}</h2><ul class="study-rules">
       ${reading.lessons.map(id => `<li><a href="#lesson/${id}">${prose(lessonTitle(ctx.lessons.get(id), lang))}</a></li>`).join('')}</ul></section>`;
@@ -66,7 +70,21 @@ function showGloss(target, app) {
   save.setAttribute('aria-label', t(saved ? 'wordSavedNamed' : 'wordAddNamed', target.textContent));
 }
 
-export const actions = { gloss: (app, target) => showGloss(target, app) };
+export const actions = {
+  gloss: (app, target) => showGloss(target, app),
+  'reading-rate'(app, target) {
+    const reading = app.ctx.readings.get(app.route.key);
+    const index = Number(target.dataset.checkIndex);
+    const item = reading?.checks[index];
+    if (!item) return;
+    app.store.update(state => rememberMistake(state, app.day(), {
+      source: 'reading', topic: reading.id, id: String(index), level: 'B1', title: reading.title,
+      prompt: item.prompt, answer: item.answer, self: true, href: `readings/${reading.id}`
+    }, target.dataset.right === 'true'));
+    for (const control of target.parentElement.querySelectorAll('button')) control.disabled = true;
+    target.closest('details').querySelector('summary').focus();
+  }
+};
 
 export function onKey(app, event) {
   const word = event.target.closest('.gloss-word');

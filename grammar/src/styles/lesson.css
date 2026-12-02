@@ -186,3 +186,4 @@ td bdi[lang="de"] { font-weight: 600; }
   .lesson-deck.player { padding-block-end: 110px; }
   .player .deck-slide { min-block-size: 0; }
 }
+.deck-slide.text [lang="de"] { user-select: text; -webkit-user-select: text; }

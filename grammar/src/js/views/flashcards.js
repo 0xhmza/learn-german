@@ -7,6 +7,7 @@ import { esc, prose, link, button, crumbs, meter } from '../components/html.js';
 import { icons } from '../components/icons.js';
 import { currentLevel } from '../engine/areas.js';
 import { award as awardEvent } from '../engine/gamification.js';
+import { rememberMistake } from '../engine/mistakes.js';
 import * as F from '../engine/flashcards.js';
 import { speak, stopAudio, chooseVoice, germanVoices } from '../components/speech.js';
 
@@ -183,7 +184,6 @@ function prepare(app) {
 function close(app) {
   stopAudio();
   session = null;
-  document.body.classList.remove('fc-open');
   // #karten/heute opens today's cards; closing goes back to the hub.
   if (app.route.key === 'heute') app.navigate('karten');
   else app.rerender();
@@ -290,13 +290,30 @@ function summary(app) {
   </div>`;
 }
 
+function logFlash(app, state, card, correct, actual, options) {
+  const deck = flash(app).byId.get(card.deck);
+  const mode = session.cardMode;
+  const front = mode === 'type' ? 'ar' : state.flash.dir;
+  const back = front === 'de' ? 'ar' : 'de';
+  rememberMistake(state, app.day(), {
+    source: 'cards', topic: deck.id, id: `${card.id}-${front}`, level: deck.level,
+    title: deck.title, prompt: card.kind === 'grammar' ? card : card[front],
+    answer: card.answer ?? card[back], actual, choices: options?.map(option => option[back]),
+    explain: card.example, self: mode === 'flip', flashCard: mode === 'type' ? card.id : undefined,
+    href: `karten/${deck.id}`
+  }, correct);
+}
+
 // Records a grade, then moves the card out of the way and shows the next.
 function rate(app, value, direction = null) {
-  if (!session || session.done) return;
+  if (!session || session.done || session.advancing) return;
+  const active = session;
+  active.advancing = true;
   const card = session.cards[session.index];
   let notes = [];
   app.store.update(state => {
     F.grade(state, card, value, app.day());
+    if (session.cardMode === 'flip' && value !== 'hard') logFlash(app, state, card, value !== 'again');
     if (value === 'good' || value === 'easy') notes = awardEvent(app.ctx, state, { kind: 'flash', xp: 1 }, app.day());
   });
   app.toast?.(notes.filter(note => note.type !== 'xp'));
@@ -311,6 +328,8 @@ function rate(app, value, direction = null) {
   const el = document.querySelector('[data-fc-card]');
   const out = direction || (value === 'again' ? 'left' : 'right');
   const finish = () => {
+    if (session !== active) return;
+    session.advancing = false;
     session.index += 1;
     if (session.index >= session.cards.length) session.done = true;
     else prepare(app);
@@ -354,6 +373,7 @@ function check(app, typed) {
   session.check = F.checkTyped(card, typed);
   session.answered = card.id;
   session.correct = session.check.correct;
+  if (typed.trim()) app.store.update(state => logFlash(app, state, card, session.correct, typed));
   app.rerender();
   focusSession();
   say(app, card.de);
@@ -371,7 +391,7 @@ export function render(app, route) {
     if (cards.length) makeSession(app, route, cards, { title: t('fcTodayTitle') });
   }
   const page = deck ? deckPage(app, deck) : hubPage(app);
-  return `<div class="fc-page">${page}</div>${session ? sessionMarkup(app) : ''}`;
+  return `<div class="fc-page"${session ? ' inert' : ''}>${page}</div>${session ? sessionMarkup(app) : ''}`;
 }
 
 export const actions = {
@@ -398,7 +418,6 @@ export const actions = {
   'fc-close': app => close(app),
   'fc-close-link'(app, target) {
     session = null;
-    document.body.classList.remove('fc-open');
     app.navigate(target.getAttribute('href').slice(1));
   },
   'fc-flip': app => flip(app),
@@ -409,6 +428,9 @@ export const actions = {
     const card = session.cards[session.index];
     session.answered = target.dataset.card;
     session.correct = target.dataset.card === card.id;
+    const selected = flash(app).cards.get(target.dataset.card);
+    app.store.update(state => logFlash(app, state, card, session.correct,
+      selected?.[state.flash.dir === 'de' ? 'ar' : 'de'], session.options));
     app.rerender();
     focusSession();
     say(app, card.de);
@@ -435,7 +457,7 @@ export function onKey(app, event) {
     close(app);
     return;
   }
-  if (session.done || event.target.matches?.('input, textarea, select')) return;
+  if (session.done || session.advancing || event.target.matches?.('input, textarea, select')) return;
   if (session.cardMode === 'flip') {
     if (event.key === ' ' || (event.key === 'Enter' && (!event.target.matches || event.target.matches('[data-fc-card], body, main')))) {
       event.preventDefault();
@@ -459,7 +481,7 @@ function mountSwipe(app) {
   let start = null;
   let dx = 0;
   const down = event => {
-    if (event.target.closest('button')) return;
+    if (session.advancing || event.target.closest('button')) return;
     start = { x: event.clientX, y: event.clientY };
     dx = 0;
     card.setPointerCapture?.(event.pointerId);
@@ -506,8 +528,7 @@ function mountSwipe(app) {
 }
 
 export function mount(app) {
-  document.body.classList.toggle('fc-open', Boolean(session));
-  if (!session) return () => document.body.classList.remove('fc-open');
+  if (!session) return null;
   const form = document.querySelector('[data-fc-type]');
   const submit = event => {
     event.preventDefault();

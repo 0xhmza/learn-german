@@ -1,7 +1,8 @@
 // Indexes the assembled content and resolves language-specific fields.
 import { buildFlash } from './engine/flashcards.js';
+import { indexVerbs } from './engine/verb-gym.js';
 
-export function indexContent(raw) {
+export function indexContent(raw, embeddedRecording = () => null) {
   const islands = [...raw.islands].sort((a, b) => a.order - b.order);
   const islandById = new Map(islands.map(island => [island.id, island]));
   const lessons = new Map();
@@ -81,8 +82,15 @@ export function indexContent(raw) {
     scenes: chapter.scenes.map(scene => ({ ...scene, series: true, segments: raw.listeningSeries.timings[scene.id] })) }));
   const listeningScenes = new Map([...listeningChapters, ...listeningSeries].flatMap(chapter => chapter.scenes)
     .concat(listeningAssessment).map(scene => [scene.id, scene]));
+  const legacyAudio = raw.listeningAudio;
+  const examAudio = raw.learning?.examSample?.listening?.audio;
   const ctx = {
-    listeningChapters, listeningAssessment, listeningSeries, listeningScenes, listeningAudio: raw.listeningAudio,
+    verbs: indexVerbs(raw.verbGym),
+    examFeedback: raw.examFeedback,
+    listeningChapters, listeningAssessment, listeningSeries, listeningScenes,
+    sceneAudio: scene => embeddedRecording(scene.id) || legacyAudio?.[scene.id] ||
+      `${scene.series ? 'listening-clips' : 'listening-audio'}/${scene.id}.mp3`,
+    examAudio: () => embeddedRecording('exam-sample') || examAudio,
     listeningEpisodeLibrary: raw.listeningEpisodeLibrary === true,
     writingCourse, writingChapters, writingExercises,
     version: raw.version,

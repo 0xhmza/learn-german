@@ -6,6 +6,7 @@ import { EPISODE_FILE } from '../engine/listening-clips.js';
 import { mountListeningAudio } from '../components/listening-audio.js';
 import { listeningPlayer, playListening } from '../components/listening-player.js';
 import { listeningInput, sizeListeningGaps } from '../components/listening-gap.js';
+import { eachLanguage, rememberMistake } from '../engine/mistakes.js';
 
 const canLoadLocal = () => ['127.0.0.1', 'localhost', '[::1]'].includes(globalThis.location?.hostname);
 const serverEpisodes = new Map();
@@ -177,8 +178,18 @@ export const libraryActions = {
   'listen-tv-check'(app) {
     const clip = currentClip();
     if (!clip || !media.heard || !media.answer.trim() || media.result) return;
-    media.result = checkListening(clipTask(clip), media.answer);
-    if (media.result.correct) app.store.update(state => { state.listening.clips[clip.id] = 'done'; });
+    const task = clipTask(clip);
+    media.result = checkListening(task, media.answer);
+    app.store.update(state => {
+      if (media.result.correct) state.listening.clips[clip.id] = 'done';
+      rememberMistake(state, app.day(), {
+        source: 'listening', topic: `tv-${media.mode}`, id: clip.id, level: 'B1',
+        title: eachLanguage(lang => h(modes[media.mode], lang)),
+        prompt: task.before === undefined ? eachLanguage(lang => h('dictationInstruction', lang)) : `${task.before} […] ${task.after}`,
+        answer: task.answer, actual: media.answer, href: app.route.hash,
+        audio: { episode: media.episode.id, start: clip.start, end: clip.end }
+      }, media.result.correct);
+    });
     redraw(app, '[data-action="listen-tv-next"]');
   }
 };

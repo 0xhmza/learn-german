@@ -2,9 +2,10 @@
 // human reviewer; this catches broken references and malformed data.
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { assembleContent } from './assemble-content.js';
+import { stat } from 'node:fs/promises';
+import { assembleContent, SAMPLE_AUDIO_URL, sampleAudioFile } from './assemble-content.js';
 import { readingWords } from '../src/js/reading-words.js';
-import { validateModelTests } from './validate-model-tests.js';
+import { validateExamFeedback, validateModelTests } from './validate-model-tests.js';
 import { validateWriting } from './validate-writing.js';
 import { validateListening } from './validate-listening.js';
 
@@ -374,7 +375,9 @@ export function validateContent(content) {
   textList('exam sample speaking', sample?.speaking, 3, 3);
   const listening = sample?.listening;
   text('exam sample transcript', listening?.transcript);
-  if (!listening?.audio?.startsWith('data:audio/mpeg;base64,')) fail('exam sample', 'needs embedded MP3 audio');
+  if (listening?.audio !== SAMPLE_AUDIO_URL && !listening?.audio?.startsWith('data:audio/mpeg;base64,')) {
+    fail('exam sample', 'needs the packaged or embedded MP3 recording');
+  }
   if (!Array.isArray(listening?.items) || !listening.items.length) fail('exam sample', 'needs listening items');
   for (const item of listening?.items || []) {
     text('exam sample listening item', item.prompt);
@@ -405,7 +408,7 @@ export function validateContent(content) {
     }
   }
   for (const id of lessonIds) if (!content.lessonExamples?.[id]) fail(`lesson ${id}`, 'has no extra examples in content/lesson-examples/');
-  return errors.concat(validateModelTests(content.modelTests), validateWriting(content.writingCourse),
+  return errors.concat(validateModelTests(content.modelTests), validateExamFeedback(content.examFeedback, content.modelTests, content.lessons), validateWriting(content.writingCourse),
     validateListening(content.listeningCourse, content.listeningTimings));
 }
 
@@ -489,6 +492,8 @@ function validateTrainer(listening, learning, fail, text, textList, bilingual) {
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const content = await assembleContent();
   const errors = validateContent(content);
+  const recording = await stat(sampleAudioFile).catch(() => null);
+  if (!recording?.isFile() || !recording.size) errors.push('exam sample: listening-petra.mp3 is missing or empty');
   const questionCount = content.lessons.reduce((sum, lesson) => sum + lesson.questions.length, 0);
   if (errors.length) {
     for (const error of errors) console.error(`✗ ${error}`);

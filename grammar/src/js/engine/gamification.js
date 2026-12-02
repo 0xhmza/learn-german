@@ -5,6 +5,7 @@ import { addDays } from '../dates.js';
 import { lessonStars, runStars, nextLesson, record } from './progress.js';
 import { passMark } from './runs.js';
 import { schedule } from './srs.js';
+import { questionMistake, rememberMistake } from './mistakes.js';
 
 export const RANKS = [
   { xp: 0, de: 'Neu an Bord', ar: 'مُبحر جديد' },
@@ -123,7 +124,11 @@ export function award(ctx, state, event, day) {
     (state.viewed ||= {})[event.lesson] ||= day;
     learn(ctx, state, event.lesson, day, notes);
   } else if (event.kind === 'answer') {
-    const { q, correct, hinted = false, review = false } = event;
+    const { q, correct, hinted = false, review = false, input, lang } = event;
+    if (!event.logged && ctx.lessons.has(q.lesson)) {
+      const item = correct ? { source: 'grammar', topic: q.lesson, id: q.id } : questionMistake(ctx, q, input, lang);
+      rememberMistake(state, day, item, correct);
+    }
     if (q.card) {
       state.cards[q.card] = schedule(state.cards[q.card] || {}, correct, day);
       state.stats.reviewsDone += Number(review);
@@ -179,7 +184,7 @@ export function award(ctx, state, event, day) {
       if (correct === total) state.stats.flawlessExams += 1;
       gain(state, first ? XP.examFirst : XP.examAgain, day, notes);
     }
-  } else if (event.kind === 'listen' || event.kind === 'flash') {
+  } else if (['listen', 'flash', 'gym'].includes(event.kind)) {
     // Hörtraining drills and flashcards: a few points per item, capped per event.
     gain(state, Math.min(20, Math.max(0, Math.floor(event.xp) || 0)), day, notes);
   } else if (event.kind === 'test') {

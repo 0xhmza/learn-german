@@ -1,6 +1,7 @@
 import { t, num, getLang } from '../i18n/index.js';
 import { inFilter, lessonTitle, islandName, localizeQuestion } from '../content.js';
 import { schedule } from '../engine/srs.js';
+import { questionMistake, rememberMistake } from '../engine/mistakes.js';
 import { cardQueue, cardQuestionId } from '../engine/study.js';
 import { button, crumbs, esc, meter, plainText, prose } from '../components/html.js';
 
@@ -79,7 +80,11 @@ function start(app, all = false) {
 function rate(app, correct) {
   if (!round?.revealed) return;
   const { id } = round.cards[round.position];
-  app.store.update(state => { state.cards[id] = schedule(state.cards[id] || {}, correct, app.day()); });
+  app.store.update(state => {
+    state.cards[id] = schedule(state.cards[id] || {}, correct, app.day());
+    const card = app.ctx.questions.get(cardQuestionId(id));
+    if (card) rememberMistake(state, app.day(), questionMistake(app.ctx, card), correct);
+  });
   round.position++;
   round.revealed = false;
   round.remembered += Number(correct);

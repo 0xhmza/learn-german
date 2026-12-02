@@ -19,6 +19,12 @@ export function parse(hash, ctx) {
       return { view, key, section, hash: raw, tab: 'model-exams' };
     }
   }
+  if (view === 'grammatik' && key === 'verben-gym' && parts.length <= 3 && (extra === undefined || extra === 'einstellungen')) {
+    return { view: 'verb-gym', key: extra ?? null, hash: raw, tab: 'grammar' };
+  }
+  if (view === 'grammatik' && key === 'kurzlektion' && parts.length === 3 && Object.hasOwn(ctx.examFeedback?.guides ?? {}, extra)) {
+    return { view: 'grammar-guide', key: extra, hash: raw, tab: 'grammar' };
+  }
   if (!raw || extra !== undefined) return home;
   if (view === 'vokabeln' && key === undefined) return { view: 'vocab', key: null, hash: raw, tab: 'vocab' };
   if (view === 'schreiben') {
@@ -38,6 +44,7 @@ export function parse(hash, ctx) {
   }
   if (view === 'topics' && key === undefined) return { view: 'topics', key: null, hash: raw, tab: 'grammar' };
   if (view === 'grammatik' && key === undefined) return { view: 'grammar', key: null, hash: raw, tab: 'grammar' };
+  if (view === 'fehler' && key === undefined) return { view: 'mistakes', key: null, hash: raw, tab: 'mistakes' };
   if (view === 'level' && (key === undefined || cefrBySlug.has(key))) return { view: 'level', key: key ?? null, hash: raw, tab: 'home' };
   if (view === 'island' && ctx.islandById.has(key)) return { view, key, hash: raw, tab: 'grammar' };
   if (view === 'lesson' && ctx.lessons.has(key)) return { view, key, hash: raw, tab: 'grammar' };

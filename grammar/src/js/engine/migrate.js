@@ -11,6 +11,8 @@ import { normalizeWriting } from './writing.js';
 import { normalizeListening } from './listening.js';
 import { defaultTrainer, normalizeTrainer } from './listening-trainer.js';
 import { defaultFlash, normalizeFlash } from './flashcards.js';
+import { gymState } from './verb-gym.js';
+import { mistakeKey, normalizeMistakes, questionMistake, rememberMistake } from './mistakes.js';
 
 export const STATE_VERSION = 1;
 export const APP_ID = 'grammatikinseln';
@@ -29,6 +31,8 @@ export function defaultState(day) {
     stars: {},
     lessonBonus: {},
     results: {},
+    mistakes: {},
+    gym: gymState(),
     runs: {},
     cards: {},
     sprach: {},
@@ -70,6 +74,15 @@ function stripLegacyCards(ctx, run) {
   return restored;
 }
 
+function restoreMistake(ctx, state, id, result) {
+  if (!result.needsReview) return;
+  const item = questionMistake(ctx, ctx.questions.get(id));
+  const key = mistakeKey(item);
+  if (state.mistakes[key]) return;
+  rememberMistake(state, result.last, item, false);
+  state.mistakes[key].streak = Math.min(1, result.streak);
+}
+
 export function normalizeState(raw, ctx, day) {
   const state = defaultState(day);
   if (!plain(raw) || raw.v !== STATE_VERSION) {
@@ -89,6 +102,8 @@ export function normalizeState(raw, ctx, day) {
   state.listening = normalizeListening(raw.listening, ctx.listeningScenes);
   state.listenTrainer = normalizeTrainer(raw.listenTrainer, ctx);
   state.flash = normalizeFlash(raw.flash, ctx);
+  state.gym = gymState(raw.gym, ctx.verbs, day);
+  state.mistakes = normalizeMistakes(raw.mistakes);
   const listeningCount = ctx.learning?.examSample?.listening?.items.length;
   const right = raw.listeningSample?.correct;
   if (listeningCount && raw.listeningSample?.total === listeningCount && Number.isInteger(right) && right >= 0 && right <= listeningCount) {
@@ -134,6 +149,7 @@ export function normalizeState(raw, ctx, day) {
       ...(value.self === true ? { self: true } : {}),
       ...(isDay(value.xpDay) ? { xpDay: value.xpDay } : {})
     };
+    restoreMistake(ctx, state, id, state.results[id]);
   }
   for (const [key, saved] of Object.entries(plain(raw.runs) ? raw.runs : {})) {
     if (!plain(saved) || saved.key !== key) continue;
@@ -238,6 +254,7 @@ function applyLegacyResults(ctx, state, entries, day) {
       last: day,
       xpDone: correct || previous?.xpDone === true
     };
+    restoreMistake(ctx, state, id, state.results[id]);
     if (correct && !previous?.xpDone) state.xp.total += QUESTION_XP[q.difficulty] || QUESTION_XP[1];
     imported++;
   }

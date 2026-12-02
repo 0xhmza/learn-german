@@ -1,7 +1,8 @@
 import { w } from '../i18n/writing.js';
 import { iso, now } from '../dates.js';
 import { updateWritingMeter } from '../components/writing-meter.js';
-import { checkClosedWriting, criteria, hasWritingResponse, isClosedWriting, newWritingAttempt, normalizeWritingReview,
+import { eachLanguage, rememberMistake } from '../engine/mistakes.js';
+import { checkClosedWriting, criteria, errorTags, hasWritingResponse, isClosedWriting, newWritingAttempt, normalizeWritingReview,
   pointKey, submitWriting, writingDeadline, writingScore, WRITING_LIMIT } from '../engine/writing.js';
 
 const taskFor = app => app.ctx.writingExercises.get(app.route.key);
@@ -64,10 +65,21 @@ export const actions = {
   },
   'writing-check-choice'(app) {
     const task = taskFor(app);
-    updateAttempt(app, task, attempt => {
-      if (attempt.selection.length !== (task.kind === 'order' ? task.options.length : 1)) return;
+    app.store.update(state => {
+      const attempt = state.writingCourse[task.id] ??= newWritingAttempt(task);
+      const order = task.kind === 'order';
+      if (attempt.checked || attempt.selection.length !== (order ? task.options.length : 1)) return;
+      const correct = checkClosedWriting(task, attempt);
       attempt.checked = true;
-      attempt.done ||= checkClosedWriting(task, attempt);
+      attempt.done ||= correct;
+      rememberMistake(state, app.day(), {
+        source: 'writing', topic: task.kind, id: task.id, level: 'B1',
+        title: order ? { de: 'Satzreihenfolge', ar: 'ترتيب الجمل' } : { de: 'Formulierungen', ar: 'الصياغة' },
+        prompt: task.question,
+        choices: order ? undefined : task.options, explain: task.feedback, href: `schreiben/${task.id}`,
+        answer: order ? task.answer.map(index => task.options[index]).join(' ') : task.options[task.answer],
+        actual: attempt.selection.map(index => task.options[index]).join(' ')
+      }, correct);
     });
     refresh(app, '#writing-feedback');
   },
@@ -142,9 +154,20 @@ export const actions = {
       form.elements.namedItem(`reason-${reason}`)?.focus();
       return;
     }
-    updateAttempt(app, task, attempt => {
-      if (target.dataset.review === 'first') attempt.review = review;
-      else if (attempt.review) attempt.secondReview = review;
+    app.store.update(state => {
+      const attempt = state.writingCourse[task.id] ??= newWritingAttempt(task);
+      const slot = target.dataset.review === 'first' ? 'review' : 'secondReview';
+      if (slot === 'secondReview' && !attempt.review) return;
+      const previous = attempt[slot];
+      attempt[slot] = review;
+      for (const tag of errorTags) {
+        const marked = review.tags.includes(tag);
+        if (previous && previous.tags.includes(tag) === marked) continue;
+        rememberMistake(state, app.day(), {
+          source: 'writing', topic: tag, id: task.id, level: 'B1', title: eachLanguage(lang => w(tag, lang)),
+          prompt: task.title, explain: review.reasons.accuracy, href: `schreiben/${task.id}`, sourceOnly: true
+        }, !marked);
+      }
     });
     app.notify(w('reviewSaved'));
     refresh(app);

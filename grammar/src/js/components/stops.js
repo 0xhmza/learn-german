@@ -6,7 +6,7 @@ import { areaOf } from '../engine/areas.js';
 import { parse } from '../router.js';
 import { esc, prose, link, formatDay } from './html.js';
 
-const when = day => (day ? ` · ${t('lastOn', formatDay(day, { day: 'numeric', month: 'long' }))}` : '');
+const when = day => (day ? ` · ${t('lastOn', formatDay(day, 'long'))}` : '');
 
 // Before stops were recorded: the first exam part or writing draft with
 // saved work, shown without a date.
@@ -75,7 +75,7 @@ export function stopFor(app, area) {
     const write = /^write-(.+)$/.exec(route.key);
     const exam = /^exam-(.+)$/.exec(route.key);
     const title = write ? t('realLifeTask') : exam ? t('examName', islandName(ctx.islandById.get(exam[1]), lang)) : t('testName');
-    const meta = write ? `${prose(lessonTitle(ctx.lessons.get(write[1]), lang))}${when(work.day)}` : work.day ? t('lastOn', formatDay(work.day, { day: 'numeric', month: 'long' })) : '';
+    const meta = write ? `${prose(lessonTitle(ctx.lessons.get(write[1]), lang))}${when(work.day)}` : work.day ? t('lastOn', formatDay(work.day, 'long')) : '';
     return { title: esc(title), meta, action: link(work.hash, t('continueHere'), 'primary') };
   }
   return null;

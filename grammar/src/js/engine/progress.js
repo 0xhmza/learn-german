@@ -106,6 +106,9 @@ export function visitLesson(state, id) {
 export function resetLesson(ctx, state, id) {
   for (const field of ['completed', 'started', 'viewed', 'lessonSlides', 'transfer', 'stars', 'lessonBonus']) delete state[field][id];
   for (const [questionId, question] of ctx.questions) if (question.lesson === id) delete state.results[questionId];
+  for (const [key, mistake] of Object.entries(state.mistakes ?? {})) {
+    if (mistake.source === 'grammar' && mistake.topic === id) delete state.mistakes[key];
+  }
   for (const card of ctx.decks.get(id) || []) delete state.cards[card.id];
   for (const key of [id, ...['apply', 'quick', 'repair', 'write', 'lesson-practice', 'lesson-cards'].map(prefix => `${prefix}-${id}`)]) {
     delete state.runs[key];

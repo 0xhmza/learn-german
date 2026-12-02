@@ -17,7 +17,7 @@ function myWords(app) {
   const words = wordList(app.state);
   const list = words.length
     ? `<ul class="my-words" lang="de" dir="ltr">${words.map(([word, day]) => `<li>
-        <span class="my-word">${esc(word)}</span><small lang="${getLang()}" dir="auto">${esc(formatDay(day, { day: 'numeric', month: 'short' }))}</small>
+        <span class="my-word">${esc(word)}</span><small lang="${getLang()}" dir="auto">${esc(formatDay(day, 'short'))}</small>
         <button type="button" class="icon-btn word-remove" data-action="word-remove" data-word="${esc(word)}" aria-label="${esc(t('wordRemove', word))}" title="${esc(t('wordRemove', word))}">${icons.close}</button>
       </li>`).join('')}</ul>`
     : `<p class="muted">${t('myWordsEmpty')}</p>`;
@@ -35,7 +35,7 @@ export const vocab = {
     const { last, words } = vocabProgress(app.state);
     const resume = last ? resumeCard({ eyebrow: t('lastWordSaved'), stop: {
       title: `<bdi lang="de" dir="ltr">${esc(last.word)}</bdi>`,
-      meta: `${t('lastOn', formatDay(last.day, { day: 'numeric', month: 'long' }))} · ${t('wordsSavedCount', num(words))}`,
+      meta: `${t('lastOn', formatDay(last.day, 'long'))} · ${t('wordsSavedCount', num(words))}`,
       action: ''
     } }) : '';
     return `<section class="area-hero sky">

@@ -15,9 +15,11 @@ const plus = '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentCo
 const elementOf = node => (node?.nodeType === 3 ? node.parentElement : node);
 
 // The German element a node belongs to, or null.
-function germanText(node) {
+function germanText(node, selecting = false) {
   const el = elementOf(node);
-  if (!el || !el.closest('#main') || el.closest(`${INTERACTIVE}, .word-pop`)) return null;
+  if (!el || !el.closest('#main') || el.closest('.word-pop')) return null;
+  const interactive = el.closest(INTERACTIVE);
+  if (interactive && !(selecting && interactive.matches('summary') && el.closest('[data-word-selection]'))) return null;
   const marked = el.closest('[lang]');
   return marked && /^de\b/i.test(marked.lang) ? el : null;
 }
@@ -92,7 +94,7 @@ export function mountWordPicker({ isSaved, save, blocked = () => false }) {
     const selection = getSelection();
     if (!selection.rangeCount || selection.isCollapsed) return hide();
     const range = selection.getRangeAt(0);
-    if (!germanText(range.startContainer) || !germanText(range.endContainer) || blocked(elementOf(range.startContainer))) return hide();
+    if (!germanText(range.startContainer, true) || !germanText(range.endContainer, true) || blocked(elementOf(range.startContainer))) return hide();
     const word = cleanWord(selection.toString());
     return word ? show(range, word) : hide();
   }
@@ -128,6 +130,9 @@ export function mountWordPicker({ isSaved, save, blocked = () => false }) {
     save(word);
     getSelection().removeAllRanges();
     hide();
+  });
+  document.addEventListener('pointerup', event => {
+    if (event.target.closest('[data-word-selection]') && !getSelection().isCollapsed) onSelection();
   });
   document.addEventListener('selectionchange', onSelection);
   document.addEventListener('click', onClick);

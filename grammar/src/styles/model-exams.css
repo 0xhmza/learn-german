@@ -41,6 +41,16 @@
 .exam-mark { padding: 8px 12px; border-radius: 8px; background: var(--surface-2); }
 .exam-mark.good { background: var(--good-bg); color: var(--good); }
 .exam-mark.bad { background: var(--bad-bg); color: var(--bad); }
+button.exam-filled { border: 0; font: inherit; font-weight: 750; text-align: start; }
+button.exam-filled b { text-decoration: underline; text-underline-offset: .2em; }
+button.exam-filled:hover { outline: 1px solid currentColor; }
+.exam-gap-feedback { margin-block-start: 16px; }
+.exam-feedback-row summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4em; }
+.exam-feedback-row .exam-mark { padding: .12em .55em; margin-inline-start: auto; font-size: .85em; }
+.exam-feedback-row summary > .ico { inline-size: 15px; block-size: 15px; align-self: center; }
+.exam-feedback-row[open] summary > .ico { transform: rotate(90deg); }
+.exam-feedback-body { padding: 8px 12px 12px; }
+.exam-lesson-link { display: inline-block; margin-block-start: 6px; text-decoration: underline; font-weight: 750; }
 .exam-ads summary, .exam-variant summary { cursor: pointer; color: var(--brand-ink); font-weight: 700; }
 .exam-ad-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 10px; list-style: none; padding: 0; margin: 12px 0 0; }
 .exam-ad { padding: 12px; border: 1px solid var(--line); background: var(--surface-2); border-radius: 10px; overflow-wrap: anywhere; }

@@ -1,4 +1,5 @@
 import { examChoices, isAnswerable, isListening, isMatching, isScorable } from '../src/js/engine/model-exams.js';
+import { examFeedback } from '../src/js/engine/exam-feedback.js';
 
 const sections = [
   ['lesen-1', 1, 5], ['lesen-2', 6, 10], ['lesen-3', 11, 20],
@@ -83,6 +84,29 @@ export function validateModelTests(data) {
       for (const variant of part.variants || []) {
         if (!hasOnly(variant, ['items']) || !numbered(variant.items, start, end)) errors.push(`${label} has an invalid extra exercise`);
         else validateItems(errors, `${label}/extra`, part, variant.items);
+      }
+    }
+  }
+  return errors;
+}
+
+export function validateExamFeedback(data, models, lessons) {
+  const errors = [];
+  const known = new Set(lessons.map(lesson => lesson.id));
+  for (const [id, guide] of Object.entries(data?.guides ?? {})) {
+    if (known.has(id) || !/^[a-z-]+$/.test(id) || !hasLines(guide.title) || guide.title.length !== 2 ||
+        !Array.isArray(guide.steps) || guide.steps.length < 2 || guide.steps.some(step => !hasLines(step) || step.length !== 3)) {
+      errors.push(`Invalid short grammar lesson ${id}`);
+    }
+    known.add(id);
+  }
+  for (const model of models?.models ?? []) {
+    for (const section of model.sections.filter(part => ['sprache-1', 'sprache-2'].includes(part.id))) {
+      for (const item of section.items) {
+        const reason = examFeedback(data, model.id, section.id, item.number);
+        if (!reason || !known.has(reason.lesson) || !hasText(reason.de) || !hasText(reason.ar)) {
+          errors.push(`${model.id}/${section.id}/${item.number} needs a bilingual explanation and a lesson`);
+        }
       }
     }
   }

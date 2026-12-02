@@ -67,4 +67,4 @@ const copy = {
   tvDone: ['Du hast alle Ausschnitte dieser Folge durchgesehen.', 'مررت على جميع مقاطع هذه الحلقة.'],
   tvRefresh: ['Lokale Folgen neu laden', 'أعد تحميل الحلقات المحلية']
 };
-export const h = key => copy[key]?.[getLang() === 'ar' ? 1 : 0] ?? key;
+export const h = (key, lang = getLang()) => copy[key]?.[lang === 'ar' ? 1 : 0] ?? key;

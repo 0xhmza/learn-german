@@ -4,7 +4,7 @@ import path from 'node:path';
 import { tmpdir } from 'node:os';
 import { mkdtemp, mkdir, rm, rmdir, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { context, freshState } from './support/context.js';
+import { context, freshState, raw } from './support/context.js';
 import { createApp } from '../server.js';
 import { loadListeningLibrary } from '../listening-library.js';
 import subtitles from '../../public/subtitles.js';
@@ -23,6 +23,25 @@ const transcript = [
   '4\n00:00:12,000 --> 00:00:16,000\nWenn du die richtige Adresse hast, kannst du am Vormittag vorbeikommen.',
   '5\n00:00:17,000 --> 00:00:24,000\nIch melde mich später, weil die Besprechung heute länger dauert.'
 ].join('\n\n');
+
+test('recordings resolve on demand for offline, hosted and older bundled content', () => {
+  const data = structuredClone(raw);
+  const requests = [];
+  data.listeningAudio = { 'older-recording': 'embedded-older' };
+  const ctx = indexContent(data, id => {
+    requests.push(id);
+    return { 'exam-sample': 'embedded-sample', treffpunkt: 'embedded-scene' }[id];
+  });
+  assert.deepEqual(requests, []);
+  assert.equal(ctx.examAudio(), 'embedded-sample');
+  assert.equal(ctx.sceneAudio({ id: 'treffpunkt' }), 'embedded-scene');
+  assert.equal(ctx.sceneAudio({ id: 'older-recording' }), 'embedded-older');
+  assert.equal(ctx.sceneAudio({ id: 'serie-simpsons-test', series: true }), 'listening-clips/serie-simpsons-test.mp3');
+  assert.deepEqual(requests, ['exam-sample', 'treffpunkt', 'older-recording', 'serie-simpsons-test']);
+  const hosted = indexContent(structuredClone(raw));
+  assert.equal(hosted.examAudio(), 'listening-audio/exam-sample.mp3');
+  assert.equal(hosted.sceneAudio({ id: 'treffpunkt' }), 'listening-audio/treffpunkt.mp3');
+});
 
 test('the clip filter keeps clean, complete sentences with B1 language and their source offsets', () => {
   const clips = buildListeningClips('simpsons.s06e01', subtitles.parse(transcript), 'abc');

@@ -1,9 +1,10 @@
-import { t, num, getLang } from '../i18n/index.js';
+import { dictionaries, t, num, getLang } from '../i18n/index.js';
 import { lessonTitle } from '../content.js';
 import { esc, de, prose, link, button, crumbs } from '../components/html.js';
 import { dropGap, wordChips, mountDragDrop, focusAfterPlacing } from '../components/dragdrop.js';
 import { levelSoonCard } from '../components/widgets.js';
 import { currentLevel, levelHasContent } from '../engine/areas.js';
+import { eachLanguage, rememberMistake } from '../engine/mistakes.js';
 
 export const title = (app, route) => app.ctx.sprachbausteine.get(route.key)?.title[getLang()] ?? t('sprachTitle');
 
@@ -61,14 +62,15 @@ export function render(app, route) {
     ${finished ? `<section class="panel study-page study-followup"><h2>${t('answersTitle')}</h2>${set.gaps.map((gap, i) => `<section class="sprach-feedback" id="sprach-feedback-${gapNumber(set, i)}" tabindex="-1">
       <h3>${num(gapNumber(set, i))} · ${de(gap.answer)}</h3>
       <p class="${answers[i] === gap.answer ? 'sprach-good' : 'sprach-bad'}">${answers[i] === gap.answer ? t('correct') : `${t('yourAnswer')} · ${de(answers[i])}`}</p>
-      <p>${prose(gap.explain[lang])}</p>${gap.lesson ? `<a href="#lesson/${gap.lesson}">${prose(lessonTitle(ctx.lessons.get(gap.lesson), lang))}</a>` : ''}
+      <p>${prose(gap.explain[lang])}</p>${gap.lesson ? `<a href="#lesson/${gap.lesson}" target="_blank" rel="noopener">${prose(lessonTitle(ctx.lessons.get(gap.lesson), lang))} ↗<span class="sr-only"> · ${t('examOpenLesson')}</span></a>` : ''}
     </section>`).join('')}</section>` : ''}`;
 }
 
 export const actions = {
   'sprach-check'(app) {
     const set = app.ctx.sprachbausteine.get(app.route.key);
-    const { answers } = attempt(set, app.state);
+    const { answers, finished } = attempt(set, app.state);
+    if (finished) return;
     const empty = answers.findIndex(answer => !answer);
     if (empty >= 0) {
       const incomplete = document.querySelector(`[data-sprach-gap="${empty}"], [data-drop-gap="${empty}"]`);
@@ -78,7 +80,24 @@ export const actions = {
       if (status) status.textContent = t('sprachIncomplete');
       return;
     }
-    app.store.update(state => { state.sprach[set.id].finished = true; });
+    app.store.update(state => {
+      state.sprach[set.id].finished = true;
+      set.gaps.forEach((gap, i) => {
+        const lesson = app.ctx.lessons.get(gap.lesson);
+        const marker = `{${i + 1}}`;
+        const paragraph = set.paragraphs.find(line => line.includes(marker)) ?? marker;
+        const at = paragraph.indexOf(marker);
+        const parts = [paragraph.slice(0, at), paragraph.slice(at + marker.length)]
+          .map(part => part.replace(/\{(\d+)\}/g, (_, number) => set.gaps[Number(number) - 1].answer));
+        rememberMistake(state, app.day(), {
+          source: 'sprach', topic: lesson?.id ?? (set.bank ? 'part2' : 'part1'), id: `${set.id}-${i}`, level: 'B1',
+          title: lesson ? eachLanguage(lang => lessonTitle(lesson, lang)) : eachLanguage(lang => dictionaries[lang][set.bank ? 'sprachPart2' : 'sprachPart1']),
+          prompt: parts.join('…'), answer: gap.answer, actual: answers[i], explain: gap.explain,
+          choices: set.bank ? undefined : gap.options, parts: set.bank ? parts : undefined,
+          solutions: set.bank ? [[gap.answer]] : undefined, href: `sprachbausteine/${set.id}`
+        }, answers[i] === gap.answer);
+      });
+    });
     app.rerender({ keepScroll: false });
     document.querySelector('#sprach-result')?.focus();
   },

@@ -37,11 +37,24 @@ export function meter(value, max, label) {
   return `<progress value="${value}" max="${Math.max(max, 1)}" aria-label="${esc(label)}"></progress>`;
 }
 
+const dayFormats = {
+  full: { day: 'numeric', month: 'long', year: 'numeric' },
+  long: { day: 'numeric', month: 'long' },
+  short: { day: 'numeric', month: 'short' }
+};
+const dayFormatters = new Map();
+
 // Keep Arabic month names and use the same digits as the counters.
-export function formatDay(day, options = { day: 'numeric', month: 'long', year: 'numeric' }) {
+export function formatDay(day, style = 'full') {
   const [y, m, d] = day.split('-').map(Number);
   const locale = getLang() === 'ar' ? arabicLocale : 'de';
-  return new Intl.DateTimeFormat(locale, { ...options, timeZone: 'UTC' }).format(new Date(Date.UTC(y, m - 1, d)));
+  const key = `${locale}:${style}`;
+  let formatter = dayFormatters.get(key);
+  if (!formatter) {
+    formatter = new Intl.DateTimeFormat(locale, { ...dayFormats[style], timeZone: 'UTC' });
+    dayFormatters.set(key, formatter);
+  }
+  return formatter.format(new Date(Date.UTC(y, m - 1, d)));
 }
 
 export const crumbs = items => `<nav class="crumb" aria-label="${t('crumbLabel')}">${items.map(([href, label], i) =>

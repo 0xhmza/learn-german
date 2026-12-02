@@ -336,7 +336,7 @@ function submit(app, run) {
     if (!answered(q, run.answers[id])) continue;
     const grade = isCorrect(localizeQuestion(q, getLang()), run.answers[id]);
     run.grades[id] = grade;
-    events.push({ kind: 'answer', q, correct: grade });
+    events.push({ kind: 'answer', q, correct: grade, input: run.answers[id], lang: getLang() });
   }
   const { correct, total } = runScore(run);
   if (run.mode === 'exam') {
@@ -407,7 +407,8 @@ const active = app => {
 function grade(app, run, q, correct) {
   run.grades[q.id] = correct;
   const raw = app.ctx.questions.get(q.id);
-  addXp(run, app.apply([{ kind: 'answer', q: raw, correct, hinted: Boolean(run.hinted[q.id]), review: ['review', 'daily'].includes(run.kind) }]));
+  addXp(run, app.apply([{ kind: 'answer', q: raw, correct, input: run.answers[q.id], lang: getLang(),
+    hinted: Boolean(run.hinted[q.id]), review: ['review', 'daily'].includes(run.kind) }]));
   if (run.kind === 'lesson-cards' && app.route.view === 'lesson') return moveQuestion(app, run, 1);
   app.rerender();
   document.querySelector('#feedback')?.focus({ preventScroll: false });

@@ -3,7 +3,7 @@
 // that learners of German find hard: decoding whole sentences (dictation),
 // telling sounds apart, numbers, the verb at the end of the sentence,
 // everyday reduced speech, and longer texts heard several times.
-import { t, num, getLang } from '../i18n/index.js';
+import { dictionaries, t, num, getLang } from '../i18n/index.js';
 import { esc, prose, de, link, button, crumbs, formatDay } from '../components/html.js';
 import { icons } from '../components/icons.js';
 import { resumeCard } from '../components/widgets.js';
@@ -13,6 +13,7 @@ import { wordList } from '../engine/words.js';
 import { award as awardEvent } from '../engine/gamification.js';
 import * as L from '../engine/listening-trainer.js';
 import { speak, speakLines, playRecording, stopAudio, germanVoices, chooseVoice, speechAvailable, onVoicesChanged } from '../components/speech.js';
+import { eachLanguage, rememberMistake } from '../engine/mistakes.js';
 
 export const DRILLS = ['diktat', 'laute', 'zahlen', 'satzende', 'alltag', 'karten'];
 export const KEYS = new Set(['runde', 'einstufung', 'texte', 'methode', ...DRILLS]);
@@ -32,6 +33,18 @@ const shuffle = list => list.map(value => [Math.random(), value]).sort((a, b) =>
 const voiceReady = () => speechAvailable() && germanVoices().length > 0;
 const textOf = (app, id) => app.ctx.listenTrainer.textById.get(id);
 const modeName = mode => t('lisModes')[mode] || mode;
+const copyFor = key => eachLanguage(lang => dictionaries[lang][key]);
+
+function logTrainer(app, state, mode, id, fields, correct) {
+  const { textId, ...details } = fields;
+  const href = textId ? `hoertraining/text-${textId}` : `hoertraining/${mode}`;
+  const itemLevel = details.level ?? level(app);
+  rememberMistake(state, app.day(), {
+    source: 'listening', topic: mode, id: `${itemLevel}-${id}`, level: itemLevel,
+    title: eachLanguage(lang => dictionaries[lang].lisModes[mode] ?? dictionaries[lang].lisTextSteps[mode]),
+    href, ...details
+  }, correct);
+}
 
 export function title(app, route) {
   if (!route.key) return t('lisTrainer');
@@ -212,7 +225,7 @@ async function playText(app, text, only = null) {
   document.body.classList.add('lis-playing');
   let ms;
   try {
-    if (text.recording && only === null) ms = await playRecording(app.ctx.learning.examSample?.listening?.audio, ls.rate);
+    if (text.recording && only === null) ms = await playRecording(app.ctx.examAudio(), ls.rate);
     else ms = await speakLines(lines, { rate: ls.rate, ...textVoices(app, text), onLine: highlight });
   } finally {
     document.body.classList.remove('lis-playing');
@@ -247,6 +260,10 @@ function checkDictation(app) {
     L.updateTheta(own, level(app), item.difficulty, result.accuracy, { rate, replays: live.replays, step: live.test ? 1 : 0.5 });
     L.recordAttempt(own, { day: app.day(), mode: 'diktat', id: item.id, acc: Math.round(result.accuracy * 100) / 100, replays: live.replays, rate,
       ...(sps ? { sps: Math.round(sps * 10) / 10 } : {}), ...(Object.keys(err).length ? { err } : {}) });
+    if (answer.trim()) logTrainer(app, state, 'diktat', item.id, {
+      level: item.clip.level || level(app), prompt: copyFor('lisYourAnswer'),
+      answer: item.clip.de, actual: answer, audio: { speech: item.clip.de }
+    }, L.sameText(item.clip.de, answer));
     for (const word of missed) L.addCard(own, word, app.day(), item.clip.de);
   });
   live.result = { ...result, answer, missed, sps };
@@ -266,6 +283,13 @@ function choose(app, choice) {
     correct = choice === (item.mode === 'alltag' ? 0 : item.item.answer);
   }
   record(app, { mode: item.mode, id: item.id, acc: correct ? 1 : 0, replays: live.replays, rate: listening(app).rate });
+  const options = item.pair ?? item.item.options;
+  const solution = item.mode === 'laute' ? item.target : item.mode === 'alltag' ? 0 : item.item.answer;
+  const heard = item.mode === 'laute' ? options[solution] : item.mode === 'alltag' ? item.item.spoken : `${item.item.start} …`;
+  const prompt = copyFor({ laute: 'lisSoundHow', alltag: 'lisCasualHow', satzende: 'lisPredictHow' }[item.mode]);
+  app.store.update(state => logTrainer(app, state, item.mode, item.id, {
+    prompt, choices: options, answer: options[solution], actual: options[choice], audio: { speech: heard }
+  }, correct));
   live.choice = choice;
   live.correct = correct;
   live.phase = 'checked';
@@ -277,6 +301,12 @@ function checkTyped(app) {
   const item = live.item;
   const typed = document.querySelector('#lis-answer')?.value || '';
   const correct = item.mode === 'zahlen' ? L.checkNumber(item.number, typed) : L.sameText(item.text, typed);
+  if (typed.trim()) app.store.update(state => logTrainer(app, state, item.mode,
+    item.mode === 'zahlen' ? `${item.number.kind}-${item.number.answer}` : item.text, {
+      prompt: item.mode === 'zahlen' ? eachLanguage(lang => dictionaries[lang].lisNumberHow[item.number.kind]) : copyFor('lisYourAnswer'),
+      answer: item.number?.shown ?? item.text, actual: typed, number: item.number,
+      audio: { speech: item.number?.say ?? item.text }
+    }, correct));
   if (item.mode === 'zahlen') record(app, { mode: 'zahlen', id: item.number.kind, acc: correct ? 1 : 0, replays: live.replays, rate: listening(app).rate, ...(correct ? {} : { err: { number: 1 } }) });
   else {
     app.store.update(state => L.gradeCard(state.listenTrainer, item.text, correct, app.day()));
@@ -457,7 +487,7 @@ function renderKarten(app) {
     return `<section class="panel lis-task lis-empty">
       <span class="empty-icon" aria-hidden="true">${icons.cards}</span>
       <div><h2>${t('lisCardsNone')}</h2><p>${t('lisCardsHow')}</p>
-      ${upcoming ? `<p class="lis-meta">${t('lisCardsNext', formatDay(upcoming, { day: 'numeric', month: 'long' }))}</p>` : ''}
+      ${upcoming ? `<p class="lis-meta">${t('lisCardsNext', formatDay(upcoming, 'long'))}</p>` : ''}
       <div class="actions">${words ? button('lis-add-words', t('lisAddMyWords', num(words)), 'secondary') : ''}${link('hoertraining/diktat', t('lisModes').diktat, 'primary')}</div></div>
     </section>`;
   }
@@ -658,7 +688,7 @@ function textsPage(app) {
       return `<li class="panel lis-text-card ${text.id === recommended?.id ? 'recommended' : ''}">
         <div><p class="lis-meta"><span class="level-chip" lang="de" dir="ltr">${text.level}</span> ${t('lisTextKinds')[text.kind]}${text.recording ? ` · ${t('lisRecording')}` : ''}</p>
           <h2>${esc(text.title[lang])}</h2><p>${esc(text.situation[lang])}</p>
-          ${done ? `<p class="lis-meta">${icons.check} ${t('lisHeardOn', formatDay(done.day, { day: 'numeric', month: 'long' }), percent(done.score))}</p>` : ''}</div>
+          ${done ? `<p class="lis-meta">${icons.check} ${t('lisHeardOn', formatDay(done.day, 'long'), percent(done.score))}</p>` : ''}</div>
         ${link(`hoertraining/text-${text.id}`, done ? t('lisListenAgain') : t('lisListen'), text.id === recommended?.id && !done ? 'primary' : 'secondary')}
       </li>`;
     }).join('')}</ul>`;
@@ -903,11 +933,20 @@ export const actions = {
     if (target.dataset.play) playText(app, currentText(app));
   },
   'lis-gist'(app, target) {
+    if (live.gist !== null && live.gist !== undefined) return;
     live.gist = Number(target.dataset.choice);
+    const text = currentText(app);
+    const gist = text.gist;
+    app.store.update(state => logTrainer(app, state, 'gist', text.id, {
+      level: text.level, textId: text.id, prompt: copyFor('lisGistQuestion'), choices: gist.options,
+      answer: gist.options[gist.answer], actual: gist.options[live.gist],
+      audio: text.recording ? { sample: true } : { speech: text.lines.map(([, line]) => line).join(' ') }
+    }, live.gist === gist.answer));
     redraw(app);
   },
   'lis-text-check'(app) {
     const text = currentText(app);
+    if (live.detailChecked) return;
     live.detail = {};
     text.items.forEach((item, i) => {
       const value = document.querySelector(`[name="lis-rf-${i}"]:checked`)?.value;
@@ -920,6 +959,16 @@ export const actions = {
     app.store.update(state => {
       state.listenTrainer.texts[text.id] = { day: app.day(), score: Math.round(score * 100) / 100 };
       L.recordAttempt(state.listenTrainer, { day: app.day(), mode: 'text', id: text.id, acc: Math.round(score * 100) / 100, rate: state.listenTrainer.rate });
+      text.items.forEach((item, i) => {
+        const answer = live.detail[i];
+        if (!answer) return;
+        const label = value => copyFor(value === 'true' ? 'correctWord' : 'incorrectWord');
+        logTrainer(app, state, 'detail', `${text.id}-${i}`, {
+          level: text.level, textId: text.id, prompt: item.prompt, choices: ['true', 'false'].map(label),
+          answer: label(item.answer), actual: label(answer), explain: item.quote,
+          audio: text.recording ? { sample: true } : { speech: text.lines.map(([, line]) => line).join(' ') }
+        }, answer === item.answer);
+      });
     });
     award(app, XP_FOR.text);
     redraw(app);

@@ -4,6 +4,7 @@
 //   npm run test:visual               check every screen, compare with baselines
 //   npm run test:visual -- --update   accept the current screenshots as baselines
 //   npm run test:visual -- --only=home,lesson
+//   npm run test:visual -- --no-compare  check current layout and interactions without screenshot baselines
 //
 // Starts the dev server and a headless Chromium browser (Chrome, Edge, Brave
 // or Chromium; set BROWSER=<path> to choose) with a temporary profile, and
@@ -30,6 +31,7 @@ const reportDir = path.join(root, 'visual-report');
 const baselineDir = path.join(reportDir, 'baseline');
 const args = process.argv.slice(2);
 const update = args.includes('--update');
+const compare = !args.includes('--no-compare');
 const only = args.find(arg => arg.startsWith('--only='))?.slice(7).split(',');
 const DIFF_LIMIT = 0.005;
 
@@ -42,6 +44,9 @@ const DEVICES = {
 // [name, hash, steps run in the page before the checks, full-page capture]
 const SCREENS = [
   ['home', 'home', null, true],
+  ['runtime-startup', 'home', 'reuse-content'],
+  ['runtime-writing-draft', 'model-exams/petra/schreiben', 'stable-header'],
+  ['runtime-exam-audio', 'model-exams/petra/audio-practice', 'sample-audio'],
   ['home-reading-retake', 'model-exams/petra/lesen-1', 'reading-retake'],
   ['module', 'island/relativsaetze', null, true],
   ['topics', 'topics'],
@@ -75,9 +80,16 @@ const SCREENS = [
   ['sprach-part2', 'sprachbausteine/gartenverein', 'place:3'],
   ['exam-part1', 'model-exams/petra/sprache-1', 'choose:3'],
   ['exam-part2', 'model-exams/petra/sprache-2', 'place:3'],
+  ['training-exam-feedback', 'model-exams/petra/sprache-1', 'check-exam-feedback', true],
+  ['training-exam-feedback-bank', 'model-exams/tamara/sprache-2', 'check-exam-feedback', true],
+  ['training-gym-setup', 'grammatik/verben-gym'],
+  ['training-gym-review', 'grammatik/verben-gym', 'gym-review', true],
+  ['training-gym-finish', 'grammatik/verben-gym', 'gym-finish'],
+  ['training-slide-word', 'lesson/genitiv', 'example-word'],
+  ['training-flashcard', 'karten/b1-insel-zeiten', 'advance-flashcard'],
   ['word-pick', 'lesson/genitiv', 'pick']
 ];
-const DARK = new Set(['home', 'lesson-question', 'lesson-wrong', 'lesson-finish', 'profile', 'sprach-part2', 'vocab']);
+const DARK = new Set(['home', 'lesson-question', 'lesson-wrong', 'lesson-finish', 'profile', 'sprach-part2', 'vocab', 'training-gym-setup', 'training-gym-review', 'training-flashcard']);
 
 // A learner with some progress: one island done, one exam, a mistake and a
 // short streak, so every widget has something to show.
@@ -185,6 +197,38 @@ const STEPS = String(async function steps(plan) {
   for (const step of plan.split(',')) {
     const [name, count] = step.split(':');
     if (name === 'continue') for (let i = 0; i < Number(count); i++) { click('[data-continue]'); await wait(80); }
+    if (name === 'reuse-content') {
+      const url = new URL('content.json', location.href).href;
+      const entries = performance.getEntriesByName(url, 'resource');
+      if (entries.length !== 1 || entries[0].initiatorType !== 'link') throw new Error('the page did not reuse its preloaded content');
+      if (!(entries[0].encodedBodySize > 0 && entries[0].encodedBodySize < entries[0].decodedBodySize)) throw new Error('the browser did not receive compressed content');
+    }
+    if (name === 'stable-header') {
+      const input = document.querySelector('#exam-writing');
+      const hudLink = document.querySelector('#hud a');
+      input.focus();
+      for (const word of ['Guten', ' Tag', ', Petra']) {
+        input.value += word;
+        fire(input);
+      }
+      if (document.activeElement !== input || document.querySelector('#hud a') !== hudLink) throw new Error('editing a draft rebuilt the header or lost input focus');
+      await wait(190);
+      if (!JSON.parse(localStorage.getItem('gi-state-v1')).modelExams.petra.schreiben.writing.endsWith('Guten Tag, Petra')) throw new Error('the draft text was not saved');
+      const oldLang = document.documentElement.lang;
+      click(`[data-lang="${oldLang === 'de' ? 'ar' : 'de'}"]`);
+      if (document.querySelector('#hud a') === hudLink || document.documentElement.lang === oldLang) throw new Error('the header did not update after switching languages');
+      if (!document.querySelector('#exam-writing').value.endsWith('Guten Tag, Petra')) throw new Error('switching languages lost the draft');
+      click(`[data-lang="${oldLang}"]`);
+    }
+    if (name === 'sample-audio') {
+      const audio = document.querySelector('.exam-sample audio');
+      if (!audio || !audio.src.endsWith('/listening-audio/exam-sample.mp3')) throw new Error('the speaking sample page did not link its audio file');
+      await audio.play();
+      for (let tick = 0; tick < 30 && audio.currentTime === 0; tick++) await wait(30);
+      audio.pause();
+      if (audio.currentTime <= 0 || !Number.isFinite(audio.duration)) throw new Error('the audio sample did not play');
+      audio.currentTime = 0;
+    }
     if (name === 'wrong') {
       for (const blank of document.querySelectorAll('input.blank')) { blank.value = 'xyz'; fire(blank); }
       const area = document.querySelector('#written');
@@ -438,6 +482,134 @@ const STEPS = String(async function steps(plan) {
       if (document.querySelector('.word-pop').hidden) throw new Error('the word button did not appear');
       continue;
     }
+    if (name === 'check-exam-feedback') {
+      const gap = document.querySelector('select[data-exam-item]');
+      if (gap) {
+        gap.value = [...gap.options].find(option => option.textContent === 'Ihrem').value;
+        gap.dispatchEvent(new Event('change', { bubbles: true }));
+        const second = document.querySelector('[data-exam-item="22"]');
+        second.value = [...second.options].find(option => option.textContent === 'wäre').value;
+        second.dispatchEvent(new Event('change', { bubbles: true }));
+      }
+      click('[data-action="exam-check"]');
+      if (document.querySelectorAll('.exam-filled[data-action="exam-explain"]').length !== 10) throw new Error('one or more inline answers are missing');
+      if (gap && !document.querySelector('[data-gap="21"].good')) throw new Error('the correct inline answer is missing');
+      click('.exam-filled[data-action="exam-explain"]');
+      const details = document.querySelector('.exam-feedback-row[open]');
+      const link = details?.querySelector('a[target="_blank"][rel="noopener"]');
+      if (!link || !details.querySelector('.exam-feedback-body p')?.textContent.trim()) throw new Error('the clicked answer did not show an explanation and lesson');
+      if (document.querySelectorAll('.exam-feedback-row a[target="_blank"]').length !== 10) throw new Error('one or more lesson links are missing');
+      if (gap) {
+        await wait(180);
+        const mistake = JSON.parse(localStorage.getItem('gi-state-v1')).mistakes['exam:verbformen:petra-22'];
+        if (mistake?.actual.de !== 'wäre' || mistake.answer.de !== 'war' || !mistake.explain.de) throw new Error('the exam mistake and its explanation were not saved');
+      }
+    }
+    if (name === 'gym-review') {
+      const engine = await import('/js/engine/verb-gym.js');
+      const verbs = engine.indexVerbs((await (await fetch('/content.json')).json()).verbGym);
+      const get = () => JSON.parse(localStorage.getItem('gi-state-v1'));
+      const submit = selector => document.querySelector(selector).requestSubmit();
+      click('[name="level"][value="B2"]');
+      click('[name="difficulty"][value="expert"]');
+      click('[name="tenses"][value="futur2"]');
+      submit('[data-gym-setup]');
+      await wait(190);
+      const step = get().gym.round.steps[0];
+      const exercise = engine.gymQuestion(verbs, step);
+      const lang = document.documentElement.lang;
+      const incorrect = exercise.choices.findIndex(choice => choice[lang] !== exercise.answer[lang]);
+      click(`[name="choice"][value="${incorrect}"]`);
+      submit('[data-gym-answer]');
+      click('[data-action="gym-advance"]');
+      document.querySelector('[data-gym-answer] [name="answer"]').value = 'Test';
+      submit('[data-gym-answer]');
+      await wait(190);
+      const key = `gym:meaning:${exercise.key}`;
+      if (get().mistakes[key]?.misses !== 1) throw new Error('the incorrect meaning was not recorded');
+      location.hash = 'fehler';
+      await wait(100);
+      for (let repetition = 0; repetition < 2; repetition++) {
+        const control = [...document.querySelectorAll('[data-action="mistake-item"]')].find(el => el.dataset.item === key);
+        control.closest('details').open = true;
+        control.click();
+        const choice = exercise.choices.findIndex(option => option[lang] === exercise.answer[lang]);
+        click(`[name="choice"][value="${choice}"]`);
+        submit('[data-mistake-answer]');
+        click('[data-action="mistake-next"]');
+        click('[data-action="mistake-close"]');
+      }
+      await wait(190);
+      if (get().mistakes[key]?.streak !== 2 || get().gym.round.position !== 1) throw new Error('mistake mastery or the saved round position was lost');
+    }
+    if (name === 'gym-finish') {
+      const { indexVerbs, gymQuestion } = await import('/js/engine/verb-gym.js');
+      const verbs = indexVerbs((await (await fetch('/content.json')).json()).verbGym);
+      const get = () => JSON.parse(localStorage.getItem('gi-state-v1'));
+      const xp = get().xp.total;
+      click('[name="difficulty"][value="starter"]');
+      click('[name="tenses"][value="praesens"]');
+      click('[name="tenses"][value="praeteritum"]');
+      document.querySelector('[data-gym-setup]').requestSubmit();
+      await wait(180);
+      const round = get().gym.round;
+      if (round.config.level !== 'B1' || round.steps.length !== 9 || round.steps.filter(step => step.tense === 'perfekt').length !== 6) {
+        throw new Error('the round did not follow the B1 task and tense selection');
+      }
+      const lang = document.documentElement.lang;
+      for (const step of round.steps) {
+        const exercise = gymQuestion(verbs, step);
+        const form = document.querySelector('[data-gym-answer]');
+        if (exercise.choices) click(`[name="choice"][value="${exercise.choices.findIndex(choice => choice[lang] === exercise.answer[lang])}"]`);
+        else form.querySelectorAll('[name="answer"]').forEach((input, i) => { input.value = exercise.solutions[i][0]; });
+        form.requestSubmit();
+        if (!document.querySelector('#training-feedback.correct')) throw new Error('the expected answer was not accepted');
+        click('[data-action="gym-advance"]');
+      }
+      await wait(180);
+      if (get().gym.round.best !== 9 || get().xp.total <= xp || !document.querySelector('.training-finish .stars')) throw new Error('the completed round did not award its streak, XP and stars');
+    }
+    if (name === 'example-word') {
+      const example = document.querySelector('[data-word-selection]');
+      const walker = document.createTreeWalker(example, NodeFilter.SHOW_TEXT);
+      let node = walker.nextNode();
+      while (node && !/[a-zäöüß]{4,}/iu.test(node.data)) node = walker.nextNode();
+      const match = /[a-zäöüß]{4,}/iu.exec(node.data);
+      const range = document.createRange();
+      range.setStart(node, match.index);
+      range.setEnd(node, match.index + match[0].length);
+      getSelection().addRange(range);
+      await wait(160);
+      if (document.querySelector('.word-pop').hidden) throw new Error('the lesson example did not offer to save the selected word');
+      click('.word-pop-btn');
+      await wait(190);
+      if (!JSON.parse(localStorage.getItem('gi-state-v1')).words[match[0]]) throw new Error('the selected word did not reach the vocabulary list');
+      location.hash = 'vokabeln';
+      await wait(100);
+      if (![...document.querySelectorAll('#content [lang="de"]')].some(element => element.textContent === match[0])) throw new Error('the word was not shown in Meine Wörter');
+    }
+    if (name === 'advance-flashcard') {
+      click('[data-action="fc-start-all"]');
+      await wait(460);
+      click('.fc-flip-btn');
+      await wait(520);
+      const card = document.querySelector('[data-fc-card]');
+      const grade = document.querySelector('[data-action="fc-grade"][data-grade="good"]');
+      grade.click();
+      grade.click();
+      const started = performance.now();
+      while (performance.now() - started < 650) {
+        await new Promise(resolve => requestAnimationFrame(resolve));
+        const session = document.querySelector('.fc-session');
+        const root = document.documentElement;
+        if (getComputedStyle(session).opacity !== '1' || getComputedStyle(root).overflowY !== 'hidden' ||
+            session.scrollWidth > session.clientWidth + 1 || root.scrollWidth > root.clientWidth + 1 ||
+            session.scrollHeight > session.clientHeight + 1) {
+          throw new Error('flashcard advancing exposed the background or added document overflow');
+        }
+      }
+      if (card === document.querySelector('[data-fc-card]') || !document.querySelector('.fc-session-count').textContent.match(/[1١]/)) throw new Error('one grade did not advance exactly one flashcard');
+    }
     if (name === 'walk') {
       for (let guard = 0; guard < 80 && !document.querySelector('.lesson-complete'); guard++) {
         if (document.querySelector('[data-check]')) {
@@ -595,7 +767,7 @@ const CHECKS = String(function checks(expectDir) {
 });
 
 async function main() {
-  await mkdir(baselineDir, { recursive: true });
+  await mkdir(compare ? baselineDir : reportDir, { recursive: true });
   for (const file of await readdir(reportDir)) if (file.endsWith('.png') || file === 'index.html' || file === 'report.json') await rm(path.join(reportDir, file));
   const server = createApp().listen(0, '127.0.0.1');
   await new Promise(resolve => server.once('listening', resolve));
@@ -647,8 +819,9 @@ async function main() {
       const id = `${name}--${device}--${theme}--${lang}`;
       await send('Emulation.setDeviceMetricsOverride', { width: size.width, height: size.height, deviceScaleFactor: 1, mobile: size.mobile });
       await send('Emulation.setTouchEmulationEnabled', { enabled: size.mobile });
-      await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }, { name: 'prefers-color-scheme', value: theme }] });
-      await evaluate(`localStorage.clear(); localStorage.setItem('gi-state-v1', ${JSON.stringify(state)}); localStorage.setItem('gi-lang', '${lang}'); localStorage.setItem('gi-theme', '${theme}'); history.replaceState(null, '', '/#${hash}');`);
+      await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: name === 'training-flashcard' ? 'no-preference' : 'reduce' }, { name: 'prefers-color-scheme', value: theme }] });
+      const screenState = name === 'training-slide-word' ? JSON.stringify({ ...JSON.parse(state), lessonSlides: { genitiv: 'more' } }) : state;
+      await evaluate(`localStorage.clear(); localStorage.setItem('gi-state-v1', ${JSON.stringify(screenState)}); localStorage.setItem('gi-lang', '${lang}'); localStorage.setItem('gi-theme', '${theme}'); history.replaceState(null, '', '/#${hash}');`);
       errors = [];
       navigation = loaded();
       await send('Page.reload', { ignoreCache: false });
@@ -657,6 +830,22 @@ async function main() {
       const record = { id, lang, device, theme, name, problems: [], warnings: [], diff: null };
       try {
         if (steps) await evaluate(`(${STEPS})(${JSON.stringify(steps)})`);
+        if (steps === 'check-exam-feedback') {
+          const href = await evaluate('document.querySelector(".exam-feedback-row[open] .exam-lesson-link").href');
+          await send('Runtime.evaluate', { expression: 'document.querySelector(".exam-feedback-row[open] .exam-lesson-link").click()', userGesture: true });
+          let lesson;
+          for (let attempt = 0; attempt < 20 && !lesson; attempt++) {
+            const { targetInfos } = await cdp.send('Target.getTargets');
+            lesson = targetInfos.find(tab => tab.targetId !== targetId && tab.type === 'page' && tab.url === href);
+            if (!lesson) await new Promise(resolve => setTimeout(resolve, 50));
+          }
+          if (!lesson) throw new Error('the lesson link did not open a new tab');
+          await cdp.send('Target.closeTarget', { targetId: lesson.targetId });
+          await cdp.send('Target.activateTarget', { targetId });
+        }
+        if (steps === 'advance-flashcard') {
+          await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }, { name: 'prefers-color-scheme', value: theme }] });
+        }
         await evaluate('new Promise(r => setTimeout(r, 120))');
         const checked = await evaluate(`(${CHECKS})(${JSON.stringify(lang === 'ar' ? 'rtl' : 'ltr')})`, false);
         record.problems.push(...checked.problems);
@@ -674,10 +863,12 @@ async function main() {
       const png = Buffer.from(shot.data, 'base64');
       await writeFile(path.join(reportDir, `${id}.png`), png);
       const baseline = path.join(baselineDir, `${id}.png`);
-      if (update || !existsSync(baseline)) await copyFile(path.join(reportDir, `${id}.png`), baseline);
-      else {
-        record.diff = pixelDifference(decodePng(png), decodePng(await readFile(baseline)));
-        if (record.diff > DIFF_LIMIT) record.problems.push(`looks different from the baseline (${(record.diff * 100).toFixed(2)} % of pixels)`);
+      if (compare) {
+        if (update || !existsSync(baseline)) await copyFile(path.join(reportDir, `${id}.png`), baseline);
+        else {
+          record.diff = pixelDifference(decodePng(png), decodePng(await readFile(baseline)));
+          if (record.diff > DIFF_LIMIT) record.problems.push(`looks different from the baseline (${(record.diff * 100).toFixed(2)} % of pixels)`);
+        }
       }
       results.push(record);
       process.stdout.write(record.problems.length ? '✗' : '.');

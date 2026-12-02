@@ -129,7 +129,8 @@ for (const lang of ['de', 'ar']) {
     app.route = route;
     const checked = modelExams.render(app, route);
     assert.equal((checked.match(/class="exam-filled good"/g) || []).length, 1);
-    assert.match(checked, /class="exam-filled bad"><small aria-hidden="true">[^<]+<\/small><s>/);
-    assert.match(checked, /class="exam-questions"/, 'the answer list returns as feedback');
+    assert.match(checked, /class="exam-filled bad"[^>]+aria-controls="exam-feedback-32"[^>]*>\s*<small aria-hidden="true">[^<]+<\/small><s>/);
+    assert.match(checked, /class="exam-questions exam-gap-feedback"/, 'the answer list returns as feedback');
+    assert.equal((checked.match(/class="exam-lesson-link"[^>]+target="_blank" rel="noopener"/g) || []).length, 10);
   });
 }

@@ -16,6 +16,9 @@ import { createToaster, describeNotes } from './components/toast.js';
 import { esc, plainText, prose } from './components/html.js';
 import * as home from './views/home.js';
 import * as grammar from './views/grammar.js';
+import * as grammarGuide from './views/grammar-guide.js';
+import * as verbGym from './views/verb-gym.js';
+import * as mistakes from './views/mistakes.js';
 import * as island from './views/island.js';
 import * as topics from './views/topics.js';
 import { vocab, writing, level } from './views/sections.js';
@@ -33,7 +36,7 @@ import * as cards from './views/cards.js';
 import * as modelExams from './views/model-exams.js';
 import { goToRun } from './views/practice.js';
 
-const views = { home, grammar, island, topics, level, vocab, writing, listening, 'listening-trainer': listeningTrainer, flashcards, lesson, practice, quiz, progress, settings, readings, sprachbausteine, cards, 'model-exams': modelExams };
+const views = { home, grammar, 'grammar-guide': grammarGuide, 'verb-gym': verbGym, mistakes, island, topics, level, vocab, writing, listening, 'listening-trainer': listeningTrainer, flashcards, lesson, practice, quiz, progress, settings, readings, sprachbausteine, cards, 'model-exams': modelExams };
 // Main navigation: [hash, tab, label key, icon].
 const NAV = [
   ['home', 'home', 'tabHome', 'dashboard'],
@@ -43,6 +46,7 @@ const NAV = [
   ['schreiben', 'writing', 'navWriting', 'writing'],
   ['hoeren', 'listening', 'navListening', 'listen'],
   ['practice', 'practice', 'tabPractice', 'practice'],
+  ['fehler', 'mistakes', 'navMistakes', 'repair'],
   ['model-exams', 'model-exams', 'navExam', 'exam'],
   ['progress', 'progress', 'navProfile', 'profile']
 ];
@@ -79,7 +83,7 @@ const storage = (() => { try { return window.localStorage; } catch { return null
 async function loadContent() {
   const inline = document.getElementById('content-data');
   if (inline) return JSON.parse(inline.textContent);
-  const response = await fetch('content.json', { cache: 'no-cache' });
+  const response = await fetch('content.json');
   if (!response.ok) throw new Error(`content.json: ${response.status}`);
   return response.json();
 }
@@ -128,11 +132,15 @@ async function boot() {
     content.innerHTML = `<section class="panel"><h1>${t('loadErrorTitle')}</h1><p>${prose(t('loadErrorHelp'))}</p><p><small dir="auto">${esc(error.message)}</small></p></section>`;
     return;
   }
-  const ctx = indexContent(raw);
+  const ctx = indexContent(raw, id => document.getElementById(`recording-${id}`)?.textContent);
   const store = createStore(ctx, { storage, day: today() });
   headerLevel.innerHTML = LEVELS.map(level => `<option>${level}</option>`).join('');
   headerLevel.hidden = false;
   const toaster = createToaster($('#toasts'));
+  const hud = $('#hud');
+  const nav = document.querySelectorAll('[data-tab], [data-settings-link]');
+  let highlightedTab = null;
+  let hudKey = '';
   let route = null;
   let picker = null;
   let view = null;
@@ -199,9 +207,16 @@ async function boot() {
   };
 
   function drawChrome() {
-    headerLevel.value = currentLevel(store.state);
-    root.toggleAttribute('data-reduce-motion', store.state.settings.reduceMotion);
-    $('#hud').innerHTML = renderHud(store.state, today());
+    const state = store.state;
+    const level = currentLevel(state);
+    if (headerLevel.value !== level) headerLevel.value = level;
+    root.toggleAttribute('data-reduce-motion', state.settings.reduceMotion);
+    const day = today();
+    const key = `${getLang()}/${day}/${state.xp.total}/${state.streak.current}/${state.streak.lastGoalDay}`;
+    if (key !== hudKey) {
+      hud.innerHTML = renderHud(state, day);
+      hudKey = key;
+    }
   }
 
   function render(initial = false) {
@@ -222,15 +237,18 @@ async function boot() {
     const task = route.view === 'writing' && route.task ? ctx.writingExercises.get(route.key) : null;
     const unopened = task?.heldOut && !store.state.writingCourse[task.id];
     const area = blocked || unopened ? null : areaOf(route);
-    const last = area && store.state.last[area];
-    if (area && !app.redrawing && (last?.hash !== route.hash || last?.day !== today())) store.update(state => recordVisit(state, route, today()));
-    for (const anchor of document.querySelectorAll('[data-tab]')) {
-      if (anchor.dataset.tab === route.tab) anchor.setAttribute('aria-current', 'page');
-      else anchor.removeAttribute('aria-current');
+    if (area && !app.redrawing) {
+      const last = store.state.last[area];
+      const day = today();
+      if (last?.hash !== route.hash || last?.day !== day) store.update(state => recordVisit(state, route, day));
     }
-    for (const anchor of document.querySelectorAll('[data-settings-link]')) {
-      if (route.tab === 'settings') anchor.setAttribute('aria-current', 'page');
-      else anchor.removeAttribute('aria-current');
+    if (highlightedTab !== route.tab) {
+      highlightedTab = route.tab;
+      for (const anchor of nav) {
+        const tab = anchor.dataset.tab ?? 'settings';
+        if (tab === highlightedTab) anchor.setAttribute('aria-current', 'page');
+        else anchor.removeAttribute('aria-current');
+      }
     }
     content.innerHTML = view.render(app, route);
     document.title = view.title ? `${plainText(view.title(app, route))} · ${t('brand')}` : t('docTitle');

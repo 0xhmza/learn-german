@@ -122,9 +122,9 @@ progress::-moz-progress-bar { background: var(--brand); border-radius: 100px; }
 @media (max-width: 420px) {
   .hud-xp { display: none; }
   .header-level { min-block-size: 36px; padding-inline: 6px; }
-  .bottom-nav { grid-template-columns: 1.2fr 1.2fr 1.05fr 1.05fr .8fr .8fr .9fr; }
+  .bottom-nav { grid-template-columns: 1.13fr 1.13fr 1.05fr 1.05fr .8fr .8fr .8fr .8fr; }
   .tab-link { padding-inline: 1px; font-size: clamp(9px, 2.7vw, 10px); }
-  :root[lang="de"] .tab-link .nav-label { white-space: nowrap; }
+  :root[lang="de"] .tab-link .nav-label { white-space: nowrap; font-size: clamp(8px, 2.4vw, 10px); }
   .hud-pill { padding-inline: 8px 10px; block-size: 36px; }
   .seg button { min-width: 32px; padding: 0 6px; }
   .icon-btn { inline-size: 36px; block-size: 36px; }

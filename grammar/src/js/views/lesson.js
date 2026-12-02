@@ -52,7 +52,7 @@ function sources(ctx, lesson, view) {
 const marked = text => String(text).split('*').map((part, i) => (i % 2 ? `<mark>${esc(part)}</mark>` : esc(part))).join('');
 function moreExamples(examples) {
   return `<p class="more-how">${t('moreExamplesHow')}</p><ol class="more-examples">${examples.map(([german, arabic]) => `<li><details>
-    <summary><span class="de" lang="de" dir="ltr">${marked(german)}</span></summary>
+    <summary><span class="de" lang="de" dir="ltr" data-word-selection>${marked(german)}</span></summary>
     <p lang="ar" dir="rtl">${esc(arabic)}</p></details></li>`).join('')}</ol>`;
 }
 

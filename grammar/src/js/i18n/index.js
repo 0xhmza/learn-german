@@ -1,5 +1,5 @@
 import ar, { arabicNumbers } from './ar.js';
-import de from './de.js';
+import de, { germanNumbers } from './de.js';
 
 export const dictionaries = { ar, de };
 let lang = 'ar';
@@ -7,7 +7,7 @@ let numbers = arabicNumbers;
 
 export function setLang(next) {
   lang = next === 'de' ? 'de' : 'ar';
-  numbers = lang === 'ar' ? arabicNumbers : new Intl.NumberFormat('de');
+  numbers = lang === 'ar' ? arabicNumbers : germanNumbers;
 }
 
 export const getLang = () => lang;

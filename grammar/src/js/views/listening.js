@@ -9,6 +9,7 @@ import { listeningPlayer, playListening, playerStatus } from '../components/list
 import { listeningInput, sizeListeningGaps } from '../components/listening-gap.js';
 import { checkListening, listeningAssessment, listeningDraft, makeListeningRun, MAX_PLAYS, scoreListening } from '../engine/listening.js';
 import { libraryActions, libraryChange, libraryInput, libraryPause, libraryPlay, mountLibrary, renderLibrary } from './listening-library.js';
+import { eachLanguage, rememberMistake } from '../engine/mistakes.js';
 
 const base = 'hoeren';
 const checkPath = 'hoeren/check';
@@ -133,7 +134,7 @@ function scenePage(app, scene) {
   const parent = scene.assessment ? [checkPath, esc(h('heard'))] : [urlFor(chapter), label(chapter)];
   const next = chapter?.scenes[chapter.scenes.indexOf(scene) + 1];
   const score = run.submitted ? scoreListening(scene, run) : null;
-  const source = app.ctx.listeningAudio?.[scene.id] || `${scene.series ? 'listening-clips' : 'listening-audio'}/${scene.id}.mp3`;
+  const source = app.ctx.sceneAudio(scene);
   const parents = scene.series ? [[base, esc(h('nav'))], ['hoeren/serien', esc(h('tv'))]] : [[base, esc(h('nav'))]];
   return `${crumbs([...parents, parent, [null, label(scene)]])}
     <div class="listening listening-scene">
@@ -163,7 +164,7 @@ export function render(app, route) {
 }
 
 function updateRun(app, scene, callback) {
-  app.store.update(state => callback(state.listening.runs[scene.id] ??= makeListeningRun(scene)));
+  app.store.update(state => callback(state.listening.runs[scene.id] ??= makeListeningRun(scene), state));
 }
 
 function syncButtons(run, assessment) {
@@ -201,7 +202,21 @@ export const actions = {
     const scene = currentScene(app);
     const run = runFor(app, scene);
     if (!run || run.submitted || !run.plays || !run.answers.every(answer => answer.trim())) return;
-    updateRun(app, scene, attempt => { attempt.submitted = true; });
+    updateRun(app, scene, (attempt, state) => {
+      attempt.submitted = true;
+      for (const [index, task] of scene.tasks.entries()) {
+        const actual = attempt.answers[index];
+        const prompt = task.prompt ?? (task.kind === 'gap'
+          ? scene.lines[task.segment].text.replace(task.answer, ' […] ')
+          : eachLanguage(lang => h('dictationInstruction', lang)));
+        rememberMistake(state, app.day(), {
+          source: 'listening', topic: scene.assessment ? 'assessment' : task.kind, id: `${scene.id}-${index}`, level: 'B1',
+          title: eachLanguage(lang => h(scene.assessment ? 'heard' : task.kind, lang)), prompt,
+          answer: task.options?.[task.answer] ?? task.answer, actual: task.options?.[actual] ?? actual,
+          choices: task.options, explain: task.note, href: urlFor(scene), audio: { scene: scene.id, segment: task.segment }
+        }, checkListening(task, actual).correct);
+      }
+    });
     app.store.flush();
     app.rerender();
     const result = document.querySelector('#listening-result');

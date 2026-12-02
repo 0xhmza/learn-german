@@ -4,7 +4,7 @@ import { readFile, writeFile, mkdir, rm, copyFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { build, transform } from 'esbuild';
-import { assembleContent } from './assemble-content.js';
+import { assembleContent, SAMPLE_AUDIO_URL, sampleAudioFile } from './assemble-content.js';
 import { validateContent } from './validate-content.js';
 import { privateSeriesDirectory, readSeriesPack, seriesDirectory } from './series-pack.js';
 
@@ -22,6 +22,7 @@ const between = (text, start, end, replacement) => {
   return text.slice(0, a) + replacement + text.slice(b + end.length);
 };
 const kb = bytes => `${(bytes / 1024).toFixed(0)} KB`;
+const encodeAudio = audio => `data:audio/mpeg;base64,${audio.toString('base64')}`;
 
 export async function buildAll({ quiet = false, includeSeries = false } = {}) {
   const target = includeSeries ? path.join(dist, 'mit-serien') : dist;
@@ -58,22 +59,28 @@ export async function buildAll({ quiet = false, includeSeries = false } = {}) {
   recordings.push(...await Promise.all(Object.keys(listeningSeries.timings).map(async id => ({
     id, folder: 'listening-clips', audio: await readFile(path.join(packDirectory, `${id}.mp3`))
   }))));
-  const listeningAudio = Object.fromEntries(recordings.map(({ id, audio }) => [id, `data:audio/mpeg;base64,${audio.toString('base64')}`]));
   const contentJson = JSON.stringify(content);
-  const json = JSON.stringify({ ...content, listeningAudio }).replace(/</g, '\\u003c');
+  const sampleAudio = await readFile(sampleAudioFile);
+  const json = contentJson.replace(/</g, '\\u003c');
+  // Keep the embedded recordings available without parsing or copying their data at startup.
+  const audioTags = [{ id: 'exam-sample', audio: sampleAudio }, ...recordings].map(({ id, audio }) =>
+    `<script id="recording-${id}" type="application/octet-stream">${encodeAudio(audio)}</script>`).join('\n');
+  const compactCss = await transform(css, { loader: 'css', minifyWhitespace: true, charset: 'utf8' });
+  const siteCss = compactCss.code.replaceAll('url(../fonts/', 'url(fonts/');
 
   if (!site.startsWith(dist + path.sep)) throw new Error('Invalid output directory.');
   await rm(site, { recursive: true, force: true });
   await mkdir(path.join(site, 'fonts'), { recursive: true });
   for (const folder of new Set(recordings.map(recording => recording.folder))) await mkdir(path.join(site, folder), { recursive: true });
   await Promise.all(recordings.map(({ id, folder, audio }) => writeFile(path.join(site, folder, `${id}.mp3`), audio)));
+  await writeFile(path.join(site, SAMPLE_AUDIO_URL), sampleAudio);
 
   // Hostable folder.
   let page = between(index, '<!-- styles -->', '<!-- /styles -->', '<link rel="stylesheet" href="app.css">');
   page = between(page, '<!-- script -->', '<!-- /script -->', '<script src="app.js" defer></script>');
   page = page.replace('<!-- content -->\n', '');
   await writeFile(path.join(site, 'index.html'), page);
-  await writeFile(path.join(site, 'app.css'), css.replaceAll('url(../fonts/', 'url(fonts/'));
+  await writeFile(path.join(site, 'app.css'), siteCss);
   await writeFile(path.join(site, 'app.js'), script);
   await writeFile(path.join(site, 'content.json'), contentJson);
   await copyFile(path.join(src, 'fonts', 'NotoSansArabic-Variable.woff2'), path.join(site, 'fonts', 'NotoSansArabic-Variable.woff2'));
@@ -83,14 +90,14 @@ export async function buildAll({ quiet = false, includeSeries = false } = {}) {
   const license = (await readFile(path.join(src, 'fonts', 'OFL.txt'), 'utf8'))
     .replace(/[ \t]+$/gm, '')
     .replaceAll('*/', '* /');
-  const compactCss = await transform(css, { loader: 'css', minifyWhitespace: true, charset: 'utf8' });
   const inlineCss = `/*\nNoto Sans Arabic\n${license}*/\n` + compactCss.code.replaceAll('url(../fonts/NotoSansArabic-Variable.woff2)', `url(data:font/woff2;base64,${font.toString('base64')})`);
-  let single = between(index, '<!-- styles -->', '<!-- /styles -->', `<style>\n${inlineCss.replace(/<\/style/gi, '<\\/style')}\n</style>`);
-  single = single.replace('<!-- content -->', `<script id="content-data" type="application/json">${json}</script>`);
+  const offlineIndex = index.replace(/^<link rel="preload" href="content\.json"[^\n]*\n/m, '');
+  let single = between(offlineIndex, '<!-- styles -->', '<!-- /styles -->', `<style>\n${inlineCss.replace(/<\/style/gi, '<\\/style')}\n</style>`);
+  single = single.replace('<!-- content -->', `<script id="content-data" type="application/json">${json}</script>\n${audioTags}`);
   single = between(single, '<!-- script -->', '<!-- /script -->', `<script>${script.replace(/<\/script/gi, '<\\/script')}</script>`);
   await writeFile(output, single);
 
-  const sizes = { single: Buffer.byteLength(single), script: Buffer.byteLength(script), content: Buffer.byteLength(contentJson), css: Buffer.byteLength(css) };
+  const sizes = { single: Buffer.byteLength(single), script: Buffer.byteLength(script), content: Buffer.byteLength(contentJson), css: Buffer.byteLength(siteCss) };
   if (!quiet) {
     console.log(`✓ ${path.relative(root, site)}: index.html, app.js (${kb(sizes.script)}), app.css (${kb(sizes.css)}), content.json (${kb(sizes.content)}), fonts/`);
     console.log(`✓ ${path.relative(root, output)} (${kb(sizes.single)}) – ${content.lessons.length} lessons, content ${content.version}`);
