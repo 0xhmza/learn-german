@@ -71,6 +71,7 @@ export function predicate(verb, tense, person) {
 
 const capitalize = text => text[0].toLocaleUpperCase('de') + text.slice(1);
 const phrase = (parts, values) => parts.map((part, i) => part + (values[i] ?? '')).join('');
+const usesThingSubject = (verb, task) => task === 'apply' && verb.subject === 'thing';
 const shuffle = (items, random) => {
   const result = [...items];
   for (let i = result.length - 1; i > 0; i--) {
@@ -96,9 +97,19 @@ export function gymConfig(input, fallbackLevel = 'B1') {
 export function makeGymRound(verbs, config, random = Math.random) {
   const pool = shuffle([...verbs.values()].filter(verb => verb.level === config.level), random);
   const steps = [];
+  const people = config.difficulty === 'starter' ? [0, 2, 3] : subjects.map((_, person) => person);
+  let remaining = [];
+  let previous;
+  const nextPerson = () => {
+    if (!remaining.length) {
+      remaining = shuffle(people, random);
+      // Use each person before reshuffling and avoid a repeat at the boundary.
+      if (remaining.at(-1) === previous) remaining.unshift(remaining.pop());
+    }
+    previous = remaining.pop();
+    return previous;
+  };
   for (const [index, verb] of pool.slice(0, config.length).entries()) {
-    const people = config.difficulty === 'starter' ? [0, 2, 3] : [0, 1, 2, 3, 4, 5];
-    const person = people[Math.floor(random() * people.length)];
     for (const task of config.tasks) {
       if (task === 'meaning') {
         const distinct = new Set([verb.meaning.de, verb.meaning.ar]);
@@ -113,7 +124,8 @@ export function makeGymRound(verbs, config, random = Math.random) {
         steps.push({ verb: verb.id, task, options: shuffle(options, random) });
       } else {
         const tenses = task === 'forms' ? config.tenses : [config.tenses[index % config.tenses.length]];
-        for (const tense of tenses) steps.push({ verb: verb.id, task, tense, person,
+        for (const tense of tenses) steps.push({ verb: verb.id, task, tense,
+          person: usesThingSubject(verb, task) ? 2 : nextPerson(),
           subordinate: task === 'apply' && (config.difficulty === 'expert' ||
             (config.level === 'B2' && config.difficulty === 'standard' && index % 2 === 0)) });
       }
@@ -133,9 +145,10 @@ export function gymQuestion(verbs, step) {
     if (!choices.every(Boolean)) return null;
     return { key, verb, task, choices, answer: verb.meaning };
   }
-  const person = task === 'apply' && verb.subject === 'thing' ? 2 : step.person;
+  const thing = usesThingSubject(verb, task);
+  const person = thing ? 2 : step.person;
   if (!TASKS.includes(task) || !TENSES[verb.level].includes(tense) || !subjects[person]) return null;
-  const subject = task === 'apply' && verb.subject === 'thing' ? 'das' : subjects[person];
+  const subject = thing ? 'das' : subjects[person];
   const [finite, ending] = predicate(verb, tense, person);
   const context = verb.context;
   let parts;

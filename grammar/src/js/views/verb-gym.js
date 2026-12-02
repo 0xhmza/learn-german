@@ -89,13 +89,15 @@ function exercise(app, round) {
   const lang = getLang();
   const progress = t('guidePosition', num(round.position + 1), num(round.steps.length));
   const hint = tip(question, step);
+  const fields = question.task === 'forms' ? { ...question, parts: ['', ''] } : question;
   return `<section class="panel training-round" aria-labelledby="gym-heading">
-    <header class="training-round-top"><div>${levelChip(round.config.level)} <strong>${g(question.task)}</strong>${question.tense ? ` · ${g(question.tense)}` : ''}</div>${stats(round)}</header>
+    <header class="training-round-top"><div>${levelChip(round.config.level)} <strong>${g(question.task)}</strong></div>${stats(round)}</header>
     <div class="training-progress">${meter(round.position + Number(Boolean(result)), round.steps.length, progress)}<span>${progress}</span></div>
     <h1 id="gym-heading" tabindex="-1">${de(question.verb.id)}</h1>
-    <p>${g(question.task + 'Prompt')}</p>
-    ${!result ? `<form data-gym-answer>
-      ${answerFields(question)}
+    <p id="gym-instruction">${g(question.task + 'Prompt')}</p>
+    ${question.tense ? `<p class="gym-cue" id="gym-cue"><strong>${g(question.tense)}</strong><span aria-hidden="true">·</span>${de(question.subject)}</p>` : ''}
+    ${!result ? `<form data-gym-answer aria-describedby="gym-instruction${question.tense ? ' gym-cue' : ''}">
+      ${answerFields(fields)}
       ${hint && round.config.difficulty === 'starter' ? `<p class="muted">${g(hint)}</p>` : ''}
       <p class="training-status" role="status"></p>
       <div class="actions"><button type="submit" class="btn primary">${t('check')}</button>

@@ -79,6 +79,30 @@ test('misses aggregate by topic and retain history after two correct answers', (
   assert.equal(summarizeMistakes(state.mistakes).groups[0].total, 3);
 });
 
+test('new rounds vary the pronoun between tenses and exercises even with repeated random draws', () => {
+  const { verbs } = context();
+  for (const level of ['B1', 'B2']) {
+    for (const difficulty of ['starter', 'standard', 'expert']) {
+      const config = gymConfig({ level, difficulty, tasks: ['forms', 'apply'] });
+      const pool = new Map([...verbs].filter(([, verb]) => verb.level === level && verb.subject !== 'thing'));
+      const expected = difficulty === 'starter' ? [0, 2, 3] : [0, 1, 2, 3, 4, 5];
+      for (const rng of [() => 0.55, seeded(12), seeded(33)]) {
+        const { steps } = makeGymRound(pool, config, rng);
+        const people = steps.map(step => step.person);
+        assert.equal(new Set(people.slice(0, config.tenses.length)).size, config.tenses.length);
+        for (let start = 0; start < people.length; start += expected.length) {
+          assert.deepEqual(people.slice(start, start + expected.length).sort(), expected);
+          if (start) assert.notEqual(people[start - 1], people[start]);
+        }
+      }
+    }
+  }
+  const config = gymConfig({ level: 'B1', tasks: ['apply'] });
+  const pool = new Map([['kosten', verbs.get('kosten')]]);
+  const { steps } = makeGymRound(pool, config, seeded(9));
+  assert.equal(gymQuestion(pool, steps[0]).subject, 'das');
+});
+
 test('existing pending grammar errors and resumable rounds survive backups', () => {
   const ctx = context();
   const state = freshState(ctx, day);
