@@ -90,7 +90,7 @@ export function renderIndex({ ctx, state, query = '', current, open = new Map(),
           </span>
           ${disclosureIcon}
         </summary>
-        <ul class="topic-links">${visible.map(lesson => {
+        <ul class="topic-links" ${compact ? '' : 'data-listing="rows"'}>${visible.map(lesson => {
           const earned = lessonStars(state, lesson.id);
           return `<li><a class="topic-link" href="#lesson/${lesson.id}" ${current === lesson.id ? 'aria-current="page"' : ''}>
             <span class="topic-link-title">${topicLabel(lessonTitle(lesson, lang), lessonTitle(lesson, 'de'), lang)}</span>

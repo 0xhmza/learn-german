@@ -33,7 +33,7 @@ export function render(app) {
   message = '';
   return `
     <section class="simple-banner practice-head"><h1>${t('settingsTitle')}</h1><p>${t('settingsText')}</p></section>
-    <p id="settings-status" class="${shown ? 'notice' : 'sr-only'}" role="status">${esc(shown)}</p>
+    <p id="settings-status" class="${shown ? 'notice' : 'sr-only'}" role="status" tabindex="-1">${esc(shown)}</p>
     <div class="settings-grid">
       <section class="panel"><h2>${t('setLang')}</h2>
         <div class="seg big" role="group" aria-label="${esc(t('setLang'))}">
@@ -42,11 +42,11 @@ export function render(app) {
         </div>
       </section>
       <section class="panel"><label class="field" for="set-theme"><span>${t('setTheme')}</span>
-        <select id="set-theme" data-setting="theme">${option('auto', t('themeAuto'), theme)}${option('light', t('themeLight'), theme)}${option('dark', t('themeDark'), theme)}</select></label></section>
+        <select id="set-theme" name="theme" data-setting="theme">${option('auto', t('themeAuto'), theme)}${option('light', t('themeLight'), theme)}${option('dark', t('themeDark'), theme)}</select></label></section>
       <section class="panel"><label class="field" for="set-goal"><span>${t('setGoal')}</span>
-        <select id="set-goal" data-setting="goal">${DAILY_GOALS.map(goal => option(goal, t('goalOpt', num(goal)), state.settings.dailyGoal)).join('')}</select></label></section>
+        <select id="set-goal" name="daily-goal" data-setting="goal">${DAILY_GOALS.map(goal => option(goal, t('goalOpt', num(goal)), state.settings.dailyGoal)).join('')}</select></label></section>
       <section class="panel"><label class="field" for="set-level"><span>${t('setLevel')}</span>
-        <select id="set-level" lang="de" dir="ltr" data-setting="level">${levels.map(id => option(id, id, level)).join('')}</select></label></section>
+        <select id="set-level" name="level" lang="de" dir="ltr" data-setting="level">${levels.map(id => option(id, id, level)).join('')}</select></label></section>
       <section class="panel"><label class="check-field"><input type="checkbox" data-setting="motion" ${state.settings.reduceMotion ? 'checked' : ''}><span><strong>${t('setMotion')}</strong><small>${t('setMotionText')}</small></span></label></section>
     </div>
     <div class="section-heading"><h2>${t('dataTitle')}</h2></div>
@@ -55,7 +55,7 @@ export function render(app) {
       <section class="panel"><h3>${t('restore')}</h3><p class="muted">${prose(t('restoreText'))}</p>
         <label class="btn secondary file-btn">${t('restore')}<input type="file" accept="application/json,.json" data-setting="restore" class="sr-only"></label></section>
       <section class="panel danger"><h3>${t('resetAll')}</h3><p class="muted">${t('resetAllText')}</p>
-        <div class="form-row"><label for="reset-word">${t('resetConfirm', t('resetWord'))}<input id="reset-word" class="text-input" autocomplete="off" data-setting="reset-word"></label>
+        <div class="form-row"><label for="reset-word">${t('resetConfirm', t('resetWord'))}<input id="reset-word" name="reset-confirmation" class="text-input" autocomplete="off" spellcheck="false" autocapitalize="off" data-setting="reset-word"></label>
         ${button('reset-all', t('resetAll'), 'danger', 'disabled')}</div></section>
     </div>`;
 }
@@ -96,7 +96,12 @@ export async function onChange(app, event) {
     try {
       const json = JSON.parse(await target.files[0].text());
       if (json?.app === 'grammatikinseln') {
-        app.store.replace(importBackup(json, app.ctx, app.day()));
+        const restored = importBackup(json, app.ctx, app.day());
+        if (!window.confirm(t('restoreReplaceConfirm'))) {
+          target.value = '';
+          return;
+        }
+        app.store.replace(restored);
         text = t('restoreBackupDone');
       } else {
         const count = app.store.update(state => importLegacyExport(json, app.ctx, state, app.day()));

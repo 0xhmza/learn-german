@@ -1,10 +1,11 @@
 import { dictionaries, getLang, t, num } from '../i18n/index.js';
-import { button, crumbs, de, esc, link, prose } from '../components/html.js';
+import { button, crumbs, de, esc, link, meter, prose } from '../components/html.js';
+import { completionPercent, listingStatus, statusLabel } from '../components/listing.js';
 import { lessonTitle } from '../content.js';
 import { examChoices, examResult, isListening, isMatching, isReading, isScorable, lastReadingResult } from '../engine/model-exams.js';
 import { dropGap, wordChips, mountDragDrop, focusAfterPlacing } from '../components/dragdrop.js';
 import { icons } from '../components/icons.js';
-import { currentLevel, levelHasContent, modelProgress, testsProgress } from '../engine/areas.js';
+import { currentLevel, levelHasContent, modelProgress } from '../engine/areas.js';
 import { resumeCard, levelSoonCard } from '../components/widgets.js';
 import { stopFor } from '../components/stops.js';
 import { expectedWords, updateWritingMeter, writingMeter } from '../components/writing-meter.js';
@@ -17,54 +18,95 @@ const partTitle = section => t('examPartTitle')[section.id];
 const modelTitle = model => model.title[getLang()];
 const modelNumber = model => t('examModel', num(model.number));
 const savedSection = (app, model, section) => app.state.modelExams[model.id]?.[section.id] || {};
-const hasWork = draft => draft.checked || draft.writing || Object.keys(draft.responses || {}).length;
+const hasWork = draft => draft.checked || draft.previouslyChecked || draft.writing?.trim() || Object.keys(draft.responses || {}).length;
+const partsDone = ({ done, total }) => t('examSectionsDone', num(done), num(total));
+const percentLabel = ({ done, total }) => `<bdi dir="ltr">${num(completionPercent(done, total))}%</bdi>`;
 
 export function title(app, route) {
   const model = app.ctx.modelTests.get(route.key);
   return model ? modelTitle(model) : t('examTrainerTitle');
 }
 
+function examCard({ model, done, total, status, writing }) {
+  const progress = { done, total };
+  return `<li><a href="#${routeFor(model)}" class="panel exam-card">
+    <div class="exam-card-title">
+      <p class="study-meta">${modelNumber(model)}</p>
+      <h3>${esc(modelTitle(model))}</h3>
+    </div>
+    <span class="exam-card-detail">${listingStatus(status)}${writing ? `<small>${t('taskDraft')}</small>` : ''}</span>
+    <div class="exam-card-progress">
+      <span>${partsDone(progress)}<strong>${percentLabel(progress)}</strong></span>
+      ${meter(done, total, partsDone(progress))}
+    </div>
+    ${icons.chevron}
+  </a></li>`;
+}
+
+function examChart(exams) {
+  const progress = { done: 0, total: 0 };
+  const counts = { done: 0, started: 0, new: 0 };
+  for (const { done, total, status } of exams) {
+    progress.done += done;
+    progress.total += total;
+    counts[status]++;
+  }
+  const columns = exams.map(exam => {
+    const { model, done, total, status } = exam;
+    const label = `${modelNumber(model)} · ${modelTitle(model)} · ${statusLabel(status)} · ${partsDone(exam)}`;
+    return `<li><a class="exam-chart-column ${status}" href="#${routeFor(model)}" aria-label="${esc(label)}" title="${esc(label)}">
+      <span class="exam-chart-bars" aria-hidden="true">${Array.from({ length: total }, (_, i) =>
+        `<i${i < done ? ' class="filled"' : ''}></i>`).join('')}</span>
+      <span aria-hidden="true">${num(model.number)}</span>
+    </a></li>`;
+  }).join('');
+  return `<section class="exam-overview" aria-labelledby="exam-overview-title">
+    <div class="exam-overview-score">
+      <h2 id="exam-overview-title">${t('examOverallProgress')}</h2>
+      <strong>${percentLabel(progress)}</strong>
+      <p>${t('testsDone', num(progress.done), num(progress.total))}</p>
+    </div>
+    <div class="exam-overview-plot">
+      <ol class="exam-chart" aria-describedby="exam-chart-scope">${columns}</ol>
+      <p id="exam-chart-scope">${t('examChartScope')}</p>
+      <ul class="exam-chart-legend">${Object.entries(counts).map(([status, count]) =>
+        `<li class="${status}"><strong>${num(count)}</strong> ${esc(statusLabel(status))}</li>`).join('')}</ul>
+    </div>
+  </section>`;
+}
+
 function list(app) {
-  const sampleId = app.ctx.learning.examSample?.model;
-  const models = [...app.ctx.modelTests.values()];
-  const added = models.find(model => model.id === sampleId);
-  const card = (model, featured = false) => {
-    const saved = app.state.modelExams[model.id] || {};
-    const status = saved.schreiben?.writing?.trim() ? 'taskDraft' : Object.values(saved).some(hasWork) ? 'examInProgress' : null;
-    const progress = modelProgress(model, app.state);
-    return `<a href="#${routeFor(model)}" class="panel exam-card ${featured ? 'exam-featured' : ''}">
-      <div><p class="study-meta">${modelNumber(model)}${status ? ` · ${t(status)}` : ''}</p>
-        <h2>${esc(modelTitle(model))}</h2>
-        <p class="study-meta">${t('testsDone', num(progress.done), num(progress.total))}</p></div>
-      ${icons.chevron}
-    </a>`;
-  };
-  const extra = models.filter(model => model !== added);
-  const activeDrafts = extra.filter(model => app.state.modelExams[model.id]?.schreiben?.writing?.trim());
+  const models = [...app.ctx.modelTests.values()].sort((a, b) => a.number - b.number);
   const level = currentLevel(app.state);
-  const head = `<section class="simple-banner practice-head"><h1>${t('examTrainerTitle')}</h1><p>${t('examTrainerIntro')}</p></section>`;
+  const head = `<header class="page-head exam-intro"><h1>${t('examTrainerTitle')}</h1><p>${t('examTrainerIntro')}</p></header>`;
   if (!levelHasContent(level) || !models.length) return head + levelSoonCard();
-  const progress = testsProgress(app.ctx, app.state);
-  const percent = Math.round((progress.done / Math.max(1, progress.total)) * 100);
+  const exams = models.map(model => {
+    const saved = app.state.modelExams[model.id] || {};
+    const { done, total } = modelProgress(model, app.state);
+    const usedSample = app.ctx.learning.examSample?.model === model.id && app.state.listeningSample;
+    const started = done || usedSample || Object.values(saved).some(hasWork);
+    return { model, done, total, status: total && done === total ? 'done' : started ? 'started' : 'new',
+      writing: Boolean(saved.schreiben?.writing?.trim()) };
+  });
   const stop = stopFor(app, 'tests');
-  return `${head}
-    ${stop ? resumeCard({ stop }) : ''}
-    <div class="area-progress"><span>${t('testsDone', num(progress.done), num(progress.total))}</span><span class="bar" aria-hidden="true"><i style="inline-size:${percent}%"></i></span></div>
-    ${added ? card(added, true) : ''}${activeDrafts.length ? `<div class="study-grid exam-catalog">${activeDrafts.map(model => card(model)).join('')}</div>` : ''}
-    <details class="panel modes-panel"><summary>${t('allModels', num(extra.length - activeDrafts.length))}</summary>
-      <div class="study-grid exam-catalog">${extra.filter(model => !activeDrafts.includes(model)).map(model => card(model)).join('')}</div></details>
+  return `${head}${examChart(exams)}
+    <section aria-labelledby="exam-catalog-title">
+      <div class="listing-heading"><h2 id="exam-catalog-title">${t('allModels', num(exams.length))}</h2><div data-listing-controls></div></div>
+      ${stop ? resumeCard({ stop }) : ''}
+      <ul class="exam-catalog" data-listing>${exams.map(examCard).join('')}</ul>
+    </section>
     <p class="study-followup"><a href="https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/" target="_blank" rel="noopener">${t('officialExam')}</a></p>`;
 }
 
 const groups = [['lesen', 'examGroupRead'], ['sprache', 'examGroupLang'], ['hoeren', 'examGroupListen'], ['schreiben', 'examGroupWrite']];
 
 function menu(app, model, current, sample) {
-  return `<nav class="exam-menu" aria-label="${t('examParts')}">${groups.map(([prefix, label]) => `
+  return `<nav class="exam-menu" ${current ? '' : 'data-listing'} aria-label="${t('examParts')}">${groups.map(([prefix, label]) => `
     <section class="exam-menu-section">${prefix === 'schreiben' ? '' : `<h2>${t(label)}</h2>`}<ul>${model.sections.filter(section => section.id.startsWith(prefix)).map(section => {
       const draft = savedSection(app, model, section);
-      const status = !isListening(section) && draft.checked ? t('examChecked') : hasWork(draft) ? t('examInProgress') : '';
+      const status = draft.checked || draft.previouslyChecked || lastReadingResult(section, draft) ? 'done' : hasWork(draft) ? 'started' : 'new';
       return `<li><a href="#${routeFor(model, section)}" ${current === section.id ? 'aria-current="location"' : ''}>
-        <span>${partTitle(section)}</span>${status ? `<small>${status}</small>` : ''}</a></li>`;
+        <span>${partTitle(section)}</span>${!current ? listingStatus(status) : status !== 'new' ? `<small>${t(status === 'done' ? 'examChecked' : 'examInProgress')}</small>` : ''}</a></li>`;
     }).join('')}</ul></section>`).join('')}
     ${sample ? `<section class="exam-menu-section"><h2>${t('independentExam')}</h2><ul>
       ${[['audio-practice', 'listeningSample'], ['speaking-practice', 'speakingSample']].map(([id, label]) =>
@@ -126,7 +168,7 @@ function renderWriting(app, model, section, sample) {
           <div class="exam-writing-editor-header">
             <h2><label id="exam-writing-label" for="exam-writing">${t('examWritten')}</label></h2>
           </div>
-          <textarea id="exam-writing" maxlength="30000" lang="de" dir="ltr" aria-describedby="exam-writing-instruction exam-writing-storage exam-writing-meter">
+          <textarea id="exam-writing" name="writing-response" autocomplete="off" maxlength="30000" lang="de" dir="ltr" aria-describedby="exam-writing-instruction exam-writing-storage exam-writing-meter">
 ${esc(reply)}</textarea>
           ${writingMeter('exam-writing', expected, reply)}
           <p id="exam-writing-storage" class="exam-writing-storage">${esc(w('expectedHelp'))} ${t('examWritingStorage')}</p>
@@ -173,7 +215,7 @@ function renderPassage(section, responses = {}, checked = false) {
       </button>`;
     }
     if (isMatching(section)) return dropGap({ key: String(number), number, value, label: value ? choices[value] : '' });
-    return `<span class="gap-slot"><span class="gap-no" aria-hidden="true">${num(number)}</span><select data-exam-item="${number}" aria-label="${esc(t('blank', num(number)))}">
+      return `<span class="gap-slot"><span class="gap-no" aria-hidden="true">${num(number)}</span><select data-exam-item="${number}" name="exam-item-${number}" aria-label="${esc(t('blank', num(number)))}">
       <option value="">—</option>${Object.entries(choices).map(([code, label]) => `<option value="${esc(code)}" ${value === code ? 'selected' : ''}>${esc(label)}</option>`).join('')}</select></span>`;
   };
   return section.passage?.map(line => `<p>${line.split(/(\{\d+\})/g).map(piece => /^\{\d+\}$/.test(piece)
@@ -260,7 +302,7 @@ function renderItem(section, item, responses, checked) {
   return `<section class="exam-item" aria-labelledby="${id}">
     <h3 id="${id}"><bdi class="exam-number">${num(item.number)}</bdi>
       ${item.prompt ? `<span lang="de" dir="ltr">${esc(item.prompt)}</span>` : t('blank', num(item.number))}</h3>
-    ${!checked ? `<select data-exam-item="${item.number}" aria-labelledby="${id}" lang="de" dir="ltr">
+    ${!checked ? `<select data-exam-item="${item.number}" name="exam-item-${item.number}" aria-labelledby="${id}" lang="de" dir="ltr">
       <option value="" lang="${getLang()}" dir="auto">${esc(t('examChoose'))}</option>${Object.entries(choices).map(([code, label]) => {
         const disabled = isMatching(section) && code !== 'x' && Object.entries(responses).some(([n, answer]) => Number(n) !== item.number && code === answer);
         return `<option value="${esc(code)}" ${code === 'x' ? `lang="${getLang()}" dir="auto"` : ''} ${value === code ? 'selected' : ''} ${disabled ? 'disabled' : ''}>${esc(formatChoice(code, label))}</option>`;
@@ -329,6 +371,7 @@ function check(app, checked) {
       if (checked) delete draft.readingResult;
       else if (draft.checked) draft.readingResult = lastReadingResult(section, draft);
     }
+    if (!checked && draft.checked) draft.previouslyChecked = true;
     draft.checked = checked;
   });
   app.rerender({ keepScroll: false });

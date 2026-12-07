@@ -17,6 +17,8 @@ test('routes resolve against the content', () => {
   assert.deepEqual(parse('#practice/exam-passiv', ctx).view, 'quiz');
   assert.deepEqual(parse('#practice/review', ctx).view, 'quiz');
   assert.deepEqual(parse('#progress', ctx).tab, 'progress');
+  assert.deepEqual(parse('#model-exams?view=list', ctx), parse('#model-exams', ctx));
+  assert.deepEqual(parse('#karten/b1-insel-zeiten?view=cards', ctx), parse('#karten/b1-insel-zeiten', ctx));
   assert.deepEqual(parse('#settings', ctx).view, 'settings');
   assert.deepEqual(parse('#nonsense', ctx).view, 'home');
   assert.deepEqual(parse('#vokabeln', ctx), { view: 'vocab', key: null, hash: 'vokabeln', tab: 'vocab' });

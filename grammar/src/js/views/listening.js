@@ -10,6 +10,7 @@ import { listeningInput, sizeListeningGaps } from '../components/listening-gap.j
 import { checkListening, listeningAssessment, listeningDraft, makeListeningRun, MAX_PLAYS, scoreListening } from '../engine/listening.js';
 import { libraryActions, libraryChange, libraryInput, libraryPause, libraryPlay, mountLibrary, renderLibrary } from './listening-library.js';
 import { eachLanguage, rememberMistake } from '../engine/mistakes.js';
+import { listingStatus } from '../components/listing.js';
 
 const base = 'hoeren';
 const checkPath = 'hoeren/check';
@@ -27,6 +28,12 @@ export const title = () => t('navListening');
 function completion(app, scenes) {
   const done = scenes.filter(scene => runFor(app, scene)?.submitted).length;
   return `${num(done)} / ${num(scenes.length)} ${esc(h('finished'))}`;
+}
+
+function chapterStatus(app, scenes) {
+  const runs = scenes.map(scene => runFor(app, scene));
+  return runs.every(run => run?.submitted) ? 'done'
+    : scenes.some((scene, i) => runs[i]?.submitted || listeningDraft(scene, runs[i])) ? 'started' : 'new';
 }
 
 function landing(app) {
@@ -47,11 +54,11 @@ function landing(app) {
   if (!ready) return `<div class="listening">${cover}${trainer}${levelSoonCard()}</div>`;
   return `<div class="listening">${cover}
     <section aria-labelledby="listening-chapters"><h2 id="listening-chapters">${esc(h('units'))}</h2>
-      <ol class="listening-chapters">${app.ctx.listeningChapters.map(chapter => `<li><a class="panel" href="#${urlFor(chapter)}">
+      <ol class="listening-chapters" data-listing>${app.ctx.listeningChapters.map(chapter => `<li><a class="panel" href="#${urlFor(chapter)}">
       <small>${completion(app, chapter.scenes)}</small><h3>${label(chapter)}</h3><p>${esc(chapter.description[getLang()])}</p>
-      <span>${esc(h('openUnit'))} ${icons.chevron}</span></a></li>`).join('')}</ol>
+      ${listingStatus(chapterStatus(app, chapter.scenes))}<span>${esc(h('openUnit'))} ${icons.chevron}</span></a></li>`).join('')}</ol>
     </section>
-    <div class="listening-extras">
+    <div class="listening-extras" data-listing>
       ${trainer}
       <section class="panel"><h2>${esc(h('heard'))}</h2><p>${esc(h('heardIntro'))}</p>${link(checkPath, esc(h('heard')), 'primary')}</section>
       <section class="panel"><h2>${esc(h('tv'))}</h2><p>${esc(h('tvIntro'))}</p>${link('hoeren/serien', esc(h('tv')), 'primary')}</section>
@@ -63,9 +70,9 @@ function seriesPage(app) {
   return `${crumbs([[base, esc(h('nav'))], [null, esc(h('tv'))]])}<div class="listening">
     <header class="listening-cover"><div><h1>${esc(h('tv'))}</h1><p>${esc(h('seriesIntro'))}</p></div>
     <div class="listening-cover-mark" aria-hidden="true">${icons.listen}</div></header>
-    <ol class="listening-chapters">${app.ctx.listeningSeries.map(chapter => `<li><a class="panel" href="#${urlFor(chapter)}">
+    <ol class="listening-chapters" data-listing>${app.ctx.listeningSeries.map(chapter => `<li><a class="panel" href="#${urlFor(chapter)}">
       <small>${completion(app, chapter.scenes)}</small><h2>${label(chapter)}</h2><p>${esc(chapter.description[getLang()])}</p>
-      <span>${esc(h('go'))} ${icons.chevron}</span></a></li>`).join('')}</ol>
+      ${listingStatus(chapterStatus(app, chapter.scenes))}<span>${esc(h('go'))} ${icons.chevron}</span></a></li>`).join('')}</ol>
     ${app.ctx.listeningEpisodeLibrary ? `<div class="actions">${link('hoeren/folgen', esc(h('tvMore')), 'secondary')}</div>` : ''}
     </div>`;
 }
@@ -74,12 +81,13 @@ function chapterPage(app, chapter) {
   const parents = app.ctx.listeningSeries.includes(chapter) ? [[base, esc(h('nav'))], ['hoeren/serien', esc(h('tv'))]] : [[base, esc(h('nav'))]];
   return `${crumbs([...parents, [null, label(chapter)]])}
     <div class="listening"><header class="listening-heading"><h1>${label(chapter)}</h1><p>${esc(chapter.description[getLang()])}</p></header>
-    <ol class="listening-scene-list">${chapter.scenes.map(scene => {
+    <ol class="listening-scene-list" data-listing="rows">${chapter.scenes.map(scene => {
       const run = runFor(app, scene);
       const result = run?.submitted ? scoreListening(scene, run) : null;
+      const draft = listeningDraft(scene, run);
       return `<li class="panel"><div><h2>${label(scene)}</h2><span>${scene.source ? `${esc(scene.source)} · ` : ''}${result ? `${num(result.correct)} / ${num(result.total)}` :
-        `${num(scene.tasks.length)} ${esc(h('exercises'))}`}</span></div>
-        ${link(urlFor(scene), esc(h(result ? 'results' : listeningDraft(scene, run) ? 'resume' : 'go')), result ? 'quiet' : 'secondary')}</li>`;
+        `${num(scene.tasks.length)} ${esc(h('exercises'))}`}</span> ${listingStatus(result ? 'done' : draft ? 'started' : 'new')}</div>
+        ${link(urlFor(scene), esc(h(result ? 'results' : draft ? 'resume' : 'go')), result ? 'quiet' : 'secondary')}</li>`;
     }).join('')}</ol></div>`;
 }
 
@@ -92,7 +100,7 @@ function checkPage(app) {
     <section class="panel listening-check-page"><p>${completion(app, scenes)}</p>
       ${next ? link(urlFor(next), esc(h(listeningDraft(next, runFor(app, next)) ? 'resume' : 'startedCheck')), 'primary') : `<p>${esc(h('checkComplete'))}</p>`}</section>
     ${result.total ? `<section class="panel"><h2>${esc(h('checkResults'))} · ${num(result.correct)} / ${num(result.total)}</h2>
-      <ul class="listening-result-list">${scenes.filter(scene => runFor(app, scene)?.submitted).map(scene => {
+      <ul class="listening-result-list" data-listing="rows">${scenes.filter(scene => runFor(app, scene)?.submitted).map(scene => {
         const score = scoreListening(scene, runFor(app, scene));
         return `<li>${link(urlFor(scene), label(scene), 'quiet')}<strong>${num(score.correct)} / ${num(score.total)}</strong></li>`;
       }).join('')}</ul></section>` : ''}

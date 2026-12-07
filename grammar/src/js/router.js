@@ -7,7 +7,7 @@ import { cefrBySlug } from './cefr.js';
 const TRAINER = new Set(['runde', 'einstufung', 'texte', 'methode', 'diktat', 'laute', 'zahlen', 'satzende', 'alltag', 'karten']);
 
 export function parse(hash, ctx) {
-  const raw = String(hash || '').replace(/^#/, '');
+  const raw = String(hash || '').replace(/^#/, '').split('?')[0];
   const parts = raw.split('/');
   const [view, key, extra] = parts;
   const home = { view: 'home', key: null, hash: 'home', tab: 'home' };

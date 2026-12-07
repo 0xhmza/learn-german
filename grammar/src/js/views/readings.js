@@ -1,10 +1,11 @@
-import { t, getLang } from '../i18n/index.js';
+import { t, num, getLang } from '../i18n/index.js';
 import { lessonTitle } from '../content.js';
 import { button, esc, de, prose, link, crumbs } from '../components/html.js';
 import { readingWords } from '../reading-words.js';
 import { levelSoonCard } from '../components/widgets.js';
 import { currentLevel, levelHasContent } from '../engine/areas.js';
 import { rememberMistake } from '../engine/mistakes.js';
+import { listingStatus } from '../components/listing.js';
 
 export const title = (app, route) => app.ctx.readings.get(route.key)?.title[getLang()] ?? t('readingsTitle');
 
@@ -17,9 +18,15 @@ export function render(app, route) {
       <section class="simple-banner practice-head"><h1>${prose(t('readingsTitle'))}</h1><p>${t('readingsIntro')}</p></section>`;
     if (!levelHasContent(currentLevel(app.state))) return heading + levelSoonCard();
     return `${heading}
-      <div class="study-grid">${[...ctx.readings.values()].map(item => `<article class="panel study-tile">
-        <h2>${prose(item.title[lang])}</h2>${lang === 'ar' ? `<p>${de(item.title.de)}</p>` : ''}
-        <p>${prose(item.summary[lang])}</p>${link(`readings/${item.id}`, t('openReading'))}</article>`).join('')}</div>`;
+      <div class="study-grid" data-listing>${[...ctx.readings.values()].map(item => {
+        const done = app.state.readingChecks[item.id]?.length ?? 0;
+        const total = item.checks.length;
+        return `<article class="panel study-tile">
+          <h2>${prose(item.title[lang])}</h2>${lang === 'ar' ? `<p>${de(item.title.de)}</p>` : ''}
+          <p>${prose(item.summary[lang])}</p>
+          <p class="study-meta">${listingStatus(done === total ? 'done' : done ? 'started' : 'new')} <bdi dir="ltr">${num(done)} / ${num(total)}</bdi></p>
+          ${link(`readings/${item.id}`, t('openReading'))}</article>`;
+      }).join('')}</div>`;
   }
   return `${crumbs([['practice', t('practice')], ['readings', prose(t('readingsTitle'))], [null, prose(reading.title[lang])]])}
     <section class="simple-banner practice-head"><h1>${prose(reading.title[lang])}</h1><p>${prose(t('wordHelp'))}</p></section>
@@ -77,10 +84,14 @@ export const actions = {
     const index = Number(target.dataset.checkIndex);
     const item = reading?.checks[index];
     if (!item) return;
-    app.store.update(state => rememberMistake(state, app.day(), {
-      source: 'reading', topic: reading.id, id: String(index), level: 'B1', title: reading.title,
-      prompt: item.prompt, answer: item.answer, self: true, href: `readings/${reading.id}`
-    }, target.dataset.right === 'true'));
+    app.store.update(state => {
+      const checked = state.readingChecks[reading.id] ||= [];
+      if (!checked.includes(index)) checked.push(index);
+      rememberMistake(state, app.day(), {
+        source: 'reading', topic: reading.id, id: String(index), level: 'B1', title: reading.title,
+        prompt: item.prompt, answer: item.answer, self: true, href: `readings/${reading.id}`
+      }, target.dataset.right === 'true');
+    });
     for (const control of target.parentElement.querySelectorAll('button')) control.disabled = true;
     target.closest('details').querySelector('summary').focus();
   }

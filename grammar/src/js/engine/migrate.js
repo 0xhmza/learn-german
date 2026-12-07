@@ -36,6 +36,7 @@ export function defaultState(day) {
     runs: {},
     cards: {},
     sprach: {},
+    readingChecks: {},
     modelExams: {},
     writingCourse: {},
     listeningSample: null,
@@ -104,6 +105,12 @@ export function normalizeState(raw, ctx, day) {
   state.flash = normalizeFlash(raw.flash, ctx);
   state.gym = gymState(raw.gym, ctx.verbs, day);
   state.mistakes = normalizeMistakes(raw.mistakes);
+  for (const [id, reading] of ctx.readings) {
+    const saved = Array.isArray(raw.readingChecks?.[id]) ? raw.readingChecks[id] : [];
+    const checked = reading.checks.flatMap((_, index) =>
+      saved.includes(index) || state.mistakes[`reading:${id}:${index}`] ? [index] : []);
+    if (checked.length) state.readingChecks[id] = checked;
+  }
   const listeningCount = ctx.learning?.examSample?.listening?.items.length;
   const right = raw.listeningSample?.correct;
   if (listeningCount && raw.listeningSample?.total === listeningCount && Number.isInteger(right) && right >= 0 && right <= listeningCount) {
@@ -182,7 +189,8 @@ export function normalizeState(raw, ctx, day) {
       }
       const checked = !isListening(section) && value.checked === true;
       const readingResult = checked ? null : lastReadingResult(section, value);
-      sections[section.id] = { responses, checked, ...(readingResult && { readingResult }) };
+      const previouslyChecked = !isListening(section) && value.previouslyChecked === true;
+      sections[section.id] = { responses, checked, ...(previouslyChecked && { previouslyChecked }), ...(readingResult && { readingResult }) };
     }
     if (Object.keys(sections).length) state.modelExams[id] = sections;
   }

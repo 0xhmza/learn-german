@@ -64,7 +64,7 @@ export function render(app) {
           <span class="bar" aria-hidden="true"><i style="inline-size:${percent}%"></i></span></div>
         <div class="filter-group" role="group" aria-label="${esc(t('filterLabel'))}">${filters}</div>
       </div>
-      <div class="modules">${renderCourse(app, current)}</div>
+      <div class="modules" data-listing="rows">${renderCourse(app, current)}</div>
     </section>`;
 }
 

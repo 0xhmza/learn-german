@@ -1,5 +1,6 @@
 import { t, getLang, num } from '../i18n/index.js';
 import { w } from '../i18n/writing.js';
+import { listingStatus } from '../components/listing.js';
 import { now } from '../dates.js';
 import { button, crumbs, esc, formatDay, link, meter, prose } from '../components/html.js';
 import { icons } from '../components/icons.js';
@@ -53,12 +54,13 @@ export function landing(app, library) {
     ${followUps.length ? `<section class="panel writing-follow-ups"><h2>${esc(w('errorPractice'))}</h2><div>${followUps.join('')}</div></section>` : ''}
     <section aria-labelledby="writing-chapters-title" class="writing-chapters">
       <h2 id="writing-chapters-title">${esc(w('chapters'))}</h2>
-      <ol class="writing-chapter-grid">${course.chapters.map((chapter, i) => {
+      <ol class="writing-chapter-grid" data-listing>${course.chapters.map((chapter, i) => {
         const finished = chapter.tasks.filter(task => taskFinished(state.writingCourse[task.id])).length;
         return `<li><a href="#${chapterHash(chapter)}" class="writing-chapter-tile">
           <div class="writing-chapter-status"><span class="writing-chapter-number">${num(i + 1)}</span>
-            <span>${finished === chapter.tasks.length ? `${icons.check} ${esc(w('doneCount'))}` : `${num(finished)} / ${num(chapter.tasks.length)}`}</span></div>
+            <span>${num(finished)} / ${num(chapter.tasks.length)}</span></div>
           <div><h3>${l(chapter.title)}</h3><p>${l(chapter.description)}</p></div>
+          ${listingStatus(finished === chapter.tasks.length ? 'done' : chapter.tasks.some(task => hasWritingResponse(state.writingCourse[task.id])) ? 'started' : 'new')}
           <span class="writing-tile-link">${esc(w('openChapter'))} <span aria-hidden="true">↗</span></span>
         </a></li>`;
       }).join('')}</ol>
@@ -86,11 +88,11 @@ function renderChapter(app, chapter) {
       <section class="writing-coach panel"><h2>${esc(w('tip'))}</h2><p>${l(chapter.tip)}</p>
         ${chapter.phrases.length ? `<h3>${esc(w('phrases'))}</h3><ul class="writing-phrases" lang="de" dir="ltr">${chapter.phrases.map(phrase => `<li>${esc(phrase)}</li>`).join('')}</ul>` : ''}
       </section>
-      <ol class="writing-task-list">${chapter.tasks.map(task => {
+      <ol class="writing-task-list" data-listing="rows">${chapter.tasks.map(task => {
         const attempt = state.writingCourse[task.id];
         const label = attempt?.done ? w('doneCount') : attempt ? t('continueHere') : w('start');
         return `<li class="panel"><div><small>${esc(taskLabel(task))}${task.minutes ? ` · ${num(task.minutes)} ${esc(w('minutes'))}` : ''}</small>
-          <h2>${l(task.title)}</h2></div>${link(writingHash(task), esc(label), attempt?.done ? 'quiet' : 'secondary')}</li>`;
+          <h2>${l(task.title)}</h2>${listingStatus(attempt?.done ? 'done' : attempt ? 'started' : 'new')}</div>${link(writingHash(task), esc(label), attempt?.done ? 'quiet' : 'secondary')}</li>`;
       }).join('')}</ol>
       <div class="actions">${link(next ? chapterHash(next) : ready, next ? l(next.title) : esc(w('ready')))}</div>
     </div>`;
@@ -114,7 +116,7 @@ function renderReadiness(app) {
           : button('writing-start-readiness', esc(w('readyNew')), 'primary') : ''}
       </section>
       <section><h2>${esc(w('readyAttempts'))}</h2>
-        ${attempts.length ? `<ol class="writing-task-list">${attempts.map(task => {
+        ${attempts.length ? `<ol class="writing-task-list" data-listing="rows">${attempts.map(task => {
           const attempt = state.writingCourse[task.id];
           const score = writingScore(attempt.secondReview ?? attempt.review);
           return `<li class="panel"><div><small>${formatDay(attempt.day)} · ${esc(w(task.register))}</small><h3>${l(task.title)}</h3>

@@ -5,6 +5,7 @@ import { dropGap, wordChips, mountDragDrop, focusAfterPlacing } from '../compone
 import { levelSoonCard } from '../components/widgets.js';
 import { currentLevel, levelHasContent } from '../engine/areas.js';
 import { eachLanguage, rememberMistake } from '../engine/mistakes.js';
+import { listingStatus } from '../components/listing.js';
 
 export const title = (app, route) => app.ctx.sprachbausteine.get(route.key)?.title[getLang()] ?? t('sprachTitle');
 
@@ -23,11 +24,12 @@ export function render(app, route) {
       <section class="simple-banner practice-head"><h1>${prose(t('sprachTitle'))}</h1><p>${prose(t('sprachIntro'))}</p></section>`;
     if (!levelHasContent(currentLevel(state))) return heading + levelSoonCard();
     return `${heading}
-      <div class="study-grid">${[...ctx.sprachbausteine.values()].map(item => {
+      <div class="study-grid" data-listing>${[...ctx.sprachbausteine.values()].map(item => {
         const saved = attempt(item, state);
-        const action = saved.finished ? t('showResult') : saved.answers.some(Boolean) ? t('resumeRun') : t('sprachStart');
+        const status = saved.finished ? 'done' : saved.answers.some(Boolean) ? 'started' : 'new';
+        const action = t({ done: 'showResult', started: 'resumeRun', new: 'sprachStart' }[status]);
         return `<article class="panel study-tile"><span class="study-meta">${t(item.bank ? 'sprachPart2' : 'sprachPart1')} · ${t('difficulty')[item.difficulty]}</span>
-          <h2>${prose(item.title[lang])}</h2><p>${prose(item.summary[lang])}</p>${link(`sprachbausteine/${item.id}`, action)}</article>`;
+          <h2>${prose(item.title[lang])}</h2><p>${prose(item.summary[lang])}</p>${listingStatus(status)}${link(`sprachbausteine/${item.id}`, action)}</article>`;
       }).join('')}</div>`;
   }
   const { answers, finished } = attempt(set, state);

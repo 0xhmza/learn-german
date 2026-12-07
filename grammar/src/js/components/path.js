@@ -5,7 +5,7 @@ import { inFilter, lessonTitle, islandName } from '../content.js';
 import { lessonStars, lessonStatus, islandProgress } from '../engine/progress.js';
 import { examSize, passMark } from '../engine/runs.js';
 import { esc, stars, levelChip, button, meter } from './html.js';
-import { topicTitle } from './sidebar.js';
+import { topicStatus, topicTitle } from './sidebar.js';
 import { icons } from './icons.js';
 
 function node(app, lesson, current) {
@@ -21,7 +21,7 @@ function node(app, lesson, current) {
       <span class="path-dot" aria-hidden="true">${status === 'done' ? icons.check : `<span>${lesson.emoji}</span>`}</span>
       <span class="path-text">
         <strong>${topicTitle(title, lang)}</strong>
-        <span class="path-meta">${lang === 'ar' ? `<bdi class="de-name" lang="de" dir="ltr">${esc(lesson.german)}</bdi>` : ''}${levelChip(lesson.level)}${earned ? stars(earned, 13) : ''}</span>
+        <span class="path-meta">${lang === 'ar' ? `<bdi class="de-name" lang="de" dir="ltr">${esc(lesson.german)}</bdi>` : ''}${levelChip(lesson.level)}${topicStatus(state, lesson)}${earned ? stars(earned, 13) : ''}</span>
       </span>
       ${isCurrent ? `<span class="path-tip">${t(status === 'new' ? 'nodeStart' : 'nodeContinue')}</span>` : ''}
     </a>
@@ -57,7 +57,7 @@ export function renderModule(app, island, { current, open = true, collapsible = 
       <${heading} class="module-title">${esc(islandName(island, lang))}</${heading}>
       <span class="module-meter">${meter(p.learned, p.total, islandName(island, lang))}<bdi dir="ltr">${num(p.learned)} / ${num(p.total)}</bdi></span></span>
     ${done ? `<span class="module-done" aria-hidden="true">${icons.check}</span>` : ''}`;
-  const body = `<ol class="path" aria-label="${esc(t('trailLabel'))}">${lessons.map(lesson => node(app, lesson, current)).join('')}${examNode(app, island)}</ol>
+  const body = `<ol class="path" data-listing="rows" aria-label="${esc(t('trailLabel'))}">${lessons.map(lesson => node(app, lesson, current)).join('')}${examNode(app, island)}</ol>
     <a class="module-more" href="#island/${island.id}">${t('openIsland')} ${icons.chevron}</a>`;
   if (!collapsible) return `<section class="module ${done ? 'complete' : ''}" id="module-${island.id}"><div class="module-head">${head}</div>${body}</section>`;
   return `<details class="module ${done ? 'complete' : ''}" id="module-${island.id}" ${open ? 'open' : ''}>

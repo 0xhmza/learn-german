@@ -53,7 +53,7 @@ export function render(app) {
     ${levelCard(state)}
     <section class="dash-main" aria-labelledby="dash-title">
       <h1 id="dash-title">${t('tabHome')}</h1>
-      <div class="progress-cards">${cards.join('')}</div>
+      <div class="progress-cards" data-listing>${cards.join('')}</div>
       ${ready ? skillsRadar(ctx, state) : ''}
     </section>
     ${streakCard(state, app.day())}

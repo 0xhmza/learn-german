@@ -56,7 +56,7 @@ function dashboard(app, filters) {
       `<div class="panel"><dt>${m(name)}</dt><dd>${num(value)}</dd></div>`).join('')}</dl>
     ${!entries.length ? `<p class="panel training-empty">${Object.keys(app.state.mistakes).length ? m('noFiltered') : m('noMistakes')}</p>` : `
       <section class="panel mistakes-topics"><h2>${m('topics')}</h2>
-        <ol>${groups.slice(0, 6).map(group => `<li><button type="button" class="mistake-topic" data-action="mistake-topic" data-topic="${esc(group.id)}">
+        <ol data-listing="rows">${groups.slice(0, 6).map(group => `<li><button type="button" class="mistake-topic" data-action="mistake-topic" data-topic="${esc(group.id)}">
           <span><strong>${rendered(group.title)}</strong><small>${sourceName(group)}</small></span><bdi>${num(group.total)}</bdi>
           ${meter(group.total, groups[0].total, `${lang(group.title)} · ${m('misses')}`)}</button></li>`).join('')}</ol>
       </section>
@@ -68,13 +68,13 @@ function dashboard(app, filters) {
           ${filter('topic', 'topics', [['all', m('allTopics')], ...groups.map(group => [group.id, `${sourceName(group)} · ${lang(group.title).replaceAll('`', '')}`])], filters.topic)}
           ${filter('status', 'openFilter', ['pending', 'fixed', 'all'].map(status => [status, m(status)]), filters.status)}
         </div>
-        ${visible.length ? visible.slice(0, filters.limit).map(item => `<details class="result-row mistake-row"><summary>
+        ${visible.length ? `<div data-listing="rows">${visible.slice(0, filters.limit).map(item => `<details class="result-row mistake-row"><summary>
           <span><strong>${rendered(item.title)}</strong><small>${sourceName(item)}${item.level ? ` · ${de(item.level)}` : ''} · ${formatDay(item.last)}</small></span>
           <span class="mistake-state ${item.streak === 2 ? 'fixed' : ''}">${stateName(item)} · ${num(item.misses)}</span></summary>
           <div class="mistake-details">
             <p>${rendered(item.prompt)}</p>${correction(item)}
             <div class="actions">${item.streak < 2 && !item.sourceOnly ? button('mistake-item', m('review'), 'primary', keyAttr(item)) : ''}${sourceButton(item)}</div>
-          </div></details>`).join('') : `<p>${m('noFiltered')}</p>`}
+          </div></details>`).join('')}</div>` : `<p>${m('noFiltered')}</p>`}
         ${visible.length > filters.limit ? button('mistake-more', t('forward'), 'secondary') : ''}
       </section>`}`;
 }

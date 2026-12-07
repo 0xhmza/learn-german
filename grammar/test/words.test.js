@@ -69,7 +69,7 @@ for (const lang of ['de', 'ar']) {
     assert.match(vocab.render(app), /class="muted">[^<]+<\/p>\s*<\/section>/, 'empty list message');
     addWord(state, 'Gebäudes', day);
     const html = vocab.render(app);
-    assert.match(html, /<ul class="my-words" lang="de" dir="ltr">/);
+    assert.match(html, /<ul class="my-words"[^>]*lang="de" dir="ltr">/);
     assert.match(html, /data-action="word-remove" data-word="Gebäudes"/);
     assert.match(html, /data-action="words-copy"/);
   });

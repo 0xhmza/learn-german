@@ -16,15 +16,16 @@ import * as writingCourse from './writing-course.js';
 function myWords(app) {
   const words = wordList(app.state);
   const list = words.length
-    ? `<ul class="my-words" lang="de" dir="ltr">${words.map(([word, day]) => `<li>
+    ? `<ul class="my-words" data-listing ${words.length > 50 ? 'data-long-list' : ''} lang="de" dir="ltr">${words.map(([word, day]) => `<li>
         <span class="my-word">${esc(word)}</span><small lang="${getLang()}" dir="auto">${esc(formatDay(day, 'short'))}</small>
         <button type="button" class="icon-btn word-remove" data-action="word-remove" data-word="${esc(word)}" aria-label="${esc(t('wordRemove', word))}" title="${esc(t('wordRemove', word))}">${icons.close}</button>
       </li>`).join('')}</ul>`
     : `<p class="muted">${t('myWordsEmpty')}</p>`;
   return `<section class="panel my-words-panel" aria-labelledby="my-words-title">
-      <div class="section-row"><h2 id="my-words-title">${t('myWords')} <span class="count-chip">${num(words.length)}</span></h2>
+      <div class="section-row"><h2 id="my-words-title" tabindex="-1">${t('myWords')} <span class="count-chip">${num(words.length)}</span></h2>
         ${words.length ? button('words-copy', t('wordsCopy'), 'quiet') : ''}</div>
       <p class="muted my-words-how">${t('myWordsHow')}</p>
+      <p class="sr-only" id="word-list-status" role="status"></p>
       ${list}
     </section>`;
 }
@@ -47,18 +48,25 @@ export const vocab = {
   actions: {
     'word-remove'(app, target) {
       const word = target.dataset.word;
+      if (!window.confirm(t('wordRemoveConfirm', word))) return;
+      const index = [...document.querySelectorAll('.word-remove')].indexOf(target);
       app.store.update(state => removeWord(state, word));
       app.rerender();
-      document.querySelector('.word-remove')?.focus({ preventScroll: true });
+      const remaining = document.querySelectorAll('.word-remove');
+      (remaining[Math.min(index, remaining.length - 1)] || document.querySelector('#my-words-title'))?.focus();
     },
     async 'words-copy'(app, target) {
       const text = wordList(app.state).map(([word]) => word).join('\n');
+      let message;
       try {
         await navigator.clipboard.writeText(text);
-        target.textContent = t('wordsCopied');
+        message = t('wordsCopied');
       } catch {
-        target.textContent = t('wordsCopyFailed');
+        message = t('wordsCopyFailed');
       }
+      if (!target.isConnected) return;
+      target.textContent = message;
+      document.querySelector('#word-list-status').textContent = message;
     }
   }
 };
@@ -84,7 +92,7 @@ function writingPage(app, route) {
     : `<span class="task-status ${task.done ? 'done' : ''}">${task.done ? `${icons.check}${t('taskDone')}` : t('topicNew')}</span>`;
   const library = `<section class="panel task-panel" aria-labelledby="everyday-tasks">
       <h2 id="everyday-tasks">${t('writingEverydayTasks')}</h2>
-      <ul class="task-list">${everyday.map(task => `<li class="task-row">
+      <ul class="task-list" data-listing="rows">${everyday.map(task => `<li class="task-row">
         <span class="sum-emoji ${islandOf(task).palette}" aria-hidden="true">${islandOf(task).emoji}</span>
         <span class="task-main"><strong>${esc(islandName(islandOf(task), lang))}</strong><small>${prose(task.task[lang])}</small></span>
         ${status(task)}${button('run', t(task.draft ? 'resumeWriting' : task.done ? 'writeAgain' : 'startHere'), task.done && !task.draft ? 'quiet' : 'secondary', `data-key="${task.key}"`)}
@@ -92,7 +100,7 @@ function writingPage(app, route) {
     </section>
     <section class="panel task-panel" aria-labelledby="exam-tasks">
       <h2 id="exam-tasks">${t('writingExamTasks')}</h2>
-      <ul class="task-list">${exams.map(task => `<li class="task-row">
+      <ul class="task-list" data-listing="rows">${exams.map(task => `<li class="task-row">
         <span class="task-number" aria-hidden="true">${num(task.model.number)}</span>
         <span class="task-main"><strong>${esc(task.model.title[lang])}</strong><small>${esc(t('examModel', num(task.model.number)))}</small></span>
         <span class="task-status ${task.done ? 'draft' : ''}">${task.done ? t('taskDraft') : t('topicNew')}</span>
@@ -149,7 +157,7 @@ export const level = {
     return `${crumbs([['home', t('tabHome')], [null, t('levelPickTitle')]])}
       <section class="page-head"><h1>${t('levelPickTitle')}</h1><p>${t('levelPickIntro')}</p></section>
       ${lessonResetPanel(app.ctx, current)}
-      <ul class="level-options">${options}</ul>`;
+      <ul class="level-options" data-listing="rows">${options}</ul>`;
   },
   onChange(app, event) {
     if (event.target.id === 'reset-lesson') {

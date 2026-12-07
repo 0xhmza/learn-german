@@ -165,7 +165,7 @@ a.widget:hover { border-color: var(--brand); color: var(--ink); }
 .level-card-change .ico { inline-size: 16px; block-size: 16px; }
 
 /* Where the learner stopped, at the top of each area page. */
-.resume-card { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px 20px; padding: clamp(18px, 3vw, 26px); margin-block-end: 18px; border-radius: 20px; background: linear-gradient(135deg, var(--brand) 0%, #5d4fd8 100%); color: #fff; }
+.resume-card { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px 20px; padding: clamp(18px, 3vw, 26px); margin-block-end: 18px; border-radius: 20px; background: linear-gradient(135deg, #4058d6, #5140c6); color: #fff; }
 .resume-card.empty { background: var(--surface); border: 2px dashed var(--line-strong); color: var(--ink); }
 .resume-copy { display: grid; gap: 4px; min-inline-size: 0; flex: 1 1 280px; }
 .resume-card h2 { margin: 0; color: inherit; font-size: clamp(20px, 2.4vw, 26px); }
@@ -174,9 +174,10 @@ a.widget:hover { border-color: var(--brand); color: var(--ink); }
 .resume-meta { opacity: .92; font-size: 14.5px; }
 .resume-card.empty .resume-meta { color: var(--muted); opacity: 1; }
 .resume-actions { display: flex; flex-wrap: wrap; gap: 10px; }
-.resume-card:not(.empty) .btn.primary { background: #fff; color: var(--brand-strong); box-shadow: 0 3px 0 #00000030; }
+.resume-card:not(.empty) .btn.primary { background: #fff; color: #2a37a0; box-shadow: 0 3px 0 #00000030; }
 .resume-card:not(.empty) .btn.secondary { background: transparent; color: #fff; border-color: #ffffff80; }
-:root[data-theme="dark"] .resume-card:not(.empty) .btn.primary { color: #2a37a0; }
+.resume-card:not(.empty) .btn.primary:hover { background: #ebeeff; }
+.resume-card:not(.empty) .btn.secondary:hover { background: #ffffff25; }
 .resume-card .level-chip { background: #ffffff2e; color: #fff; }
 .resume-card.empty .level-chip { background: var(--t-blue); color: var(--g-vf); }
 .area-progress { display: grid; gap: 6px; margin-block-end: 18px; font-size: 14px; font-weight: 700; color: var(--ink-2); }

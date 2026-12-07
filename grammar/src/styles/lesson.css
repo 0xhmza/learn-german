@@ -136,7 +136,7 @@ td bdi[lang="de"] { font-weight: 600; }
 .action-bar .btn { min-block-size: 52px; font-size: 16px; }
 .action-bar .btn.primary { flex: 0 1 300px; }
 .action-bar .btn.primary:disabled { opacity: 1; background: var(--surface-3); color: var(--muted); box-shadow: none; }
-.answer-sheet { max-block-size: 62vh; overflow-y: auto; border-block-start-width: 0; animation: sheet-up .2s ease-out both; }
+.answer-sheet { max-block-size: 62vh; overflow-y: auto; overscroll-behavior: contain; border-block-start-width: 0; animation: sheet-up .2s ease-out both; }
 .answer-sheet:focus { outline: none; }
 .sheet-inner { display: grid; justify-content: stretch; gap: 8px; }
 .sheet-head { display: flex; align-items: center; gap: 10px; }

@@ -1,7 +1,7 @@
 // The four learning areas shown on the dashboard (grammar, vocabulary,
 // writing, exams): progress per area for the current level, and where the
 // learner stopped last time in each area.
-import { examResult } from './model-exams.js';
+import { isScorable, lastReadingResult } from './model-exams.js';
 import { wordList } from './words.js';
 import { CEFR } from '../cefr.js';
 
@@ -80,9 +80,10 @@ export function modelProgress(model, state) {
   let done = 0;
   let total = 0;
   for (const section of model.sections) {
-    if (!examResult(section, {}).total) continue;
+    if (!section.items.some(item => isScorable(section, item))) continue;
     total += 1;
-    if (state.modelExams[model.id]?.[section.id]?.checked) done += 1;
+    const draft = state.modelExams[model.id]?.[section.id];
+    if (draft?.checked || draft?.previouslyChecked || lastReadingResult(section, draft)) done += 1;
   }
   return { done, total };
 }

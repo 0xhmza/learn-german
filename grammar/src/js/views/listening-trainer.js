@@ -683,12 +683,12 @@ function textsPage(app) {
   return `${crumbs([['hoeren', t('navListening')], ['hoertraining', t('lisTrainer')], [null, t('lisTexts')]])}
     <section class="simple-banner practice-head lis-head"><h1>${t('lisTexts')}</h1><p>${t('lisTextsIntro')}</p></section>
     ${voiceNotice()}
-    <ul class="lis-text-list">${app.ctx.listenTrainer.texts.map(text => {
+    <ul class="lis-text-list" data-listing="rows">${app.ctx.listenTrainer.texts.map(text => {
       const done = ls.texts[text.id];
       return `<li class="panel lis-text-card ${text.id === recommended?.id ? 'recommended' : ''}">
         <div><p class="lis-meta"><span class="level-chip" lang="de" dir="ltr">${text.level}</span> ${t('lisTextKinds')[text.kind]}${text.recording ? ` · ${t('lisRecording')}` : ''}</p>
           <h2>${esc(text.title[lang])}</h2><p>${esc(text.situation[lang])}</p>
-          ${done ? `<p class="lis-meta">${icons.check} ${t('lisHeardOn', formatDay(done.day, 'long'), percent(done.score))}</p>` : ''}</div>
+          <p class="lis-meta">${done ? `${icons.check} ${t('lisHeardOn', formatDay(done.day, 'long'), percent(done.score))}` : t('listingNew')}</p></div>
         ${link(`hoertraining/text-${text.id}`, done ? t('lisListenAgain') : t('lisListen'), text.id === recommended?.id && !done ? 'primary' : 'secondary')}
       </li>`;
     }).join('')}</ul>`;
@@ -786,7 +786,7 @@ function homePage(app) {
     </section>
     ${profilePanel(app)}
     <h2 class="lis-section-title">${t('lisTraining')}</h2>
-    <div class="lis-drills">${tiles}</div>
+    <div class="lis-drills" data-listing>${tiles}</div>
     ${settingsPanel(app)}
     ${ls.placed ? `<p class="study-followup">${link('hoertraining/einstufung', t('lisPlacementAgain'), 'quiet')}</p>` : ''}`;
 }

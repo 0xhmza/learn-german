@@ -4,7 +4,7 @@ import { overall, pendingErrors } from '../engine/progress.js';
 import { levelFor, displayStreak } from '../engine/gamification.js';
 import { icons, flame, bolt } from '../components/icons.js';
 import { addDays, diffDays } from '../dates.js';
-import { esc, link, button, formatDay } from '../components/html.js';
+import { esc, link, button, formatDay, meter } from '../components/html.js';
 import { downloadBackup } from './settings.js';
 
 export const title = () => t('navProfile');
@@ -15,16 +15,30 @@ function calendar(state, day) {
   const weekday = (new Date(Date.UTC(y, m - 1, d)).getUTCDay() + 6) % 7;
   const start = addDays(day, -weekday - 7 * 11);
   const level = xp => (xp <= 0 ? 0 : xp < 15 ? 1 : xp < 30 ? 2 : xp < 60 ? 3 : 4);
-  const cells = Array.from({ length: 84 }, (_, i) => {
+  const days = Array.from({ length: 84 }, (_, i) => {
     const date = addDays(start, i);
-    if (diffDays(day, date) > 0) return '<span class="cal-cell future" aria-hidden="true"></span>';
-    const xp = state.xp.byDay[date] || 0;
-    const label = t('calendarDay', formatDay(date), num(xp));
-    return `<span class="cal-cell l${level(xp)}" role="img" aria-label="${esc(label)}" title="${esc(label)}"></span>`;
-  }).join('');
-  return `<section class="panel"><h2>${t('calendar')}</h2>
-    <div class="calendar">${cells}</div>
-    <div class="cal-legend" aria-hidden="true"><span>${t('less')}</span>${[0, 1, 2, 3, 4].map(n => `<span class="cal-cell l${n}"></span>`).join('')}<span>${t('more')}</span></div></section>`;
+    return { date, xp: state.xp.byDay[date] || 0, future: diffDays(day, date) > 0 };
+  });
+  const active = days.filter(entry => !entry.future && entry.xp > 0).reverse();
+  const earnedXp = active.reduce((sum, entry) => sum + entry.xp, 0);
+  const cells = days.map(({ date, future, xp }) => future ? '<span class="cal-cell future"></span>'
+    : `<span class="cal-cell l${level(xp)}${date === day ? ' today' : ''}" title="${esc(t('calendarDay', formatDay(date), num(xp)))}"></span>`).join('');
+  return `<section class="panel activity-panel" aria-labelledby="activity-title">
+    <div class="activity-header">
+      <div><h2 id="activity-title">${t('calendar')}</h2><p>${t('activityDates', formatDay(start, 'short'), formatDay(day, 'short'))}</p></div>
+      <dl class="activity-stats">
+        <div><dt>${t('activityDays')}</dt><dd>${num(active.length)}</dd></div>
+        <div><dt lang="en">XP</dt><dd>${num(earnedXp)}</dd></div>
+      </dl>
+    </div>
+    <div class="activity-plot" aria-hidden="true">
+      <div class="calendar">${cells}</div>
+      <div class="cal-legend"><span>${t('less')}</span>${[0, 1, 2, 3, 4].map(n => `<span class="cal-cell l${n}"></span>`).join('')}<span>${t('more')}</span></div>
+    </div>
+    ${active.length ? `<details class="activity-history"><summary>${t('activityHistory')}</summary><ul>${active.map(({ date, xp }) =>
+      `<li><time datetime="${date}">${esc(formatDay(date))}</time><bdi>${t('totalXp', num(xp))}</bdi></li>`).join('')}</ul></details>`
+      : `<p class="activity-empty">${t('activityEmpty')}</p>`}
+  </section>`;
 }
 
 export function render(app) {
@@ -34,7 +48,8 @@ export function render(app) {
   const stats = overall(ctx, state);
   const mistakes = pendingErrors(ctx, state).length;
   const level = levelFor(state.xp.total);
-  const badges = ctx.badges.map(badge => {
+  const earnedCount = ctx.badges.filter(badge => state.badges[badge.id]).length;
+  const badges = [...ctx.badges].sort((a, b) => (state.badges[b.id] || '').localeCompare(state.badges[a.id] || '')).map(badge => {
     const earned = state.badges[badge.id];
     return `<li class="badge ${earned ? 'earned' : 'locked'}"><span class="badge-icon" aria-hidden="true">${badge.emoji}</span>
       <span><strong>${esc(badge.name[lang])}</strong><small>${esc(badge.text[lang])}</small><em>${earned ? t('badgeEarned', formatDay(earned)) : t('badgeLocked')}</em></span></li>`;
@@ -56,7 +71,7 @@ export function render(app) {
         <small>${t('profileTitle')} · ${t('rank')}</small>
         <h1>${esc(level.rank[lang])}</h1>
         <p>${t('totalXp', num(state.xp.total))} · ${t('streakBest', num(state.streak.best))}</p>
-        <div class="goal-bar rank" aria-hidden="true"><i style="inline-size:${Math.round(level.progress * 100)}%"></i></div>
+        ${meter(Math.round(level.progress * 100), 100, t('rankProgress'))}
         <p class="widget-note">${level.to === null ? t('maxRank') : t('toNextRank', num(level.to - state.xp.total))}</p>
       </div>
       <div class="profile-actions">${button('backup', t('backup'))}${link('settings', t('settings'), 'quiet')}</div>
@@ -64,10 +79,13 @@ export function render(app) {
     <p class="muted profile-note">${store.available ? t('localBackup') : t('progressNoStore')}</p>
     <section class="home-section"><div class="section-row"><h2>${t('completedMilestones')}</h2>
       ${mistakes ? button('run', t('reviewMistakes'), 'secondary', 'data-key="mistakes"') : ''}</div>
-      <div class="stat-tiles">${tiles}</div>
+      <div class="stat-tiles" data-listing>${tiles}</div>
       <p class="muted section-note">${t('milestoneInfo')}</p></section>
     ${calendar(state, day)}
-    <section class="panel"><h2>${t('badges')}</h2><ul class="badges">${badges}</ul></section>`;
+    <section class="panel">
+      <div class="section-row"><h2>${t('badges')}</h2><span class="badge-total">${t('badgesEarnedOf', num(earnedCount), num(ctx.badges.length))}</span></div>
+      <ul class="badges" data-listing>${badges}</ul>
+    </section>`;
 }
 
 export const actions = {

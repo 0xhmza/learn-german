@@ -113,6 +113,28 @@ test('the grammar page lists every island and every lesson', () => {
   for (const item of ctx.islands) assert.ok(html.includes(`#island/${item.id}"`), item.id);
 });
 
+test('all model exams are visible and the chart uses the same progress as the cards', () => {
+  setLang('de');
+  const ctx = context();
+  const state = freshState(ctx, day);
+  const [complete, active, retake] = [...ctx.modelTests.values()];
+  state.modelExams[complete.id] = Object.fromEntries(complete.sections
+    .filter(section => /^(lesen|sprache)-/.test(section.id))
+    .map(section => [section.id, { checked: true }]));
+  state.modelExams[active.id] = { schreiben: { writing: 'Liebe Eva,' } };
+  state.modelExams[retake.id] = { 'sprache-1': { checked: false, previouslyChecked: true } };
+  const app = fakeApp(ctx, state);
+  const html = modelExams.render(app, parse('#model-exams', ctx));
+  assert.doesNotMatch(html, /<details/);
+  assert.equal((html.match(/class="panel exam-card"/g) || []).length, ctx.modelTests.size);
+  assert.equal((html.match(/class="exam-chart-column /g) || []).length, ctx.modelTests.size);
+  assert.match(html, /exam-chart-column done/);
+  assert.equal((html.match(/exam-chart-column started/g) || []).length, 2);
+  assert.match(html, /6 von 85 Prüfungsteilen ausgewertet/);
+  assert.match(html, /100%/);
+  assert.match(html, /Entwurf gespeichert/);
+});
+
 test('the lesson renders only the saved screen and keeps questions in the practice run', () => {
   setLang('de');
   const ctx = context();

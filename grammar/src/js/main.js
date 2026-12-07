@@ -14,6 +14,7 @@ import { areaOf, currentLevel, LEVELS, levelHasContent, recordVisit } from './en
 import { levelSoonCard } from './components/widgets.js';
 import { createToaster, describeNotes } from './components/toast.js';
 import { esc, plainText, prose } from './components/html.js';
+import { bindListingView } from './components/listing.js';
 import * as home from './views/home.js';
 import * as grammar from './views/grammar.js';
 import * as grammarGuide from './views/grammar-guide.js';
@@ -50,6 +51,7 @@ const NAV = [
   ['model-exams', 'model-exams', 'navExam', 'exam'],
   ['progress', 'progress', 'navProfile', 'profile']
 ];
+const MOBILE_TABS = new Set(['home', 'grammar', 'practice', 'model-exams', 'progress']);
 // Lessons and practice runs open as a focused player without the app navigation.
 const PLAYER_VIEWS = new Set(['lesson', 'quiz']);
 const COURSE_VIEWS = new Set(['island', 'topics', 'lesson', 'quiz', 'cards']);
@@ -96,13 +98,19 @@ function applyTheme() {
   const dark = currentTheme() === 'dark';
   themeButton.setAttribute('aria-label', dark ? t('toLight') : t('toDark'));
   themeButton.title = themeButton.getAttribute('aria-label');
-  $('meta[name="theme-color"]').content = dark ? '#10141c' : '#f3f5f9';
+  $('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue('--bg').trim();
 }
 
 function drawNav() {
   const item = ([hash, tab, label, icon], cls) => `<a href="#${hash}" class="${cls}" data-tab="${tab}"><span class="nav-ico" aria-hidden="true">${icons[icon]}</span><span class="nav-label" data-t="${label}"></span></a>`;
   $('#rail-nav').innerHTML = NAV.map(entry => item(entry, 'rail-link')).join('');
-  $('#bottom-nav').innerHTML = NAV.filter(([hash]) => !['model-exams', 'karten'].includes(hash)).map(entry => item(entry, 'tab-link')).join('');
+  const primary = NAV.filter(([, tab]) => MOBILE_TABS.has(tab));
+  const secondary = NAV.filter(([, tab]) => !MOBILE_TABS.has(tab));
+  $('#bottom-nav').innerHTML = `${primary.map(([hash, tab, label, icon]) => item([hash, tab, tab === 'home' ? 'home' : label, icon], 'tab-link')).join('')}
+    <details class="mobile-more">
+      <summary class="tab-link" data-t-aria="moreDestinations"><span class="nav-ico" aria-hidden="true">${icons.more}</span><span class="nav-label" data-t="mobileMore"></span></summary>
+      <div class="mobile-menu">${secondary.map(entry => item(entry, 'mobile-menu-link')).join('')}</div>
+    </details>`;
   for (const el of document.querySelectorAll('[data-logo]')) el.innerHTML = logo;
   for (const el of document.querySelectorAll('[data-icon]')) el.innerHTML = icons[el.dataset.icon];
 }
@@ -134,11 +142,13 @@ async function boot() {
   }
   const ctx = indexContent(raw, id => document.getElementById(`recording-${id}`)?.textContent);
   const store = createStore(ctx, { storage, day: today() });
+  const refreshListingView = bindListingView(content, storage);
   headerLevel.innerHTML = LEVELS.map(level => `<option>${level}</option>`).join('');
   headerLevel.hidden = false;
   const toaster = createToaster($('#toasts'));
   const hud = $('#hud');
   const nav = document.querySelectorAll('[data-tab], [data-settings-link]');
+  const mobileMore = $('.mobile-more');
   let highlightedTab = null;
   let hudKey = '';
   let route = null;
@@ -251,10 +261,12 @@ async function boot() {
       }
     }
     content.innerHTML = view.render(app, route);
+    refreshListingView();
     document.title = view.title ? `${plainText(view.title(app, route))} · ${t('brand')}` : t('docTitle');
     cleanup = view.mount?.(app, content, route) || null;
     drawChrome();
     if (!initial) {
+      mobileMore.open = false;
       main.focus({ preventScroll: true });
       window.scrollTo({ top: 0 });
     }
@@ -293,6 +305,7 @@ async function boot() {
   }
 
   document.addEventListener('click', event => {
+    if (mobileMore.open && (!mobileMore.contains(event.target) || event.target.closest('.mobile-menu-link'))) mobileMore.open = false;
     const mode = event.target.closest('[data-roadmap-mode]');
     if (mode) updateTopicSetting(mode, 'roadmap', mode.dataset.roadmapMode, `[data-roadmap-mode="${mode.dataset.roadmapMode}"]`);
     const show = event.target.closest('[data-show-completed]');
@@ -316,6 +329,12 @@ async function boot() {
     if (document.visibilityState === 'hidden') store.flush();
   });
   window.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileMore.open) {
+      event.preventDefault();
+      mobileMore.open = false;
+      mobileMore.querySelector('summary').focus();
+      return;
+    }
     // Escape leaves a lesson or practice run, like the close button.
     if (event.key === 'Escape' && document.body.classList.contains('player-mode') && !event.target.closest('details[open], textarea')) {
       document.querySelector('[data-player-close]')?.click();
@@ -326,6 +345,7 @@ async function boot() {
   content.addEventListener('click', event => {
     const target = event.target.closest('[data-action]');
     if (!target || target.disabled) return;
+    if (target.matches('a[href]') && (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) return;
     const handler = view?.actions?.[target.dataset.action] || globalActions[target.dataset.action];
     if (handler) {
       event.preventDefault();

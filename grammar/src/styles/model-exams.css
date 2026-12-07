@@ -1,9 +1,81 @@
 .exam-layout { display: grid; gap: 16px; }
-.exam-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 14px; color: var(--ink); transition: background-color .18s, border-color .18s, transform .18s; }
-.exam-card h2 { margin-block: 4px; color: inherit; }
-.exam-card > .ico { color: var(--brand-ink); }
-.exam-card.exam-featured { background: var(--hero-b); margin-block-end: 14px; }
+.exam-intro { margin-block-end: 14px; }
+.exam-overview {
+  --chart-done: #75e1b5; --chart-started: #d3baff; --chart-new: #657393;
+  display: grid; grid-template-columns: minmax(155px, .7fr) minmax(0, 2fr);
+  align-items: center; gap: clamp(16px, 3vw, 36px); margin-block-end: 20px;
+  padding: clamp(16px, 3vw, 28px); border-radius: 18px; color: #f7f8ff;
+  background: radial-gradient(ellipse at 92% 0%, #3d3471, transparent 70%), linear-gradient(125deg, #171c37, #242346);
+}
+.exam-overview h2 { margin: 0; color: inherit; font-size: clamp(1rem, 2vw, 1.25rem); }
+.exam-overview-score > strong { display: block; font-size: clamp(2.5rem, 6vw, 4.25rem); line-height: 1.15; letter-spacing: -.05em; }
+.exam-overview p { margin: 0; color: #ced4ed; font-size: .82rem; }
+.exam-overview-plot { display: grid; gap: 8px; min-inline-size: 0; }
+.exam-chart, .exam-chart-legend, .exam-catalog { list-style: none; padding: 0; margin: 0; }
+.exam-chart { display: grid; grid-template-columns: repeat(auto-fit, minmax(24px, 1fr)); gap: 5px; }
+.exam-chart-column {
+  display: grid; gap: 4px; padding: 5px 3px 1px; border-radius: 6px; text-align: center;
+  color: #ced4ed; font-weight: 700; font-size: .72rem; font-variant-numeric: tabular-nums;
+}
+.exam-chart-column:is(:hover, :focus-visible) { background: #ffffff23; color: white; text-decoration: none; }
+.exam-chart-column:focus-visible { outline-color: #e4d7ff; }
+.exam-chart-column.done { color: var(--chart-done); }
+.exam-chart-column.started { color: var(--chart-started); }
+.exam-chart-bars { display: flex; flex-direction: column-reverse; gap: 3px; justify-content: start; block-size: 46px; }
+.exam-chart-bars i { block-size: 7px; border-radius: 2px; background: #ffffff24; }
+.exam-chart-bars .filled { background: var(--chart-done); }
+.exam-chart-column.started .exam-chart-bars i:first-child:not(.filled) { border: 1px solid var(--chart-started); }
+.exam-chart-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .77rem; color: #ced4ed; }
+.exam-chart-legend li { display: flex; align-items: center; gap: 4px; }
+.exam-chart-legend li::before { content: ''; inline-size: 7px; block-size: 7px; border-radius: 2px; background: var(--chart-new); }
+.exam-chart-legend .done::before { background: var(--chart-done); }
+.exam-chart-legend .started::before { background: var(--chart-started); }
+.exam-chart-legend strong { color: #fff; }
+.exam-catalog { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 225px), 1fr)); gap: 12px; container-type: inline-size; }
+[aria-labelledby="exam-catalog-title"] .resume-card { padding: 14px 16px; gap: 8px 14px; margin-block-end: 12px; border-radius: 14px; }
+[aria-labelledby="exam-catalog-title"] .resume-card h2 { font-size: 1.05rem; }
+.exam-card {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: 1fr auto auto;
+  gap: 8px 10px; align-items: start; height: 100%; color: var(--ink);
+  transition: background-color .18s, border-color .18s, transform .18s;
+}
+.exam-card h3 { margin: 2px 0 0; font-size: 1.08rem; line-height: 1.4; overflow-wrap: anywhere; }
+.exam-card-title, .exam-card-detail, .exam-card-progress { grid-column: 1; min-inline-size: 0; }
+.exam-card-detail { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; }
+.exam-card-detail > small, .exam-card-progress { color: var(--muted); font-size: .76rem; }
+.exam-card-progress { display: grid; gap: 3px; grid-column: 1 / -1; }
+.exam-card-progress > span { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; }
+.exam-card-progress strong { font-variant-numeric: tabular-nums; color: var(--brand-ink); }
+.exam-card-progress progress { block-size: 5px; }
+.exam-card > .ico { grid-area: 1 / 2; align-self: center; color: var(--brand-ink); }
 .exam-card:is(:hover, :focus-visible) { background: var(--brand-soft); border-color: var(--brand); color: var(--brand-ink); }
+#content[data-listing-view="list"] .exam-card { padding-block: 10px; gap: 5px 10px; }
+@container (max-width: 539px) {
+  #content[data-listing-view="list"] .exam-card { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; grid-template-rows: auto auto; }
+  #content[data-listing-view="list"] .exam-card-title { grid-column: 1 / 3; }
+  #content[data-listing-view="list"] .exam-card-detail { grid-area: 2 / 1; align-self: center; }
+  #content[data-listing-view="list"] .exam-card-progress { grid-area: 2 / 2 / 3 / 4; align-self: center; }
+  #content[data-listing-view="list"] .exam-card > .ico { grid-area: 1 / 3; }
+}
+@container (min-width: 540px) {
+  #content[data-listing-view="list"] .exam-card { grid-template-columns: minmax(0, 1.3fr) minmax(0, .8fr) minmax(0, 1fr) auto; grid-template-rows: auto; align-items: center; }
+  #content[data-listing-view="list"] .exam-card-detail { grid-area: 1 / 2; }
+  #content[data-listing-view="list"] .exam-card-progress { grid-area: 1 / 3; }
+  #content[data-listing-view="list"] .exam-card > .ico { grid-area: 1 / 4; }
+}
+@media (max-width: 795px) {
+  .exam-overview { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 510px) {
+  .exam-overview { gap: 10px; }
+  .exam-overview-score { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: baseline; gap: 0 10px; }
+  .exam-overview-score h2 { grid-column: 1 / -1; }
+  .exam-chart { grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 3px; }
+  .exam-chart-bars { block-size: 36px; gap: 2px; }
+  .exam-chart-bars i { block-size: 6px; }
+  [aria-labelledby="exam-catalog-title"] .resume-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+  [aria-labelledby="exam-catalog-title"] .resume-meta { font-size: .79rem; }
+}
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   :root:not([data-reduce-motion]) .exam-card:hover { transform: translateY(-3px); }
 }

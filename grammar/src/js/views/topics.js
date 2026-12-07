@@ -18,6 +18,7 @@ export function render(app) {
   return `${crumbs([['home', t('tabHome')], ['grammatik', t('courseGrammar')], [null, t('allTopics')]])}
     <section class="page-head"><h1>${t('allTopics')}</h1><p>${t('allTopicsIntro')}</p></section>
     <section class="panel topics-panel">
+      <div data-listing-controls></div>
       ${renderTopicBrowser({
         ...topicOptions(app),
         overview: state.settings.roadmap === 'islands' ? `<details class="map-panel"><summary>${disclosureIcon}${t('mapTitle')}</summary>

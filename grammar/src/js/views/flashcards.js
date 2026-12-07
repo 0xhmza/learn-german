@@ -10,6 +10,7 @@ import { award as awardEvent } from '../engine/gamification.js';
 import { rememberMistake } from '../engine/mistakes.js';
 import * as F from '../engine/flashcards.js';
 import { speak, stopAudio, chooseVoice, germanVoices } from '../components/speech.js';
+import { listingStatus } from '../components/listing.js';
 
 const MODES = ['flip', 'quiz', 'type'];
 const SWIPE = 90;
@@ -58,6 +59,7 @@ function deckTile(app, deck) {
     <span class="fc-deck-meta">
       <span>${kindName(deck.kind)}</span><span>${t('fcCardsN', num(stats.total))}</span>
       ${status ? `<span class="fc-deck-status">${status}</span>` : ''}
+      ${listingStatus(stats.mastered === stats.total ? 'done' : stats.fresh < stats.total ? 'started' : 'new')}
     </span>
     <span class="fc-deck-mastery">${meter(stats.mastered, stats.total, t('fcMasteredPercent', num(stats.percent)))}<small aria-hidden="true">${num(stats.percent)}%</small></span>
   </a></li>`;
@@ -92,7 +94,7 @@ function hubPage(app) {
     </section>
     <h2 class="fc-section-title">${t('fcTopic')}</h2>
     <div class="fc-kinds" role="group" aria-label="${esc(t('fcTopic'))}">${kinds.map(kind => `<button type="button" class="fc-kind" data-action="fc-kind" data-kind="${kind}" aria-pressed="${kind === hubKind}">${kind === 'all' ? t('fcAll') : kindName(kind)}</button>`).join('')}</div>
-    <ul class="fc-grid">${shown.map(deck => deckTile(app, deck)).join('')}</ul>
+    <ul class="fc-grid" data-listing>${shown.map(deck => deckTile(app, deck)).join('')}</ul>
     ${levelDecks.some(deck => deck.island) ? `<p class="fc-foot">${t('fcFoot')} ${link('cards', t('fcLessonCards'), 'quiet')}</p>` : ''}`;
 }
 
@@ -146,7 +148,7 @@ function deckPage(app, deck) {
       <p class="fc-hint">${t('fcKeys')}</p>
     </section>
     <h2 class="fc-section-title">${t('fcAllCards')}</h2>
-    <ul class="fc-list">${deck.cards.map(card).join('')}</ul>`;
+    <ul class="fc-list" data-listing ${deck.cards.length > 50 ? 'data-long-list' : ''}>${deck.cards.map(card).join('')}</ul>`;
 }
 
 // ── Session ─────────────────────────────────────────────────────────────
@@ -162,9 +164,10 @@ function makeSession(app, route, cards, { title: heading, deck = null, mode = 'f
   prepare(app);
 }
 
-function open(app, cards, options) {
+function open(app, cards, options, opener = session?.opener) {
   if (!cards.length) return;
   makeSession(app, app.route, cards, options);
+  session.opener = opener;
   if (options.deck) app.store.update(state => { state.flash.lastDeck = options.deck.id; });
   app.rerender({ keepScroll: true });
 }
@@ -183,10 +186,15 @@ function prepare(app) {
 
 function close(app) {
   stopAudio();
+  const opener = session?.opener;
   session = null;
   // #karten/heute opens today's cards; closing goes back to the hub.
   if (app.route.key === 'heute') app.navigate('karten');
-  else app.rerender();
+  else {
+    app.rerender();
+    const target = opener && document.querySelector(`.fc-page [data-action="${opener}"]`);
+    (target || document.querySelector('.fc-page .fc-cta, .fc-page [data-action="fc-start-all"]'))?.focus();
+  }
 }
 
 function face(app, card, side) {
@@ -227,7 +235,7 @@ function typeBody(card) {
   const result = session.answered ? session.check : null;
   return `<form class="fc-type" data-fc-type>
     <label for="fc-typed">${t('fcTypeLabel')}</label>
-    <input id="fc-typed" lang="de" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(session.typed || '')}" ${result ? 'readonly' : ''}>
+    <input id="fc-typed" name="answer" lang="de" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(session.typed || '')}" ${result ? 'readonly' : ''}>
     ${result ? `<p class="fc-type-result ${result.correct ? 'good' : 'bad'}" role="status">${result.correct ? t('fcRight') : t('fcTypeReasons')[result.reason]} · ${german(card.de)}</p>`
       : `<div class="fc-keys">${['ä', 'ö', 'ü', 'ß'].map(ch => `<button type="button" class="fc-key" data-action="fc-char" data-char="${ch}" lang="de">${ch}</button>`).join('')}</div>
          <button type="submit" class="btn primary">${t('fcCheck')}</button>`}
@@ -243,7 +251,7 @@ function sessionMarkup(app) {
   const mode = session.cardMode;
   const answered = Boolean(session.answered);
   const flipped = mode === 'flip' ? session.flipped : answered;
-  return `<div class="fc-session ${flipped ? 'is-flipped' : ''} mode-${mode}" role="dialog" aria-modal="true" aria-labelledby="fc-session-title">
+  return `<dialog class="fc-session ${flipped ? 'is-flipped' : ''} mode-${mode}" aria-labelledby="fc-session-title">
     <div class="fc-session-top">
       <button type="button" class="icon-btn fc-close" data-action="fc-close" aria-label="${esc(t('fcClose'))}">${icons.close}</button>
       <div class="fc-session-title"><strong id="fc-session-title">${esc(session.heading)}</strong><small>${t('fcCardOf', num(position), num(total))}</small></div>
@@ -252,18 +260,23 @@ function sessionMarkup(app) {
     <div class="fc-progress" aria-hidden="true"><i style="inline-size:${Math.round(session.index / total * 100)}%"></i></div>
     <div class="fc-stage">
       <div class="fc-ghost g2 tone-${deck.tone}" aria-hidden="true"></div><div class="fc-ghost g1 tone-${deck.tone}" aria-hidden="true"></div>
-      <div class="fc-card tone-${deck.tone} ${flipped ? 'flipped' : ''} ${reduce(app) ? 'still' : ''}" data-fc-card ${mode === 'flip' ? `data-action="fc-flip" role="button" tabindex="0" aria-label="${esc(t(flipped ? 'fcFlipBack' : 'fcFlip'))}"` : ''}>
-        <div class="fc-face fc-front"><span class="fc-deck-tag">${esc(deck.emoji)} ${esc(titleOf(deck))}</span>${face(app, card, 'front')}${mode === 'flip' ? `<span class="fc-tap">${t('fcTapHint')}</span>` : ''}</div>
-        <div class="fc-face fc-back"><span class="fc-deck-tag">${esc(deck.emoji)} ${esc(titleOf(deck))}</span>${face(app, card, 'back')}</div>
+      <div class="fc-card tone-${deck.tone} ${flipped ? 'flipped' : ''} ${reduce(app) ? 'still' : ''}" data-fc-card>
+        <div class="fc-face fc-front" ${flipped ? 'inert' : ''}><span class="fc-deck-tag">${esc(deck.emoji)} ${esc(titleOf(deck))}</span>${face(app, card, 'front')}${mode === 'flip' ? `<span class="fc-tap">${t('fcTapHint')}</span>` : ''}</div>
+        <div class="fc-face fc-back" ${flipped ? '' : 'inert'}><span class="fc-deck-tag">${esc(deck.emoji)} ${esc(titleOf(deck))}</span>${face(app, card, 'back')}</div>
       </div>
       ${mode === 'flip' ? `<span class="fc-swipe-hint left" aria-hidden="true">${t('fcGrades').again}</span><span class="fc-swipe-hint right" aria-hidden="true">${t('fcGrades').good}</span>` : ''}
     </div>
     <div class="fc-controls" aria-live="polite">
-      ${mode === 'flip' ? (flipped ? gradeBar(app, card) : `<button type="button" class="btn primary fc-flip-btn" data-action="fc-flip">${t('fcShow')} <kbd aria-hidden="true">␣</kbd></button>`)
+      ${mode === 'flip' ? flipControls(app, card)
         : mode === 'quiz' ? `${quizBody(app, card)}${answered ? `<button type="button" class="btn primary fc-next" data-action="fc-next">${t('fcNext')}</button>` : ''}`
         : `${typeBody(card)}${answered ? `<button type="button" class="btn primary fc-next" data-action="fc-next">${t('fcNext')}</button>` : ''}`}
     </div>
-  </div>`;
+  </dialog>`;
+}
+
+function flipControls(app, card) {
+  return session.flipped ? `${gradeBar(app, card)}${button('fc-flip', t('fcFlipBack'), 'quiet')}`
+    : `<button type="button" class="btn primary fc-flip-btn" data-action="fc-flip">${t('fcShow')} <kbd aria-hidden="true">␣</kbd></button>`;
 }
 
 function summary(app) {
@@ -274,7 +287,7 @@ function summary(app) {
   const confetti = reduce(app) ? '' : `<div class="fc-confetti" aria-hidden="true">${Array.from({ length: 28 }, (_, i) => `<i style="--x:${(i * 37) % 100};--d:${(i % 7) * 0.12}s;--r:${(i * 53) % 360}deg;--c:${i % 5}"></i>`).join('')}</div>`;
   const deck = flash(app).byId.get(session.deck);
   const nextDeck = deck && flash(app).decks.filter(other => other.level === deck.level && other.id !== deck.id).find(other => F.deckStats(app.state, other, app.day()).fresh > 0);
-  return `<div class="fc-session fc-summary" role="dialog" aria-modal="true" aria-labelledby="fc-summary-title">
+  return `<dialog class="fc-session fc-summary" aria-labelledby="fc-summary-title">
     ${confetti}
     <div class="fc-summary-card">
       ${ring(percent, 120)}
@@ -283,11 +296,11 @@ function summary(app) {
       <ul class="fc-summary-grades">${F.GRADES.map(value => `<li class="g-${value}"><strong>${num(counts[value])}</strong><span>${t('fcGrades')[value]}</span></li>`).join('')}</ul>
       <div class="actions">
         ${session.wrong.length ? button('fc-retry', t('fcRetry', num(session.wrong.length)), 'primary') : ''}
-        ${nextDeck ? link(`karten/${nextDeck.id}`, `${esc(nextDeck.emoji)} ${t('fcNextDeck')}`, session.wrong.length ? 'secondary' : 'primary', 'data-action="fc-close-link"') : ''}
+        ${nextDeck ? link(`karten/${nextDeck.id}`, `${esc(nextDeck.emoji)} ${t('fcNextDeck')}`, session.wrong.length ? 'secondary' : 'primary') : ''}
         ${button('fc-close', t('fcBackToDecks'), 'secondary')}
       </div>
     </div>
-  </div>`;
+  </dialog>`;
 }
 
 function logFlash(app, state, card, correct, actual, options) {
@@ -343,7 +356,8 @@ function rate(app, value, direction = null) {
 }
 
 function focusSession() {
-  const target = document.querySelector('.fc-summary h2, #fc-typed:not([readonly]), .fc-next, .fc-grade.g-good, .fc-flip-btn, .fc-choice');
+  const typed = matchMedia('(pointer: fine)').matches ? '#fc-typed:not([readonly]), ' : '';
+  const target = document.querySelector(`${typed}.fc-summary h2, .fc-next, .fc-grade.g-good, .fc-flip-btn, .fc-choice`);
   target?.focus({ preventScroll: true });
 }
 
@@ -353,13 +367,14 @@ function flip(app) {
   const root = document.querySelector('.fc-session');
   const card = document.querySelector('[data-fc-card]');
   card?.classList.toggle('flipped', session.flipped);
+  card?.querySelector('.fc-front').toggleAttribute('inert', session.flipped);
+  card?.querySelector('.fc-back').toggleAttribute('inert', !session.flipped);
   root?.classList.toggle('is-flipped', session.flipped);
   const controls = document.querySelector('.fc-controls');
   const current = session.cards[session.index];
-  if (controls) controls.innerHTML = session.flipped ? gradeBar(app, current) : `<button type="button" class="btn primary fc-flip-btn" data-action="fc-flip">${t('fcShow')} <kbd aria-hidden="true">␣</kbd></button>`;
-  card?.setAttribute('aria-label', t(session.flipped ? 'fcFlipBack' : 'fcFlip'));
+  if (controls) controls.innerHTML = flipControls(app, current);
   if (session.flipped && app.state.flash.dir === 'ar' && app.state.flash.speak) say(app, current.de);
-  document.querySelector('.fc-grade.g-good')?.focus({ preventScroll: true });
+  focusSession();
 }
 
 function say(app, text) {
@@ -402,24 +417,20 @@ export const actions = {
     app.rerender();
     document.querySelector(`[data-dir="${app.state.flash.dir}"]`)?.focus();
   },
-  'fc-today'(app) { open(app, todayCards(app), { title: t('fcTodayTitle'), mode: 'flip' }); },
+  'fc-today'(app) { open(app, todayCards(app), { title: t('fcTodayTitle'), mode: 'flip' }, 'fc-today'); },
   'fc-start'(app) {
     const deck = flash(app).byId.get(app.route.key);
-    open(app, F.queue(app.state, [deck], app.day(), { newLimit: 12, limit: 25 }), { title: titleOf(deck), deck, mode: pref.mode });
+    open(app, F.queue(app.state, [deck], app.day(), { newLimit: 12, limit: 25 }), { title: titleOf(deck), deck, mode: pref.mode }, 'fc-start');
   },
   'fc-start-all'(app) {
     const deck = flash(app).byId.get(app.route.key);
-    open(app, [...deck.cards].sort(() => Math.random() - 0.5), { title: titleOf(deck), deck, mode: pref.mode });
+    open(app, [...deck.cards].sort(() => Math.random() - 0.5), { title: titleOf(deck), deck, mode: pref.mode }, 'fc-start-all');
   },
   'fc-retry'(app) {
     const deck = flash(app).byId.get(session.deck);
     open(app, [...session.wrong], { title: session.heading, deck, mode: session.mode });
   },
   'fc-close': app => close(app),
-  'fc-close-link'(app, target) {
-    session = null;
-    app.navigate(target.getAttribute('href').slice(1));
-  },
   'fc-flip': app => flip(app),
   'fc-grade': (app, target) => rate(app, target.dataset.grade),
   'fc-next'(app) { rate(app, session.correct ? 'good' : 'again'); },
@@ -459,7 +470,7 @@ export function onKey(app, event) {
   }
   if (session.done || session.advancing || event.target.matches?.('input, textarea, select')) return;
   if (session.cardMode === 'flip') {
-    if (event.key === ' ' || (event.key === 'Enter' && (!event.target.matches || event.target.matches('[data-fc-card], body, main')))) {
+    if (event.key === ' ' && !event.target.closest('button, a')) {
       event.preventDefault();
       flip(app);
     } else if (session.flipped && ['1', '2', '3', '4'].includes(event.key)) rate(app, F.GRADES[Number(event.key) - 1]);
@@ -511,7 +522,7 @@ function mountSwipe(app) {
     if (card.dataset.swiped) {
       event.stopPropagation();
       event.preventDefault();
-    }
+    } else if (!event.target.closest('button')) flip(app);
   };
   card.addEventListener('pointerdown', down);
   card.addEventListener('pointermove', move);
@@ -529,6 +540,10 @@ function mountSwipe(app) {
 
 export function mount(app) {
   if (!session) return null;
+  const dialog = document.querySelector('.fc-session');
+  dialog.showModal();
+  const cancel = event => { event.preventDefault(); close(app); };
+  dialog.addEventListener('cancel', cancel);
   const form = document.querySelector('[data-fc-type]');
   const submit = event => {
     event.preventDefault();
@@ -545,6 +560,8 @@ export function mount(app) {
     if (app.state.flash.speak && app.state.flash.dir === 'de' && deck.kind !== 'grammar') say(app, card.de);
   }
   return () => {
+    dialog.removeEventListener('cancel', cancel);
+    dialog.close();
     form?.removeEventListener('submit', submit);
     unswipe();
   };

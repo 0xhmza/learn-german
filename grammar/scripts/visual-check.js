@@ -67,7 +67,9 @@ const SCREENS = [
   ['writing-resume', 'home', 'resume-draft'],
   ['practice', 'practice'],
   ['exams', 'model-exams'],
-  ['profile', 'progress', null, true],
+  ['exams-list', 'model-exams', 'exam-listing'],
+  ['profile', 'progress', 'profile-audit', true],
+  ['mobile-navigation', 'home', 'mobile-navigation'],
   ['settings', 'settings'],
   ['lesson-intro', 'lesson/genitiv'],
   ['lesson-rule', 'lesson/genitiv', 'continue:1'],
@@ -87,9 +89,10 @@ const SCREENS = [
   ['training-gym-finish', 'grammatik/verben-gym', 'gym-finish'],
   ['training-slide-word', 'lesson/genitiv', 'example-word'],
   ['training-flashcard', 'karten/b1-insel-zeiten', 'advance-flashcard'],
+  ['training-flashcard-focus', 'karten/b1-insel-zeiten', 'flashcard-focus'],
   ['word-pick', 'lesson/genitiv', 'pick']
 ];
-const DARK = new Set(['home', 'lesson-question', 'lesson-wrong', 'lesson-finish', 'profile', 'sprach-part2', 'vocab', 'training-gym-setup', 'training-gym-review', 'training-flashcard']);
+const DARK = new Set(['home', 'exams', 'exams-list', 'lesson-question', 'lesson-wrong', 'lesson-finish', 'profile', 'sprach-part2', 'vocab', 'training-gym-setup', 'training-gym-review', 'training-flashcard']);
 
 // A learner with some progress: one island done, one exam, a mistake and a
 // short streak, so every widget has something to show.
@@ -247,6 +250,79 @@ const STEPS = String(async function steps(plan) {
       location.hash = 'home';
       await wait(150);
       if (!document.querySelector('.skills-radar li:first-child strong')) throw new Error('the last reading score disappeared during a retake');
+    }
+    if (name === 'profile-audit') {
+      if (!document.querySelector('.profile-copy progress[aria-label]') || !document.querySelector('.activity-stats dd')?.textContent) {
+        throw new Error('the profile did not expose rank and activity totals as text');
+      }
+      click('.activity-history summary');
+      if (!document.querySelector('.activity-history[open] time')?.dateTime) throw new Error('daily activity was not exposed in the disclosure');
+      click('.activity-history summary');
+      document.activeElement?.blur();
+    }
+    if (name === 'mobile-navigation' && window.innerWidth < 768) {
+      const link = document.querySelector('#bottom-nav > a[href="#model-exams"]');
+      if (!link || link.getBoundingClientRect().height < 44) throw new Error('the mobile exam tab is missing or too small');
+      const more = document.querySelector('.mobile-more summary');
+      click('.mobile-more summary');
+      if (!document.querySelector('.mobile-more[open] a[href="#karten"]')?.getClientRects().length) {
+        throw new Error('the remaining learning areas were not exposed in the menu');
+      }
+      more.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+      if (more.parentElement.open || document.activeElement !== more) throw new Error('Escape did not close the menu and restore focus');
+      await open('#bottom-nav > a[href="#model-exams"]');
+      if (!document.querySelector('#bottom-nav > a[aria-current="page"][href="#model-exams"]')) throw new Error('the mobile active tab did not follow navigation');
+    }
+    if (name === 'exam-listing') {
+      const cardMode = '[data-listing-mode="cards"]';
+      const listMode = '[data-listing-mode="list"]';
+      const cards = [...document.querySelectorAll('.exam-card')];
+      const columns = [...document.querySelectorAll('.exam-chart-column')];
+      if (!document.querySelector(`${cardMode}[aria-pressed="true"]`) ||
+          cards.length !== 17 || columns.length !== cards.length ||
+          cards.some((card, i) => !card.getClientRects().length || card.href !== columns[i].href)) {
+        throw new Error('the default catalog and chart did not show all 17 matching exams');
+      }
+      click(listMode);
+      if (new Set(cards.map(card => card.getBoundingClientRect().x)).size !== 1 ||
+          !location.hash.endsWith('?view=list') || localStorage.getItem('gi-listing-view') !== 'list' ||
+          !document.querySelector(`${listMode}[aria-pressed="true"]`)) {
+        throw new Error('list view did not put the same exams in one column and save the preference');
+      }
+      location.hash = 'sprachbausteine';
+      await wait(100);
+      if (!document.querySelector(`${listMode}[aria-pressed="true"]`)) throw new Error('another catalog did not keep list view');
+      location.hash = 'model-exams/petra/sprache-1';
+      await wait(100);
+      click('[data-action="exam-check"]');
+      click('[data-action="exam-edit"]');
+      location.hash = 'model-exams';
+      await wait(100);
+      if (document.querySelector('.exam-card progress').value !== 1 ||
+          !document.querySelector('.exam-chart > li:first-child .filled')) {
+        throw new Error('the catalog or chart lost a checked part after starting a retake');
+      }
+      location.hash = 'model-exams?view=cards';
+      await wait(100);
+      if (!document.querySelector(`${cardMode}[aria-pressed="true"]`)) throw new Error('a shared link did not honor its layout');
+      click(listMode);
+    }
+    if (name === 'flashcard-focus') {
+      click('[data-action="fc-start"]');
+      const dialog = document.querySelector('dialog.fc-session:modal');
+      if (!dialog || !dialog.contains(document.activeElement) || !dialog.querySelector('.fc-back[inert]')) {
+        throw new Error('the flashcard session did not contain focus or hide the reverse side');
+      }
+      document.querySelector('#theme').focus();
+      if (!dialog.contains(document.activeElement)) throw new Error('focus escaped into the background');
+      click('.fc-flip-btn');
+      if (!dialog.querySelector('.fc-front[inert]') || dialog.querySelector('.fc-back[inert]')) {
+        throw new Error('flipping did not swap the accessible side of the card');
+      }
+      document.activeElement.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+      if (document.querySelector('dialog:modal') || !document.activeElement?.matches('[data-action="fc-start"]')) {
+        throw new Error('closing the flashcards did not return focus to the start button');
+      }
     }
     if (name === 'resume-draft') {
       await open('.progress-card.writing');

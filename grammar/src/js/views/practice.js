@@ -8,6 +8,7 @@ import { dailyReview, resumableRun } from '../engine/study.js';
 import { currentLevel, levelHasContent } from '../engine/areas.js';
 import { esc, link, button, plainText, prose } from '../components/html.js';
 import { levelSoonCard } from '../components/widgets.js';
+import { listingStatus } from '../components/listing.js';
 
 export const title = () => t('tabPractice');
 
@@ -31,7 +32,7 @@ export function goToRun(app, key, reset = false) {
 
 export function render(app) {
   const { ctx, state } = app;
-  const navigation = `<nav class="study-grid study-entry" aria-label="${t('studyTools')}">
+  const navigation = `<nav class="study-grid study-entry" data-listing aria-label="${t('studyTools')}">
     ${[['sprachbausteine', 'sprachTitle', 'sprachSummary'], ['readings', 'readingsTitle', 'readingsIntro'], ['hoeren', 'navListening', 'listeningSummary'], ['karten', 'fcTitle', 'fcIntro'], ['model-exams', 'courseExam', 'examToolDesc']].map(([route, heading, description]) => `<a class="panel study-tile" href="#${route}"><h2>${prose(t(heading))}</h2><p>${prose(t(description))}</p></a>`).join('')}
   </nav>`;
   if (!levelHasContent(currentLevel(state))) {
@@ -71,7 +72,7 @@ export function render(app) {
         ${review.ids.length ? button('run', t('startReview'), previous ? 'secondary' : 'primary', 'data-key="daily"') : ''}
         ${mistakes ? button('run', t('practiceMistakes'), 'secondary', 'data-key="mistakes"') : ''}</div></section>
     ${navigation}
-    <details class="panel modes-panel"><summary>${t('otherModes')}</summary><div class="launcher">
+    <details class="panel modes-panel"><summary>${t('otherModes')}</summary><div class="launcher" data-listing="rows">
       <section class="panel"><h2>${t('byTopic')}</h2>
         <p>${t('byTopicText')}</p>
         <div class="form-row">
@@ -87,10 +88,11 @@ export function render(app) {
       </section>
     </div>
     <div class="section-heading" id="practice-sets"><h2>${t('crossPractice')}</h2><p>${t('crossPracticeIntro')}</p></div>
-    <div class="study-grid">${[...ctx.practiceSets.values()].map(set => `<article class="panel study-tile">
+    <div class="study-grid" data-listing>${[...ctx.practiceSets.values()].map(set => `<article class="panel study-tile">
       <h3>${prose(set.title[lang])}</h3><p>${prose(set.summary[lang])}</p><p class="study-meta">${t('lessonsN', set.lessons.length)}</p>
+      ${listingStatus(state.runs[set.id]?.finished ? 'done' : state.runs[set.id] ? 'started' : 'new')}
       ${button('run', t(state.runs[set.id] && !state.runs[set.id].finished ? 'resumeRun' : 'launch'), 'secondary', `data-key="${set.id}"`)}</article>`).join('')}</div>
-    <section class="panel exams-panel study-followup"><h2>${t('examsTitle')}</h2><p>${t('examsText')}</p><ul class="exam-list">${exams}</ul></section></details>`;
+    <section class="panel exams-panel study-followup"><h2>${t('examsTitle')}</h2><p>${t('examsText')}</p><ul class="exam-list" data-listing>${exams}</ul></section></details>`;
 }
 
 export const actions = {

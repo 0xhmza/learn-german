@@ -94,7 +94,7 @@ body.lis-playing .lis-play-icon { animation: lis-pulse 1s ease-in-out infinite; 
 .lis-slow .ico, .lis-steps .btn .ico, .lis-feedback .btn .ico, .lis-text .btn .ico, .lis-settings .btn .ico { inline-size: 18px; block-size: 18px; }
 .lis-replays { color: var(--muted); font-size: 13.5px; font-weight: 650; }
 .lis-answer { inline-size: 100%; border: 2px solid var(--line-strong); border-radius: 12px; padding: 12px 14px; background: var(--surface); color: var(--ink); font: 600 18px/1.5 var(--font-de); resize: vertical; }
-.lis-answer:focus { border-color: var(--brand); outline: none; box-shadow: 0 0 0 3px var(--brand-soft); }
+.lis-answer:focus-visible { border-color: var(--brand); }
 .lis-answer.short { max-inline-size: 24rem; }
 .lis-keys { display: flex; flex-wrap: wrap; gap: 6px; margin-block-start: 8px; }
 .lis-key { min-inline-size: 40px; min-height: 40px; border-radius: 10px; border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--ink); font: 700 17px/1 var(--font-de); cursor: pointer; }
