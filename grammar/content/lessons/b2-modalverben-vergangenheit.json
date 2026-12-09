@@ -1,0 +1,382 @@
+{
+  "id": "b2-modalverben-vergangenheit",
+  "level": "B2.1",
+  "island": "b2-lektion-3",
+  "order": 2,
+  "prereqs": [],
+  "emoji": "🧭",
+  "german": "Konjunktiv II der Vergangenheit mit Modalverb",
+  "source": {
+    "lektion": 3,
+    "kind": "toc"
+  },
+  "pattern": [
+    "hätte",
+    "Vollverb im Infinitiv",
+    "Modalverb im Infinitiv"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Du"
+        ],
+        [
+          "hl",
+          "hättest gestern früher gehen können"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Ich"
+        ],
+        [
+          "hl",
+          "hätte den Vertrag lesen sollen"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Sie sagt, dass sie"
+        ],
+        [
+          "hl",
+          "hätte absagen müssen"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Du hättest gestern früher gehen können.",
+  "stepExamples": [
+    "Du hättest gestern früher gehen können.",
+    "Ich hätte den Vertrag lesen sollen.",
+    "Sie sagt, dass sie hätte absagen müssen."
+  ],
+  "pitfallPair": "Du hättest gestern früher gegangen können. → Du hättest gestern früher gehen können.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Konjunktiv II der Vergangenheit mit Modalverb",
+      "lead": "Sprich über Möglichkeiten, Pflichten und Ratschläge, die in der Vergangenheit lagen.",
+      "steps": [
+        {
+          "text": "Verpasste Möglichkeit",
+          "why": "Gehen und können bleiben Infinitive. Hättest trägt Person und Modus."
+        },
+        {
+          "text": "Rückblickender Rat",
+          "why": "Lesen sollen drückt hier eine versäumte Empfehlung aus."
+        },
+        {
+          "text": "Nebensatz mit Ersatzinfinitiv",
+          "why": "Im Standarddeutschen steht hätte hier vor den beiden Infinitiven."
+        }
+      ],
+      "explain": [
+        "Nicht müssen bedeutet, dass Warten nicht erforderlich war."
+      ],
+      "pitfall": "Gehen und können bleiben Infinitive. Hättest trägt Person und Modus.",
+      "recall": [
+        "Was steht statt des Partizips des Modalverbs?",
+        "`Ersatzinfinitiv`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "صيغة Konjunktiv II في الماضي مع الأفعال الناقصة",
+      "lead": "تحدّث عن الإمكانات والواجبات والنصائح الماضية.",
+      "steps": [
+        {
+          "text": "إمكانية فائتة",
+          "why": "يبقى gehen وkönnen في المصدر، وتحمل hättest الشخص والصيغة."
+        },
+        {
+          "text": "نصيحة بأثر رجعي",
+          "why": "يعبّر lesen sollen هنا عن نصيحة لم تُتّبع."
+        },
+        {
+          "text": "جملة تابعة بمصدر بديل",
+          "why": "تسبق hätte المصدرين هنا في الألمانية المعيارية."
+        }
+      ],
+      "explain": [
+        "تعني nicht müssen أن الانتظار لم يكن لازمًا."
+      ],
+      "pitfall": "يبقى gehen وkönnen في المصدر، وتحمل hättest الشخص والصيغة.",
+      "recall": [
+        "ماذا نضع بدل Partizip II للفعل الناقص؟",
+        "`Ersatzinfinitiv`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "كان بإمكانك أن تغادر أبكر أمس."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Du {{1}}.",
+      "blanks": [
+        [
+          "hättest gestern früher gehen können"
+        ]
+      ],
+      "id": "b2-modalverben-vergangenheit-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Verpasste Möglichkeit.",
+          "explain": "Gehen und können bleiben Infinitive. Hättest trägt Person und Modus.",
+          "hints": [
+            "Verpasste Möglichkeit"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. إمكانية فائتة.",
+          "explain": "يبقى gehen وkönnen في المصدر، وتحمل hättest الشخص والصيغة.",
+          "hints": [
+            "إمكانية فائتة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Ich {{1}}.",
+      "blanks": [
+        [
+          "hätte den Vertrag lesen sollen"
+        ]
+      ],
+      "id": "b2-modalverben-vergangenheit-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Rückblickender Rat.",
+          "explain": "Lesen sollen drückt hier eine versäumte Empfehlung aus.",
+          "hints": [
+            "Rückblickender Rat"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. نصيحة بأثر رجعي.",
+          "explain": "يعبّر lesen sollen هنا عن نصيحة لم تُتّبع.",
+          "hints": [
+            "نصيحة بأثر رجعي"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie sagt, dass sie {{1}}.",
+      "blanks": [
+        [
+          "hätte absagen müssen"
+        ]
+      ],
+      "id": "b2-modalverben-vergangenheit-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Nebensatz mit Ersatzinfinitiv.",
+          "explain": "Im Standarddeutschen steht hätte hier vor den beiden Infinitiven.",
+          "hints": [
+            "Nebensatz mit Ersatzinfinitiv"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. جملة تابعة بمصدر بديل.",
+          "explain": "تسبق hätte المصدرين هنا في الألمانية المعيارية.",
+          "hints": [
+            "جملة تابعة بمصدر بديل"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir {{1}}.",
+      "blanks": [
+        [
+          "hätten nicht warten müssen"
+        ]
+      ],
+      "id": "b2-modalverben-vergangenheit-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Fehlende Notwendigkeit.",
+          "explain": "Nicht müssen bedeutet, dass Warten nicht erforderlich war.",
+          "hints": [
+            "Fehlende Notwendigkeit"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. غياب الضرورة.",
+          "explain": "تعني nicht müssen أن الانتظار لم يكن لازمًا.",
+          "hints": [
+            "غياب الضرورة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Zug war voll. Wir hätten früher Plätze buchen {{1}}.",
+      "blanks": [
+        [
+          "sollen"
+        ]
+      ],
+      "id": "b2-modalverben-vergangenheit-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Sollen drückt hier einen nachträglichen Rat aus.",
+          "hints": [
+            "Im Nachhinein wäre es ratsam gewesen."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يعبّر sollen هنا عن نصيحة بعد وقوع الأمر.",
+          "hints": [
+            "كان الأمر مستحسنًا بأثر رجعي."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Du hattest die Erlaubnis. Du hättest länger bleiben {{1}}.",
+      "blanks": [
+        [
+          "dürfen"
+        ]
+      ],
+      "id": "b2-modalverben-vergangenheit-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Dürfen bezeichnet die gegebene Erlaubnis.",
+          "hints": [
+            "Vorliegende Erlaubnis"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يعبّر dürfen عن الإذن الممنوح.",
+          "hints": [
+            "الإذن موجود"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "dass wir hätten früher buchen sollen",
+        "dass wir früher buchen sollen hätten",
+        "dass wir früher gebucht hätten sollen"
+      ],
+      "answer": 0,
+      "id": "b2-modalverben-vergangenheit-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Satzstellung passt nach dass?",
+          "explain": "Bei den zwei Infinitiven steht das Hilfsverb vor der Infinitivgruppe.",
+          "hints": [
+            "Hätte steht vor der Verbgruppe."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ ترتيب صحيح بعد dass؟",
+          "explain": "يسبق الفعل المساعد مجموعة المصدرين.",
+          "hints": [
+            "تأتي hätte قبل مجموعة الأفعال."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Bericht war optional. Ihr {{1}} ihn nicht schreiben müssen.",
+      "blanks": [
+        [
+          "hättet"
+        ]
+      ],
+      "id": "b2-modalverben-vergangenheit-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Zur zweiten Person Plural gehört hättet.",
+          "hints": [
+            "Hilfsverb für ihr"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يقابل hättet ضمير المخاطب الجمع.",
+          "hints": [
+            "الفعل المساعد مع ihr"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Du hättest mich rechtzeitig informieren sollen.",
+      "id": "b2-modalverben-vergangenheit-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Formuliere einen Vorwurf im Rückblick: Du hast mich nicht rechtzeitig informiert.",
+          "explain": "Hättest und informieren sollen drücken einen versäumten Rat aus.",
+          "hints": [
+            "Verwende das Modalverb sollen."
+          ]
+        },
+        "ar": {
+          "prompt": "صُغ عتابًا عن الماضي: لم تخبرني في الوقت المناسب.",
+          "explain": "تفيد hättest مع informieren sollen عتابًا بشأن فعل لم يتم.",
+          "hints": [
+            "استعمل sollen."
+          ]
+        }
+      }
+    }
+  ]
+}

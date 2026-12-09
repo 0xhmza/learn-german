@@ -1,7 +1,7 @@
 // The course path: one module per grammar island, each a vertical line of
 // lesson nodes that ends with the module exam.
 import { t, num, getLang } from '../i18n/index.js';
-import { inFilter, lessonTitle, islandName } from '../content.js';
+import { courseFilter, courseLevel, inFilter, lessonTitle, islandName } from '../content.js';
 import { lessonStars, lessonStatus, islandProgress } from '../engine/progress.js';
 import { examSize, passMark } from '../engine/runs.js';
 import { esc, stars, levelChip, button, meter } from './html.js';
@@ -48,12 +48,13 @@ function examNode(app, island) {
 export function renderModule(app, island, { current, open = true, collapsible = true, heading = 'h3' } = {}) {
   const { ctx, state } = app;
   const lang = getLang();
-  const lessons = ctx.islandLessons(island.id).filter(lesson => inFilter(lesson, state.settings.levelFilter));
+  const filter = collapsible ? courseFilter(state) : courseLevel(ctx.islandLessons(island.id)[0]?.level);
+  const lessons = ctx.islandLessons(island.id).filter(lesson => inFilter(lesson, filter));
   if (!lessons.length) return '';
-  const p = islandProgress(ctx, state, island.id, state.settings.levelFilter);
+  const p = islandProgress(ctx, state, island.id, filter);
   const done = p.learned === p.total;
   const head = `<span class="module-badge ${island.palette}" aria-hidden="true">${p.conquered ? icons.trophy : island.emoji}</span>
-    <span class="module-text"><small>${t('moduleN', num(island.order))}</small>
+    <span class="module-text"><small>${island.chapter ? t('roadmapChapter', num(island.chapter)) : t('moduleN', num(island.order))}</small>
       <${heading} class="module-title">${esc(islandName(island, lang))}</${heading}>
       <span class="module-meter">${meter(p.learned, p.total, islandName(island, lang))}<bdi dir="ltr">${num(p.learned)} / ${num(p.total)}</bdi></span></span>
     ${done ? `<span class="module-done" aria-hidden="true">${icons.check}</span>` : ''}`;
@@ -68,8 +69,9 @@ export function renderModule(app, island, { current, open = true, collapsible = 
 export function renderCourse(app, current) {
   const { ctx } = app;
   const currentIsland = ctx.lessons.get(current)?.island;
-  const anyOpen = ctx.islands.some(island => island.id === currentIsland);
-  return ctx.islands.map((island, i) => renderModule(app, island, {
+  const islands = ctx.islands.filter(island => ctx.islandLessons(island.id).some(lesson => inFilter(lesson, courseFilter(app.state))));
+  const anyOpen = islands.some(island => island.id === currentIsland);
+  return islands.map((island, i) => renderModule(app, island, {
     current, open: island.id === currentIsland || (!anyOpen && i === 0)
   })).join('');
 }

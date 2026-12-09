@@ -12,8 +12,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const src = path.join(root, 'src');
 const dist = path.join(root, 'dist');
 export const singleFile = path.join(dist, 'Deutsch-Grammatik-B1.html');
-// The single file embeds the B1 recordings and series excerpts for offline use.
-const BUDGET = { single: 6 * 1024 * 1024, script: 480 * 1024 };
+// B1 and B2 recordings and series excerpts are embedded for offline use.
+const BUDGET = { single: 9 * 1024 * 1024, script: 480 * 1024 };
 
 const between = (text, start, end, replacement) => {
   const a = text.indexOf(start);
@@ -53,7 +53,7 @@ export async function buildAll({ quiet = false, includeSeries = false } = {}) {
   const sheets = [...index.matchAll(/<link rel="stylesheet" href="(styles\/[^"]+)">/g)].map(match => match[1]);
   const css = (await Promise.all(sheets.map(file => readFile(path.join(src, file), 'utf8')))).join('\n');
   const font = await readFile(path.join(src, 'fonts', 'NotoSansArabic-Variable.woff2'));
-  const recordings = await Promise.all(Object.keys(content.listeningTimings).map(async id => ({
+  const recordings = await Promise.all(Object.keys({ ...content.listeningTimings, ...content.listeningB2Timings }).map(async id => ({
     id, folder: 'listening-audio', audio: await readFile(path.join(root, 'listening-audio', `${id}.mp3`))
   })));
   recordings.push(...await Promise.all(Object.keys(listeningSeries.timings).map(async id => ({
@@ -102,8 +102,7 @@ export async function buildAll({ quiet = false, includeSeries = false } = {}) {
     console.log(`✓ ${path.relative(root, site)}: index.html, app.js (${kb(sizes.script)}), app.css (${kb(sizes.css)}), content.json (${kb(sizes.content)}), fonts/`);
     console.log(`✓ ${path.relative(root, output)} (${kb(sizes.single)}) – ${content.lessons.length} lessons, content ${content.version}`);
   }
-  const budget = includeSeries ? 5.75 * 1024 * 1024 : BUDGET.single;
-  if (sizes.single > budget) throw new Error(`Single file is ${kb(sizes.single)}, budget ${kb(budget)}.`);
+  if (sizes.single > BUDGET.single) throw new Error(`Single file is ${kb(sizes.single)}, budget ${kb(BUDGET.single)}.`);
   if (sizes.script > BUDGET.script) throw new Error(`Script is ${kb(sizes.script)}, budget ${kb(BUDGET.script)}.`);
   return sizes;
 }

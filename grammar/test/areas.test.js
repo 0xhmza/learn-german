@@ -40,16 +40,21 @@ test('the last stop is saved per area and survives loading', () => {
   assert.equal(currentLevel(loaded), 'B1');
   raw.settings.level = 'C1';
   assert.equal(currentLevel(normalizeState(raw, ctx, day)), 'C1');
+  state.settings.level = 'B2';
+  recordVisit(state, parse('#lesson/b2-konnektoren', ctx), day);
+  const switched = normalizeState(JSON.parse(JSON.stringify(state)), ctx, day);
+  assert.equal(switched.last.grammar.hash, 'lesson/genitiv');
+  assert.equal(switched.lastByLevel.B2.grammar.hash, 'lesson/b2-konnektoren');
 });
 
 test('progress counts lessons, words, writing tasks and checked exam parts', () => {
   const ctx = context();
   const state = freshState(ctx, day);
-  assert.deepEqual(grammarProgress(ctx, state), { done: 0, total: ctx.lessons.size });
+  assert.deepEqual(grammarProgress(ctx, state), { done: 0, total: 51 });
   state.completed.genitiv = day;
   assert.equal(grammarProgress(ctx, state).done, 1);
   const { exams, everyday } = writingTasks(ctx, state);
-  assert.equal(exams.length, ctx.modelTests.size);
+  assert.equal(exams.length, 17);
   assert.ok(everyday.length >= 10);
   const key = everyday[0].key;
   state.runs[key] = { answers: { [key]: 'Ich schreibe später weiter.' } };
@@ -62,7 +67,12 @@ test('progress counts lessons, words, writing tasks and checked exam parts', () 
   assert.deepEqual(writingProgress(ctx, state), { done: 2, total: exams.length + everyday.length });
   const tests = testsProgress(ctx, state);
   assert.equal(tests.done, 1);
-  assert.equal(tests.total, ctx.modelTests.size * 5, 'three reading and two Sprachbausteine parts per exam');
+  assert.equal(tests.total, exams.length * 5, 'three reading and two Sprachbausteine parts per B1 exam');
+  state.settings.level = 'B2';
+  assert.deepEqual(grammarProgress(ctx, state), { done: 0, total: 24 });
+  const withTexts = [...ctx.modelTests.values()].filter(model => model.pack === 'b2-model-tests' && model.sections.some(part => part.id === 'sprache-2' && !part.placeholder)).length;
+  assert.ok(withTexts > 40);
+  assert.deepEqual(testsProgress(ctx, state), { done: 0, total: 5 + withTexts }, 'the practice set plus Sprachbausteine 2 of each B2 model test; placeholders are not counted');
   addWord(state, 'Umzug', day);
   assert.deepEqual(vocabProgress(state), { words: 1, last: { word: 'Umzug', day } });
   addWord(state, 'Ausweis', '2026-11-13');

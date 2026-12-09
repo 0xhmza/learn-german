@@ -23,6 +23,10 @@ export function render(app, route) {
     const heading = `${crumbs([['practice', t('practice')], [null, prose(t('sprachTitle'))]])}
       <section class="simple-banner practice-head"><h1>${prose(t('sprachTitle'))}</h1><p>${prose(t('sprachIntro'))}</p></section>`;
     if (!levelHasContent(currentLevel(state))) return heading + levelSoonCard();
+    if (currentLevel(state) === 'B2') return `${heading}<div class="study-grid">${[...ctx.modelTests.values()].filter(model => model.level === 'B2' && !model.archive).flatMap(model =>
+      model.sections.filter(section => section.id.startsWith('sprache-') && !section.placeholder).map(section => `<article class="panel study-tile">
+        <h2>${t('examPartTitle')[section.id]}</h2><p>${esc(model.title[lang])}</p>
+        ${link(`model-exams/${model.id}/${section.id}`, t('sprachStart'))}</article>`)).join('')}</div>`;
     return `${heading}
       <div class="study-grid" data-listing>${[...ctx.sprachbausteine.values()].map(item => {
         const saved = attempt(item, state);

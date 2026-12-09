@@ -1,0 +1,382 @@
+{
+  "id": "b2-nomen-verben",
+  "level": "B2.1",
+  "island": "b2-lektion-6",
+  "order": 2,
+  "prereqs": [],
+  "emoji": "🌍",
+  "german": "Nomen-Verb-Verbindungen",
+  "source": {
+    "lektion": 6,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Nomen",
+    "festes Verb",
+    "passende Ergänzung"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Das Team"
+        ],
+        [
+          "hl",
+          "trifft eine Entscheidung"
+        ],
+        [
+          "n",
+          "über den Standort."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die Firma"
+        ],
+        [
+          "hl",
+          "nimmt Kontakt"
+        ],
+        [
+          "n",
+          "zu einem Lieferanten auf."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Wir"
+        ],
+        [
+          "hl",
+          "ziehen einen Wechsel in Betracht"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Das Team trifft eine Entscheidung über den Standort.",
+  "stepExamples": [
+    "Das Team trifft eine Entscheidung über den Standort.",
+    "Die Firma nimmt Kontakt zu einem Lieferanten auf.",
+    "Wir ziehen einen Wechsel in Betracht."
+  ],
+  "pitfallPair": "Das Team macht eine Entscheidung über den Standort. → Das Team trifft eine Entscheidung über den Standort.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Nomen-Verb-Verbindungen",
+      "lead": "Formuliere sachlich mit festen Wendungen und wähle die richtige Präposition.",
+      "steps": [
+        {
+          "text": "Entscheiden neutral ausdrücken",
+          "why": "Die feste Verbindung lautet eine Entscheidung treffen."
+        },
+        {
+          "text": "Eine Zusammenarbeit anbahnen",
+          "why": "Kontakt aufnehmen verbindet sich mit zu und Dativ, auch mit und Dativ ist möglich."
+        },
+        {
+          "text": "Eine Option erwägen",
+          "why": "In Betracht ziehen bezeichnet eine Prüfung von Möglichkeiten."
+        }
+      ],
+      "explain": [
+        "In Kraft treten bezeichnet den Zeitpunkt, ab dem eine Regel gilt."
+      ],
+      "pitfall": "Die feste Verbindung lautet eine Entscheidung treffen.",
+      "recall": [
+        "Welches Verb gehört zu eine Entscheidung?",
+        "`treffen`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "التراكيب الثابتة بين الاسم والفعل",
+      "lead": "عبّر بأسلوب موضوعي بتراكيب ثابتة واختر حرف الجر الصحيح.",
+      "steps": [
+        {
+          "text": "عبّر عن اتخاذ قرار",
+          "why": "التعبير الثابت eine Entscheidung treffen."
+        },
+        {
+          "text": "ابدأ علاقة عمل",
+          "why": "يأتي Kontakt aufnehmen مع zu أو mit والداتيف."
+        },
+        {
+          "text": "ادرس خيارًا",
+          "why": "يفيد in Betracht ziehen النظر في الإمكانات."
+        }
+      ],
+      "explain": [
+        "يدل in Kraft treten على بدء سريان قاعدة."
+      ],
+      "pitfall": "التعبير الثابت eine Entscheidung treffen.",
+      "recall": [
+        "ما الفعل الملازم لتعبير eine Entscheidung؟",
+        "`treffen`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "يتخذ الفريق قرارًا بشأن الموقع."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Das Team {{1}} über den Standort.",
+      "blanks": [
+        [
+          "trifft eine Entscheidung"
+        ]
+      ],
+      "id": "b2-nomen-verben-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Entscheiden neutral ausdrücken.",
+          "explain": "Die feste Verbindung lautet eine Entscheidung treffen.",
+          "hints": [
+            "Entscheiden neutral ausdrücken"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. عبّر عن اتخاذ قرار.",
+          "explain": "التعبير الثابت eine Entscheidung treffen.",
+          "hints": [
+            "عبّر عن اتخاذ قرار"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Firma {{1}} zu einem Lieferanten auf.",
+      "blanks": [
+        [
+          "nimmt Kontakt"
+        ]
+      ],
+      "id": "b2-nomen-verben-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Eine Zusammenarbeit anbahnen.",
+          "explain": "Kontakt aufnehmen verbindet sich mit zu und Dativ, auch mit und Dativ ist möglich.",
+          "hints": [
+            "Eine Zusammenarbeit anbahnen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. ابدأ علاقة عمل.",
+          "explain": "يأتي Kontakt aufnehmen مع zu أو mit والداتيف.",
+          "hints": [
+            "ابدأ علاقة عمل"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir {{1}}.",
+      "blanks": [
+        [
+          "ziehen einen Wechsel in Betracht"
+        ]
+      ],
+      "id": "b2-nomen-verben-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Eine Option erwägen.",
+          "explain": "In Betracht ziehen bezeichnet eine Prüfung von Möglichkeiten.",
+          "hints": [
+            "Eine Option erwägen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. ادرس خيارًا.",
+          "explain": "يفيد in Betracht ziehen النظر في الإمكانات.",
+          "hints": [
+            "ادرس خيارًا"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Maßnahme {{1}}.",
+      "blanks": [
+        [
+          "tritt im Januar in Kraft"
+        ]
+      ],
+      "id": "b2-nomen-verben-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Den Beginn der Geltung nennen.",
+          "explain": "In Kraft treten bezeichnet den Zeitpunkt, ab dem eine Regel gilt.",
+          "hints": [
+            "Den Beginn der Geltung nennen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. حدّد بداية سريان قاعدة.",
+          "explain": "يدل in Kraft treten على بدء سريان قاعدة.",
+          "hints": [
+            "حدّد بداية سريان قاعدة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Expertin {{1}} einen Beitrag zur Debatte. (leisten)",
+      "blanks": [
+        [
+          "leistet"
+        ]
+      ],
+      "id": "b2-nomen-verben-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Einen Beitrag leisten heißt, sich an einer gemeinsamen Sache zu beteiligen.",
+          "hints": [
+            "Feste Verbindung mit Beitrag"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يعني einen Beitrag leisten الإسهام في أمر مشترك.",
+          "hints": [
+            "تعبير ثابت مع Beitrag"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir müssen die Risiken in Kauf {{1}}.",
+      "blanks": [
+        [
+          "nehmen"
+        ]
+      ],
+      "id": "b2-nomen-verben-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "In Kauf nehmen bedeutet, Nachteile bewusst zu akzeptieren.",
+          "hints": [
+            "Nachteile akzeptieren"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يعني in Kauf nehmen قبول أوجه الضرر عن علم.",
+          "hints": [
+            "اقبل العيوب"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Wir bringen das Thema zur Sprache.",
+        "Wir bringen das Thema zum Abschluss.",
+        "Wir nehmen das Thema in Kauf."
+      ],
+      "answer": 0,
+      "id": "b2-nomen-verben-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Formulierung bedeutet, dass ein Thema angesprochen wird?",
+          "explain": "Zur Sprache bringen heißt ansprechen.",
+          "hints": [
+            "Die Diskussion soll beginnen."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ صياغة تعني طرح موضوع للنقاش؟",
+          "explain": "يعني zur Sprache bringen طرح موضوع للنقاش.",
+          "hints": [
+            "يُراد بدء النقاش."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Diese Zahlen {{1}} zur Verfügung. (stehen)",
+      "blanks": [
+        [
+          "stehen"
+        ]
+      ],
+      "id": "b2-nomen-verben-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Zur Verfügung stehen bedeutet verfügbar sein.",
+          "hints": [
+            "Verfügbarkeit ausdrücken"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يعني zur Verfügung stehen أن الشيء متاح.",
+          "hints": [
+            "عبّر عن الإتاحة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Handelsregeln nehmen Einfluss auf die Preise.",
+      "id": "b2-nomen-verben-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Formuliere mit Einfluss: Handelsregeln beeinflussen die Preise.",
+          "explain": "Einfluss nehmen steht mit auf und Akkusativ.",
+          "hints": [
+            "Achte auf die Präposition zu Preise."
+          ]
+        },
+        "ar": {
+          "prompt": "أعد الصياغة باستخدام Einfluss.",
+          "explain": "يأتي Einfluss nehmen مع auf والأكوزاتيف.",
+          "hints": [
+            "انتبه إلى حرف الجر قبل Preise."
+          ]
+        }
+      }
+    }
+  ]
+}

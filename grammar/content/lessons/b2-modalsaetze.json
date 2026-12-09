@@ -1,0 +1,383 @@
+{
+  "id": "b2-modalsaetze",
+  "level": "B2.2",
+  "island": "b2-lektion-10",
+  "order": 1,
+  "prereqs": [],
+  "emoji": "🧠",
+  "german": "Modalsätze mit indem, dadurch dass und als ob",
+  "source": {
+    "lektion": 10,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Handlung",
+    "Modalsatz",
+    "Art und Weise"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Ich merke mir Wörter,"
+        ],
+        [
+          "hl",
+          "indem ich sie in Sätzen verwende"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Ich lerne"
+        ],
+        [
+          "hl",
+          "dadurch, dass ich Fehler vergleiche"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Sie spricht,"
+        ],
+        [
+          "hl",
+          "als ob sie alles wüsste"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Ich merke mir Wörter, indem ich sie in Sätzen verwende.",
+  "stepExamples": [
+    "Ich merke mir Wörter, indem ich sie in Sätzen verwende.",
+    "Ich lerne dadurch, dass ich Fehler vergleiche.",
+    "Sie spricht, als ob sie alles wüsste."
+  ],
+  "pitfallPair": "Ich merke mir Wörter, indem ich verwende sie in Sätzen. → Ich merke mir Wörter, indem ich sie in Sätzen verwende.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bac-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Modalsätze mit indem, dadurch dass und als ob",
+      "lead": "Erkläre Mittel und Vorgehen und unterscheide sie von einem irrealen Vergleich.",
+      "steps": [
+        {
+          "text": "Eine Lernmethode erklären",
+          "why": "Indem beschreibt, wie der Erfolg erreicht wird. Verwende steht am Ende."
+        },
+        {
+          "text": "Ein Mittel ausdrücklich hervorheben",
+          "why": "Dadurch verweist auf den dass-Satz und nennt gemeinsam mit ihm das Mittel."
+        },
+        {
+          "text": "Irrealer Vergleich",
+          "why": "Als ob leitet einen Vergleich ein. Wüsste markiert hier die Distanz zur Annahme."
+        }
+      ],
+      "explain": [
+        "Ohne dass kann einen ausbleibenden Umstand mit eigenem Subjekt ausdrücken."
+      ],
+      "pitfall": "Indem beschreibt, wie der Erfolg erreicht wird. Verwende steht am Ende.",
+      "recall": [
+        "Welcher Konnektor beantwortet die Frage Auf welche Weise?",
+        "`indem`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "جمل الطريقة مع indem وdadurch dass وals ob",
+      "lead": "اشرح الوسيلة والطريقة وميّزهما من المقارنة غير الواقعية.",
+      "steps": [
+        {
+          "text": "اشرح طريقة للتعلّم",
+          "why": "تصف indem كيفية تحقيق النتيجة ويأتي verwende في النهاية."
+        },
+        {
+          "text": "أبرِز الوسيلة",
+          "why": "تحيل dadurch إلى جملة dass وتحددان الوسيلة معًا."
+        },
+        {
+          "text": "مقارنة غير واقعية",
+          "why": "تبدأ als ob المقارنة وتعبّر wüsste عن عدم الجزم بصدقها."
+        }
+      ],
+      "explain": [
+        "تُعبّر ohne dass عن ظرف لم يحدث ويمكن أن يكون لها فاعل مستقل."
+      ],
+      "pitfall": "تصف indem كيفية تحقيق النتيجة ويأتي verwende في النهاية.",
+      "recall": [
+        "أيّ أداة ربط تجيب عن سؤال «بأي طريقة»؟",
+        "`indem`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "أحفظ الكلمات باستعمالها في جمل."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Ich merke mir Wörter, {{1}}.",
+      "blanks": [
+        [
+          "indem ich sie in Sätzen verwende"
+        ]
+      ],
+      "id": "b2-modalsaetze-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Eine Lernmethode erklären.",
+          "explain": "Indem beschreibt, wie der Erfolg erreicht wird. Verwende steht am Ende.",
+          "hints": [
+            "Eine Lernmethode erklären"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اشرح طريقة للتعلّم.",
+          "explain": "تصف indem كيفية تحقيق النتيجة ويأتي verwende في النهاية.",
+          "hints": [
+            "اشرح طريقة للتعلّم"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Ich lerne {{1}}.",
+      "blanks": [
+        [
+          "dadurch, dass ich Fehler vergleiche"
+        ]
+      ],
+      "id": "b2-modalsaetze-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Ein Mittel ausdrücklich hervorheben.",
+          "explain": "Dadurch verweist auf den dass-Satz und nennt gemeinsam mit ihm das Mittel.",
+          "hints": [
+            "Ein Mittel ausdrücklich hervorheben"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. أبرِز الوسيلة.",
+          "explain": "تحيل dadurch إلى جملة dass وتحددان الوسيلة معًا.",
+          "hints": [
+            "أبرِز الوسيلة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie spricht, {{1}}.",
+      "blanks": [
+        [
+          "als ob sie alles wüsste"
+        ]
+      ],
+      "id": "b2-modalsaetze-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Irrealer Vergleich.",
+          "explain": "Als ob leitet einen Vergleich ein. Wüsste markiert hier die Distanz zur Annahme.",
+          "hints": [
+            "Irrealer Vergleich"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. مقارنة غير واقعية.",
+          "explain": "تبدأ als ob المقارنة وتعبّر wüsste عن عدم الجزم بصدقها.",
+          "hints": [
+            "مقارنة غير واقعية"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Er beginnt, {{1}}.",
+      "blanks": [
+        [
+          "ohne dass jemand ihn auffordert"
+        ]
+      ],
+      "id": "b2-modalsaetze-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Fehlenden Begleitumstand nennen.",
+          "explain": "Ohne dass kann einen ausbleibenden Umstand mit eigenem Subjekt ausdrücken.",
+          "hints": [
+            "Fehlenden Begleitumstand nennen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اذكر ظرفًا لم يحدث.",
+          "explain": "تُعبّر ohne dass عن ظرف لم يحدث ويمكن أن يكون لها فاعل مستقل.",
+          "hints": [
+            "اذكر ظرفًا لم يحدث"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir verbessern die Aussprache, {{1}} wir kurze Aufnahmen vergleichen. (Methode)",
+      "blanks": [
+        [
+          "indem"
+        ]
+      ],
+      "id": "b2-modalsaetze-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Indem nennt die Art und Weise des Lernens.",
+          "hints": [
+            "Frage nach dem Wie."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تحدّد indem طريقة التعلّم.",
+          "hints": [
+            "اطرح سؤال «كيف؟»."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Er tut so, als ob er uns nicht {{1}}. (hören im Konjunktiv II)",
+      "blanks": [
+        [
+          "hörte",
+          "hören würde"
+        ]
+      ],
+      "id": "b2-modalsaetze-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Hörte kann hier Konjunktiv II sein, auch hören würde ist möglich.",
+          "hints": [
+            "Unwirklicher Vergleich"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يمكن أن تكون hörte هنا صيغة Konjunktiv II، كما تلائم hören würde.",
+          "hints": [
+            "مقارنة افتراضية"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "die Methode, mit der sie Zeit spart",
+        "den Zeitpunkt, zu dem sie Zeit spart",
+        "das Ziel, für das sie Zeit spart"
+      ],
+      "answer": 0,
+      "id": "b2-modalsaetze-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Was beschreibt in Sie spart Zeit, indem sie Notizen sortiert der Nebensatz?",
+          "explain": "Das Sortieren ist das Mittel zum Zeitsparen.",
+          "hints": [
+            "Wodurch wird Zeit gespart?"
+          ]
+        },
+        "ar": {
+          "prompt": "ما وظيفة الجملة التابعة في المثال؟",
+          "explain": "الفرز وسيلة لتوفير الوقت.",
+          "hints": [
+            "بماذا توفّر الوقت؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Er ging, ohne {{1}} ich davon erfuhr.",
+      "blanks": [
+        [
+          "dass"
+        ]
+      ],
+      "id": "b2-modalsaetze-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Ohne dass leitet den Nebensatz mit dem Subjekt ich ein.",
+          "hints": [
+            "Die Subjekte sind verschieden."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تفتتح ohne dass الجملة التابعة ذات الفاعل ich.",
+          "hints": [
+            "يختلف الفاعلان."
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Ich bereite mich vor, indem ich den Vortrag zweimal laut probe.",
+      "id": "b2-modalsaetze-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Erkläre mit indem, wie du dich auf eine Präsentation vorbereitest.",
+          "explain": "Der Nebensatz nennt die konkrete Vorgehensweise.",
+          "hints": [
+            "Beginne mit Ich bereite mich vor."
+          ]
+        },
+        "ar": {
+          "prompt": "اشرح بـ indem طريقة الاستعداد لعرض.",
+          "explain": "تحدّد الجملة التابعة الطريقة العملية.",
+          "hints": [
+            "ابدأ بـ Ich bereite mich vor."
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 // Indexes the assembled content and resolves language-specific fields.
 import { buildFlash } from './engine/flashcards.js';
 import { indexVerbs } from './engine/verb-gym.js';
+import { indexArchive } from './engine/model-exams.js';
 
 export function indexContent(raw, embeddedRecording = () => null) {
   const islands = [...raw.islands].sort((a, b) => a.order - b.order);
@@ -68,22 +69,30 @@ export function indexContent(raw, embeddedRecording = () => null) {
   const route = islands.flatMap(island => byIsland.get(island.id));
   const chapters = (raw.roadmap || []).map(chapter => {
     const topics = chapter.lessons.map(id => lessons.get(id));
-    return { ...chapter, lessons: topics, level: topics[0].level };
+    return { ...chapter, lessons: topics, level: chapter.level ?? topics[0]?.level };
   });
   const writingCourse = raw.writingCourse;
   const writingChapters = new Map((writingCourse?.chapters || []).map(chapter => [chapter.id, chapter]));
   const writingExercises = new Map([
     ...[...writingChapters.values()].flatMap(chapter => chapter.tasks), ...(writingCourse?.readiness || [])
   ].map(task => [task.id, task]));
-  const withTiming = (scene, assessment = false) => ({ ...scene, assessment, segments: raw.listeningTimings?.[scene.id] || [] });
-  const listeningChapters = (raw.listeningCourse?.chapters ?? []).map(chapter => ({ ...chapter, scenes: chapter.scenes.map(scene => withTiming(scene)) }));
-  const listeningAssessment = (raw.listeningCourse?.assessment ?? []).map(scene => withTiming(scene, true));
+  const listeningChapters = [];
+  const listeningAssessment = [];
+  for (const [level, course, timings] of [['B1', raw.listeningCourse, raw.listeningTimings], ['B2', raw.listeningB2Course, raw.listeningB2Timings]]) {
+    const withTiming = (scene, assessment = false) => ({ ...scene, level, assessment, segments: timings?.[scene.id] ?? [] });
+    for (const chapter of course?.chapters ?? []) {
+      listeningChapters.push({ ...chapter, level, scenes: chapter.scenes.map(scene => withTiming(scene)) });
+    }
+    listeningAssessment.push(...(course?.assessment ?? []).map(scene => withTiming(scene, true)));
+  }
   const listeningSeries = (raw.listeningSeries?.course?.chapters ?? []).map(chapter => ({ ...chapter,
     scenes: chapter.scenes.map(scene => ({ ...scene, series: true, segments: raw.listeningSeries.timings[scene.id] })) }));
   const listeningScenes = new Map([...listeningChapters, ...listeningSeries].flatMap(chapter => chapter.scenes)
     .concat(listeningAssessment).map(scene => [scene.id, scene]));
   const legacyAudio = raw.listeningAudio;
   const examAudio = raw.learning?.examSample?.listening?.audio;
+  const available = raw.examArchiveAvailable === true;
+  const archive = indexArchive(raw.examArchive, available, raw.examArchiveReviews);
   const ctx = {
     verbs: indexVerbs(raw.verbGym),
     examFeedback: raw.examFeedback,
@@ -95,6 +104,7 @@ export function indexContent(raw, embeddedRecording = () => null) {
     writingCourse, writingChapters, writingExercises,
     version: raw.version,
     levels: raw.levels,
+    bookIndexes: new Set(raw.bookIndexes ?? []),
     levelById: new Map(raw.levels.map(level => [level.id, level])),
     islands,
     islandById,
@@ -111,7 +121,8 @@ export function indexContent(raw, embeddedRecording = () => null) {
     readings: new Map((raw.readings?.texts || []).map(reading => [reading.id, reading])),
     glossary: new Map(Object.entries(raw.readings?.glossary || {})),
     sprachbausteine: new Map((raw.sprachbausteine || []).map(set => [set.id, set])),
-    modelTests: new Map((raw.modelTests?.models || []).map(model => [model.id, model])),
+    modelTests: new Map([...(raw.modelTests?.models ?? []), ...(raw.additionalModelTests ?? []), ...(raw.b2ModelTests?.models ?? []), ...archive.models].map(model => [model.id, model])),
+    examArchive: { available, groups: archive.groups, indexPage: raw.examArchive?.indexPage, totalPages: raw.examArchive?.sourcePages },
     listenTrainer: indexTrainer(raw.listenTrainer),
     route,
     chapters,
@@ -130,7 +141,15 @@ function indexTrainer(raw = {}) {
   return { ...trainer, textById: new Map(trainer.texts.map(text => [text.id, text])) };
 }
 
-export const inFilter = (lesson, filter) => !filter || filter === 'all' || lesson.level === filter;
+export const courseLevel = level => level?.split('.')[0];
+export const inFilter = (lesson, filter) => Boolean(lesson) &&
+  (!filter || filter === 'all' || lesson.level === filter || courseLevel(lesson.level) === filter);
+
+export function courseFilter(state) {
+  const level = state.settings?.level || 'B1';
+  const part = state.settings?.levelFilter;
+  return courseLevel(part) === level ? part : level;
+}
 
 export function routeFor(ctx, filter, mode) {
   const route = mode === 'telc' && ctx.bookRoute.length ? ctx.bookRoute : ctx.route;

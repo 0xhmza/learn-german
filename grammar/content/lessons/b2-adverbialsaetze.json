@@ -1,0 +1,378 @@
+{
+  "id": "b2-adverbialsaetze",
+  "level": "B2.2",
+  "island": "b2-lektion-9",
+  "order": 3,
+  "prereqs": [],
+  "emoji": "🏛️",
+  "german": "Adverbiale Nebensätze",
+  "source": {
+    "lektion": 9,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Beziehung",
+    "Konjunktion",
+    "Verb am Ende"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "hl",
+          "Weil der Raum zu klein ist"
+        ],
+        [
+          "n",
+          ", treffen wir uns draußen."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Wir erklären die Regeln,"
+        ],
+        [
+          "hl",
+          "damit alle mitreden können"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Der Saal war voll,"
+        ],
+        [
+          "hl",
+          "sodass wir draußen warten mussten"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Weil der Raum zu klein ist, treffen wir uns draußen.",
+  "stepExamples": [
+    "Weil der Raum zu klein ist, treffen wir uns draußen.",
+    "Wir erklären die Regeln, damit alle mitreden können.",
+    "Der Saal war voll, sodass wir draußen warten mussten."
+  ],
+  "pitfallPair": "Weil der Raum ist zu klein, treffen wir uns draußen. → Weil der Raum zu klein ist, treffen wir uns draußen.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bac-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Adverbiale Nebensätze",
+      "lead": "Begründe, formuliere Ziele oder Folgen und unterscheide Bedingungen sowie Einräumungen.",
+      "steps": [
+        {
+          "text": "Einen Grund erklären",
+          "why": "Weil gibt den Grund an, das finite Verb steht am Ende des Nebensatzes."
+        },
+        {
+          "text": "Ein Ziel erklären",
+          "why": "Damit nennt den Zweck und erlaubt ein vom Hauptsatz verschiedenes Subjekt."
+        },
+        {
+          "text": "Eine Folge nennen",
+          "why": "Sodass leitet die eingetretene Folge ein."
+        }
+      ],
+      "explain": [
+        "Obwohl räumt einen Umstand ein, der das erwartete Ergebnis nicht verhindert."
+      ],
+      "pitfall": "Weil gibt den Grund an, das finite Verb steht am Ende des Nebensatzes.",
+      "recall": [
+        "Welche Konjunktion leitet eine Folge ein?",
+        "`sodass`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "الجمل التابعة الظرفية",
+      "lead": "عبّر عن الأسباب والأهداف والنتائج وميّز الشروط من التنازلات.",
+      "steps": [
+        {
+          "text": "اشرح سببًا",
+          "why": "تذكر weil السبب ويأتي الفعل المصرف في نهاية الجملة التابعة."
+        },
+        {
+          "text": "اشرح هدفًا",
+          "why": "تذكر damit الغرض وتسمح بفاعل يختلف عن فاعل الجملة الرئيسية."
+        },
+        {
+          "text": "اذكر نتيجةً",
+          "why": "تفتتح sodass جملة النتيجة التي وقعت."
+        }
+      ],
+      "explain": [
+        "تقرّ obwohl بظرف لم يمنع النتيجة المخالفة للتوقّع."
+      ],
+      "pitfall": "تذكر weil السبب ويأتي الفعل المصرف في نهاية الجملة التابعة.",
+      "recall": [
+        "أيّ أداة تفتتح نتيجة؟",
+        "`sodass`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "نلتقي في الخارج لأن الغرفة صغيرة أكثر مما ينبغي."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "{{1}}, treffen wir uns draußen.",
+      "blanks": [
+        [
+          "Weil der Raum zu klein ist"
+        ]
+      ],
+      "id": "b2-adverbialsaetze-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Einen Grund erklären.",
+          "explain": "Weil gibt den Grund an, das finite Verb steht am Ende des Nebensatzes.",
+          "hints": [
+            "Einen Grund erklären"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اشرح سببًا.",
+          "explain": "تذكر weil السبب ويأتي الفعل المصرف في نهاية الجملة التابعة.",
+          "hints": [
+            "اشرح سببًا"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir erklären die Regeln, {{1}}.",
+      "blanks": [
+        [
+          "damit alle mitreden können"
+        ]
+      ],
+      "id": "b2-adverbialsaetze-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Ein Ziel erklären.",
+          "explain": "Damit nennt den Zweck und erlaubt ein vom Hauptsatz verschiedenes Subjekt.",
+          "hints": [
+            "Ein Ziel erklären"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اشرح هدفًا.",
+          "explain": "تذكر damit الغرض وتسمح بفاعل يختلف عن فاعل الجملة الرئيسية.",
+          "hints": [
+            "اشرح هدفًا"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Saal war voll, {{1}}.",
+      "blanks": [
+        [
+          "sodass wir draußen warten mussten"
+        ]
+      ],
+      "id": "b2-adverbialsaetze-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Eine Folge nennen.",
+          "explain": "Sodass leitet die eingetretene Folge ein.",
+          "hints": [
+            "Eine Folge nennen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اذكر نتيجةً.",
+          "explain": "تفتتح sodass جملة النتيجة التي وقعت.",
+          "hints": [
+            "اذكر نتيجةً"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "{{1}}, kamen viele Leute.",
+      "blanks": [
+        [
+          "Obwohl es regnete"
+        ]
+      ],
+      "id": "b2-adverbialsaetze-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Einen unerwarteten Gegensatz nennen.",
+          "explain": "Obwohl räumt einen Umstand ein, der das erwartete Ergebnis nicht verhindert.",
+          "hints": [
+            "Einen unerwarteten Gegensatz nennen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اذكر مفارقة غير متوقّعة.",
+          "explain": "تقرّ obwohl بظرف لم يمنع النتيجة المخالفة للتوقّع.",
+          "hints": [
+            "اذكر مفارقة غير متوقّعة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "{{1}} genügend Leute kommen, findet die Debatte statt. (offene Bedingung mit falls)",
+      "blanks": [
+        [
+          "Falls"
+        ]
+      ],
+      "id": "b2-adverbialsaetze-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Falls setzt eine offene Bedingung für die Debatte.",
+          "hints": [
+            "Der Ausgang ist noch offen."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تضع Falls شرطًا مفتوحًا للنقاش.",
+          "hints": [
+            "النتيجة لم تُحسم بعد."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Vortrag wurde aufgezeichnet, {{1}} ihn alle später ansehen können. (Ziel)",
+      "blanks": [
+        [
+          "damit"
+        ]
+      ],
+      "id": "b2-adverbialsaetze-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Damit nennt den beabsichtigten Zweck der Aufnahme.",
+          "hints": [
+            "Welches Ziel hat die Aktion?"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تبيّن damit الغرض المقصود من التسجيل.",
+          "hints": [
+            "ما هدف الإجراء؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "nachdem die Umfrage abgeschlossen war",
+        "weil die Umfrage wichtig war",
+        "obwohl die Umfrage aufwendig war"
+      ],
+      "answer": 0,
+      "id": "b2-adverbialsaetze-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Ergänzung ist temporal?",
+          "explain": "Nachdem stellt eine zeitliche Abfolge her.",
+          "hints": [
+            "Achte auf die zeitliche Reihenfolge."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ تتمة زمنيّة؟",
+          "explain": "تحدّد nachdem تسلسلًا زمنيًا.",
+          "hints": [
+            "انتبه إلى ترتيب الأحداث."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Diskussion war so lebhaft, {{1}} wir die Pause verschoben.",
+      "blanks": [
+        [
+          "dass"
+        ]
+      ],
+      "id": "b2-adverbialsaetze-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "So … dass verbindet den Grad mit seiner Folge.",
+          "hints": [
+            "Das so steht bereits im Hauptsatz."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يربط so … dass الدرجة بالنتيجة.",
+          "hints": [
+            "وردت so في الجملة الرئيسية."
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Obwohl der Weg kurz war, kamen viele zu spät.",
+      "id": "b2-adverbialsaetze-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Verbinde mit obwohl: Der Weg war kurz. Viele kamen zu spät.",
+          "explain": "Obwohl setzt die erwartete Wirkung des kurzen Wegs außer Kraft.",
+          "hints": [
+            "Beginne mit dem überraschenden Umstand."
+          ]
+        },
+        "ar": {
+          "prompt": "ادمج الجملتين باستخدام obwohl.",
+          "explain": "تُظهر obwohl أن النتيجة خالفت ما نتوقّعه من قِصَر الطريق.",
+          "hints": [
+            "ابدأ بالظرف الذي يجعل النتيجة مفاجئة."
+          ]
+        }
+      }
+    }
+  ]
+}

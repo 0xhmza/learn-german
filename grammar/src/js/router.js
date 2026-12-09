@@ -12,11 +12,16 @@ export function parse(hash, ctx) {
   const [view, key, extra] = parts;
   const home = { view: 'home', key: null, hash: 'home', tab: 'home' };
   if (view === 'model-exams' && parts.length <= 3) {
+    if (/^tag-(telc-official|training-book|reported)$/.test(key ?? '') && extra === undefined) return { view, key: null, tag: key.slice(4), hash: raw, tab: 'model-exams' };
+    const archive = key?.startsWith('archiv-') && ctx.examArchive?.groups.has(key.slice(7)) ? key.slice(7) : null;
+    if (archive && extra === undefined) return { view, key, archive, hash: raw, tab: 'model-exams' };
     const exam = ctx.modelTests.get(key);
     if (key === undefined || exam) {
       const sample = exam && ctx.learning.examSample?.model === exam.id;
-      const section = sample && ['audio-practice', 'speaking-practice'].includes(extra) ? extra : exam?.sections.find(section => section.id === extra)?.id;
-      return { view, key, section, hash: raw, tab: 'model-exams' };
+      const section = sample && ['audio-practice', 'speaking-practice'].includes(extra) ? extra
+        : exam?.sections.find(section => section.id === extra)?.id ?? (exam?.archive ? exam.sections[0].id : undefined);
+      const placeholder = exam?.sections.find(part => part.id === section)?.placeholder === true;
+      return { view, key, section, hash: raw, tab: 'model-exams', ...(placeholder && { placeholder }) };
     }
   }
   if (view === 'grammatik' && key === 'verben-gym' && parts.length <= 3 && (extra === undefined || extra === 'einstellungen')) {

@@ -28,14 +28,16 @@ export function buildFlash(rawLevels = [], ctx) {
       decks.push({ id: deck.id, level: file.level, kind: deck.kind, emoji: deck.emoji, tone: deck.tone, title: deck.title, cards });
     }
   }
-  // B1 grammar: one deck per grammar island, made of the lesson cards.
+  // Grammar decks share the lesson cards and their review dates.
   for (const island of ctx?.islands || []) {
+    const level = ctx.islandLessons(island.id)[0]?.level.split('.')[0];
+    const deck = `${level?.toLowerCase()}-insel-${island.id}`;
     const cards = ctx.islandLessons(island.id).flatMap(lesson => (ctx.decks.get(lesson.id) || []).map(card => {
       const q = ctx.questions.get(`card-${card.id}`);
-      return { id: card.id, deck: `b1-insel-${island.id}`, kind: 'grammar', lesson: lesson.id, store: 'cards',
+      return { id: card.id, deck, kind: 'grammar', lesson: lesson.id, store: 'cards',
         de: q.i18n.de.prompt, ar: q.i18n.ar.prompt, answer: { de: q.i18n.de.explain, ar: q.i18n.ar.explain }, extra: '', example: '' };
     }));
-    if (cards.length) decks.push({ id: `b1-insel-${island.id}`, level: 'B1', kind: 'grammar', emoji: island.emoji, tone: ISLAND_TONES[island.palette] || 'indigo', title: island.name, island: island.id, cards });
+    if (cards.length) decks.push({ id: deck, level, kind: 'grammar', emoji: island.emoji, tone: ISLAND_TONES[island.palette] || 'indigo', title: island.name, island: island.id, cards });
   }
   const order = deck => FLASH_LEVELS.indexOf(deck.level) * 10 + KINDS.indexOf(deck.kind);
   decks.sort((a, b) => order(a) - order(b));

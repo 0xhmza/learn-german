@@ -1,6 +1,8 @@
 // Progress: rank, totals, activity calendar and badges.
 import { t, num, getLang } from '../i18n/index.js';
 import { overall, pendingErrors } from '../engine/progress.js';
+import { courseFilter } from '../content.js';
+import { currentLevel } from '../engine/areas.js';
 import { levelFor, displayStreak } from '../engine/gamification.js';
 import { icons, flame, bolt } from '../components/icons.js';
 import { addDays, diffDays } from '../dates.js';
@@ -45,8 +47,8 @@ export function render(app) {
   const { ctx, state, store } = app;
   const lang = getLang();
   const day = app.day();
-  const stats = overall(ctx, state);
-  const mistakes = pendingErrors(ctx, state).length;
+  const stats = overall(ctx, state, currentLevel(state));
+  const mistakes = pendingErrors(ctx, state, courseFilter(state)).length;
   const level = levelFor(state.xp.total);
   const earnedCount = ctx.badges.filter(badge => state.badges[badge.id]).length;
   const badges = [...ctx.badges].sort((a, b) => (state.badges[b.id] || '').localeCompare(state.badges[a.id] || '')).map(badge => {
@@ -78,7 +80,7 @@ export function render(app) {
     </section>
     <p class="muted profile-note">${store.available ? t('localBackup') : t('progressNoStore')}</p>
     <section class="home-section"><div class="section-row"><h2>${t('completedMilestones')}</h2>
-      ${mistakes ? button('run', t('reviewMistakes'), 'secondary', 'data-key="mistakes"') : ''}</div>
+      ${mistakes ? button('run', t('reviewMistakes'), 'secondary', `data-key="${currentLevel(state) === 'B2' ? 'b2-' : ''}mistakes"`) : ''}</div>
       <div class="stat-tiles" data-listing>${tiles}</div>
       <p class="muted section-note">${t('milestoneInfo')}</p></section>
     ${calendar(state, day)}

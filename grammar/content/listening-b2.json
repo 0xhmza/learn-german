@@ -1,0 +1,905 @@
+{
+  "chapters": [
+    {
+      "id": "b2-stadt-unterwegs",
+      "title": {
+        "de": "Stadt und Verkehr",
+        "ar": "المدينة والمواصلات"
+      },
+      "description": {
+        "de": "Hör, wie Menschen lokale Angebote erklären und beurteilen.",
+        "ar": "استمع إلى أشخاص يشرحون الخدمات المحلية ويقيّمونها."
+      },
+      "scenes": [
+        {
+          "id": "b2-bus-auf-abruf",
+          "title": {
+            "de": "Späte Busse auf Abruf",
+            "ar": "حافلات ليلية عند الطلب"
+          },
+          "lines": [
+            {
+              "voice": "Kerstin",
+              "text": "Wer abends vom Bahnhof nach Hause möchte, muss in Niederfeld bisher oft ein Taxi nehmen. Ab Montag erprobt die Gemeinde deshalb einen Rufbus."
+            },
+            {
+              "voice": "Thorsten",
+              "text": "Man kann ihn über eine App oder telefonisch bestellen. Wichtig ist nur, dass die Buchung mindestens eine halbe Stunde vor der gewünschten Abfahrt eingeht."
+            },
+            {
+              "voice": "Kerstin",
+              "text": "Fährt der Bus direkt bis zur Haustür? Das wäre gerade für Leute mit schwerem Gepäck praktisch."
+            },
+            {
+              "voice": "Thorsten",
+              "text": "Zunächst hält er an bestehenden Haltestellen. Für Fahrgäste mit eingeschränkter Mobilität ist jedoch eine Abholung an der Wohnadresse vorgesehen."
+            },
+            {
+              "voice": "Kerstin",
+              "text": "Die Gemeinde will nach drei Monaten entscheiden, ob sie das Angebot beibehält. Ausschlaggebend ist dabei, wie regelmäßig der Bus genutzt wird, und nicht allein die Zahl der Buchungen in der ersten Woche."
+            }
+          ],
+          "tasks": [
+            {
+              "kind": "gist",
+              "prompt": "Worum geht es vor allem?",
+              "options": [
+                "Um ein neues Taxiunternehmen",
+                "Um die Erprobung eines flexiblen Abendverkehrs",
+                "Um den Umbau eines Bahnhofs"
+              ],
+              "answer": 1,
+              "note": "Die Gemeinde testet einen bestellbaren Bus für den Abend.",
+              "segment": 0
+            },
+            {
+              "kind": "detail",
+              "prompt": "Wie kurzfristig darf man buchen?",
+              "options": [
+                "Spätestens eine halbe Stunde vor der Abfahrt",
+                "Erst nach der Ankunft am Bahnhof",
+                "Bis drei Stunden vor der Abfahrt"
+              ],
+              "answer": 0,
+              "note": "Die Buchung muss mindestens 30 Minuten vor der gewünschten Abfahrt eingehen.",
+              "segment": 1
+            },
+            {
+              "kind": "inference",
+              "prompt": "Was gilt für Fahrgäste mit viel Gepäck, die gut zu Fuß sind?",
+              "options": [
+                "Für sie ist grundsätzlich eine Abholung zu Hause vorgesehen.",
+                "Sie müssen die Fahrt am Schalter buchen.",
+                "Sie sollen zunächst eine reguläre Haltestelle nutzen."
+              ],
+              "answer": 2,
+              "note": "Die Abholung zu Hause ist für Personen mit eingeschränkter Mobilität vorgesehen.",
+              "segment": 3
+            },
+            {
+              "kind": "gap",
+              "answer": "eingeschränkter Mobilität",
+              "note": "Die Wortgruppe beschreibt, für wen die Ausnahme gilt.",
+              "segment": 3
+            },
+            {
+              "kind": "detail",
+              "prompt": "Was soll über die Zukunft des Angebots entscheiden?",
+              "options": [
+                "Die Zahl der Anrufe am Montag",
+                "Ob der Bus über längere Zeit regelmäßig genutzt wird",
+                "Wie viele Taxis im Ort fahren"
+              ],
+              "answer": 1,
+              "note": "Ausschlaggebend ist die regelmäßige Nutzung während des Versuchs.",
+              "segment": 4
+            }
+          ]
+        },
+        {
+          "id": "b2-leihwerkstatt",
+          "title": {
+            "de": "Leihwerkstatt im Viertel",
+            "ar": "ورشة للاستعارة في الحي"
+          },
+          "lines": [
+            {
+              "voice": "Kerstin",
+              "text": "Seit Anfang des Monats kann man in der Leihwerkstatt am Park Werkzeuge ausleihen und vor Ort kleinere Reparaturen erledigen. Wir haben uns das Angebot angesehen."
+            },
+            {
+              "voice": "Thorsten",
+              "text": "Viele wollen für eine einzige Reparatur keine Bohrmaschine kaufen. Bei uns zahlen sie einen Jahresbeitrag und dürfen das Werkzeug jeweils bis zu einer Woche behalten."
+            },
+            {
+              "voice": "Kerstin",
+              "text": "Erklärt Ihnen dort auch jemand, wie Sie sicher mit den Geräten umgehen?"
+            },
+            {
+              "voice": "Thorsten",
+              "text": "Ja, vor der ersten Ausleihe gibt es eine kurze Einweisung. Bei komplizierten Reparaturen beschränken wir uns aber auf eine erste Einschätzung. Wir können keine Fachwerkstatt ersetzen."
+            },
+            {
+              "voice": "Kerstin",
+              "text": "Zum Start war der Andrang größer als erwartet. Anstatt weitere Geräte zu kaufen, bitten die Organisatoren jetzt um Spenden von funktionierendem Werkzeug. Defekte Geräte nehmen sie nur nach Absprache an."
+            }
+          ],
+          "tasks": [
+            {
+              "kind": "gist",
+              "prompt": "Welches Angebot stellt der Beitrag vor?",
+              "options": [
+                "Werkzeug gemeinsam nutzen und einfache Reparaturen erledigen",
+                "Haushaltsgeräte günstig kaufen",
+                "Eine Ausbildung zur Handwerkerin machen"
+              ],
+              "answer": 0,
+              "note": "Die Werkstatt verleiht Werkzeug und ermöglicht kleinere Reparaturen.",
+              "segment": 0
+            },
+            {
+              "kind": "detail",
+              "prompt": "Wie lange darf man ein Werkzeug ausleihen?",
+              "options": [
+                "Bis zum nächsten Abend",
+                "Genau einen Monat",
+                "Höchstens sieben Tage"
+              ],
+              "answer": 2,
+              "note": "Die Ausleihfrist beträgt bis zu einer Woche.",
+              "segment": 1
+            },
+            {
+              "kind": "inference",
+              "prompt": "Was sollte man tun, wenn die Reparatur Spezialkenntnisse erfordert?",
+              "options": [
+                "Mit einer vollständigen Reparatur vor Ort rechnen",
+                "Nach einer Einschätzung gegebenenfalls einen Fachbetrieb aufsuchen",
+                "Auf die Einweisung verzichten"
+              ],
+              "answer": 1,
+              "note": "Die Leihwerkstatt bietet nur eine erste Einschätzung und ersetzt keinen Fachbetrieb.",
+              "segment": 3
+            },
+            {
+              "kind": "gap",
+              "answer": "eine kurze Einweisung",
+              "note": "Eine Einweisung erklärt die sichere Benutzung eines Geräts.",
+              "segment": 3
+            },
+            {
+              "kind": "detail",
+              "prompt": "Wie reagiert das Team auf die hohe Nachfrage?",
+              "options": [
+                "Es verkürzt die Leihfrist.",
+                "Es bittet um brauchbares Werkzeug.",
+                "Es nimmt nur kaputte Geräte an."
+              ],
+              "answer": 1,
+              "note": "Das Team sammelt funktionierendes Werkzeug, statt weitere Geräte zu kaufen.",
+              "segment": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-arbeit-weiterbildung",
+      "title": {
+        "de": "Arbeit und Weiterbildung",
+        "ar": "العمل والتدريب المستمر"
+      },
+      "description": {
+        "de": "Erkenne Bedingungen, Einwände und Kompromisse in Gesprächen.",
+        "ar": "تعرّف على الشروط والاعتراضات والحلول الوسط في المحادثات."
+      },
+      "scenes": [
+        {
+          "id": "b2-schichtplan",
+          "title": {
+            "de": "Ein neuer Schichtplan",
+            "ar": "جدول مناوبات جديد"
+          },
+          "lines": [
+            {
+              "voice": "Kerstin",
+              "text": "Wir wollen den Schichtplan künftig vier Wochen im Voraus veröffentlichen. Bisher erfahren einige Kolleginnen und Kollegen erst am Freitag, wann sie in der nächsten Woche arbeiten."
+            },
+            {
+              "voice": "Thorsten",
+              "text": "Für mich wäre das eine Erleichterung. Allerdings könnten kurzfristige Änderungen dazu führen, dass der Plan auf dem Papier verlässlich aussieht, im Alltag aber wenig bringt."
+            },
+            {
+              "voice": "Kerstin",
+              "text": "Der Einwand ist berechtigt. Nach der Veröffentlichung dürfen Schichten deshalb nur mit Zustimmung der betroffenen Personen getauscht werden."
+            },
+            {
+              "voice": "Thorsten",
+              "text": "Wie gehen wir dann mit Krankmeldungen um? Dafür kann man schließlich niemandem im Voraus eine Schicht zuteilen."
+            },
+            {
+              "voice": "Kerstin",
+              "text": "Für solche Fälle richten wir einen freiwilligen Bereitschaftsdienst ein. Wer sich dafür meldet, erhält eine Vergütung, auch wenn kein Einsatz nötig wird. Das probieren wir zwei Monate lang aus."
+            }
+          ],
+          "tasks": [
+            {
+              "kind": "gist",
+              "prompt": "Welches Problem soll die Änderung lösen?",
+              "options": [
+                "Die Schichten dauern zu lange.",
+                "Die Beschäftigten erfahren ihre Arbeitszeiten zu spät.",
+                "Es gibt zu viele freiwillige Dienste."
+              ],
+              "answer": 1,
+              "note": "Die frühere Veröffentlichung soll die Arbeitszeiten planbarer machen.",
+              "segment": 0
+            },
+            {
+              "kind": "inference",
+              "prompt": "Welches Risiko sieht der zweite Sprecher?",
+              "options": [
+                "Der veröffentlichte Plan könnte durch häufige Änderungen seinen Nutzen verlieren.",
+                "Der neue Plan könnte länger als vier Wochen gelten.",
+                "Die Beschäftigten könnten den Plan nicht lesen."
+              ],
+              "answer": 0,
+              "note": "Der Sprecher befürchtet, dass kurzfristige Änderungen die Planung erschweren.",
+              "segment": 1
+            },
+            {
+              "kind": "detail",
+              "prompt": "Unter welcher Bedingung ist ein Tausch nach Veröffentlichung möglich?",
+              "options": [
+                "Nur wenn jemand krank ist",
+                "Nur am Freitag",
+                "Wenn die betroffenen Personen zustimmen"
+              ],
+              "answer": 2,
+              "note": "Nach der Veröffentlichung ist die Zustimmung der betroffenen Personen nötig.",
+              "segment": 2
+            },
+            {
+              "kind": "gap",
+              "answer": "einen freiwilligen Bereitschaftsdienst",
+              "note": "Der Bereitschaftsdienst soll kurzfristige Ausfälle abdecken.",
+              "segment": 4
+            },
+            {
+              "kind": "detail",
+              "prompt": "Wann wird der Bereitschaftsdienst vergütet?",
+              "options": [
+                "Auch wenn es zu keinem Einsatz kommt",
+                "Nur bei einem tatsächlichen Einsatz",
+                "Erst nach dem Ende des Versuchs"
+              ],
+              "answer": 0,
+              "note": "Die Vergütung ist unabhängig davon, ob ein Einsatz nötig wird.",
+              "segment": 4
+            }
+          ]
+        },
+        {
+          "id": "b2-praxiskurs",
+          "title": {
+            "de": "Ein Kurs mit Praxisphase",
+            "ar": "دورة تتضمن تدريبًا عمليًا"
+          },
+          "lines": [
+            {
+              "voice": "Kerstin",
+              "text": "Ich überlege, den Kurs zur Projektplanung zu belegen. Im Programm steht, dass es nach den Seminaren eine Praxisphase gibt. Muss ich mir dafür selbst einen Betrieb suchen?"
+            },
+            {
+              "voice": "Thorsten",
+              "text": "Die meisten Teilnehmenden arbeiten an einem Vorhaben ihres eigenen Arbeitgebers. Falls das bei Ihnen nicht möglich ist, vermitteln wir Ihnen ein Projekt bei einem gemeinnützigen Verein."
+            },
+            {
+              "voice": "Kerstin",
+              "text": "Ich bin berufstätig und kann tagsüber kaum fehlen. Lassen sich die Aufgaben flexibel erledigen?"
+            },
+            {
+              "voice": "Thorsten",
+              "text": "Die Arbeit am Projekt können Sie frei einteilen. Dienstags findet allerdings eine verbindliche Besprechung per Video statt. Sie beginnt um neunzehn Uhr."
+            },
+            {
+              "voice": "Kerstin",
+              "text": "Das passt. Ich möchte vor allem wissen, was ich bei meiner Planung besser machen kann. Auf ein Zertifikat lege ich wenig Wert."
+            }
+          ],
+          "tasks": [
+            {
+              "kind": "gist",
+              "prompt": "Welche Entscheidung bereitet die Teilnehmerin vor?",
+              "options": [
+                "Ob sie den Arbeitsplatz wechselt",
+                "Ob sie sich für eine berufliche Weiterbildung anmeldet",
+                "Ob sie einen Verein gründet"
+              ],
+              "answer": 1,
+              "note": "Sie klärt die Bedingungen, bevor sie den Kurs zur Projektplanung belegt.",
+              "segment": 0
+            },
+            {
+              "kind": "detail",
+              "prompt": "Was bietet der Kurs an, falls ein Projekt im eigenen Betrieb nicht möglich ist?",
+              "options": [
+                "Eine Vermittlung an einen gemeinnützigen Verein",
+                "Die Anerkennung eines früheren Zertifikats",
+                "Eine Befreiung von der Praxisphase"
+              ],
+              "answer": 0,
+              "note": "Der Kurs vermittelt dann ein Projekt bei einem Verein.",
+              "segment": 1
+            },
+            {
+              "kind": "detail",
+              "prompt": "Welcher Termin ist verbindlich?",
+              "options": [
+                "Eine Sitzung am Dienstagabend",
+                "Eine Einführung am Montagmorgen",
+                "Eine Prüfung zu Beginn der Praxisphase"
+              ],
+              "answer": 0,
+              "note": "Die Videobesprechung findet dienstags um neunzehn Uhr statt.",
+              "segment": 3
+            },
+            {
+              "kind": "gap",
+              "answer": "eine verbindliche Besprechung",
+              "note": "Verbindlich bedeutet hier, dass die Teilnahme erwartet wird.",
+              "segment": 3
+            },
+            {
+              "kind": "inference",
+              "prompt": "Was macht den Kurs für die Teilnehmerin besonders interessant?",
+              "options": [
+                "Der Kontakt zu einem möglichen Arbeitgeber",
+                "Das Zertifikat",
+                "Die fachliche Rückmeldung zum eigenen Vorgehen"
+              ],
+              "answer": 2,
+              "note": "Rückmeldung zu ihrer Planung ist ihr wichtiger als das Zertifikat.",
+              "segment": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-medien-gesellschaft",
+      "title": {
+        "de": "Medien und Gesellschaft",
+        "ar": "الإعلام والمجتمع"
+      },
+      "description": {
+        "de": "Unterscheide Belege, Vermutungen und Schlussfolgerungen.",
+        "ar": "ميّز بين الأدلة والافتراضات والاستنتاجات."
+      },
+      "scenes": [
+        {
+          "id": "b2-bild-kontext",
+          "title": {
+            "de": "Ein Bild ohne Kontext",
+            "ar": "صورة بلا سياق"
+          },
+          "lines": [
+            {
+              "voice": "Kerstin",
+              "text": "Gestern haben viele Leute ein Foto von einer überfluteten Unterführung geteilt. Dazu hieß es, die Strecke zum Bahnhof sei seit dem letzten Gewitter gesperrt."
+            },
+            {
+              "voice": "Thorsten",
+              "text": "Das Bild ist echt, stammt aber vom Starkregen vor zwei Jahren. Man erkennt es an einem Geschäft, dessen Schild inzwischen ausgetauscht wurde."
+            },
+            {
+              "voice": "Kerstin",
+              "text": "War die Meldung also komplett erfunden? Auf meinem Heimweg war die Unterführung tatsächlich abgesperrt."
+            },
+            {
+              "voice": "Thorsten",
+              "text": "Die Sperrung gab es, aber wegen Bauarbeiten. Wer das Foto ohne Datum weiterleitet, verbindet zwei Ereignisse, die nichts miteinander zu tun haben."
+            },
+            {
+              "voice": "Kerstin",
+              "text": "Die Stadt hat inzwischen auf ihrer Verkehrsseite klargestellt, warum die Strecke dicht ist. Bevor ich eine Meldung weiterleite, prüfe ich künftig sowohl das Datum als auch die ursprüngliche Quelle."
+            }
+          ],
+          "tasks": [
+            {
+              "kind": "gist",
+              "prompt": "Wovor warnt das Gespräch?",
+              "options": [
+                "Vor gefälschten Straßenschildern",
+                "Vor Videos aus offiziellen Quellen",
+                "Vor falschen Schlüssen aus einem echten Bild"
+              ],
+              "answer": 2,
+              "note": "Ein älteres Foto wurde in einen neuen, falschen Zusammenhang gestellt.",
+              "segment": 3
+            },
+            {
+              "kind": "detail",
+              "prompt": "Woran wurde das Alter des Fotos erkannt?",
+              "options": [
+                "An einem inzwischen ersetzten Ladenschild",
+                "An der Bildunterschrift der Stadt",
+                "An der Farbe der Absperrung"
+              ],
+              "answer": 0,
+              "note": "Das Bild zeigt ein Geschäftsschild, das inzwischen ausgetauscht wurde.",
+              "segment": 1
+            },
+            {
+              "kind": "inference",
+              "prompt": "Was stimmt an der verbreiteten Meldung?",
+              "options": [
+                "Die Unterführung war gesperrt.",
+                "Das letzte Gewitter hat die Sperrung verursacht.",
+                "Das Foto zeigt die aktuelle Situation."
+              ],
+              "answer": 0,
+              "note": "Die Sperrung ist real, hatte aber einen anderen Grund als behauptet.",
+              "segment": 3
+            },
+            {
+              "kind": "gap",
+              "answer": "die ursprüngliche Quelle",
+              "note": "Die Sprecherin will künftig Datum und Herkunft einer Meldung prüfen.",
+              "segment": 4
+            },
+            {
+              "kind": "detail",
+              "prompt": "Warum war die Unterführung diesmal gesperrt?",
+              "options": [
+                "Wegen eines Unfalls",
+                "Wegen Bauarbeiten",
+                "Wegen Starkregens"
+              ],
+              "answer": 1,
+              "note": "Der zweite Sprecher nennt Bauarbeiten als tatsächlichen Grund.",
+              "segment": 3
+            }
+          ]
+        },
+        {
+          "id": "b2-hitzekarte",
+          "title": {
+            "de": "Eine Hitzekarte für die Stadt",
+            "ar": "خريطة حرارية للمدينة"
+          },
+          "lines": [
+            {
+              "voice": "Kerstin",
+              "text": "Seit dieser Woche zeigt eine Onlinekarte, wo es an heißen Tagen in der Innenstadt besonders warm wird. Die Daten stammen aus Messungen, die Freiwillige zu Fuß und mit dem Rad gesammelt haben."
+            },
+            {
+              "voice": "Thorsten",
+              "text": "Überrascht hat uns, dass die Temperatur selbst innerhalb einer Straße stark schwankt. Unter großen Bäumen war es am Nachmittag deutlich kühler als auf dem Platz daneben."
+            },
+            {
+              "voice": "Kerstin",
+              "text": "Kann sich die Stadt bei ihrer Planung allein auf diese Karte verlassen?"
+            },
+            {
+              "voice": "Thorsten",
+              "text": "Die Messungen liefern erste Hinweise, wurden aber nur an drei Tagen vorgenommen. Für langfristige Entscheidungen brauchen wir Daten aus mehreren Sommern."
+            },
+            {
+              "voice": "Kerstin",
+              "text": "Trotzdem möchte die Stadt schon jetzt einige Sitzbänke in den Schatten verlegen. Größere Maßnahmen, etwa die Umgestaltung von Plätzen, sollen erst nach weiteren Messungen beschlossen werden."
+            }
+          ],
+          "tasks": [
+            {
+              "kind": "gist",
+              "prompt": "Was ist das Thema des Beitrags?",
+              "options": [
+                "Wie Temperaturmessungen bei der Stadtplanung helfen können",
+                "Warum Radfahren in der Innenstadt verboten wird",
+                "Wie man Wettervorhersagen für mehrere Sommer erstellt"
+              ],
+              "answer": 0,
+              "note": "Die Karte zeigt Hitzeunterschiede und kann erste Planungsentscheidungen unterstützen.",
+              "segment": 0
+            },
+            {
+              "kind": "detail",
+              "prompt": "Wie wurden die Daten erhoben?",
+              "options": [
+                "Freiwillige maßen zu Fuß und auf dem Fahrrad.",
+                "Geschäfte meldeten ihre Raumtemperatur.",
+                "Messgeräte wurden nur auf Dächern aufgestellt."
+              ],
+              "answer": 0,
+              "note": "Die Messpunkte wurden von Freiwilligen zu Fuß und mit dem Rad erfasst.",
+              "segment": 0
+            },
+            {
+              "kind": "inference",
+              "prompt": "Was kann die Karte nach Ansicht des Experten leisten?",
+              "options": [
+                "Sie ersetzt weitere Messungen.",
+                "Sie liefert Anhaltspunkte, genügt allein aber nicht für dauerhafte Umbauten.",
+                "Sie gilt nur für Sitzbänke."
+              ],
+              "answer": 1,
+              "note": "Drei Messtage liefern Hinweise. Für dauerhafte Entscheidungen fehlen Daten aus mehreren Sommern.",
+              "segment": 3
+            },
+            {
+              "kind": "gap",
+              "answer": "aus mehreren Sommern",
+              "note": "Langfristige Entscheidungen sollen auf Messungen aus mehreren Sommern beruhen.",
+              "segment": 3
+            },
+            {
+              "kind": "detail",
+              "prompt": "Was ist kurzfristig geplant?",
+              "options": [
+                "Alle zentralen Plätze umbauen",
+                "Neue Messstationen auf jedem Dach installieren",
+                "Einige Bänke an schattigere Stellen versetzen"
+              ],
+              "answer": 2,
+              "note": "Die Stadt will Sitzbänke schon jetzt in den Schatten verlegen.",
+              "segment": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "assessment": [
+    {
+      "id": "b2-hoercheck-meldungen",
+      "title": {
+        "de": "Teil 1 · Meldungen",
+        "ar": "الجزء الأول · أخبار قصيرة"
+      },
+      "maxPlays": 1,
+      "instructions": {
+        "de": "Lies die Aussagen vor dem Start. Entscheide bei jeder Meldung, ob die Aussage stimmt.",
+        "ar": "اقرأ العبارات قبل البدء. قرّر بعد كل خبر قصير ما إذا كانت العبارة صحيحة."
+      },
+      "linePause": 1.6,
+      "lines": [
+        {
+          "voice": "Kerstin",
+          "text": "Der Radweg am Westufer bleibt bis Freitag gesperrt. Anders als zunächst angekündigt, sind die Bauarbeiten bereits in dieser Woche abgeschlossen. Ab Samstag können Radfahrerinnen und Radfahrer wieder am Fluss entlangfahren. Die Fähre bleibt währenddessen in Betrieb."
+        },
+        {
+          "voice": "Thorsten",
+          "text": "Die Stadtbücherei führt im kommenden Monat eine Rückgabe rund um die Uhr ein. Bücher können dann auch bei geschlossener Bücherei in ein Rückgabefach gelegt werden. Die Zeiten für die Ausleihe bleiben wie bisher."
+        },
+        {
+          "voice": "Kerstin",
+          "text": "Der Wochenmarkt zieht wegen einer Veranstaltung für einen Tag auf den Schulhof der Lindenstraße. Die Stände öffnen dort wie gewohnt um acht Uhr. Ab der folgenden Woche findet der Markt wieder auf dem Marktplatz statt."
+        },
+        {
+          "voice": "Thorsten",
+          "text": "Ein örtlicher Betrieb fördert eine Wanderausstellung zum sparsamen Umgang mit Energie. Schulen können sie ab März kostenlos ausleihen. Für den Transport müssen sie selbst sorgen. Die Ausstellung enthält mehrere Experimente für Jugendliche ab zwölf Jahren."
+        },
+        {
+          "voice": "Kerstin",
+          "text": "Das Hallenbad öffnet nach der Renovierung am Donnerstag wieder. Das Sportbecken ist dann benutzbar. Das kleinere Becken für Kinder bleibt jedoch bis zum Ende des Monats geschlossen, da überprüft werden muss, ob die neue Anlage zuverlässig läuft."
+        }
+      ],
+      "tasks": [
+        {
+          "kind": "statement",
+          "prompt": "Der Radweg ist am Wochenende wieder befahrbar.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 0,
+          "note": "Ab Samstag ist der Radweg wieder geöffnet.",
+          "segment": 0
+        },
+        {
+          "kind": "statement",
+          "prompt": "Die Bücherei verlängert die Öffnungszeiten für die Ausleihe.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 1,
+          "note": "Nur die Rückgabe ist rund um die Uhr möglich. Die Zeiten für die Ausleihe ändern sich nicht.",
+          "segment": 1
+        },
+        {
+          "kind": "statement",
+          "prompt": "Der Markt findet vorübergehend an einem anderen Ort statt.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 0,
+          "note": "Er zieht für einen Tag auf den Schulhof um.",
+          "segment": 2
+        },
+        {
+          "kind": "statement",
+          "prompt": "Die Schulen müssen für das Ausleihen der Ausstellung bezahlen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 1,
+          "note": "Die Ausleihe ist kostenlos. Den Transport organisieren die Schulen selbst.",
+          "segment": 3
+        },
+        {
+          "kind": "statement",
+          "prompt": "Zur Wiedereröffnung stehen beide Becken zur Verfügung.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 1,
+          "note": "Das Kinderbecken bleibt bis zum Monatsende geschlossen.",
+          "segment": 4
+        }
+      ]
+    },
+    {
+      "id": "b2-hoercheck-interview",
+      "title": {
+        "de": "Teil 2 · Interview",
+        "ar": "الجزء الثاني · مقابلة"
+      },
+      "maxPlays": 1,
+      "instructions": {
+        "de": "Lies die Aussagen vor dem Start. Achte beim Interview auf die Reihenfolge der Informationen.",
+        "ar": "اقرأ العبارات قبل البدء. انتبه إلى ترتيب المعلومات أثناء المقابلة."
+      },
+      "lines": [
+        {
+          "voice": "Kerstin",
+          "text": "Wenn ein Gerät kaputtgeht, lohnt es sich oft, es zu reparieren. Frau Seidel, Ihr Verein hilft dabei. Wie ist die Idee entstanden?"
+        },
+        {
+          "voice": "Thorsten",
+          "text": "Wir hatten damals selbst Schwierigkeiten, Ersatzteile für ältere Geräte zu finden. Deshalb haben wir vor vier Jahren eine Liste mit Bezugsquellen erstellt. Die offenen Reparaturtreffen kamen erst später dazu."
+        },
+        {
+          "voice": "Kerstin",
+          "text": "Viele erwarten bei einem Reparaturtreffen vermutlich, dass ihnen jemand das Gerät einfach abnimmt."
+        },
+        {
+          "voice": "Thorsten",
+          "text": "Wir wollen zeigen, wie man den Fehler selbst eingrenzen kann. Die Besitzerin oder der Besitzer arbeitet unter Anleitung mit. Bei Geräten mit gefährlichen Bauteilen übernehmen Fachleute die Prüfung und entscheiden, ob eine Reparatur möglich ist."
+        },
+        {
+          "voice": "Kerstin",
+          "text": "Wie läuft der Besuch ab? Muss ich mich anmelden, wenn ich zum Beispiel eine kaputte Lampe mitbringe?"
+        },
+        {
+          "voice": "Thorsten",
+          "text": "Für einen festen Termin meldet man sich über unsere Webseite an. Wer ohne Anmeldung kommt, muss eventuell länger warten. Beratung und Arbeitszeit sind kostenlos. Benötigte Ersatzteile bezahlen die Besucher selbst."
+        },
+        {
+          "voice": "Kerstin",
+          "text": "Und woran merken Sie, dass die Treffen etwas bewirken? Führen Sie darüber Buch?"
+        },
+        {
+          "voice": "Thorsten",
+          "text": "Wir zählen seit Beginn die untersuchten Geräte. Etwa zwei Drittel funktionieren hinterher wieder. Doch auch wer ohne funktionierendes Gerät nach Hause geht, erhält eine Erklärung zum Fehler und Hinweise für den nächsten Kauf."
+        },
+        {
+          "voice": "Kerstin",
+          "text": "Sie bieten demnächst auch etwas für Jugendliche an. Was steht dabei im Mittelpunkt?"
+        },
+        {
+          "voice": "Thorsten",
+          "text": "Ab Herbst gibt es in zwei Schulen Arbeitsgemeinschaften, in denen Jugendliche aus alten Fahrradlampen kleine Leuchten bauen. Für regelmäßige Treffen in weiteren Schulen fehlen uns derzeit Ehrenamtliche."
+        }
+      ],
+      "tasks": [
+        {
+          "kind": "statement",
+          "prompt": "Das Projekt begann mit einer Liste von Bezugsquellen für Ersatzteile.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 0,
+          "note": "Die Liste entstand vor den offenen Reparaturtreffen.",
+          "segment": 1
+        },
+        {
+          "kind": "statement",
+          "prompt": "Der Verein arbeitet seit mehr als zehn Jahren an dem Projekt.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 1,
+          "note": "Der Verein startete das Projekt vor vier Jahren mit der Liste.",
+          "segment": 1
+        },
+        {
+          "kind": "statement",
+          "prompt": "Die Besucher sollen bei der Fehlersuche selbst mitarbeiten.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 0,
+          "note": "Die Besitzerinnen und Besitzer arbeiten unter Anleitung mit.",
+          "segment": 3
+        },
+        {
+          "kind": "statement",
+          "prompt": "Bei gefährlichen Bauteilen entscheiden Fachleute, ob eine Reparatur möglich ist.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 0,
+          "note": "Fachleute prüfen solche Geräte und entscheiden dann über die Reparatur.",
+          "segment": 3
+        },
+        {
+          "kind": "statement",
+          "prompt": "Wer sich nicht angemeldet hat, wird grundsätzlich weggeschickt.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 1,
+          "note": "Ein Besuch ohne Anmeldung ist möglich, kann aber eine längere Wartezeit bedeuten.",
+          "segment": 5
+        },
+        {
+          "kind": "statement",
+          "prompt": "Ersatzteile sind im kostenlosen Angebot enthalten.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 1,
+          "note": "Beratung und Arbeitszeit sind kostenlos. Ersatzteile bezahlen die Besucher.",
+          "segment": 5
+        },
+        {
+          "kind": "statement",
+          "prompt": "Die Mehrheit der untersuchten Geräte funktioniert nach dem Treffen wieder.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 0,
+          "note": "Frau Seidel spricht von ungefähr zwei Dritteln.",
+          "segment": 7
+        },
+        {
+          "kind": "statement",
+          "prompt": "Wenn die Reparatur scheitert, erfahren die Besucher nichts über den Fehler.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 1,
+          "note": "Sie bekommen auch dann eine Erklärung und Hinweise für den nächsten Kauf.",
+          "segment": 7
+        },
+        {
+          "kind": "statement",
+          "prompt": "Im Schulprojekt werden alte Fahrradlampen weiterverwendet.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 0,
+          "note": "Aus alten Fahrradlampen sollen kleine Leuchten entstehen.",
+          "segment": 9
+        },
+        {
+          "kind": "statement",
+          "prompt": "Für Treffen an weiteren Schulen gibt es schon genügend Freiwillige.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 1,
+          "note": "Für weitere Schulen fehlen derzeit Ehrenamtliche.",
+          "segment": 9
+        }
+      ]
+    },
+    {
+      "id": "b2-hoercheck-durchsagen",
+      "title": {
+        "de": "Teil 3 · Durchsagen",
+        "ar": "الجزء الثالث · إعلانات"
+      },
+      "maxPlays": 1,
+      "instructions": {
+        "de": "Lies die Aussagen vor dem Start. Achte bei jeder Durchsage darauf, was für die angesprochene Person gilt.",
+        "ar": "اقرأ العبارات قبل البدء. انتبه في كل إعلان إلى ما ينطبق على الشخص المعني."
+      },
+      "linePause": 1.6,
+      "lines": [
+        {
+          "voice": "Kerstin",
+          "text": "Achtung an Gleis vier. Der Regionalzug nach Neustadt verkehrt heute nur bis Hohenbrück. Von dort fahren Ersatzbusse weiter. In den Bussen ist die Mitnahme von Fahrrädern nicht möglich. Reisende mit Fahrrad warten bitte auf den nächsten durchgehenden Zug um siebzehn Uhr zwanzig."
+        },
+        {
+          "voice": "Thorsten",
+          "text": "Guten Morgen, hier ist die Praxis am Stadtpark. Ihren Termin morgen können wir wie vereinbart wahrnehmen. Da der Aufzug im Haupthaus gewartet wird, bitten wir Sie, den stufenlosen Eingang in der Rosenstraße zu benutzen. Melden Sie sich dort bitte am Empfang."
+        },
+        {
+          "voice": "Kerstin",
+          "text": "Sie haben die Servicebox des Stadtmuseums erreicht. Die Führung zum Thema Fotografie ist ausgebucht. Für den Workshop am Nachmittag sind noch Plätze frei. Die Karten erhalten Sie ausschließlich an der Museumskasse, die ab zehn Uhr geöffnet ist."
+        },
+        {
+          "voice": "Thorsten",
+          "text": "Liebe Fahrgäste, aufgrund des Stadtlaufs fährt die Linie sechs am Sonntag nicht über den Rathausplatz. Benutzen Sie bitte die Haltestelle Gartenstraße. Dort gelten dieselben Abfahrtszeiten, die normalerweise am Rathausplatz angezeigt werden."
+        },
+        {
+          "voice": "Kerstin",
+          "text": "Hier ist das Fundbüro im Bürgerhaus. Ihre Tasche ist bei uns abgegeben worden. Sie können sie bis Freitag zwischen neun und zwölf Uhr abholen. Bringen Sie bitte einen Ausweis mit. Soll jemand anderes die Tasche abholen, braucht diese Person zusätzlich eine schriftliche Vollmacht."
+        }
+      ],
+      "tasks": [
+        {
+          "kind": "statement",
+          "prompt": "Radreisende können ihr Fahrrad im Ersatzbus mitnehmen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 1,
+          "note": "Im Ersatzbus ist die Fahrradmitnahme ausgeschlossen.",
+          "segment": 0
+        },
+        {
+          "kind": "statement",
+          "prompt": "Der vereinbarte Praxistermin findet statt.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 0,
+          "note": "Der Termin bleibt bestehen. Die Praxis bittet nur darum, einen anderen Eingang zu benutzen.",
+          "segment": 1
+        },
+        {
+          "kind": "statement",
+          "prompt": "Workshopkarten können nur vor Ort gekauft werden.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 0,
+          "note": "Die Tickets werden ausschließlich an der Museumskasse verkauft.",
+          "segment": 2
+        },
+        {
+          "kind": "statement",
+          "prompt": "Sonntags ändern sich wegen der Umleitung auch die Abfahrtszeiten der Linie sechs.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 1,
+          "note": "An der Ersatzhaltestelle gelten dieselben Abfahrtszeiten.",
+          "segment": 3
+        },
+        {
+          "kind": "statement",
+          "prompt": "Wer die Tasche für eine andere Person abholt, braucht eine schriftliche Vollmacht.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answer": 0,
+          "note": "Laut Fundbüro muss die abholende Person zusätzlich eine schriftliche Vollmacht vorlegen.",
+          "segment": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,7 @@
-import { inFilter } from '../content.js';
+import { courseFilter, inFilter } from '../content.js';
 import { dueIds } from './srs.js';
 import { nextLesson } from './progress.js';
+import { levelStops } from './areas.js';
 
 const NEW_CARDS = 2;
 export const DAILY_SIZE = 8;
@@ -25,7 +26,7 @@ export function cardQueue(ctx, state, day, filter, lessonId) {
   return { due, fresh };
 }
 
-export function dailyReview(ctx, state, day, filter = state.settings.levelFilter) {
+export function dailyReview(ctx, state, day, filter = courseFilter(state)) {
   const cards = cardQueue(ctx, state, day, filter);
   const transfers = [...ctx.transferQuestions.values()].filter(q => state.transfer?.[q.lesson]?.due <= day
     && inFilter(ctx.lessons.get(q.lesson), filter));
@@ -43,12 +44,12 @@ export function dailyReview(ctx, state, day, filter = state.settings.levelFilter
   };
 }
 
-export function resumableRun(state, now = Date.now()) {
+export function resumableRun(state, now = Date.now(), accepts = () => true) {
   return [state.runs[state.lastRun], ...Object.values(state.runs).reverse()]
-    .find(run => run && !isGuidedRun(run) && !run.finished && (run.mode !== 'test' || run.deadline > now));
+    .find(run => run && !isGuidedRun(run) && !run.finished && (run.mode !== 'test' || run.deadline > now) && accepts(run));
 }
 
 export function recommendedLesson(ctx, state) {
-  const last = ctx.lessons.get(state.lastLesson);
-  return last && !state.completed[last.id] && inFilter(last, state.settings.levelFilter) ? last : nextLesson(ctx, state);
+  const last = ctx.lessons.get(levelStops(state)?.grammar?.hash.split('/')[1] ?? state.lastLesson);
+  return last && !state.completed[last.id] && inFilter(last, courseFilter(state)) ? last : nextLesson(ctx, state);
 }

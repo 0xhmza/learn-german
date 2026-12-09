@@ -1,5 +1,5 @@
 // Practice runs: which questions a run contains and in which order.
-import { inFilter } from '../content.js';
+import { courseFilter, inFilter } from '../content.js';
 import { pendingErrors } from './progress.js';
 import { dueIds } from './srs.js';
 import { cardQuestionId, dailyReview } from './study.js';
@@ -33,7 +33,8 @@ export function parseRunKey(ctx, key) {
   if (guided && ctx.lessons.has(guided[2])) return { kind: guided[1], id: guided[2] };
   const island = /^(island|exam)-(.+)$/.exec(key || '');
   if (island && ctx.islandById.has(island[2])) return { kind: island[1], id: island[2] };
-  if (['mixed', 'test', 'mistakes', 'review', 'daily'].includes(key)) return { kind: key, id: null };
+  const mixed = /^(?:b2-)?(mixed|test|mistakes|review|daily)$/.exec(key || '');
+  if (mixed) return { kind: mixed[1], id: null };
   return null;
 }
 
@@ -76,7 +77,7 @@ export function examQuestions(ctx, islandId, rng = Math.random) {
   return picked;
 }
 
-export function newRun(ctx, state, key, { rng = Math.random, day, now = Date.now(), filter = state.settings.levelFilter } = {}) {
+export function newRun(ctx, state, key, { rng = Math.random, day, now = Date.now(), filter = courseFilter(state) } = {}) {
   const parsed = parseRunKey(ctx, key);
   if (!parsed) return null;
   let ids = [];

@@ -1,0 +1,382 @@
+{
+  "id": "b2-nomen-vorsilben",
+  "level": "B2.1",
+  "island": "b2-lektion-5",
+  "order": 2,
+  "prereqs": [],
+  "emoji": "🌿",
+  "german": "Nomen mit Vorsilben",
+  "source": {
+    "lektion": 5,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Vorsilbe",
+    "Wortstamm",
+    "Bedeutung"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Der"
+        ],
+        [
+          "hl",
+          "Zustand"
+        ],
+        [
+          "n",
+          "des Bodens wird regelmäßig untersucht."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die Ranger zählen den"
+        ],
+        [
+          "hl",
+          "Bestand"
+        ],
+        [
+          "n",
+          "an Brutvögeln."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Halten Sie beim Beobachten bitte"
+        ],
+        [
+          "hl",
+          "Abstand"
+        ],
+        [
+          "n",
+          "zu den Tieren."
+        ]
+      ]
+    }
+  ],
+  "example": "Der Zustand des Bodens wird regelmäßig untersucht.",
+  "stepExamples": [
+    "Der Zustand des Bodens wird regelmäßig untersucht.",
+    "Die Ranger zählen den Bestand an Brutvögeln.",
+    "Halten Sie beim Beobachten bitte Abstand zu den Tieren."
+  ],
+  "pitfallPair": "Der Vorstand des Bodens wird regelmäßig untersucht. → Der Zustand des Bodens wird regelmäßig untersucht.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Nomen mit Vorsilben",
+      "lead": "Unterscheide Nomen mit gleichem Stamm anhand von Bedeutung und typischen Verbindungen.",
+      "steps": [
+        {
+          "text": "Beschaffenheit beschreiben",
+          "why": "Zustand bezeichnet hier die Beschaffenheit des Bodens."
+        },
+        {
+          "text": "Anzahl benennen",
+          "why": "Bestand bezeichnet in diesem Kontext die vorhandene Population."
+        },
+        {
+          "text": "Entfernung einhalten",
+          "why": "Abstand halten ist eine feste Verbindung für Distanz."
+        }
+      ],
+      "explain": [
+        "Unterstand bezeichnet einen geschützten Platz, etwa ein offenes Dach."
+      ],
+      "pitfall": "Zustand bezeichnet hier die Beschaffenheit des Bodens.",
+      "recall": [
+        "Welches Wort bezeichnet die Beschaffenheit von etwas?",
+        "`der Zustand`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "الأسماء مع البادئات",
+      "lead": "ميّز الأسماء ذات الجذر المشترك بحسب معناها وتراكيبها الشائعة.",
+      "steps": [
+        {
+          "text": "صِف حالة شيء",
+          "why": "يدل Zustand هنا على حالة التربة."
+        },
+        {
+          "text": "سمِّ العدد الموجود",
+          "why": "يدل Bestand في هذا السياق على الجماعة الحيوانية الموجودة."
+        },
+        {
+          "text": "حافِظ على المسافة",
+          "why": "تعبير Abstand halten يعني إبقاء مسافة."
+        }
+      ],
+      "explain": [
+        "يدل Unterstand على مكان يحمي من الطقس، مثل مظلة مفتوحة."
+      ],
+      "pitfall": "يدل Zustand هنا على حالة التربة.",
+      "recall": [
+        "ما الكلمة التي تصف حالة شيء؟",
+        "`der Zustand`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "تُفحص حالة التربة بانتظام."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Der {{1}} des Bodens wird regelmäßig untersucht.",
+      "blanks": [
+        [
+          "Zustand"
+        ]
+      ],
+      "id": "b2-nomen-vorsilben-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Beschaffenheit beschreiben.",
+          "explain": "Zustand bezeichnet hier die Beschaffenheit des Bodens.",
+          "hints": [
+            "Beschaffenheit beschreiben"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. صِف حالة شيء.",
+          "explain": "يدل Zustand هنا على حالة التربة.",
+          "hints": [
+            "صِف حالة شيء"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Ranger zählen den {{1}} an Brutvögeln.",
+      "blanks": [
+        [
+          "Bestand"
+        ]
+      ],
+      "id": "b2-nomen-vorsilben-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Anzahl benennen.",
+          "explain": "Bestand bezeichnet in diesem Kontext die vorhandene Population.",
+          "hints": [
+            "Anzahl benennen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. سمِّ العدد الموجود.",
+          "explain": "يدل Bestand في هذا السياق على الجماعة الحيوانية الموجودة.",
+          "hints": [
+            "سمِّ العدد الموجود"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Halten Sie beim Beobachten bitte {{1}} zu den Tieren.",
+      "blanks": [
+        [
+          "Abstand"
+        ]
+      ],
+      "id": "b2-nomen-vorsilben-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Entfernung einhalten.",
+          "explain": "Abstand halten ist eine feste Verbindung für Distanz.",
+          "hints": [
+            "Entfernung einhalten"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. حافِظ على المسافة.",
+          "explain": "تعبير Abstand halten يعني إبقاء مسافة.",
+          "hints": [
+            "حافِظ على المسافة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Bei einem Gewitter suchen wir einen {{1}}.",
+      "blanks": [
+        [
+          "Unterstand"
+        ]
+      ],
+      "id": "b2-nomen-vorsilben-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Schutz finden.",
+          "explain": "Unterstand bezeichnet einen geschützten Platz, etwa ein offenes Dach.",
+          "hints": [
+            "Schutz finden"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اعثر على مأوى.",
+          "explain": "يدل Unterstand على مكان يحمي من الطقس، مثل مظلة مفتوحة.",
+          "hints": [
+            "اعثر على مأوى"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der {{1}} des Naturschutzvereins beschließt das Jahresprogramm.",
+      "blanks": [
+        [
+          "Vorstand"
+        ]
+      ],
+      "id": "b2-nomen-vorsilben-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Vorstand bezeichnet das gewählte Leitungsgremium.",
+          "hints": [
+            "Die Leitung eines Vereins"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يدل Vorstand على الهيئة الإدارية المنتخبة.",
+          "hints": [
+            "قيادة جمعية"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Aus diesem {{1}} ergibt sich ein Problem. (Tatsache)",
+      "blanks": [
+        [
+          "Umstand"
+        ]
+      ],
+      "id": "b2-nomen-vorsilben-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "In diesem Zusammenhang bedeutet Umstand eine mitwirkende Tatsache.",
+          "hints": [
+            "Ein Faktor, der die Lage beeinflusst"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يعني Umstand هنا ظرفًا أو واقعًا مؤثّرًا.",
+          "hints": [
+            "عامل يؤثّر في الوضع"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Die Luft ist in besserem Zustand als früher.",
+        "Der Bestand an Luft ist gesunken.",
+        "Der Abstand zur Luft ist gewachsen."
+      ],
+      "answer": 0,
+      "id": "b2-nomen-vorsilben-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Ausdruck beschreibt ausdrücklich eine Verbesserung der Luftqualität?",
+          "explain": "Zustand bezieht sich auf die Qualität, die weiteren Nomen auf Menge oder Distanz.",
+          "hints": [
+            "Gesucht ist ein Wort für Beschaffenheit."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ تعبير يدلّ صراحة على تحسّن جودة الهواء؟",
+          "explain": "تدل Zustand على الحالة، بينما تدل الكلمات الأخرى على الكمية أو المسافة.",
+          "hints": [
+            "ابحث عن كلمة تعني الحالة."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der {{1}} gegen die Regierung begann in der Hauptstadt.",
+      "blanks": [
+        [
+          "Aufstand"
+        ]
+      ],
+      "id": "b2-nomen-vorsilben-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Aufstand bezeichnet eine Erhebung gegen die bestehende Macht.",
+          "hints": [
+            "Organisierte Erhebung"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يدل Aufstand على تمرد ضد السلطة القائمة.",
+          "hints": [
+            "تمرّد منظّم"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Der Zustand des Waldes hat sich verbessert. Der Bestand an alten Buchen wächst.",
+      "id": "b2-nomen-vorsilben-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Schreibe je einen Satz mit Zustand und Bestand über einen Wald.",
+          "explain": "Zustand beschreibt die Beschaffenheit, Bestand eine vorhandene Menge.",
+          "hints": [
+            "Unterscheide Qualität und Anzahl."
+          ]
+        },
+        "ar": {
+          "prompt": "اكتب جملة بكلّ من Zustand وBestand عن الغابة.",
+          "explain": "تصف Zustand الحالة، وتدل Bestand على الكمية الموجودة.",
+          "hints": [
+            "ميّز بين الحالة والعدد."
+          ]
+        }
+      }
+    }
+  ]
+}

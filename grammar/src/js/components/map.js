@@ -1,7 +1,7 @@
 // The archipelago: ten islands on a sea route that ends at a treasure.
 // The boat token sails between islands when the learner moves on.
 import { t, num, getLang } from '../i18n/index.js';
-import { islandName } from '../content.js';
+import { courseLevel, inFilter, islandName } from '../content.js';
 import { islandProgress } from '../engine/progress.js';
 import { recommendedLesson } from '../engine/study.js';
 import { esc } from './html.js';
@@ -12,6 +12,8 @@ export const LAYOUTS = {
 };
 export const WIDE_MIN = 720;
 const DOCK = 62;
+const mapCourse = (ctx, state) => ({ ...ctx, islands: ctx.islands.filter(island =>
+  inFilter(ctx.islandLessons(island.id)[0], state.settings.level || 'B1')) });
 
 export function routePoints(ctx, layout, rtl = getLang() === 'ar') {
   const { scale, width, treasure } = LAYOUTS[layout];
@@ -74,6 +76,7 @@ function islandArt(island) {
 }
 
 export function renderMap({ ctx, state }, layout) {
+  ctx = mapCourse(ctx, state);
   const lang = getLang();
   const { width, height, scale } = LAYOUTS[layout];
   const points = routePoints(ctx, layout);
@@ -103,7 +106,7 @@ export function renderMap({ ctx, state }, layout) {
           <circle class="ring-bg" r="19"/>
           <circle class="ring-track" r="16"/>
           ${share ? `<circle class="ring-arc" r="16" transform="rotate(-90)" stroke-dasharray="${r1(circumference * share)} ${r1(circumference)}"/>` : ''}
-          <text class="ring-num" text-anchor="middle" dominant-baseline="central">${num(island.order)}</text>
+          <text class="ring-num" text-anchor="middle" dominant-baseline="central">${num(island.chapter ?? island.order)}</text>
         </g>
         ${p.conquered ? `<text class="flag" x="${lang === 'ar' ? -50 : 50}" y="-50" text-anchor="middle" dominant-baseline="central" aria-hidden="true">🚩</text>` : ''}
         <g class="plate" transform="translate(0 104)">
@@ -177,13 +180,15 @@ function sail(svg, from, to, onDone) {
 // Draws the map into the host, picks the layout from the host's width and
 // plays the pending boat trip once.
 export function mountMap(host, app) {
+  const course = mapCourse(app.ctx, app.state);
   let layout = null;
   let trip = null;
   const { player } = app.state;
   if (player.animate) {
-    const from = stopIndex(app.ctx, player.from);
-    const to = stopIndex(app.ctx, recommendedLesson(app.ctx, app.state)?.id);
-    if (player.from && from !== to && !app.reduceMotion()) trip = [from, to];
+    const from = stopIndex(course, player.from);
+    const to = stopIndex(course, recommendedLesson(app.ctx, app.state)?.id);
+    if (from >= 0 && from !== to && !app.reduceMotion() &&
+      courseLevel(app.ctx.lessons.get(player.from)?.level) === (app.state.settings.level || 'B1')) trip = [from, to];
     app.store.update(state => { state.player.animate = false; });
   }
   const draw = () => {
@@ -197,7 +202,7 @@ export function mountMap(host, app) {
     if (trip) {
       const [from, to] = trip;
       trip = null;
-      const points = routePoints(app.ctx, layout);
+      const points = routePoints(course, layout);
       svg.querySelector('.token').setAttribute('transform', `translate(${points[from][0]} ${points[from][1]})`);
       sail(svg, from, to);
     }

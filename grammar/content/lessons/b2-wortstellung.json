@@ -1,0 +1,383 @@
+{
+  "id": "b2-wortstellung",
+  "level": "B2.2",
+  "island": "b2-lektion-11",
+  "order": 2,
+  "prereqs": [],
+  "emoji": "📚",
+  "german": "Wortstellung und Informationsstruktur",
+  "source": {
+    "lektion": 11,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Vorfeld",
+    "finite Verbform",
+    "Mittelfeld",
+    "Satzende"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Nach dem Gespräch"
+        ],
+        [
+          "hl",
+          "hat die Journalistin"
+        ],
+        [
+          "n",
+          "den Artikel ergänzt."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Sie erklärt, dass sie"
+        ],
+        [
+          "hl",
+          "den Artikel hätte ergänzen müssen"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Sie hat"
+        ],
+        [
+          "hl",
+          "es dem Kollegen"
+        ],
+        [
+          "n",
+          "geschickt."
+        ]
+      ]
+    }
+  ],
+  "example": "Nach dem Gespräch hat die Journalistin den Artikel ergänzt.",
+  "stepExamples": [
+    "Nach dem Gespräch hat die Journalistin den Artikel ergänzt.",
+    "Sie erklärt, dass sie den Artikel hätte ergänzen müssen.",
+    "Sie hat es dem Kollegen geschickt."
+  ],
+  "pitfallPair": "Nach dem Gespräch die Journalistin hat den Artikel ergänzt. → Nach dem Gespräch hat die Journalistin den Artikel ergänzt.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bac-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Wortstellung und Informationsstruktur",
+      "lead": "Nutze das Vorfeld für den thematischen Anschluss und beachte Verbklammer, Nebensatz und neutrale Objektstellung.",
+      "steps": [
+        {
+          "text": "Zeitangabe im Vorfeld",
+          "why": "Die Zeitangabe zählt als ein Satzglied. Das finite Verb bleibt auf Position zwei."
+        },
+        {
+          "text": "Verbgruppe mit zwei Infinitiven",
+          "why": "Im eingebetteten Satz steht hätte vor den beiden Infinitiven."
+        },
+        {
+          "text": "Unbetontes Pronomen vor Nomen",
+          "why": "Das unbetonte Akkusativpronomen steht hier vor der nominalen Dativergänzung."
+        }
+      ],
+      "explain": [
+        "Die Reihenfolge Zeit, Grund, Art und Ort ist eine häufige neutrale Reihenfolge. Kontext und Betonung erlauben Varianten."
+      ],
+      "pitfall": "Die Zeitangabe zählt als ein Satzglied. Das finite Verb bleibt auf Position zwei.",
+      "recall": [
+        "Welche Position hat das finite Verb im Aussagesatz?",
+        "`Position 2`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "ترتيب الكلمات وبنية المعلومات",
+      "lead": "استعمل بداية الجملة للربط بالموضوع وراعِ القوس الفعلي والجملة التابعة والترتيب المعتاد للمفاعيل.",
+      "steps": [
+        {
+          "text": "ظرف الزمن في البداية",
+          "why": "يشكّل ظرف الزمن جزءًا واحدًا ويبقى الفعل المصرف في الموقع الثاني."
+        },
+        {
+          "text": "مجموعة فعلية بمصدرين",
+          "why": "في الجملة التابعة تسبق hätte المصدرين."
+        },
+        {
+          "text": "ضمير غير منبور قبل الاسم",
+          "why": "يسبق ضمير الأكوزاتيف غير المنبور متمّم الداتيف الاسمي."
+        }
+      ],
+      "explain": [
+        "يشيع ترتيب الزمن ثم السبب ثم الطريقة ثم المكان، وقد يتغيّر بالسياق والنبر."
+      ],
+      "pitfall": "يشكّل ظرف الزمن جزءًا واحدًا ويبقى الفعل المصرف في الموقع الثاني.",
+      "recall": [
+        "أين يأتي الفعل المصرف في الجملة الخبرية؟",
+        "`Position 2`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "بعد الحديث أضافت الصحفية معلومات إلى المقال."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Nach dem Gespräch {{1}} den Artikel ergänzt.",
+      "blanks": [
+        [
+          "hat die Journalistin"
+        ]
+      ],
+      "id": "b2-wortstellung-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Zeitangabe im Vorfeld.",
+          "explain": "Die Zeitangabe zählt als ein Satzglied. Das finite Verb bleibt auf Position zwei.",
+          "hints": [
+            "Zeitangabe im Vorfeld"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. ظرف الزمن في البداية.",
+          "explain": "يشكّل ظرف الزمن جزءًا واحدًا ويبقى الفعل المصرف في الموقع الثاني.",
+          "hints": [
+            "ظرف الزمن في البداية"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie erklärt, dass sie {{1}}.",
+      "blanks": [
+        [
+          "den Artikel hätte ergänzen müssen"
+        ]
+      ],
+      "id": "b2-wortstellung-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Verbgruppe mit zwei Infinitiven.",
+          "explain": "Im eingebetteten Satz steht hätte vor den beiden Infinitiven.",
+          "hints": [
+            "Verbgruppe mit zwei Infinitiven"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. مجموعة فعلية بمصدرين.",
+          "explain": "في الجملة التابعة تسبق hätte المصدرين.",
+          "hints": [
+            "مجموعة فعلية بمصدرين"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie hat {{1}} geschickt.",
+      "blanks": [
+        [
+          "es dem Kollegen"
+        ]
+      ],
+      "id": "b2-wortstellung-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Unbetontes Pronomen vor Nomen.",
+          "explain": "Das unbetonte Akkusativpronomen steht hier vor der nominalen Dativergänzung.",
+          "hints": [
+            "Unbetontes Pronomen vor Nomen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. ضمير غير منبور قبل الاسم.",
+          "explain": "يسبق ضمير الأكوزاتيف غير المنبور متمّم الداتيف الاسمي.",
+          "hints": [
+            "ضمير غير منبور قبل الاسم"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Heute hat sie {{1}} recherchiert.",
+      "blanks": [
+        [
+          "aus Zeitgründen nur kurz im Büro"
+        ]
+      ],
+      "id": "b2-wortstellung-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Angaben neutral anordnen.",
+          "explain": "Die Reihenfolge Zeit, Grund, Art und Ort ist eine häufige neutrale Reihenfolge. Kontext und Betonung erlauben Varianten.",
+          "hints": [
+            "Angaben neutral anordnen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. رتّب الظروف ترتيبًا اعتياديًا.",
+          "explain": "يشيع ترتيب الزمن ثم السبب ثم الطريقة ثم المكان، وقد يتغيّر بالسياق والنبر.",
+          "hints": [
+            "رتّب الظروف ترتيبًا اعتياديًا"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "In diesem Artikel {{1}} die Autorin zwei Quellen. (vergleichen)",
+      "blanks": [
+        [
+          "vergleicht"
+        ]
+      ],
+      "id": "b2-wortstellung-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Nach der Orts- bzw. Rahmenangabe im Vorfeld folgt das finite Verb.",
+          "hints": [
+            "Das Vorfeld ist bereits besetzt."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يلي الفعل المصرف عبارة الإطار الموجودة في بداية الجملة.",
+          "hints": [
+            "الموقع الأول مشغول بالفعل."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie erklärte, warum sie die Geschichte anders erzählt {{1}}. (haben)",
+      "blanks": [
+        [
+          "hat"
+        ]
+      ],
+      "id": "b2-wortstellung-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Das finite Hilfsverb schließt den indirekten Fragesatz ab.",
+          "hints": [
+            "Verbendstellung in einer indirekten Frage"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "ينهي الفعل المساعد المصرف الجملة الاستفهامية غير المباشرة.",
+          "hints": [
+            "الفعل في نهاية السؤال غير المباشر"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "In der Einleitung nennt die Autorin das Thema.",
+        "In der Einleitung die Autorin nennt das Thema.",
+        "In der Einleitung das Thema nennt die Autorin."
+      ],
+      "answer": 0,
+      "id": "b2-wortstellung-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Variante setzt mit In der Einleitung ein und hält Verbzweitstellung ein?",
+          "explain": "Nach der vorangestellten Angabe kommt nennt an zweiter Stelle.",
+          "hints": [
+            "Die erste Einheit besteht aus mehreren Wörtern."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ صياغة تبدأ بـ In der Einleitung وتضع الفعل ثانيًا؟",
+          "explain": "تأتي nennt في الموقع الثاني بعد العبارة المقدّمة.",
+          "hints": [
+            "الوحدة الأولى مؤلّفة من عدّة كلمات."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Ich weiß nicht, ob er den Bericht morgen lesen {{1}}. (wollen)",
+      "blanks": [
+        [
+          "will"
+        ]
+      ],
+      "id": "b2-wortstellung-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Bei Infinitiv und finitem Modalverb im ob-Satz steht will zuletzt.",
+          "hints": [
+            "Der Satz ist mit ob eingeleitet."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يأتي will أخيرًا في جملة ob التي تتضمن مصدرًا وفعلًا ناقصًا.",
+          "hints": [
+            "تبدأ الجملة التابعة بـ ob."
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Am nächsten Morgen hat die Redaktion den Fehler korrigiert.",
+      "id": "b2-wortstellung-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Stelle am nächsten Morgen ins Vorfeld: Die Redaktion hat den Fehler am nächsten Morgen korrigiert.",
+          "explain": "Nach der Zeitangabe folgt das finite Verb, dann das Subjekt.",
+          "hints": [
+            "Halte die Verbklammer zusammen."
+          ]
+        },
+        "ar": {
+          "prompt": "ضع am nächsten Morgen في أول الجملة.",
+          "explain": "يتبع ظرف الزمن الفعل المصرف ثم الفاعل.",
+          "hints": [
+            "راعِ القوس الفعلي."
+          ]
+        }
+      }
+    }
+  ]
+}

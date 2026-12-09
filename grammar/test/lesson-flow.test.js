@@ -140,11 +140,15 @@ test('Arabic pages isolate German text as left-to-right', () => {
   setLang('ar');
   const ctx = context();
   const app = fakeApp(ctx, freshState(ctx, day));
-  const html = grammar.render(app, parse('#grammatik', ctx));
-  for (const item of ctx.lessons.values()) {
-    const german = item.german.replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
-    assert.ok(html.includes(`lang="de" dir="ltr">${german}<`), `${item.id}: German name marked as LTR`);
+  for (const level of ['B1', 'B2']) {
+    app.state.settings.level = level;
+    const html = grammar.render(app, parse('#grammatik', ctx));
+    for (const item of ctx.route.filter(lesson => lesson.level.startsWith(`${level}.`))) {
+      const german = item.german.replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+      assert.ok(html.includes(`lang="de" dir="ltr">${german}<`), `${item.id}: German name marked as LTR`);
+    }
   }
+  app.state.settings.level = 'B1';
   const route = parse('#lesson/genitiv', ctx);
   app.route = route;
   const intro = lesson.render(app, route);

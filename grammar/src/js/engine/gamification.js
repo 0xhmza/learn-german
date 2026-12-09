@@ -103,7 +103,7 @@ export function checkBadges(ctx, state) {
     'streak-30': () => state.streak.best >= 30,
     'land-ho': () => conquered >= 1,
     'half-chart': () => conquered >= 5,
-    'all-islands': () => conquered >= ctx.islands.length,
+    'all-islands': () => ctx.islands.filter(island => !island.chapter).every(island => state.islands[island.id]?.conquered),
     'b11': () => levelDone('B1.1'),
     'b12': () => levelDone('B1.2'),
     'flawless-exam': () => state.stats.flawlessExams >= 1,

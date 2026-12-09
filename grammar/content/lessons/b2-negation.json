@@ -1,0 +1,382 @@
+{
+  "id": "b2-negation",
+  "level": "B2.2",
+  "island": "b2-lektion-7",
+  "order": 2,
+  "prereqs": [],
+  "emoji": "🎓",
+  "german": "Negation und Geltungsbereich",
+  "source": {
+    "lektion": 7,
+    "kind": "toc"
+  },
+  "pattern": [
+    "kein + Nomen",
+    "nicht + Satzglied",
+    "Verbklammer"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Für den Kurs braucht man"
+        ],
+        [
+          "hl",
+          "keine Vorkenntnisse"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Ich habe die Datei"
+        ],
+        [
+          "hl",
+          "nicht heruntergeladen"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Der Kurs beginnt"
+        ],
+        [
+          "hl",
+          "nicht im Mai, sondern im Juni"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Für den Kurs braucht man keine Vorkenntnisse.",
+  "stepExamples": [
+    "Für den Kurs braucht man keine Vorkenntnisse.",
+    "Ich habe die Datei nicht heruntergeladen.",
+    "Der Kurs beginnt nicht im Mai, sondern im Juni."
+  ],
+  "pitfallPair": "Für den Kurs braucht man nicht Vorkenntnisse. → Für den Kurs braucht man keine Vorkenntnisse.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bac-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Negation und Geltungsbereich",
+      "lead": "Verneine Nomen oder gezielt einzelne Angaben und erkenne den Bedeutungsunterschied.",
+      "steps": [
+        {
+          "text": "Nomen ohne Artikel verneinen",
+          "why": "Keine verneint ein artikelloses Nomen im Plural."
+        },
+        {
+          "text": "Vorgang verneinen",
+          "why": "Bei dieser Verbklammer steht nicht vor dem Partizip."
+        },
+        {
+          "text": "Zeitangabe gezielt korrigieren",
+          "why": "Nicht steht direkt vor dem kontrastierten Ausdruck im Mai."
+        }
+      ],
+      "explain": [
+        "Nicht alle bedeutet, dass mindestens eine Person den Test nicht bestanden hat."
+      ],
+      "pitfall": "Keine verneint ein artikelloses Nomen im Plural.",
+      "recall": [
+        "Womit verneinst du ein Nomen mit unbestimmtem Artikel?",
+        "`kein`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "النفي ونطاقه",
+      "lead": "انفِ الأسماء أو أجزاء محدّدة من الجملة وميّز أثر ذلك على المعنى.",
+      "steps": [
+        {
+          "text": "انفِ اسمًا بلا أداة",
+          "why": "تنفي keine اسمًا جمعًا بلا أداة."
+        },
+        {
+          "text": "انفِ العمل",
+          "why": "تأتي nicht قبل Partizip في هذا القوس الفعلي."
+        },
+        {
+          "text": "صحّح ظرف الزمن تحديدًا",
+          "why": "تسبق nicht التعبير im Mai مباشرةً."
+        }
+      ],
+      "explain": [
+        "يعني nicht alle أن شخصًا واحدًا على الأقل لم ينجح."
+      ],
+      "pitfall": "تنفي keine اسمًا جمعًا بلا أداة.",
+      "recall": [
+        "بماذا تنفي اسمًا مسبوقًا بأداة تنكير؟",
+        "`kein`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "لا تتطلب الدورة معرفة سابقة."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Für den Kurs braucht man {{1}}.",
+      "blanks": [
+        [
+          "keine Vorkenntnisse"
+        ]
+      ],
+      "id": "b2-negation-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Nomen ohne Artikel verneinen.",
+          "explain": "Keine verneint ein artikelloses Nomen im Plural.",
+          "hints": [
+            "Nomen ohne Artikel verneinen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. انفِ اسمًا بلا أداة.",
+          "explain": "تنفي keine اسمًا جمعًا بلا أداة.",
+          "hints": [
+            "انفِ اسمًا بلا أداة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Ich habe die Datei {{1}}.",
+      "blanks": [
+        [
+          "nicht heruntergeladen"
+        ]
+      ],
+      "id": "b2-negation-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Vorgang verneinen.",
+          "explain": "Bei dieser Verbklammer steht nicht vor dem Partizip.",
+          "hints": [
+            "Vorgang verneinen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. انفِ العمل.",
+          "explain": "تأتي nicht قبل Partizip في هذا القوس الفعلي.",
+          "hints": [
+            "انفِ العمل"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Kurs beginnt {{1}}.",
+      "blanks": [
+        [
+          "nicht im Mai, sondern im Juni"
+        ]
+      ],
+      "id": "b2-negation-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Zeitangabe gezielt korrigieren.",
+          "explain": "Nicht steht direkt vor dem kontrastierten Ausdruck im Mai.",
+          "hints": [
+            "Zeitangabe gezielt korrigieren"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. صحّح ظرف الزمن تحديدًا.",
+          "explain": "تسبق nicht التعبير im Mai مباشرةً.",
+          "hints": [
+            "صحّح ظرف الزمن تحديدًا"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "{{1}} Teilnehmenden haben den Test bestanden.",
+      "blanks": [
+        [
+          "Nicht alle"
+        ]
+      ],
+      "id": "b2-negation-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Aussage einschränken.",
+          "explain": "Nicht alle bedeutet, dass mindestens eine Person den Test nicht bestanden hat.",
+          "hints": [
+            "Aussage einschränken"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. قيّد القول.",
+          "explain": "يعني nicht alle أن شخصًا واحدًا على الأقل لم ينجح.",
+          "hints": [
+            "قيّد القول"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir haben {{1}} passende Lösung gefunden.",
+      "blanks": [
+        [
+          "keine"
+        ]
+      ],
+      "id": "b2-negation-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Eine passende Lösung wird mit keine passende Lösung verneint.",
+          "hints": [
+            "Feminines Nomen im Akkusativ"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تُنْفى eine passende Lösung بصيغة keine passende Lösung.",
+          "hints": [
+            "اسم مؤنث في الأكوزاتيف"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir treffen uns {{1}} am Eingang, sondern vor der Bibliothek.",
+      "blanks": [
+        [
+          "nicht"
+        ]
+      ],
+      "id": "b2-negation-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Nicht verneint gezielt die Ortsangabe am Eingang.",
+          "hints": [
+            "Der Treffpunkt wird korrigiert."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تنفي nicht تحديدًا ظرف المكان am Eingang.",
+          "hints": [
+            "يُصحَّح مكان اللقاء."
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Nicht alle haben bestanden.",
+        "Niemand hat bestanden.",
+        "Alle haben bestanden."
+      ],
+      "answer": 0,
+      "id": "b2-negation-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Aussage lässt offen, ob jemand bestanden hat?",
+          "explain": "Nicht alle widerlegt nur, dass alle bestanden haben.",
+          "hints": [
+            "Achte darauf, ob alle oder niemand gemeint ist."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ قول يترك احتمال نجاح بعض المشاركين مفتوحًا؟",
+          "explain": "تنفي nicht alle أن الجميع نجحوا فقط.",
+          "hints": [
+            "انتبه إلى الفرق بين الجميع ولا أحد."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Aufgabe ist noch {{1}} gelöst.",
+      "blanks": [
+        [
+          "nicht"
+        ]
+      ],
+      "id": "b2-negation-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Noch nicht heißt, dass die Lösung bisher aussteht.",
+          "hints": [
+            "Eine Handlung steht noch aus."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يعني noch nicht أن الحل لم يتحقق حتى الآن.",
+          "hints": [
+            "عمل لم يتم حتى الآن"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Wir lernen nicht in der Bibliothek, sondern im Café.",
+      "id": "b2-negation-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Korrigiere ausdrücklich den Ort: Wir lernen in der Bibliothek. Der richtige Ort ist das Café.",
+          "explain": "Nicht steht vor der falschen Ortsangabe.",
+          "hints": [
+            "Verwende einen Kontrast mit sondern."
+          ]
+        },
+        "ar": {
+          "prompt": "صحّح المكان: ندرس في المكتبة، والصحيح هو المقهى.",
+          "explain": "تسبق nicht عبارة المكان غير الصحيحة مباشرة.",
+          "hints": [
+            "استعمل تركيب مقابلة بـ sondern."
+          ]
+        }
+      }
+    }
+  ]
+}

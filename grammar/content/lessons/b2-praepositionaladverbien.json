@@ -1,0 +1,378 @@
+{
+  "id": "b2-praepositionaladverbien",
+  "level": "B2.2",
+  "island": "b2-lektion-10",
+  "order": 2,
+  "prereqs": [],
+  "emoji": "🧠",
+  "german": "Präpositionaladverbien mit da(r)- und wo(r)-",
+  "source": {
+    "lektion": 10,
+    "kind": "toc"
+  },
+  "pattern": [
+    "da oder wo",
+    "r vor Vokal",
+    "Präposition"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Ich denke"
+        ],
+        [
+          "hl",
+          "daran"
+        ],
+        [
+          "n",
+          ", morgen früher zu beginnen."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "hl",
+          "Worüber"
+        ],
+        [
+          "n",
+          "habt ihr gesprochen?"
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Ich rechne"
+        ],
+        [
+          "hl",
+          "damit"
+        ],
+        [
+          "n",
+          ", dass das Gespräch länger dauert."
+        ]
+      ]
+    }
+  ],
+  "example": "Ich denke daran, morgen früher zu beginnen.",
+  "stepExamples": [
+    "Ich denke daran, morgen früher zu beginnen.",
+    "Worüber habt ihr gesprochen?",
+    "Ich rechne damit, dass das Gespräch länger dauert."
+  ],
+  "pitfallPair": "Ich denke daan, morgen früher zu beginnen. → Ich denke daran, morgen früher zu beginnen.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bac-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Präpositionaladverbien mit da(r)- und wo(r)-",
+      "lead": "Verweise mit da-Wörtern auf Sachen und Sachverhalte und bilde entsprechende wo-Fragen.",
+      "steps": [
+        {
+          "text": "Auf einen folgenden Infinitiv verweisen",
+          "why": "Denken an ergibt daran. Vor dem Vokal a steht ein zusätzliches r."
+        },
+        {
+          "text": "Nach einem Thema fragen",
+          "why": "Die feste Präposition ist über. Worüber fragt nach einer Sache oder einem Thema."
+        },
+        {
+          "text": "Auf einen dass-Satz verweisen",
+          "why": "Damit übernimmt mit aus rechnen mit und verweist auf den Inhalt des dass-Satzes."
+        }
+      ],
+      "explain": [
+        "Bei Personen steht die Präposition mit einem Fragepronomen, hier wem."
+      ],
+      "pitfall": "Denken an ergibt daran. Vor dem Vokal a steht ein zusätzliches r.",
+      "recall": [
+        "Wie fragst du nach einem Sachverhalt mit sich freuen auf?",
+        "`Worauf freust du dich?`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "ظروف حروف الجر مع da(r)- وwo(r)-",
+      "lead": "أحِل إلى الأشياء والوقائع بكلمات da، وصُغ الأسئلة المقابلة بكلمات wo.",
+      "steps": [
+        {
+          "text": "أحِل إلى مصدر يرد لاحقًا",
+          "why": "ينتج من denken an الشكل daran، وتضاف r قبل الحركة a."
+        },
+        {
+          "text": "اسأل عن موضوع",
+          "why": "حرف الجر الملازم über، وتسأل Worüber عن شيء أو موضوع."
+        },
+        {
+          "text": "أحِل إلى جملة dass",
+          "why": "تأخذ damit حرف mit من rechnen mit وتحيل إلى مضمون جملة dass."
+        }
+      ],
+      "explain": [
+        "عند السؤال عن شخص يأتي حرف الجر مع ضمير الاستفهام wem."
+      ],
+      "pitfall": "ينتج من denken an الشكل daran، وتضاف r قبل الحركة a.",
+      "recall": [
+        "كيف تسأل عن شيء باستخدام sich freuen auf؟",
+        "`Worauf freust du dich?`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "أفكّر في البدء أبكر غدًا."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Ich denke {{1}}, morgen früher zu beginnen.",
+      "blanks": [
+        [
+          "daran"
+        ]
+      ],
+      "id": "b2-praepositionaladverbien-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Auf einen folgenden Infinitiv verweisen.",
+          "explain": "Denken an ergibt daran. Vor dem Vokal a steht ein zusätzliches r.",
+          "hints": [
+            "Auf einen folgenden Infinitiv verweisen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. أحِل إلى مصدر يرد لاحقًا.",
+          "explain": "ينتج من denken an الشكل daran، وتضاف r قبل الحركة a.",
+          "hints": [
+            "أحِل إلى مصدر يرد لاحقًا"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "{{1}} habt ihr gesprochen?",
+      "blanks": [
+        [
+          "Worüber"
+        ]
+      ],
+      "id": "b2-praepositionaladverbien-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Nach einem Thema fragen.",
+          "explain": "Die feste Präposition ist über. Worüber fragt nach einer Sache oder einem Thema.",
+          "hints": [
+            "Nach einem Thema fragen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اسأل عن موضوع.",
+          "explain": "حرف الجر الملازم über، وتسأل Worüber عن شيء أو موضوع.",
+          "hints": [
+            "اسأل عن موضوع"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Ich rechne {{1}}, dass das Gespräch länger dauert.",
+      "blanks": [
+        [
+          "damit"
+        ]
+      ],
+      "id": "b2-praepositionaladverbien-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Auf einen dass-Satz verweisen.",
+          "explain": "Damit übernimmt mit aus rechnen mit und verweist auf den Inhalt des dass-Satzes.",
+          "hints": [
+            "Auf einen dass-Satz verweisen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. أحِل إلى جملة dass.",
+          "explain": "تأخذ damit حرف mit من rechnen mit وتحيل إلى مضمون جملة dass.",
+          "hints": [
+            "أحِل إلى جملة dass"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "{{1}} hast du gelernt?",
+      "blanks": [
+        [
+          "Mit wem"
+        ]
+      ],
+      "id": "b2-praepositionaladverbien-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Nach einer Person fragen.",
+          "explain": "Bei Personen steht die Präposition mit einem Fragepronomen, hier wem.",
+          "hints": [
+            "Nach einer Person fragen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اسأل عن شخص.",
+          "explain": "عند السؤال عن شخص يأتي حرف الجر مع ضمير الاستفهام wem.",
+          "hints": [
+            "اسأل عن شخص"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Das ist eine gute Idee. {{1}} haben wir schon nachgedacht. (über)",
+      "blanks": [
+        [
+          "Darüber"
+        ]
+      ],
+      "id": "b2-praepositionaladverbien-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Darüber greift die genannte Idee mit der Präposition über auf.",
+          "hints": [
+            "Sache mit über"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تحيل Darüber إلى الفكرة المذكورة باستعمال über.",
+          "hints": [
+            "شيء وحرف الجر über"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "{{1}} wartest du? Auf die Freigabe.",
+      "blanks": [
+        [
+          "Worauf"
+        ]
+      ],
+      "id": "b2-praepositionaladverbien-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Nach einer Sache mit auf fragt man worauf.",
+          "hints": [
+            "Fragewort mit auf"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "نسأل عن شيء مع auf بأداة worauf.",
+          "hints": [
+            "أداة سؤال مع auf"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Ich warte auf meine Kollegin.",
+        "Ich warte darauf.",
+        "Ich warte auf das Ergebnis."
+      ],
+      "answer": 0,
+      "id": "b2-praepositionaladverbien-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Antwort passt auf Auf wen wartest du?",
+          "explain": "Auf wen fragt nach einer Person. Auf das Ergebnis beantwortet worauf.",
+          "hints": [
+            "Unterscheide Person und Sache."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جواب يناسب Auf wen wartest du؟",
+          "explain": "تسأل auf wen عن شخص، ويجيب auf das Ergebnis عن worauf.",
+          "hints": [
+            "ميّز الشخص من الشيء."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Das hängt {{1}} ab, wie viel Zeit uns bleibt. (von)",
+      "blanks": [
+        [
+          "davon"
+        ]
+      ],
+      "id": "b2-praepositionaladverbien-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Abhängen von verlangt hier ein Verweiswort vor der indirekten Frage.",
+          "hints": [
+            "Da-Verweis mit von"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يتطلب abhängen von هنا كلمة إحالة قبل السؤال غير المباشر.",
+          "hints": [
+            "إحالة بـ da مع von"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Wir freuen uns auf die Fortbildung. Wir freuen uns wirklich darauf.",
+      "id": "b2-praepositionaladverbien-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Vermeide die Wiederholung: Wir freuen uns auf die Fortbildung. Wir freuen uns wirklich auf die Fortbildung.",
+          "explain": "Darauf ersetzt auf die Fortbildung.",
+          "hints": [
+            "Vor auf braucht da ein r."
+          ]
+        },
+        "ar": {
+          "prompt": "استبدل الجزء المكرّر بإحالة مناسبة.",
+          "explain": "تحل darauf محل auf die Fortbildung.",
+          "hints": [
+            "تضاف r قبل auf."
+          ]
+        }
+      }
+    }
+  ]
+}

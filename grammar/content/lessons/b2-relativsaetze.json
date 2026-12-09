@@ -1,0 +1,379 @@
+{
+  "id": "b2-relativsaetze",
+  "level": "B2.1",
+  "island": "b2-lektion-2",
+  "order": 2,
+  "prereqs": [],
+  "emoji": "💼",
+  "german": "Relativsätze mit Präposition, Genitiv und ohne Bezugsnomen",
+  "source": {
+    "lektion": 2,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Bezugswort",
+    "Komma",
+    "Relativausdruck",
+    "Verb am Ende"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die Kollegin,"
+        ],
+        [
+          "hl",
+          "mit der ich arbeite"
+        ],
+        [
+          "n",
+          ", ist heute im Büro."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Der Bewerber,"
+        ],
+        [
+          "hl",
+          "dessen Unterlagen fehlen"
+        ],
+        [
+          "n",
+          ", ruft an."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "hl",
+          "Wer Fragen hat"
+        ],
+        [
+          "n",
+          ", kann sich melden."
+        ]
+      ]
+    }
+  ],
+  "example": "Die Kollegin, mit der ich arbeite, ist heute im Büro.",
+  "stepExamples": [
+    "Die Kollegin, mit der ich arbeite, ist heute im Büro.",
+    "Der Bewerber, dessen Unterlagen fehlen, ruft an.",
+    "Wer Fragen hat, kann sich melden."
+  ],
+  "pitfallPair": "Die Kollegin, der ich mit arbeite, ist heute im Büro. → Die Kollegin, mit der ich arbeite, ist heute im Büro.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Relativsätze mit Präposition, Genitiv und ohne Bezugsnomen",
+      "lead": "Beziehe dich mit Präposition, dessen und deren auf ein Nomen oder beginne mit wer oder was ohne Bezugsnomen.",
+      "steps": [
+        {
+          "text": "Ein Nomen mit Präposition wieder aufnehmen",
+          "why": "Mit verlangt Dativ, das Bezugswort Kollegin ist feminin."
+        },
+        {
+          "text": "Zugehörigkeit zum Maskulinum ausdrücken",
+          "why": "Dessen bezieht sich auf Bewerber und steht vor Unterlagen."
+        },
+        {
+          "text": "Eine Person allgemein meinen",
+          "why": "Wer leitet einen freien Relativsatz ohne Bezugsnomen ein."
+        }
+      ],
+      "explain": [
+        "Was bezeichnet hier eine unbestimmte Sache ohne Bezugsnomen."
+      ],
+      "pitfall": "Mit verlangt Dativ, das Bezugswort Kollegin ist feminin.",
+      "recall": [
+        "Was bestimmt den Kasus nach einer Präposition im Relativsatz?",
+        "`die Präposition`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "جمل الوصل مع حرف الجر والمضاف إليه وبدون اسم مرجعي",
+      "lead": "استعمل حرف الجر أو dessen وderen للإحالة إلى اسم، أو ابدأ بـ wer أو was من دون اسم مرجعي.",
+      "steps": [
+        {
+          "text": "أحِل إلى اسم مع حرف جر",
+          "why": "تتطلب mit الداتيف، والاسم Kollegin مؤنث."
+        },
+        {
+          "text": "عبّر عن علاقة ملكية لاسم مذكّر",
+          "why": "تحيل dessen إلى Bewerber وتسبق Unterlagen."
+        },
+        {
+          "text": "أشِر إلى شخص بصورة عامة",
+          "why": "تفتتح wer جملة وصل حرّة من دون اسم مرجعي."
+        }
+      ],
+      "explain": [
+        "تدل was هنا على شيء غير محدّد دون اسم مرجعي."
+      ],
+      "pitfall": "تتطلب mit الداتيف، والاسم Kollegin مؤنث.",
+      "recall": [
+        "ما الذي يحدّد الحالة بعد حرف الجر في جملة الوصل؟",
+        "`die Präposition`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "الزميلة التي أعمل معها موجودة في المكتب اليوم."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Die Kollegin, {{1}}, ist heute im Büro.",
+      "blanks": [
+        [
+          "mit der ich arbeite"
+        ]
+      ],
+      "id": "b2-relativsaetze-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Ein Nomen mit Präposition wieder aufnehmen.",
+          "explain": "Mit verlangt Dativ, das Bezugswort Kollegin ist feminin.",
+          "hints": [
+            "Ein Nomen mit Präposition wieder aufnehmen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. أحِل إلى اسم مع حرف جر.",
+          "explain": "تتطلب mit الداتيف، والاسم Kollegin مؤنث.",
+          "hints": [
+            "أحِل إلى اسم مع حرف جر"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Bewerber, {{1}}, ruft an.",
+      "blanks": [
+        [
+          "dessen Unterlagen fehlen"
+        ]
+      ],
+      "id": "b2-relativsaetze-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Zugehörigkeit zum Maskulinum ausdrücken.",
+          "explain": "Dessen bezieht sich auf Bewerber und steht vor Unterlagen.",
+          "hints": [
+            "Zugehörigkeit zum Maskulinum ausdrücken"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. عبّر عن علاقة ملكية لاسم مذكّر.",
+          "explain": "تحيل dessen إلى Bewerber وتسبق Unterlagen.",
+          "hints": [
+            "عبّر عن علاقة ملكية لاسم مذكّر"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "{{1}}, kann sich melden.",
+      "blanks": [
+        [
+          "Wer Fragen hat"
+        ]
+      ],
+      "id": "b2-relativsaetze-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Eine Person allgemein meinen.",
+          "explain": "Wer leitet einen freien Relativsatz ohne Bezugsnomen ein.",
+          "hints": [
+            "Eine Person allgemein meinen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. أشِر إلى شخص بصورة عامة.",
+          "explain": "تفتتح wer جملة وصل حرّة من دون اسم مرجعي.",
+          "hints": [
+            "أشِر إلى شخص بصورة عامة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Ich notiere, {{1}}.",
+      "blanks": [
+        [
+          "was noch fehlt"
+        ]
+      ],
+      "id": "b2-relativsaetze-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Eine Sache allgemein meinen.",
+          "explain": "Was bezeichnet hier eine unbestimmte Sache ohne Bezugsnomen.",
+          "hints": [
+            "Eine Sache allgemein meinen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. أشِر إلى شيء غير محدّد.",
+          "explain": "تدل was هنا على شيء غير محدّد دون اسم مرجعي.",
+          "hints": [
+            "أشِر إلى شيء غير محدّد"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Das Projekt, für {{1}} ich verantwortlich bin, startet morgen.",
+      "blanks": [
+        [
+          "das"
+        ]
+      ],
+      "id": "b2-relativsaetze-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Für verlangt Akkusativ, Projekt ist neutrum.",
+          "hints": [
+            "Neutrum nach für"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تتطلب für الأكوزاتيف، وProjekt محايد.",
+          "hints": [
+            "محايد بعد für"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Technikerin, {{1}} Schicht um sechs beginnt, fährt mit dem Rad.",
+      "blanks": [
+        [
+          "deren"
+        ]
+      ],
+      "id": "b2-relativsaetze-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Deren verweist auf das feminine Bezugswort Technikerin.",
+          "hints": [
+            "Zugehörigkeit zu einer Person"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تحيل deren إلى الاسم المؤنث Technikerin.",
+          "hints": [
+            "علاقة ملكية بشخص"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Wer Interesse hat, soll sich melden.",
+        "Der Interesse hat, soll sich melden.",
+        "Dessen Interesse hat, soll sich melden."
+      ],
+      "answer": 0,
+      "id": "b2-relativsaetze-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz ersetzt Bei Interesse bitte melden durch einen freien Relativsatz?",
+          "explain": "Wer kann einen freien Relativsatz ohne Nomen einleiten.",
+          "hints": [
+            "Das Bezugsnomen fehlt."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة تعبّر عن طلب التواصل عند الاهتمام بجملة وصل حرّة؟",
+          "explain": "يمكن أن تفتتح wer جملة وصل حرّة دون اسم.",
+          "hints": [
+            "لا يوجد اسم مرجعي."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Aufgaben, mit {{1}} wir uns befassen, sind anspruchsvoll.",
+      "blanks": [
+        [
+          "denen"
+        ]
+      ],
+      "id": "b2-relativsaetze-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Mit regiert den Dativ, im Plural lautet das Relativpronomen denen.",
+          "hints": [
+            "Dativ Plural"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تتطلب mit الداتيف، وضمير الوصل في الجمع denen.",
+          "hints": [
+            "داتيف الجمع"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Der Betrieb, dessen neue Filiale bald öffnet, sucht Personal.",
+      "id": "b2-relativsaetze-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Verbinde die Sätze mit dessen: Der Betrieb sucht Personal. Seine neue Filiale öffnet bald.",
+          "explain": "Dessen verweist auf Betrieb, öffnet steht am Ende des Relativsatzes.",
+          "hints": [
+            "Zugehörigkeit, dann Verb am Ende."
+          ]
+        },
+        "ar": {
+          "prompt": "ادمج الجملتين باستعمال dessen.",
+          "explain": "تحيل dessen إلى Betrieb ويأتي öffnet في آخر الجملة التابعة.",
+          "hints": [
+            "الملكيّة ثم الفعل في النهاية."
+          ]
+        }
+      }
+    }
+  ]
+}

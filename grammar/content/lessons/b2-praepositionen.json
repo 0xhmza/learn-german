@@ -1,0 +1,382 @@
+{
+  "id": "b2-praepositionen",
+  "level": "B2.1",
+  "island": "b2-lektion-2",
+  "order": 1,
+  "prereqs": [],
+  "emoji": "💼",
+  "german": "Verben, Nomen und Adjektive mit Präpositionen",
+  "source": {
+    "lektion": 2,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Ausdruck",
+    "feste Präposition",
+    "Kasus"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Ich interessiere mich"
+        ],
+        [
+          "hl",
+          "für flexible Arbeitszeiten"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Der Bedarf"
+        ],
+        [
+          "hl",
+          "an qualifizierten Fachkräften"
+        ],
+        [
+          "n",
+          "steigt."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die Firma ist"
+        ],
+        [
+          "hl",
+          "auf externe Hilfe"
+        ],
+        [
+          "n",
+          "angewiesen."
+        ]
+      ]
+    }
+  ],
+  "example": "Ich interessiere mich für flexible Arbeitszeiten.",
+  "stepExamples": [
+    "Ich interessiere mich für flexible Arbeitszeiten.",
+    "Der Bedarf an qualifizierten Fachkräften steigt.",
+    "Die Firma ist auf externe Hilfe angewiesen."
+  ],
+  "pitfallPair": "Ich interessiere mich an flexible Arbeitszeiten. → Ich interessiere mich für flexible Arbeitszeiten.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Verben, Nomen und Adjektive mit Präpositionen",
+      "lead": "Lerne feste Verbindungen mit ihrer Präposition und dem passenden Kasus.",
+      "steps": [
+        {
+          "text": "Interesse ausdrücken",
+          "why": "Sich interessieren verlangt für mit Akkusativ."
+        },
+        {
+          "text": "Einen Bedarf benennen",
+          "why": "Bedarf steht mit an und dem Dativ."
+        },
+        {
+          "text": "Abhängigkeit ausdrücken",
+          "why": "Angewiesen sein verbindet sich mit auf und Akkusativ."
+        }
+      ],
+      "explain": [
+        "Teilnehmen verlangt an mit Dativ."
+      ],
+      "pitfall": "Sich interessieren verlangt für mit Akkusativ.",
+      "recall": [
+        "Welchen Kasus regiert für in sich interessieren für?",
+        "`Akkusativ`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "حروف الجر الملازمة للأفعال والأسماء والصفات",
+      "lead": "تعلّم كل تعبير مع حرف الجر وحالته الإعرابية.",
+      "steps": [
+        {
+          "text": "عبّر عن الاهتمام",
+          "why": "يتطلب sich interessieren حرف für مع المفعول به."
+        },
+        {
+          "text": "اذكر الحاجة",
+          "why": "يأتي Bedarf مع an وحالة الداتيف."
+        },
+        {
+          "text": "عبّر عن الاعتماد",
+          "why": "يتصل angewiesen sein بحرف auf وحالة الأكوزاتيف."
+        }
+      ],
+      "explain": [
+        "يتطلب teilnehmen حرف an مع الداتيف."
+      ],
+      "pitfall": "يتطلب sich interessieren حرف für مع المفعول به.",
+      "recall": [
+        "ما الحالة بعد für في sich interessieren für؟",
+        "`Akkusativ`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "أهتمّ بأوقات العمل المرنة."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Ich interessiere mich {{1}}.",
+      "blanks": [
+        [
+          "für flexible Arbeitszeiten"
+        ]
+      ],
+      "id": "b2-praepositionen-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Interesse ausdrücken.",
+          "explain": "Sich interessieren verlangt für mit Akkusativ.",
+          "hints": [
+            "Interesse ausdrücken"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. عبّر عن الاهتمام.",
+          "explain": "يتطلب sich interessieren حرف für مع المفعول به.",
+          "hints": [
+            "عبّر عن الاهتمام"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Bedarf {{1}} steigt.",
+      "blanks": [
+        [
+          "an qualifizierten Fachkräften"
+        ]
+      ],
+      "id": "b2-praepositionen-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Einen Bedarf benennen.",
+          "explain": "Bedarf steht mit an und dem Dativ.",
+          "hints": [
+            "Einen Bedarf benennen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اذكر الحاجة.",
+          "explain": "يأتي Bedarf مع an وحالة الداتيف.",
+          "hints": [
+            "اذكر الحاجة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Firma ist {{1}} angewiesen.",
+      "blanks": [
+        [
+          "auf externe Hilfe"
+        ]
+      ],
+      "id": "b2-praepositionen-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Abhängigkeit ausdrücken.",
+          "explain": "Angewiesen sein verbindet sich mit auf und Akkusativ.",
+          "hints": [
+            "Abhängigkeit ausdrücken"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. عبّر عن الاعتماد.",
+          "explain": "يتصل angewiesen sein بحرف auf وحالة الأكوزاتيف.",
+          "hints": [
+            "عبّر عن الاعتماد"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Das Team nimmt {{1}} teil.",
+      "blanks": [
+        [
+          "an einer Fortbildung"
+        ]
+      ],
+      "id": "b2-praepositionen-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Teilnahme ausdrücken.",
+          "explain": "Teilnehmen verlangt an mit Dativ.",
+          "hints": [
+            "Teilnahme ausdrücken"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. عبّر عن المشاركة.",
+          "explain": "يتطلب teilnehmen حرف an مع الداتيف.",
+          "hints": [
+            "عبّر عن المشاركة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir müssen uns {{1}} den neuen Dienstplan gewöhnen.",
+      "blanks": [
+        [
+          "an"
+        ]
+      ],
+      "id": "b2-praepositionen-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Sich gewöhnen an verlangt Akkusativ.",
+          "hints": [
+            "Feste Verbindung mit gewöhnen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يأتي sich gewöhnen an مع الأكوزاتيف.",
+          "hints": [
+            "التعبير الملازم مع gewöhnen"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Rücksicht {{1}} die Kolleginnen ist wichtig.",
+      "blanks": [
+        [
+          "auf"
+        ]
+      ],
+      "id": "b2-praepositionen-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Rücksicht auf steht mit Akkusativ.",
+          "hints": [
+            "Nomen aus Rücksicht nehmen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يأتي Rücksicht auf مع الأكوزاتيف.",
+          "hints": [
+            "الاسم في تعبير Rücksicht nehmen"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Die Beschäftigten sind mit dem Ergebnis zufrieden.",
+        "Die Beschäftigten sind mit das Ergebnis zufrieden.",
+        "Die Beschäftigten sind auf das Ergebnis zufrieden."
+      ],
+      "answer": 0,
+      "id": "b2-praepositionen-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz verwendet den richtigen Kasus?",
+          "explain": "Zufrieden mit verlangt Dativ, daher mit dem Ergebnis.",
+          "hints": [
+            "Achte auf Präposition und Artikel."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة تستخدم الحالة الصحيحة؟",
+          "explain": "يأتي zufrieden mit مع الداتيف، لذا نقول mit dem Ergebnis.",
+          "hints": [
+            "انتبه إلى حرف الجر وأداة التعريف."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie beurteilt die Eignung {{1}} die Stelle.",
+      "blanks": [
+        [
+          "für"
+        ]
+      ],
+      "id": "b2-praepositionen-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Eignung für bezeichnet den Zweck oder die Position und steht mit Akkusativ.",
+          "hints": [
+            "Ergänzung zu Eignung"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تفيد Eignung für الصلاحية لمنصب أو هدف وتأتي مع الأكوزاتيف.",
+          "hints": [
+            "متمّم الاسم Eignung"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Die Teilnahme vieler Kolleginnen an dem Seminar ist geplant.",
+      "id": "b2-praepositionen-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Formuliere mit dem Nomen Teilnahme: Viele Kolleginnen nehmen an dem Seminar teil.",
+          "explain": "Auch beim Nomen Teilnahme bleibt an mit Dativ.",
+          "hints": [
+            "Behalte die feste Präposition."
+          ]
+        },
+        "ar": {
+          "prompt": "أعد الصياغة باستعمال الاسم Teilnahme.",
+          "explain": "يبقى an مع الداتيف عند استعمال الاسم Teilnahme.",
+          "hints": [
+            "أبقِ حرف الجر الملازم."
+          ]
+        }
+      }
+    }
+  ]
+}

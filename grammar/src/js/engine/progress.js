@@ -1,7 +1,8 @@
 // Learning progress derived from the saved state: stars, island and
 // overall progress, the recommended next lesson and answer records.
-import { inFilter, routeFor } from '../content.js';
+import { courseFilter, courseLevel, inFilter, routeFor } from '../content.js';
 import { schedule } from './srs.js';
+import { levelStops } from './areas.js';
 
 export function lessonStars(state, id) {
   return Math.max(state.stars[id] || 0, state.completed[id] ? 1 : 0);
@@ -43,6 +44,7 @@ export function islandProgress(ctx, state, islandId, filter = 'all') {
 
 export function overall(ctx, state, filter = 'all') {
   const lessons = routeFor(ctx, filter);
+  const islands = new Set(lessons.map(lesson => lesson.island));
   const ids = new Set(lessons.flatMap(lesson => lesson.questions.map(q => q.id)));
   const results = [...ids].map(id => state.results[id]).filter(Boolean);
   return {
@@ -53,14 +55,14 @@ export function overall(ctx, state, filter = 'all') {
     questions: ids.size,
     attempted: results.length,
     correct: results.filter(result => result.correct).length,
-    conquered: ctx.islands.filter(island => state.islands[island.id]?.conquered).length,
-    islands: ctx.islands.length
+    conquered: [...islands].filter(id => state.islands[id]?.conquered).length,
+    islands: islands.size
   };
 }
 
 // First unlearned lesson on the route, then the first one below three
 // stars, then null when everything is mastered.
-export function nextLesson(ctx, state, filter = state.settings?.levelFilter || 'all') {
+export function nextLesson(ctx, state, filter = courseFilter(state)) {
   const route = routeFor(ctx, filter, state.settings?.roadmap);
   return route.find(lesson => !state.completed[lesson.id])
     || route.find(lesson => lessonStars(state, lesson.id) < 3)
@@ -113,11 +115,14 @@ export function resetLesson(ctx, state, id) {
   for (const key of [id, ...['apply', 'quick', 'repair', 'write', 'lesson-practice', 'lesson-cards'].map(prefix => `${prefix}-${id}`)]) {
     delete state.runs[key];
   }
-  if (state.runs.daily?.ids.some(questionId => ctx.questions.get(questionId)?.lesson === id)) delete state.runs.daily;
+  for (const key of ['daily', 'b2-daily']) {
+    if (state.runs[key]?.ids.some(questionId => ctx.questions.get(questionId)?.lesson === id)) delete state.runs[key];
+  }
   if (!state.runs[state.lastRun]) state.lastRun = null;
   if (state.lastLesson === id) state.lastLesson = null;
-  if (state.last.grammar?.hash === `lesson/${id}`) delete state.last.grammar;
-  if (state.last.writing?.hash === `practice/write-${id}`) delete state.last.writing;
+  const stops = levelStops(state, courseLevel(ctx.lessons.get(id)?.level));
+  if (stops?.grammar?.hash === `lesson/${id}`) delete stops.grammar;
+  if (stops?.writing?.hash === `practice/write-${id}`) delete stops.writing;
   if (state.player.at === id) state.player.at = null;
   if (state.player.from === id) state.player.from = null;
 }

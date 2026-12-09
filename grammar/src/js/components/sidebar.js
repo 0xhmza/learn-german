@@ -1,6 +1,6 @@
 // Shared topic browser for the dashboard and the navigation sidebar.
 import { t, num, getLang } from '../i18n/index.js';
-import { inFilter, lessonTitle, islandName } from '../content.js';
+import { courseFilter, inFilter, lessonTitle, islandName } from '../content.js';
 import { lessonStatus, lessonStars } from '../engine/progress.js';
 import { esc, prose, de, meter, stars, levelChip } from './html.js';
 
@@ -40,7 +40,7 @@ function collections(ctx, mode, lang) {
   if (mode === 'telc') return ctx.levels.map(level => ({
     book: level.book,
     groups: ctx.chapters.filter(chapter => chapter.level === level.id).map(chapter => ({
-      id: `chapter-${chapter.chapter}`,
+      id: level.id.startsWith('B1.') ? `chapter-${chapter.chapter}` : `chapter-${level.id}-${chapter.chapter}`,
       title: chapter.title,
       keywords: [chapter.title, `Lektion ${chapter.chapter}`, t('roadmapChapter', num(chapter.chapter)), level.id],
       label: `<small>${t('roadmapChapter', num(chapter.chapter))}</small>${topicTitle(chapter.title, 'de')}`,
@@ -61,7 +61,8 @@ function collections(ctx, mode, lang) {
 export function renderIndex({ ctx, state, query = '', current, open = new Map(), compact = false, defaultTopic }) {
   const lang = getLang();
   const needle = searchKey(query.trim());
-  const { levelFilter, hideCompleted, roadmap } = state.settings;
+  const { hideCompleted, roadmap } = state.settings;
+  const levelFilter = courseFilter(state);
   let count = 0;
   let hidden = 0;
   const html = collections(ctx, roadmap, lang).map(({ book, groups }) => {
@@ -94,7 +95,7 @@ export function renderIndex({ ctx, state, query = '', current, open = new Map(),
           const earned = lessonStars(state, lesson.id);
           return `<li><a class="topic-link" href="#lesson/${lesson.id}" ${current === lesson.id ? 'aria-current="page"' : ''}>
             <span class="topic-link-title">${topicLabel(lessonTitle(lesson, lang), lessonTitle(lesson, 'de'), lang)}</span>
-            <span class="topic-link-progress">${!compact && group.href && levelFilter === 'all' ? levelChip(lesson.level) : ''}
+            <span class="topic-link-progress">${!compact && group.href && !levelFilter.includes('.') ? levelChip(lesson.level) : ''}
               ${topicStatus(state, lesson)}${!compact && earned > 1 ? stars(earned, 12) : ''}</span>
           </a></li>`;
         }).join('')}</ul>

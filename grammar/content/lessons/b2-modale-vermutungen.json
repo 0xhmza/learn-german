@@ -1,0 +1,382 @@
+{
+  "id": "b2-modale-vermutungen",
+  "level": "B2.2",
+  "island": "b2-lektion-8",
+  "order": 2,
+  "prereqs": [],
+  "emoji": "🤝",
+  "german": "Subjektive Bedeutung der Modalverben",
+  "source": {
+    "lektion": 8,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Modalverb",
+    "Infinitiv",
+    "Grad der Sicherheit"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Der Chef"
+        ],
+        [
+          "hl",
+          "soll gestern den Bericht unterschrieben haben"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die Tür ist offen. Jemand"
+        ],
+        [
+          "hl",
+          "muss schon hier sein"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Der Techniker"
+        ],
+        [
+          "hl",
+          "will den Fehler behoben haben"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Der Chef soll gestern den Bericht unterschrieben haben.",
+  "stepExamples": [
+    "Der Chef soll gestern den Bericht unterschrieben haben.",
+    "Die Tür ist offen. Jemand muss schon hier sein.",
+    "Der Techniker will den Fehler behoben haben."
+  ],
+  "pitfallPair": "Der Chef soll gestern den Bericht unterschrieben hat. → Der Chef soll gestern den Bericht unterschrieben haben.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bac-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Subjektive Bedeutung der Modalverben",
+      "lead": "Unterscheide Vermutung, Fremdaussage und Selbstaussage von Pflicht oder Fähigkeit.",
+      "steps": [
+        {
+          "text": "Ein Gerücht wiedergeben",
+          "why": "Subjektives sollen verweist auf andere Quellen, unterschrieben haben auf die Vergangenheit."
+        },
+        {
+          "text": "Aus einem Hinweis folgern",
+          "why": "Subjektives müssen drückt hier einen starken Schluss aus."
+        },
+        {
+          "text": "Eine Selbstaussage distanziert wiedergeben",
+          "why": "Will gibt hier die Behauptung des Technikers über sich selbst wieder."
+        }
+      ],
+      "explain": [
+        "Dürfte drückt eine relativ plausible Vermutung aus."
+      ],
+      "pitfall": "Subjektives sollen verweist auf andere Quellen, unterschrieben haben auf die Vergangenheit.",
+      "recall": [
+        "Welches Modalverb leitet typischerweise eine unbestätigte Fremdaussage ein?",
+        "`sollen`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "الأفعال الناقصة للتخمين ونقل الادعاءات",
+      "lead": "ميّز التخمين والخبر المنقول والادعاء الشخصي من الواجب أو القدرة.",
+      "steps": [
+        {
+          "text": "انقل خبرًا متداولًا",
+          "why": "يشير sollen بهذا المعنى إلى مصادر أخرى، وunterschrieben haben إلى الماضي."
+        },
+        {
+          "text": "استنتج من قرينة",
+          "why": "يعبّر müssen هنا عن استنتاج قوي."
+        },
+        {
+          "text": "انقل ادعاء الشخص عن نفسه",
+          "why": "تنقل will قول الفني عن نفسه."
+        }
+      ],
+      "explain": [
+        "تفيد dürfte تخمينًا يُرجّح صحته."
+      ],
+      "pitfall": "يشير sollen بهذا المعنى إلى مصادر أخرى، وunterschrieben haben إلى الماضي.",
+      "recall": [
+        "أيّ فعل ناقص يستعمل عادةً لنقل خبر غير مؤكّد؟",
+        "`sollen`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "يُقال إن المدير وقّع التقرير أمس."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Der Chef {{1}}.",
+      "blanks": [
+        [
+          "soll gestern den Bericht unterschrieben haben"
+        ]
+      ],
+      "id": "b2-modale-vermutungen-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Ein Gerücht wiedergeben.",
+          "explain": "Subjektives sollen verweist auf andere Quellen, unterschrieben haben auf die Vergangenheit.",
+          "hints": [
+            "Ein Gerücht wiedergeben"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. انقل خبرًا متداولًا.",
+          "explain": "يشير sollen بهذا المعنى إلى مصادر أخرى، وunterschrieben haben إلى الماضي.",
+          "hints": [
+            "انقل خبرًا متداولًا"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Tür ist offen. Jemand {{1}}.",
+      "blanks": [
+        [
+          "muss schon hier sein"
+        ]
+      ],
+      "id": "b2-modale-vermutungen-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Aus einem Hinweis folgern.",
+          "explain": "Subjektives müssen drückt hier einen starken Schluss aus.",
+          "hints": [
+            "Aus einem Hinweis folgern"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. استنتج من قرينة.",
+          "explain": "يعبّر müssen هنا عن استنتاج قوي.",
+          "hints": [
+            "استنتج من قرينة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Techniker {{1}}.",
+      "blanks": [
+        [
+          "will den Fehler behoben haben"
+        ]
+      ],
+      "id": "b2-modale-vermutungen-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Eine Selbstaussage distanziert wiedergeben.",
+          "explain": "Will gibt hier die Behauptung des Technikers über sich selbst wieder.",
+          "hints": [
+            "Eine Selbstaussage distanziert wiedergeben"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. انقل ادعاء الشخص عن نفسه.",
+          "explain": "تنقل will قول الفني عن نفسه.",
+          "hints": [
+            "انقل ادعاء الشخص عن نفسه"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Kurs {{1}}.",
+      "blanks": [
+        [
+          "dürfte noch Plätze frei haben"
+        ]
+      ],
+      "id": "b2-modale-vermutungen-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Vorsichtig vermuten.",
+          "explain": "Dürfte drückt eine relativ plausible Vermutung aus.",
+          "hints": [
+            "Vorsichtig vermuten"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. خمّن بتحفّظ.",
+          "explain": "تفيد dürfte تخمينًا يُرجّح صحته.",
+          "hints": [
+            "خمّن بتحفّظ"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Einträge sind doppelt. Das {{1}} ein Versehen sein. (starker Schluss mit müssen)",
+      "blanks": [
+        [
+          "muss"
+        ]
+      ],
+      "id": "b2-modale-vermutungen-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Muss kennzeichnet hier eine Folgerung, keine Pflicht.",
+          "hints": [
+            "Ein Hinweis erlaubt einen starken Schluss."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تدل muss هنا على استنتاج، لا على واجب.",
+          "hints": [
+            "تتيح القرينة استنتاجًا قويًا."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Laut den Nachbarn {{1}} der Laden bald schließen. (Fremdaussage)",
+      "blanks": [
+        [
+          "soll"
+        ]
+      ],
+      "id": "b2-modale-vermutungen-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Sollen kann eine Aussage aus zweiter Hand markieren.",
+          "hints": [
+            "Die Information stammt von anderen."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يمكن أن يدل sollen على خبر منقول.",
+          "hints": [
+            "المعلومة من آخرين."
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Sie behauptet, dass sie die Datei verschickt hat.",
+        "Sie plant, die Datei später zu verschicken.",
+        "Sie hat die Pflicht, die Datei zu verschicken."
+      ],
+      "answer": 0,
+      "id": "b2-modale-vermutungen-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Was bedeutet Sie will die Datei verschickt haben hier?",
+          "explain": "Will mit Infinitiv Perfekt markiert hier ihre eigene Behauptung über Vergangenes.",
+          "hints": [
+            "Die Handlung liegt in der Vergangenheit."
+          ]
+        },
+        "ar": {
+          "prompt": "ما معنى Sie will die Datei verschickt haben هنا؟",
+          "explain": "تفيد will مع المصدر الماضي ادعاءها الشخصي عن الماضي.",
+          "hints": [
+            "العمل في الماضي."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sein Licht ist aus. Er dürfte schon gegangen {{1}}.",
+      "blanks": [
+        [
+          "sein"
+        ]
+      ],
+      "id": "b2-modale-vermutungen-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Gehen bildet den Infinitiv Perfekt mit sein.",
+          "hints": [
+            "Hilfsverb von gehen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يأخذ gehen الفعل sein في المصدر الماضي.",
+          "hints": [
+            "الفعل المساعد لـ gehen"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Mia könnte den Termin gestern verwechselt haben.",
+      "id": "b2-modale-vermutungen-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Formuliere eine vorsichtige Vermutung über gestern: Vielleicht hat Mia den Termin verwechselt.",
+          "explain": "Könnte markiert eine Möglichkeit, verwechselt haben den Zeitbezug.",
+          "hints": [
+            "Nutze könnte und den Infinitiv Perfekt."
+          ]
+        },
+        "ar": {
+          "prompt": "صُغ تخمينًا متحفظًا عن الأمس.",
+          "explain": "تفيد könnte الإمكان، ويحدد verwechselt haben الزمن.",
+          "hints": [
+            "استعمل könnte والمصدر الماضي."
+          ]
+        }
+      }
+    }
+  ]
+}

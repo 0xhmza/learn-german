@@ -5,12 +5,12 @@ import path from 'node:path';
 import { stat } from 'node:fs/promises';
 import { assembleContent, SAMPLE_AUDIO_URL, sampleAudioFile } from './assemble-content.js';
 import { readingWords } from '../src/js/reading-words.js';
-import { validateExamFeedback, validateModelTests } from './validate-model-tests.js';
+import { validateAdditionalModels, validateB2ModelTests, validateExamArchive, validateExamFeedback, validateModelTests } from './validate-model-tests.js';
 import { validateWriting } from './validate-writing.js';
 import { validateListening } from './validate-listening.js';
 
 const LANGS = ['ar', 'de'];
-const FRAME_KINDS = new Set(['main', 'sub', 'rel', 'inf', 'np']);
+const FRAME_KINDS = new Set(['main', 'sub', 'rel', 'inf', 'np', 'example']);
 const ROLES = new Set(['vf', 'v', 'mf', 've', 'c', 'n', 'hl']);
 const TYPES = new Set(['cloze', 'mcq', 'order', 'text']);
 const PALETTES = new Set(['lilac', 'peach', 'mint', 'blue', 'pink', 'yellow', 'sky', 'sand', 'coral', 'teal']);
@@ -174,19 +174,21 @@ export function validateContent(content) {
   }
 
   const bookOrder = new Set();
-  const chapterNumbers = [...levels.values()].flatMap(({ lektionen: [first, last] }) =>
-    Array.from({ length: last - first + 1 }, (_, i) => first + i));
-  if (!Array.isArray(content.roadmap) || content.roadmap.length !== chapterNumbers.length) fail('roadmap', 'must list every book chapter');
+  const bookChapters = [...levels.values()].flatMap(({ id, lektionen: [first, last] }) =>
+    Array.from({ length: last - first + 1 }, (_, i) => ({ number: first + i, level: id })));
+  if (!Array.isArray(content.roadmap) || content.roadmap.length !== bookChapters.length) fail('roadmap', 'must list every book chapter');
   for (const [i, chapter] of (Array.isArray(content.roadmap) ? content.roadmap : []).entries()) {
     const where = `roadmap chapter ${chapter?.chapter}`;
-    if (chapter?.chapter !== chapterNumbers[i]) fail(where, 'chapter is out of order');
+    const expected = bookChapters[i];
+    if (chapter?.chapter !== expected?.number) fail(where, 'chapter is out of order');
     text(`${where}.title`, chapter?.title);
+    if (chapter.route === 'model-exams' && chapter.level === expected?.level && chapter.lessons?.length === 0) continue;
     if (!Array.isArray(chapter?.lessons) || !chapter.lessons.length) {
       fail(where, 'must list its lessons in book order');
       continue;
     }
     for (const id of chapter.lessons) {
-      if (lessons.get(id)?.source?.lektion !== chapter.chapter) fail(where, `${id} does not belong to this chapter`);
+      if (lessons.get(id)?.source?.lektion !== chapter.chapter || lessons.get(id)?.level !== expected?.level) fail(where, `${id} does not belong to this chapter`);
       if (bookOrder.has(id)) fail(where, `${id} already appears in the roadmap`);
       bookOrder.add(id);
     }
@@ -408,8 +410,12 @@ export function validateContent(content) {
     }
   }
   for (const id of lessonIds) if (!content.lessonExamples?.[id]) fail(`lesson ${id}`, 'has no extra examples in content/lesson-examples/');
-  return errors.concat(validateModelTests(content.modelTests), validateExamFeedback(content.examFeedback, content.modelTests, content.lessons), validateWriting(content.writingCourse),
-    validateListening(content.listeningCourse, content.listeningTimings));
+  return errors.concat(validateModelTests(content.modelTests), validateExamFeedback(content.examFeedback, content.modelTests, content.lessons),
+    validateAdditionalModels(content.additionalModelTests, content.modelTests?.models.map(model => model.id)),
+    validateB2ModelTests(content.b2ModelTests, [...(content.modelTests?.models ?? []), ...(content.additionalModelTests ?? [])].map(model => model.id)),
+    validateExamArchive(content.examArchive, content.examArchiveReviews), validateWriting(content.writingCourse),
+    validateListening(content.listeningCourse, content.listeningTimings),
+    validateListening(content.listeningB2Course, content.listeningB2Timings, { level: 'B2' }));
 }
 
 // Listening trainer: unique ids, levels, every option and quote in place.

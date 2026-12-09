@@ -1,0 +1,383 @@
+{
+  "id": "b2-konnektoren",
+  "level": "B2.1",
+  "island": "b2-lektion-1",
+  "order": 1,
+  "prereqs": [],
+  "emoji": "🎳",
+  "german": "Zweiteilige Konnektoren",
+  "source": {
+    "lektion": 1,
+    "kind": "toc"
+  },
+  "pattern": [
+    "erste Hälfte",
+    "Satzteil",
+    "zweite Hälfte",
+    "paralleler Satzteil"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Wir können"
+        ],
+        [
+          "hl",
+          "entweder wandern oder schwimmen"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Der Kurs ist"
+        ],
+        [
+          "hl",
+          "sowohl günstig als auch flexibel"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die Halle ist"
+        ],
+        [
+          "hl",
+          "zwar klein, aber gut ausgestattet"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Wir können entweder wandern oder schwimmen.",
+  "stepExamples": [
+    "Wir können entweder wandern oder schwimmen.",
+    "Der Kurs ist sowohl günstig als auch flexibel.",
+    "Die Halle ist zwar klein, aber gut ausgestattet."
+  ],
+  "pitfallPair": "Wir können entweder wandern sondern schwimmen. → Wir können entweder wandern oder schwimmen.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Zweiteilige Konnektoren",
+      "lead": "Gib Alternativen, Ergänzungen und Gegensätze mit Konnektorpaaren wieder.",
+      "steps": [
+        {
+          "text": "Zwei Möglichkeiten anbieten",
+          "why": "Entweder … oder verbindet hier zwei Infinitive."
+        },
+        {
+          "text": "Zwei Vorteile nennen",
+          "why": "Sowohl … als auch verbindet zwei gleichrangige Adjektive."
+        },
+        {
+          "text": "Eine Einschränkung formulieren",
+          "why": "Zwar räumt einen Punkt ein, aber führt den Gegengrund an."
+        }
+      ],
+      "explain": [
+        "Weder … noch verneint beide Merkmale bereits allein."
+      ],
+      "pitfall": "Entweder … oder verbindet hier zwei Infinitive.",
+      "recall": [
+        "Welches Paar drückt eine Alternative aus?",
+        "`entweder … oder`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "أدوات الربط المزدوجة",
+      "lead": "عبّر عن الخيارات والإضافات والتضاد بأدوات ربط مزدوجة.",
+      "steps": [
+        {
+          "text": "اقترح خيارين",
+          "why": "يربط الزوج هنا مصدرين ويطرح خيارين."
+        },
+        {
+          "text": "اذكر ميزتين",
+          "why": "يربط الزوج صفتين متساويتين في الوظيفة."
+        },
+        {
+          "text": "اذكر تحفظًا ثم نقطة مقابلة",
+          "why": "تقرّ zwar بالنقطة الأولى، وتقدّم aber النقطة المقابلة."
+        }
+      ],
+      "explain": [
+        "ينفي هذا الزوج الصفتين دون نفي إضافي."
+      ],
+      "pitfall": "يربط الزوج هنا مصدرين ويطرح خيارين.",
+      "recall": [
+        "أيّ زوج يعبّر عن خيارين؟",
+        "`entweder … oder`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "يمكننا إما التنزّه سيرًا أو السباحة."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Wir können {{1}}.",
+      "blanks": [
+        [
+          "entweder wandern oder schwimmen"
+        ]
+      ],
+      "id": "b2-konnektoren-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Zwei Möglichkeiten anbieten.",
+          "explain": "Entweder … oder verbindet hier zwei Infinitive.",
+          "hints": [
+            "Zwei Möglichkeiten anbieten"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اقترح خيارين.",
+          "explain": "يربط الزوج هنا مصدرين ويطرح خيارين.",
+          "hints": [
+            "اقترح خيارين"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Kurs ist {{1}}.",
+      "blanks": [
+        [
+          "sowohl günstig als auch flexibel"
+        ]
+      ],
+      "id": "b2-konnektoren-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Zwei Vorteile nennen.",
+          "explain": "Sowohl … als auch verbindet zwei gleichrangige Adjektive.",
+          "hints": [
+            "Zwei Vorteile nennen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اذكر ميزتين.",
+          "explain": "يربط الزوج صفتين متساويتين في الوظيفة.",
+          "hints": [
+            "اذكر ميزتين"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Halle ist {{1}}.",
+      "blanks": [
+        [
+          "zwar klein, aber gut ausgestattet"
+        ]
+      ],
+      "id": "b2-konnektoren-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Eine Einschränkung formulieren.",
+          "explain": "Zwar räumt einen Punkt ein, aber führt den Gegengrund an.",
+          "hints": [
+            "Eine Einschränkung formulieren"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اذكر تحفظًا ثم نقطة مقابلة.",
+          "explain": "تقرّ zwar بالنقطة الأولى، وتقدّم aber النقطة المقابلة.",
+          "hints": [
+            "اذكر تحفظًا ثم نقطة مقابلة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Eintritt ist {{1}}.",
+      "blanks": [
+        [
+          "weder teuer noch umständlich zu buchen"
+        ]
+      ],
+      "id": "b2-konnektoren-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Beide Punkte verneinen.",
+          "explain": "Weder … noch verneint beide Merkmale bereits allein.",
+          "hints": [
+            "Beide Punkte verneinen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. انفِ النقطتين.",
+          "explain": "ينفي هذا الزوج الصفتين دون نفي إضافي.",
+          "hints": [
+            "انفِ النقطتين"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Verein bietet nicht nur Kurse an, {{1}} organisiert auch Turniere.",
+      "blanks": [
+        [
+          "sondern"
+        ]
+      ],
+      "id": "b2-konnektoren-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Nach nicht nur folgt hier sondern … auch.",
+          "hints": [
+            "Ergänzung eines zweiten Angebots"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يقابل nicht nur التركيب sondern … auch.",
+          "hints": [
+            "إضافة عرض ثانٍ"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "{{1}} häufiger wir üben, desto leichter fällt uns die Bewegung.",
+      "blanks": [
+        [
+          "Je"
+        ]
+      ],
+      "id": "b2-konnektoren-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Je leitet den Vergleich mit dem Verb am Ende ein.",
+          "hints": [
+            "Zwei Größen verändern sich gemeinsam"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تفتتح Je جملة المقارنة التابعة ويأتي الفعل في آخرها.",
+          "hints": [
+            "يتغيّر عاملان معًا"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Der Raum ist nicht nur hell, sondern auch ruhig.",
+        "Der Raum ist nicht nur hell, oder auch ruhig.",
+        "Der Raum ist nicht nur hell, noch auch ruhig."
+      ],
+      "answer": 0,
+      "id": "b2-konnektoren-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Fortsetzung ergänzt einen zweiten Vorteil?",
+          "explain": "Nicht nur … sondern auch zählt zwei Vorteile auf.",
+          "hints": [
+            "Der erste Vorteil bleibt gültig."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ تتمة تضيف ميزة ثانية؟",
+          "explain": "يعدّد الزوج ميزتين.",
+          "hints": [
+            "تبقى الميزة الأولى قائمة."
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Sowohl das Training als auch das Turnier findet statt.",
+        "Weder das Training noch das Turnier findet statt.",
+        "Entweder das Training oder das Turnier findet statt."
+      ],
+      "answer": 1,
+      "id": "b2-konnektoren-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Aussage drückt aus, dass beide Termine ausfallen?",
+          "explain": "Weder … noch verneint beide Termine.",
+          "hints": [
+            "Beide Termine sollen verneint werden."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ قول يعني أن الموعدين أُلغيا؟",
+          "explain": "ينفي الزوج وقوع الموعدين.",
+          "hints": [
+            "انفِ الموعدين."
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Die Halle ist zwar teuer, aber zentral gelegen.",
+      "id": "b2-konnektoren-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Verbinde die Vor- und Nachteile: Die Halle kostet viel. Sie liegt zentral.",
+          "explain": "Zwar nennt den Nachteil und aber den Vorteil.",
+          "hints": [
+            "Räume den Nachteil zuerst ein."
+          ]
+        },
+        "ar": {
+          "prompt": "اربط الميزة والعيب: القاعة غالية وموقعها مركزي.",
+          "explain": "تذكر zwar العيب، وتذكر aber الميزة.",
+          "hints": [
+            "اقبل بالعيب أولًا."
+          ]
+        }
+      }
+    }
+  ]
+}

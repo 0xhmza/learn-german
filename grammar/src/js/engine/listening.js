@@ -1,5 +1,9 @@
+import { currentLevel } from './areas.js';
+
 const MAX_ANSWER = 350;
 export const MAX_PLAYS = 2;
+export const playLimit = scene => scene.maxPlays ?? MAX_PLAYS;
+export const singlePlay = scene => scene.assessment && playLimit(scene) === 1;
 
 const numbers = new Map('zwei drei vier fünf sechs sieben acht neun zehn elf zwölf dreizehn vierzehn fünfzehn sechzehn siebzehn achtzehn neunzehn zwanzig'.split(' ').map((word, i) => [word, String(i + 2)]));
 const words = value => value.normalize('NFC').toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
@@ -26,11 +30,17 @@ export function normalizeListening(raw, scenes) {
     const answers = scene.tasks.map((task, i) => {
       const value = saved.answers[i];
       if (typeof value !== 'string') return '';
-      if (task.options) return ['0', '1', '2'].includes(value) ? value : '';
+      if (task.options) return task.options.some((_, index) => String(index) === value) ? value : '';
       return value.slice(0, MAX_ANSWER);
     });
-    const plays = Number.isInteger(saved.plays) ? Math.max(0, Math.min(MAX_PLAYS, saved.plays)) : 0;
-    runs[id] = { answers, plays, submitted: Boolean(saved.submitted === true && answers.every(answer => answer.trim()) && (!scene.assessment || plays)) };
+    const plays = Number.isInteger(saved.plays) ? Math.max(0, Math.min(playLimit(scene), saved.plays)) : 0;
+    const submitted = saved.submitted === true && answers.every(answer => answer.trim()) && (!scene.assessment || plays > 0);
+    runs[id] = { answers, plays, submitted };
+    if (singlePlay(scene) && plays && !submitted) {
+      const duration = scene.segments.at(-1)?.[1] ?? 0;
+      runs[id].position = Number.isFinite(saved.position) ? Math.max(0, Math.min(duration, saved.position)) : 0;
+      runs[id].audioFinished = saved.audioFinished === true;
+    }
   }
   const clips = {};
   for (const [id, status] of Object.entries(raw?.clips ?? {}).slice(-12000)) {
@@ -39,9 +49,12 @@ export function normalizeListening(raw, scenes) {
   return { runs, clips };
 }
 
+export const chaptersFor = (ctx, level) => (ctx.listeningChapters ?? []).filter(chapter => chapter.level === level);
+export const assessmentFor = (ctx, level) => (ctx.listeningAssessment ?? []).filter(scene => scene.level === level);
+
 export function listeningAssessment(ctx, state) {
   const score = { correct: 0, total: 0 };
-  for (const scene of ctx.listeningAssessment ?? []) {
+  for (const scene of assessmentFor(ctx, currentLevel(state))) {
     const run = state.listening?.runs[scene.id];
     if (!run?.submitted) continue;
     const result = scoreListening(scene, run);

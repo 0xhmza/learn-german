@@ -109,11 +109,17 @@ for (const lang of ['de', 'ar']) {
     const state = freshState(ctx, day);
     const app = fakeApp(ctx, state);
     for (const model of ctx.modelTests.values()) {
+      state.settings.level = model.level ?? 'B1';
       for (const id of ['sprache-1', 'sprache-2']) {
         const section = model.sections.find(part => part.id === id);
         const route = parse(`#model-exams/${model.id}/${id}`, ctx);
         app.route = route;
         const html = modelExams.render(app, route);
+        if (section.placeholder) {
+          assert.match(html, /class="panel exam-placeholder"/, `${model.id} ${id}: placeholder notice`);
+          assert.doesNotMatch(html, /data-drop-gap=|data-exam-item=/);
+          continue;
+        }
         const gaps = id === 'sprache-1' ? /<select data-exam-item="/g : /data-drop-gap="/g;
         assert.equal((html.match(gaps) || []).length, section.items.length, `${model.id} ${id}`);
         assert.doesNotMatch(html, /class="exam-questions"/, `${model.id} ${id}: no separate answer list while working`);
@@ -121,6 +127,7 @@ for (const lang of ['de', 'ar']) {
         assert.ok(!/undefined|NaN|\$\{/.test(html), `${model.id} ${id}: template holes`);
       }
     }
+    state.settings.level = 'B1';
     const model = [...ctx.modelTests.values()][0];
     const section = model.sections.find(part => part.id === 'sprache-2');
     const [first, second] = section.items;

@@ -4,24 +4,28 @@
 import { isScorable, lastReadingResult } from './model-exams.js';
 import { wordList } from './words.js';
 import { CEFR } from '../cefr.js';
+import { inFilter } from '../content.js';
 
 export const AREAS = ['grammar', 'vocab', 'listening', 'writing', 'tests'];
 export const LEVELS = CEFR.map(level => level.id);
 export const DEFAULT_LEVEL = 'B1';
 
 export const currentLevel = state => (LEVELS.includes(state.settings.level) ? state.settings.level : DEFAULT_LEVEL);
-// Only B1 has content so far: the grammar islands, writing tasks and the telc exams.
+export const levelStops = (state, level = currentLevel(state)) => level === DEFAULT_LEVEL ? state.last : state.lastByLevel?.[level];
 export const levelHasContent = level => CEFR.some(info => info.id === level && info.grammar);
+export const examLevel = model => model?.level ?? 'B1';
+export const modelsFor = (ctx, state) => [...ctx.modelTests.values()].filter(model => examLevel(model) === currentLevel(state));
 
 // Which area a route belongs to, for remembering where the learner stopped.
 export function areaOf(route) {
   if (route.view === 'lesson') return 'grammar';
   if (route.view === 'writing' && route.task) return 'writing';
   if (route.view === 'listening-trainer') return route.key && !['methode', 'texte'].includes(route.key) ? 'listening' : null;
-  if (route.view === 'model-exams' && route.key && route.section) return route.section === 'schreiben' ? 'writing' : 'tests';
+  // A part that has no task yet is not a place to come back to.
+  if (route.view === 'model-exams' && route.key && route.section) return route.placeholder ? null : route.section === 'schreiben' ? 'writing' : 'tests';
   if (route.view === 'quiz') {
     if (/^write-/.test(route.key)) return 'writing';
-    if (/^exam-/.test(route.key) || route.key === 'test') return 'tests';
+    if (/^exam-/.test(route.key) || /^(b2-)?test$/.test(route.key)) return 'tests';
   }
   return null;
 }
@@ -29,9 +33,11 @@ export function areaOf(route) {
 export function recordVisit(state, route, day) {
   const area = areaOf(route);
   if (!area) return false;
-  const last = state.last[area];
+  const level = currentLevel(state);
+  const stops = level === DEFAULT_LEVEL ? state.last : ((state.lastByLevel ||= {})[level] ||= {});
+  const last = stops[area];
   if (last?.hash === route.hash && last.day === day) return false;
-  state.last[area] = { hash: route.hash, day };
+  stops[area] = { hash: route.hash, day };
   return true;
 }
 
@@ -46,21 +52,21 @@ export function normalizeLast(raw, isDay) {
 }
 
 export function grammarProgress(ctx, state) {
-  const lessons = [...ctx.lessons.keys()];
-  return { done: lessons.filter(id => state.completed[id]).length, total: lessons.length };
+  const lessons = ctx.route.filter(lesson => inFilter(lesson, currentLevel(state)));
+  return { done: lessons.filter(lesson => state.completed[lesson.id]).length, total: lessons.length };
 }
 
 // Writing tasks: the writing part of every mock exam and the everyday
 // writing task of every grammar island.
 export function writingTasks(ctx, state) {
-  const exams = [...ctx.modelTests.values()].filter(model => model.sections.some(section => section.id === 'schreiben')).map(model => ({
+  const exams = modelsFor(ctx, state).filter(model => model.sections.some(section => section.id === 'schreiben')).map(model => ({
     kind: 'exam', id: model.id, model, hash: `model-exams/${model.id}/schreiben`,
     done: Boolean(state.modelExams[model.id]?.schreiben?.writing?.trim())
   }));
   const everyday = [];
   for (const [id, task] of Object.entries(ctx.learning.islands || {})) {
     const key = `write-${task.lesson}`;
-    if (!ctx.questions.has(key)) continue;
+    if (!ctx.questions.has(key) || !inFilter(ctx.lessons.get(task.lesson), currentLevel(state))) continue;
     const run = state.runs[key];
     const answer = run?.answers?.[key];
     everyday.push({ kind: 'everyday', id, task, key, hash: `practice/${key}`,
@@ -91,7 +97,7 @@ export function modelProgress(model, state) {
 export function testsProgress(ctx, state) {
   let done = 0;
   let total = 0;
-  for (const model of ctx.modelTests.values()) {
+  for (const model of modelsFor(ctx, state)) {
     const progress = modelProgress(model, state);
     done += progress.done;
     total += progress.total;

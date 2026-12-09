@@ -2,29 +2,47 @@ import { dictionaries, getLang, t, num } from '../i18n/index.js';
 import { button, crumbs, de, esc, link, meter, prose } from '../components/html.js';
 import { completionPercent, listingStatus, statusLabel } from '../components/listing.js';
 import { lessonTitle } from '../content.js';
-import { examChoices, examResult, isListening, isMatching, isReading, isScorable, lastReadingResult } from '../engine/model-exams.js';
+import { B2_PACK, TAGS, examChoices, examResult, hasInlineGaps, isListening, isMatching, isPlaceholder, isReading, isScorable, lastReadingResult, modelTags, readySections } from '../engine/model-exams.js';
 import { dropGap, wordChips, mountDragDrop, focusAfterPlacing } from '../components/dragdrop.js';
 import { icons } from '../components/icons.js';
-import { currentLevel, levelHasContent, modelProgress } from '../engine/areas.js';
+import { currentLevel, examLevel, levelHasContent, modelProgress, modelsFor } from '../engine/areas.js';
 import { resumeCard, levelSoonCard } from '../components/widgets.js';
 import { stopFor } from '../components/stops.js';
 import { expectedWords, updateWritingMeter, writingMeter } from '../components/writing-meter.js';
 import { w } from '../i18n/writing.js';
 import { eachLanguage, rememberMistake } from '../engine/mistakes.js';
 import { examFeedback } from '../engine/exam-feedback.js';
+import { archiveExercise, archiveGroup, archiveOverview, officialB2, officialB2Mock, sourcePages } from './exam-archive.js';
 
 const routeFor = (model, section) => `model-exams/${model.id}${section ? `/${section.id}` : ''}`;
-const partTitle = section => t('examPartTitle')[section.id];
-const modelTitle = model => model.title[getLang()];
+const partTitle = section => section.title?.[getLang()] ? esc(section.title[getLang()])
+  : section.id === 'sprechen' ? t('examGroupSpeak') : t('examPartTitle')[section.id];
+const modelTitle = model => model.title?.[getLang()] ?? t('examArchiveExercise', model.archive?.label);
 const modelNumber = model => t('examModel', num(model.number));
 const savedSection = (app, model, section) => app.state.modelExams[model.id]?.[section.id] || {};
-const hasWork = draft => draft.checked || draft.previouslyChecked || draft.writing?.trim() || Object.keys(draft.responses || {}).length;
+const hasWork = draft => draft.checked || draft.previouslyChecked || draft.reviewed || draft.writing?.trim() || Object.keys(draft.responses || {}).length;
 const partsDone = ({ done, total }) => t('examSectionsDone', num(done), num(total));
 const percentLabel = ({ done, total }) => `<bdi dir="ltr">${num(completionPercent(done, total))}%</bdi>`;
+const plain = value => num(value).replace(/[.,٬٫\s]/g, '');
+const tagBadge = tag => `<span class="exam-tag exam-tag-${tag}" title="${esc(t('examTagHelp')[tag])}">${esc(t('examTags')[tag])}</span>`;
+const tagBadges = model => modelTags(model).length ? `<span class="exam-tags">${modelTags(model).map(tagBadge).join('')}</span>` : '';
+
+// Where an exercise comes from: the strongest evidence first, then the
+// community collections it was found in.
+function originPanel(section) {
+  const origin = section.origin;
+  if (!section.tag || !origin) return '';
+  const pages = list => esc(list.length > 2 ? `${list[0]}–${list.at(-1)}` : list.join(', '));
+  const sources = (origin.sources ?? []).map(source => `<li>${tagBadge(source.tag)} <span lang="de" dir="ltr">${esc(source.publisher)}</span>${source.pages?.length ? ` · ${t('examPages', pages(source.pages))}` : ''}<br>
+      <small>${esc(t('examWhy')[source.why] ?? '')}</small></li>`).join('');
+  const reported = origin.reported ? `<li>${tagBadge('reported')} ${t('examOriginReported', num(origin.reported.count), esc(origin.reported.years.map(plain).join(', ')))}
+      <details><summary>${t('examOriginFiles')}</summary><ul lang="de" dir="ltr">${origin.reported.files.map(file => `<li>${esc(file)}</li>`).join('')}</ul></details></li>` : '';
+  return `<details class="panel exam-origin"><summary>${tagBadge(section.tag)} ${t('examOrigin')}</summary><ul>${sources}${reported}</ul></details>`;
+}
 
 export function title(app, route) {
   const model = app.ctx.modelTests.get(route.key);
-  return model ? modelTitle(model) : t('examTrainerTitle');
+  return model ? modelTitle(model) : route.archive ? partTitle({ id: route.archive }) : t(currentLevel(app.state) === 'B2' ? 'examB2Title' : 'examTrainerTitle');
 }
 
 function examCard({ model, done, total, status, writing }) {
@@ -32,13 +50,14 @@ function examCard({ model, done, total, status, writing }) {
   return `<li><a href="#${routeFor(model)}" class="panel exam-card">
     <div class="exam-card-title">
       <p class="study-meta">${modelNumber(model)}</p>
-      <h3>${esc(modelTitle(model))}</h3>
+      <h3>${esc(modelTitle(model))}</h3>${tagBadges(model)}
+      ${model.pack === B2_PACK ? `<p class="study-meta">${t('examPartsReady', num(readySections(model).length), num(model.sections.length))}</p>` : ''}
     </div>
     <span class="exam-card-detail">${listingStatus(status)}${writing ? `<small>${t('taskDraft')}</small>` : ''}</span>
-    <div class="exam-card-progress">
+    ${total ? `<div class="exam-card-progress">
       <span>${partsDone(progress)}<strong>${percentLabel(progress)}</strong></span>
       ${meter(done, total, partsDone(progress))}
-    </div>
+    </div>` : '<div></div>'}
     ${icons.chevron}
   </a></li>`;
 }
@@ -75,19 +94,49 @@ function examChart(exams) {
   </section>`;
 }
 
-function list(app) {
-  const models = [...app.ctx.modelTests.values()].sort((a, b) => a.number - b.number);
+function examEntry(app, model) {
+  const saved = app.state.modelExams[model.id] || {};
+  const { done, total } = modelProgress(model, app.state);
+  const usedSample = app.ctx.learning.examSample?.model === model.id && app.state.listeningSample;
+  const started = done || usedSample || Object.values(saved).some(hasWork);
+  return { model, done, total, status: total && done === total ? 'done' : started ? 'started' : 'new',
+    writing: Boolean(saved.schreiben?.writing?.trim()) };
+}
+
+function b2Catalog(entries, tag) {
+  if (!entries.length) return '';
+  const shown = tag ? entries.filter(({ model }) => modelTags(model).includes(tag)) : entries;
+  const chip = (id, label) => `<a class="exam-filter" href="#model-exams${id ? `/tag-${id}` : ''}" ${(tag ?? '') === id ? 'aria-current="page"' : ''}>${label}</a>`;
+  return `<section class="exam-b2-tests" aria-labelledby="b2-tests-title">
+    <h2 id="b2-tests-title">${t('examB2Tests', num(entries.length))}</h2><p>${t('examB2TestsIntro')}</p>
+    <nav class="exam-filters" aria-label="${esc(t('examFilterNav'))}">${chip('', t('examFilterAll', num(entries.length)))}${TAGS.map(id =>
+      chip(id, `${esc(t('examTags')[id])} (${num(entries.filter(({ model }) => modelTags(model).includes(id)).length)})`)).join('')}</nav>
+    <dl class="exam-tag-help"><dt class="sr-only">${t('examTagsHeading')}</dt>${TAGS.map(id => `<dd>${tagBadge(id)} ${esc(t('examTagHelp')[id])}</dd>`).join('')}</dl>
+    <ul class="exam-catalog">${shown.map(examCard).join('')}</ul>
+  </section>`;
+}
+
+function list(app, route) {
   const level = currentLevel(app.state);
+  const models = modelsFor(app.ctx, app.state).filter(model => !model.archive).sort((a, b) => a.number - b.number);
   const head = `<header class="page-head exam-intro"><h1>${t('examTrainerTitle')}</h1><p>${t('examTrainerIntro')}</p></header>`;
+  if (level === 'B2') {
+    const stop = stopFor(app, 'tests');
+    const entries = models.map(model => examEntry(app, model));
+    return `<section class="exam-b2-hero">
+      <div><h1>${de('telc Deutsch B2')}</h1><p>${t('examB2Intro')}</p>
+        <a href="${officialB2Mock}" class="btn primary">${t('examOfficialMock')}</a></div>
+      <section class="exam-format" aria-labelledby="exam-format-title"><h2 id="exam-format-title"><a href="${officialB2}" target="_blank" rel="noopener">${t('examOfficialFormat')}</a></h2>
+        <ul>${['examB2ReadTime', 'examB2HearTime', 'examB2WriteTime', 'examB2SpeakTime'].map(key => `<li>${t(key)}</li>`).join('')}</ul>
+      </section>
+    </section>
+    ${stop ? resumeCard({ stop }) : ''}
+    <ul class="exam-catalog">${entries.filter(({ model }) => model.pack !== B2_PACK).map(examCard).join('')}</ul>
+    ${b2Catalog(entries.filter(({ model }) => model.pack === B2_PACK), route?.tag)}
+    ${archiveOverview(app)}`;
+  }
   if (!levelHasContent(level) || !models.length) return head + levelSoonCard();
-  const exams = models.map(model => {
-    const saved = app.state.modelExams[model.id] || {};
-    const { done, total } = modelProgress(model, app.state);
-    const usedSample = app.ctx.learning.examSample?.model === model.id && app.state.listeningSample;
-    const started = done || usedSample || Object.values(saved).some(hasWork);
-    return { model, done, total, status: total && done === total ? 'done' : started ? 'started' : 'new',
-      writing: Boolean(saved.schreiben?.writing?.trim()) };
-  });
+  const exams = models.map(model => examEntry(app, model));
   const stop = stopFor(app, 'tests');
   return `${head}${examChart(exams)}
     <section aria-labelledby="exam-catalog-title">
@@ -98,16 +147,21 @@ function list(app) {
     <p class="study-followup"><a href="https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/" target="_blank" rel="noopener">${t('officialExam')}</a></p>`;
 }
 
-const groups = [['lesen', 'examGroupRead'], ['sprache', 'examGroupLang'], ['hoeren', 'examGroupListen'], ['schreiben', 'examGroupWrite']];
+const groups = [['lesen', 'examGroupRead'], ['sprache', 'examGroupLang'], ['hoeren', 'examGroupListen'], ['schreiben', 'examGroupWrite'], ['sprechen', 'examGroupSpeak']];
 
 function menu(app, model, current, sample) {
-  return `<nav class="exam-menu" ${current ? '' : 'data-listing'} aria-label="${t('examParts')}">${groups.map(([prefix, label]) => `
-    <section class="exam-menu-section">${prefix === 'schreiben' ? '' : `<h2>${t(label)}</h2>`}<ul>${model.sections.filter(section => section.id.startsWith(prefix)).map(section => {
+  return `<nav class="exam-menu" ${current ? '' : 'data-listing'} aria-label="${t('examParts')}">${groups.map(([prefix, label]) => {
+    const sections = model.sections.filter(section => section.id.startsWith(prefix));
+    if (!sections.length) return '';
+    return `<section class="exam-menu-section">${sections.length > 1 ? `<h2>${t(label)}</h2>` : ''}<ul>${sections.map(section => {
       const draft = savedSection(app, model, section);
-      const status = draft.checked || draft.previouslyChecked || lastReadingResult(section, draft) ? 'done' : hasWork(draft) ? 'started' : 'new';
+      const status = draft.checked || draft.previouslyChecked || draft.reviewed || lastReadingResult(section, draft) ? 'done' : hasWork(draft) ? 'started' : 'new';
+      const note = isPlaceholder(section) ? `<small>${t('examSoon')}</small>`
+        : !current ? listingStatus(status) : status !== 'new' ? `<small>${t(status === 'done' ? 'examChecked' : 'examInProgress')}</small>` : '';
       return `<li><a href="#${routeFor(model, section)}" ${current === section.id ? 'aria-current="location"' : ''}>
-        <span>${partTitle(section)}</span>${!current ? listingStatus(status) : status !== 'new' ? `<small>${t(status === 'done' ? 'examChecked' : 'examInProgress')}</small>` : ''}</a></li>`;
-    }).join('')}</ul></section>`).join('')}
+        <span>${partTitle(section)}</span>${note}</a></li>`;
+    }).join('')}</ul></section>`;
+  }).join('')}
     ${sample ? `<section class="exam-menu-section"><h2>${t('independentExam')}</h2><ul>
       ${[['audio-practice', 'listeningSample'], ['speaking-practice', 'speakingSample']].map(([id, label]) =>
         `<li><a href="#${routeFor(model, { id })}" ${current === id ? 'aria-current="location"' : ''}>${t(label)}</a></li>`).join('')}
@@ -115,14 +169,17 @@ function menu(app, model, current, sample) {
 }
 
 export function render(app, route) {
+  if (route.archive && currentLevel(app.state) === 'B2') return archiveGroup(app, route.archive);
   const model = app.ctx.modelTests.get(route.key);
-  if (!model) return list(app);
+  if (!model) return list(app, route);
+  if (examLevel(model) !== currentLevel(app.state)) return levelSoonCard('h1');
   const section = model.sections.find(part => part.id === route.section);
+  if (model.archive) return archiveExercise(app, model, section ?? model.sections[0], renderPart, renderItem);
   const sample = app.ctx.learning.examSample?.model === model.id ? app.ctx.learning.examSample : null;
   const sampleRoute = route.section === 'audio-practice' || route.section === 'speaking-practice';
   const name = esc(modelTitle(model));
   const navigation = menu(app, model, route.section, sample);
-  const writing = section?.id === 'schreiben';
+  const writing = section?.id === 'schreiben' && !isPlaceholder(section);
   const heading = section ? partTitle(section) : sampleRoute ? t(route.section === 'audio-practice' ? 'listeningSample' : 'speakingSample') : name;
   const layout = writing
     ? `<details class="exam-writing-navigation">
@@ -131,17 +188,18 @@ export function render(app, route) {
       </details>
       ${renderWriting(app, model, section, sample)}`
     : `<div class="exam-layout ${section || sampleRoute ? 'with-part' : ''}">${navigation}
-      ${section ? renderPart(app, model, section) : sampleRoute && sample ? renderSample(route.section, sample, app.ctx.examAudio) : `<div class="actions">${link(routeFor(model, model.sections[0]), t('startHere'), 'primary')}${savedSection(app, model, { id: 'schreiben' }).writing?.trim() ? link(`${routeFor(model)}/schreiben`, t('resumeWriting')) : ''}</div>`}</div>`;
+      ${section?.speaking ? renderSpeaking(section) : section ? renderPart(app, model, section) : sampleRoute && sample ? renderSample(route.section, sample, app.ctx.examAudio) : `<div class="actions">${link(routeFor(model, model.sections[0]), t('startHere'), 'primary')}${savedSection(app, model, { id: 'schreiben' }).writing?.trim() ? link(`${routeFor(model)}/schreiben`, t('resumeWriting')) : ''}</div>`}</div>`;
   return `${crumbs([writing ? ['schreiben', t('navWriting')] : ['model-exams', t('examTrainerNav')], [section || sampleRoute ? routeFor(model) : null, name], ...(section || sampleRoute ? [[null, heading]] : [])])}
     <section class="simple-banner practice-head${writing ? ' exam-writing-heading' : ''}"><h1>${heading}</h1>
-      <p>${section || sampleRoute ? `${modelNumber(model)} · ${name}` : modelNumber(model)}</p></section>
+      <p>${section || sampleRoute ? `${modelNumber(model)} · ${name}` : modelNumber(model)}</p>${section ? '' : tagBadges(model)}</section>
     ${layout}`;
 }
 
 function renderWriting(app, model, section, sample) {
   const { intro, greeting, body, closing, instruction, points, notes } = section.writing;
   const reply = savedSection(app, model, section).writing || '';
-  const expected = sample ? expectedWords({ model: sample.writingReply.join(' ') }) : 100;
+  const expected = section.writing.words ?? (sample ? expectedWords({ model: sample.writingReply.join(' ') }) : 100);
+  const example = section.writing.example ?? sample?.writingReply;
   return `<div class="exam-writing-workspace">
     <div class="exam-writing-grid">
       <section class="panel exam-writing-source" aria-labelledby="exam-writing-message-title">
@@ -149,9 +207,9 @@ function renderWriting(app, model, section, sample) {
         <div lang="de" dir="ltr">
           <p class="exam-writing-intro">${esc(intro)}</p>
           <blockquote class="exam-writing-message">
-            <p>${esc(greeting)}</p>
+            ${greeting ? `<p>${esc(greeting)}</p>` : ''}
             ${body.map(paragraph => `<p>${esc(paragraph)}</p>`).join('')}
-            <p class="exam-writing-closing">${closing.map(esc).join('<br>')}</p>
+            ${closing?.length ? `<p class="exam-writing-closing">${closing.map(esc).join('<br>')}</p>` : ''}
           </blockquote>
         </div>
       </section>
@@ -177,9 +235,18 @@ ${esc(reply)}</textarea>
     </div>
     <details class="panel writing-review"><summary>${t('writingReview')}</summary>
       <ul>${t('writingCriteria').map(criterion => `<li>${esc(criterion)}</li>`).join('')}</ul>
-      ${sample ? `<details><summary>${t('writingExample')}</summary><div lang="de" dir="ltr">${sample.writingReply.map(paragraph => `<p>${esc(paragraph)}</p>`).join('')}</div></details>` : ''}
+      ${example ? `<details><summary>${t('writingExample')}</summary><div lang="de" dir="ltr">${example.map(paragraph => `<p>${esc(paragraph)}</p>`).join('')}</div></details>` : ''}
     </details>
+    ${originPanel(section)}
   </div>`;
+}
+
+function renderSpeaking(section) {
+  return `<section class="panel exam-sample">
+    <p>${t('examSpeakingHelp')}</p>
+    <ol lang="de" dir="ltr">${section.speaking.map(task =>
+      `<li><h2>${esc(task.title)}</h2><p>${esc(task.prompt)}</p></li>`).join('')}</ol>
+  </section>`;
 }
 
 function renderSample(part, sample, audioSource) {
@@ -196,18 +263,17 @@ function renderSample(part, sample, audioSource) {
     <details><summary>${t('examTranscript')}</summary><p lang="de" dir="ltr">${esc(transcript)}</p></details></section>`;
 }
 
-const isGapText = section => section.id.startsWith('sprache-');
-
 // The text of a part. In Sprachbausteine the gaps are filled in place: part 1
 // with a dropdown per gap, part 2 by dragging words from the list.
 function renderPassage(section, responses = {}, checked = false) {
-  const gapText = isGapText(section);
+  const gapText = hasInlineGaps(section);
   const gap = number => {
     const item = section.items.find(entry => entry.number === number);
     if (!gapText || !item) return `<strong class="exam-gap">${num(number)}</strong>`;
     const choices = examChoices(section, item);
     const value = responses[number];
     if (checked) {
+      if (!isScorable(section, item)) return `<span class="exam-gap" title="${esc(t('examNotScored'))}">${num(number)}</span>`;
       const right = value === item.answer;
       return `<button type="button" class="exam-filled ${right ? 'good' : 'bad'}" data-action="exam-explain" data-gap="${number}"
         aria-controls="exam-feedback-${number}" aria-label="${esc(`${t('blank', num(number))} · ${choices[item.answer]} · ${t('examWhy')}`)}">
@@ -242,33 +308,45 @@ function renderVariants(section) {
 }
 
 function renderPart(app, model, section) {
+  if (isPlaceholder(section)) {
+    return `<div class="exam-part"><section class="panel exam-placeholder"><h2>${t('examPlaceholderTitle')}</h2><p>${t('examPlaceholderHelp')}</p></section></div>`;
+  }
   const draft = savedSection(app, model, section);
   const listening = isListening(section);
-  const gapText = isGapText(section);
+  const gapText = hasInlineGaps(section);
   const draftResponses = draft.responses || {};
   const passage = renderPassage(section, draftResponses, draft.checked && examResult(section, draftResponses).total > 0);
   const used = new Set(Object.values(draftResponses));
-  const bank = section.choices && gapText && !draft.checked
+  const bank = section.worksheet ? '' : section.choices && gapText && !draft.checked
     ? wordChips(Object.entries(section.choices).map(([value, label]) => [value, label, used.has(value)]), t('wordBank'))
     : section.choices ? `<ul class="exam-bank" lang="de" dir="ltr">${Object.entries(section.choices).map(([value, label]) => `<li><b>${value.toUpperCase()}</b> ${esc(label)}</li>`).join('')}</ul>` : '';
   const { responses = {} } = draft;
   const score = examResult(section, responses);
   const checked = score.total > 0 && draft.checked;
   const exercise = `${gapText ? (checked ? `<div class="exam-questions exam-gap-feedback"><h3>${t('examWhy')}</h3>
-    ${section.items.map(item => renderGapFeedback(app, model, section, item, responses)).join('')}</div>` : '')
+    ${section.items.filter(item => isScorable(section, item)).map(item => renderGapFeedback(app, model, section, item, responses)).join('')}</div>` : '')
     : `<div class="exam-questions">${section.items.map(item => renderItem(section, item, responses, checked)).join('')}</div>`}
     ${score.total ? `<div class="actions study-actions">${button(checked ? 'exam-edit' : 'exam-check', t(checked ? 'examPracticeAgain' : 'examCheck'), 'primary')}</div>` : ''}`;
   const tip = section.ads ? 'examMatchAds' : 'examMatchHelp';
+  const result = checked ? `<h2 id="exam-result" tabindex="-1">${t('examScore', num(score.correct), num(score.total))}</h2>` : '';
+  const reader = section.worksheet ? sourcePages(section.worksheet.pages, section.worksheet.edition)
+    : section.ads ? renderAds(section.ads)
+    : isReading(section) && passage ? `<section class="panel exam-reading" aria-label="${esc(t('examReadingPassage'))}">${bank}<div class="exam-passage" lang="de" dir="ltr">${passage}</div></section>` : '';
   return `<div class="exam-part">
-      ${listening ? `<p class="notice">${t('examNoAudio')}</p>` : ''}
+      ${section.partialBank ? `<p class="notice">${t('examPartialBank', num(Object.keys(section.choices).length))}</p>` : ''}
+      ${section.audio ? `<audio controls preload="metadata" aria-label="${esc(partTitle(section))}" src="${esc(section.audio)}"></audio>`
+        : listening ? `<p class="notice">${t('examNoAudio')}</p>` : ''}
       ${isMatching(section) && !checked && !gapText ? `<p class="study-meta">${t(tip)}</p>` : ''}
-      ${section.ads ? renderAds(section.ads) : ''}
-      <section class="panel exam-paper">
-        ${checked ? `<h2 id="exam-result" tabindex="-1">${t('examScore', num(score.correct), num(score.total))}</h2>` : ''}
-        ${gapText && !checked && isMatching(section) ? `<div class="drag-layout">${bank}<div class="exam-passage gap-text" lang="de" dir="ltr">${passage}</div></div>${exercise}`
-          : `${passage ? `<div class="exam-passage ${gapText ? 'gap-text' : ''}" lang="de" dir="ltr">${passage}</div>` : ''}${bank}${exercise}`}
-      </section>
+      ${reader ? `${!checked ? `<div class="exam-jump">${button('exam-goto-sheet', t('examToSheet'), 'quiet')}</div>` : ''}
+        <div class="exam-workspace"><div id="exam-task-text" tabindex="-1">${reader}</div>
+        <section class="panel exam-paper" id="exam-answer-sheet" tabindex="-1">${result || `<h2>${t('examAnswerSheet')}</h2>`}
+          ${!checked ? `<div class="exam-jump">${button('exam-goto-text', t('examToText'), 'quiet')}</div>` : ''}${exercise}</section></div>`
+        : `<section class="panel exam-paper">${result}
+          ${gapText && !checked && isMatching(section) ? `<div class="drag-layout">${bank}<div class="exam-passage gap-text" lang="de" dir="ltr">${passage}</div></div>${exercise}`
+            : `${passage ? `<div class="exam-passage ${gapText ? 'gap-text' : ''}" lang="de" dir="ltr">${passage}</div>` : ''}${bank}${exercise}`}
+        </section>`}
       ${renderVariants(section)}
+      ${originPanel(section)}
     </div>`;
 }
 
@@ -296,20 +374,28 @@ function renderItem(section, item, responses, checked) {
   const id = `exam-question-${item.number}`;
   const choices = examChoices(section, item);
   const value = responses[item.number];
-  const formatChoice = (code, label) => code === 'x' ? `X · ${t('examNoAd')}` : `${code.toUpperCase()} · ${label}`;
+  const formatChoice = (code, label) => code === 'x' ? `X · ${t('examNoAd')}` : label ? `${code.toUpperCase()} · ${label}` : code.toUpperCase();
   const choiceText = code => code === 'x' ? `<bdi dir="ltr">X</bdi> · ${t('examNoAd')}` : de(formatChoice(code, choices[code]));
   const correct = value === item.answer;
   return `<section class="exam-item" aria-labelledby="${id}">
     <h3 id="${id}"><bdi class="exam-number">${num(item.number)}</bdi>
-      ${item.prompt ? `<span lang="de" dir="ltr">${esc(item.prompt)}</span>` : t('blank', num(item.number))}</h3>
+      ${item.prompt ? `<span lang="de" dir="ltr">${esc(item.prompt)}</span>` :
+        `<span class="${section.scanOnly || section.worksheet ? 'sr-only' : ''}">${t(section.scanOnly || section.worksheet ? 'examQuestionLabel' : 'blank', num(item.number))}</span>`}</h3>
     ${!checked ? `<select data-exam-item="${item.number}" name="exam-item-${item.number}" aria-labelledby="${id}" lang="de" dir="ltr">
       <option value="" lang="${getLang()}" dir="auto">${esc(t('examChoose'))}</option>${Object.entries(choices).map(([code, label]) => {
         const disabled = isMatching(section) && code !== 'x' && Object.entries(responses).some(([n, answer]) => Number(n) !== item.number && code === answer);
         return `<option value="${esc(code)}" ${code === 'x' ? `lang="${getLang()}" dir="auto"` : ''} ${value === code ? 'selected' : ''} ${disabled ? 'disabled' : ''}>${esc(formatChoice(code, label))}</option>`;
-      }).join('')}</select>` : `<div class="exam-mark ${correct ? 'good' : 'bad'}">
+      }).join('')}</select>` : !isScorable(section, item) ? `<div class="exam-mark">
+      <strong>${t('examNotScored')}</strong>
+      ${item.printedAnswer ? `<p>${t('examPrintedAnswer')} · ${choiceText(item.printedAnswer)}</p>` : ''}
+      ${item.explain ? `<p lang="de" dir="ltr">${esc(item.explain)}</p>` : ''}
+      </div>` : `<div class="exam-mark ${correct ? 'good' : 'bad'}">
       <strong>${t(correct ? 'examRight' : value ? 'examWrong' : 'examUnanswered')}</strong>
       ${value && !correct ? `<p>${t('yourAnswer')} · ${choiceText(value)}</p>` : ''}
-      <p>${t('examCorrectAnswer')} · ${choiceText(item.answer)}</p></div>`}</section>`;
+      <p>${t('examCorrectAnswer')} · ${choiceText(item.answer)}</p>
+      ${item.printedAnswer && item.printedAnswer !== item.answer ? `<p>${t('examPrintedAnswer')} · ${choiceText(item.printedAnswer)}</p>` : ''}
+      ${item.explain ? `<p lang="de" dir="ltr">${esc(item.explain)}</p>` : ''}
+    </div>`}</section>`;
 }
 
 function updateDraft(app, change) {
@@ -359,7 +445,7 @@ function check(app, checked) {
         const ruleLesson = feedback && app.ctx.lessons.get(feedback.lesson);
         const guide = feedback && app.ctx.examFeedback.guides[feedback.lesson];
         rememberMistake(state, app.day(), {
-          source: 'exam', topic: feedback?.lesson ?? section.id, id: `${exam.id}-${item.number}`, level: 'B1',
+          source: 'exam', topic: feedback?.lesson ?? section.id, id: `${exam.id}-${item.number}`, level: examLevel(exam),
           title: ruleLesson ? eachLanguage(lang => lessonTitle(ruleLesson, lang)) : guide ? { de: guide.title[0], ar: guide.title[1] }
             : eachLanguage(lang => dictionaries[lang].examPartTitle[section.id]), prompt,
           choices: Object.keys(choices).map(label), answer: label(item.answer), actual: label(response), href: routeFor(exam, section),
@@ -387,6 +473,13 @@ export const actions = {
   },
   'exam-check': app => check(app, true),
   'exam-edit': app => check(app, false),
+  'exam-goto-sheet': () => document.querySelector('#exam-answer-sheet')?.focus(),
+  'exam-goto-text': () => document.querySelector('#exam-task-text')?.focus(),
+  'exam-self-review'(app) {
+    updateDraft(app, draft => { draft.reviewed = !draft.reviewed; });
+    app.rerender();
+    document.querySelector('[data-action="exam-self-review"]')?.focus({ preventScroll: true });
+  },
   'check-listening-sample'(app) {
     const items = app.ctx.learning.examSample.listening.items;
     const answers = items.map((item, i) => document.querySelector(`[name="listening-${i}"]:checked`)?.value);
@@ -422,7 +515,7 @@ export function mount(app, root, route) {
   if (editor) updateWritingMeter(editor);
   const model = app.ctx.modelTests.get(route.key);
   const section = model?.sections.find(part => part.id === route.section);
-  if (!section || !isGapText(section) || !isMatching(section)) return null;
+  if (!section || section.scanOnly || !hasInlineGaps(section) || !isMatching(section)) return null;
   const write = (key, value, keyboard) => {
     updateDraft(app, draft => {
       const responses = draft.responses ||= {};

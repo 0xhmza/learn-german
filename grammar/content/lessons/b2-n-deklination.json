@@ -1,0 +1,382 @@
+{
+  "id": "b2-n-deklination",
+  "level": "B2.1",
+  "island": "b2-lektion-6",
+  "order": 1,
+  "prereqs": [],
+  "emoji": "🌍",
+  "german": "n-Deklination",
+  "source": {
+    "lektion": 6,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Nominativ Singular",
+    "Stamm",
+    "andere Fälle + n oder en"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Wir fragen"
+        ],
+        [
+          "hl",
+          "den Experten"
+        ],
+        [
+          "n",
+          "nach seiner Einschätzung."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die Firma verhandelt mit"
+        ],
+        [
+          "hl",
+          "einem Lieferanten"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die Adresse"
+        ],
+        [
+          "hl",
+          "des Kunden"
+        ],
+        [
+          "n",
+          "ist veraltet."
+        ]
+      ]
+    }
+  ],
+  "example": "Wir fragen den Experten nach seiner Einschätzung.",
+  "stepExamples": [
+    "Wir fragen den Experten nach seiner Einschätzung.",
+    "Die Firma verhandelt mit einem Lieferanten.",
+    "Die Adresse des Kunden ist veraltet."
+  ],
+  "pitfallPair": "Wir fragen den Experte nach seiner Einschätzung. → Wir fragen den Experten nach seiner Einschätzung.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "n-Deklination",
+      "lead": "Erkenne schwache maskuline Nomen und verwende ihre Endungen in authentischen Verbindungen.",
+      "steps": [
+        {
+          "text": "Akkusativ Singular",
+          "why": "Experte bekommt im Akkusativ die Endung -n."
+        },
+        {
+          "text": "Dativ Singular",
+          "why": "Das Nomen Lieferant erhält im Dativ die Endung -en."
+        },
+        {
+          "text": "Genitiv Singular",
+          "why": "Kunde endet im Genitiv auf -n, der Artikel lautet des."
+        }
+      ],
+      "explain": [
+        "Teilnehmende ist ein substantiviertes Partizip und folgt der Adjektivdeklination."
+      ],
+      "pitfall": "Experte bekommt im Akkusativ die Endung -n.",
+      "recall": [
+        "Wie lautet der Akkusativ von der Experte?",
+        "`den Experten`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "تصريف الأسماء المذكرة الضعيفة",
+      "lead": "ميّز الأسماء المذكرة الضعيفة واستعمل نهاياتها في تعابير طبيعية.",
+      "steps": [
+        {
+          "text": "أكوزاتيف المفرد",
+          "why": "تُضاف -n إلى Experte في الأكوزاتيف."
+        },
+        {
+          "text": "داتيف المفرد",
+          "why": "تُضاف -en إلى Lieferant في الداتيف."
+        },
+        {
+          "text": "المضاف إليه المفرد",
+          "why": "تُضاف -n إلى Kunde وأداة التعريف des."
+        }
+      ],
+      "explain": [
+        "Teilnehmende اسم فاعل مستعمل اسمًا ويتبع تصريف الصفات."
+      ],
+      "pitfall": "تُضاف -n إلى Experte في الأكوزاتيف.",
+      "recall": [
+        "ما صيغة الأكوزاتيف لـ der Experte؟",
+        "`den Experten`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "نسأل الخبير عن تقييمه."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Wir fragen {{1}} nach seiner Einschätzung.",
+      "blanks": [
+        [
+          "den Experten"
+        ]
+      ],
+      "id": "b2-n-deklination-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Akkusativ Singular.",
+          "explain": "Experte bekommt im Akkusativ die Endung -n.",
+          "hints": [
+            "Akkusativ Singular"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. أكوزاتيف المفرد.",
+          "explain": "تُضاف -n إلى Experte في الأكوزاتيف.",
+          "hints": [
+            "أكوزاتيف المفرد"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Firma verhandelt mit {{1}}.",
+      "blanks": [
+        [
+          "einem Lieferanten"
+        ]
+      ],
+      "id": "b2-n-deklination-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Dativ Singular.",
+          "explain": "Das Nomen Lieferant erhält im Dativ die Endung -en.",
+          "hints": [
+            "Dativ Singular"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. داتيف المفرد.",
+          "explain": "تُضاف -en إلى Lieferant في الداتيف.",
+          "hints": [
+            "داتيف المفرد"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Adresse {{1}} ist veraltet.",
+      "blanks": [
+        [
+          "des Kunden"
+        ]
+      ],
+      "id": "b2-n-deklination-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Genitiv Singular.",
+          "explain": "Kunde endet im Genitiv auf -n, der Artikel lautet des.",
+          "hints": [
+            "Genitiv Singular"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. المضاف إليه المفرد.",
+          "explain": "تُضاف -n إلى Kunde وأداة التعريف des.",
+          "hints": [
+            "المضاف إليه المفرد"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Alle {{1}} erhalten eine Bestätigung.",
+      "blanks": [
+        [
+          "Teilnehmenden"
+        ]
+      ],
+      "id": "b2-n-deklination-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Eine ähnliche Form unterscheiden.",
+          "explain": "Teilnehmende ist ein substantiviertes Partizip und folgt der Adjektivdeklination.",
+          "hints": [
+            "Eine ähnliche Form unterscheiden"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. ميّز صيغة مشابهة.",
+          "explain": "Teilnehmende اسم فاعل مستعمل اسمًا ويتبع تصريف الصفات.",
+          "hints": [
+            "ميّز صيغة مشابهة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir danken dem {{1}} für seine Hinweise. (Kollege)",
+      "blanks": [
+        [
+          "Kollegen"
+        ]
+      ],
+      "id": "b2-n-deklination-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Im Dativ Singular wird Kollege zu Kollegen.",
+          "hints": [
+            "Nach danken steht der Dativ."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تتحوّل Kollege إلى Kollegen في الداتيف.",
+          "hints": [
+            "يأتي الداتيف بعد danken."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Fragen des {{1}} waren sehr genau. (Journalist)",
+      "blanks": [
+        [
+          "Journalisten"
+        ]
+      ],
+      "id": "b2-n-deklination-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Journalist gehört zu den schwachen maskulinen Nomen auf -ist.",
+          "hints": [
+            "Genitiv nach des"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "ينتمي Journalist إلى الأسماء المذكرة الضعيفة المنتهية بـ -ist.",
+          "hints": [
+            "المضاف إليه بعد des"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "mit dem Lehrer",
+        "mit dem Student",
+        "mit dem Zeuge"
+      ],
+      "answer": 0,
+      "id": "b2-n-deklination-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welches Nomen bleibt in diesem Dativ ohne zusätzliche Endung?",
+          "explain": "Lehrer ist stark. Die anderen Formen lauten Studenten und Zeugen.",
+          "hints": [
+            "Vergleiche die Wörter im Nominativ."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ اسم يبقى بلا نهاية إضافية في الداتيف؟",
+          "explain": "Lehrer اسم قوي، والصيغتان الأخريان Studenten وZeugen.",
+          "hints": [
+            "قارن الكلمات في الرفع."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir berücksichtigen die Meinung des {{1}}. (Kandidat)",
+      "blanks": [
+        [
+          "Kandidaten"
+        ]
+      ],
+      "id": "b2-n-deklination-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Kandidat wird im Genitiv Singular zu Kandidaten.",
+          "hints": [
+            "Kandidat gehört zur schwachen Gruppe."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تتحوّل Kandidat إلى Kandidaten في المضاف إليه.",
+          "hints": [
+            "Kandidat من مجموعة الأسماء الضعيفة."
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Wir haben dem Kunden den Liefertermin bestätigt.",
+      "id": "b2-n-deklination-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Setze der Kunde in den Dativ und verwende die Form in einem Satz über eine Lieferung.",
+          "explain": "Kunden hat im Dativ die Endung -n.",
+          "hints": [
+            "Nutze jemandem etwas bestätigen."
+          ]
+        },
+        "ar": {
+          "prompt": "ضع der Kunde في الداتيف واستعمل الصيغة في جملة عن التسليم.",
+          "explain": "تنتهي Kunden بـ -n في الداتيف.",
+          "hints": [
+            "استعمل jemandem etwas bestätigen."
+          ]
+        }
+      }
+    }
+  ]
+}

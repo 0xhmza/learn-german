@@ -39,11 +39,16 @@ export const vocab = {
       meta: `${t('lastOn', formatDay(last.day, 'long'))} · ${t('wordsSavedCount', num(words))}`,
       action: ''
     } }) : '';
+    const decks = currentLevel(app.state) === 'B2' ? app.ctx.flash.decks.filter(deck => deck.id.startsWith('b2-wortschatz-')) : [];
+    const courseVocab = decks.length ? `<section class="study-followup" aria-labelledby="b2-vocab-heading"><h2 id="b2-vocab-heading">${t('b2CourseVocab')}</h2>
+      <div class="archive-groups">${decks.map(deck => `<a href="#karten/${deck.id}" class="panel exam-card">
+        <div><p class="study-meta">${t('roadmapChapter', num(Number(deck.id.split('-').at(-1))))}</p>
+        <h3>${esc(deck.title[getLang()])}</h3></div>${icons.chevron}</a>`).join('')}</div></section>` : '';
     return `<section class="area-hero sky">
       <span class="area-icon" aria-hidden="true">${icons.vocab}</span><div><h1>${t('navVocab')}</h1></div>
     </section>
-    ${resume}${myWords(app)}
-    <p class="actions">${link('karten', t('fcTitle'), 'primary')}${levelHasContent(currentLevel(app.state)) ? link('cards', t('vocabBridge'), 'secondary') : ''}</p>`;
+    ${courseVocab}${resume}${myWords(app)}
+    <p class="actions">${link('karten', t('fcTitle'), 'primary')}${levelHasContent(currentLevel(app.state)) ? link('cards', t(decks.length ? 'cardsTitle' : 'vocabBridge'), 'secondary') : ''}</p>`;
   },
   actions: {
     'word-remove'(app, target) {
@@ -79,7 +84,7 @@ function writingPage(app, route) {
   const lang = getLang();
   const level = currentLevel(state);
   if (!levelHasContent(level)) return `<div class="writing-course">${writingCourse.cover()}${levelSoonCard()}</div>`;
-  if (route?.key && ctx.writingCourse) return writingCourse.renderPage(app, route);
+  if (route?.key && ctx.writingCourse && level === 'B1') return writingCourse.renderPage(app, route);
   const { exams, everyday } = writingTasks(ctx, state);
   const progress = writingProgress(ctx, state);
   const percent = Math.round((progress.done / Math.max(1, progress.total)) * 100);
@@ -107,8 +112,8 @@ function writingPage(app, route) {
         ${link(task.hash, t(task.done ? 'resumeWriting' : 'startHere'), task.done ? 'quiet' : 'secondary')}
       </li>`).join('')}</ul>
     </section>`;
-  if (ctx.writingCourse) return writingCourse.landing(app, library);
-  return `<div class="writing-course">${writingCourse.cover()}
+  if (ctx.writingCourse && level === 'B1') return writingCourse.landing(app, library);
+  return `<div class="writing-course">${level === 'B2' ? `<section class="page-head"><h1>${t('navWriting')} · B2</h1></section>` : writingCourse.cover()}
     ${resumeCard({ stop: stopFor(app, 'writing'), empty: startOpen ?? { title: t('studyCaughtUp') } })}
     <div class="area-progress"><span>${t('writingDone', num(progress.done), num(progress.total))}</span><span class="bar" aria-hidden="true"><i style="inline-size:${percent}%"></i></span></div>${library}</div>`;
 }

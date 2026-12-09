@@ -1,0 +1,382 @@
+{
+  "id": "b2-plusquamperfekt",
+  "level": "B2.1",
+  "island": "b2-lektion-4",
+  "order": 2,
+  "prereqs": [],
+  "emoji": "🚆",
+  "german": "Plusquamperfekt und zeitliche Abfolge",
+  "source": {
+    "lektion": 4,
+    "kind": "toc"
+  },
+  "pattern": [
+    "hatte oder war",
+    "Partizip II",
+    "späteres Ereignis"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Als wir ankamen,"
+        ],
+        [
+          "hl",
+          "war der Zug schon abgefahren"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Nachdem sie"
+        ],
+        [
+          "hl",
+          "die Unterkunft gebucht hatte"
+        ],
+        [
+          "n",
+          ", kaufte sie die Fahrkarten."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Er merkte, dass er"
+        ],
+        [
+          "hl",
+          "seinen Pass vergessen hatte"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Als wir ankamen, war der Zug schon abgefahren.",
+  "stepExamples": [
+    "Als wir ankamen, war der Zug schon abgefahren.",
+    "Nachdem sie die Unterkunft gebucht hatte, kaufte sie die Fahrkarten.",
+    "Er merkte, dass er seinen Pass vergessen hatte."
+  ],
+  "pitfallPair": "Als wir ankamen, hatte der Zug schon abgefahren. → Als wir ankamen, war der Zug schon abgefahren.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Plusquamperfekt und zeitliche Abfolge",
+      "lead": "Mache mit dem Plusquamperfekt deutlich, welches vergangene Ereignis zuerst geschah.",
+      "steps": [
+        {
+          "text": "Früheres Ereignis mit sein",
+          "why": "Die Abfahrt geschah zuerst, abfahren bildet das Perfekt mit sein."
+        },
+        {
+          "text": "Vorzeitigkeit mit nachdem",
+          "why": "Nachdem nennt das frühere Ereignis, hatte steht am Ende des Nebensatzes."
+        },
+        {
+          "text": "Rückblick aus der Vergangenheit",
+          "why": "Das Vergessen liegt vor dem Bemerken, daher Plusquamperfekt."
+        }
+      ],
+      "explain": [
+        "Bevor beschreibt den späteren Einzug, das Prüfen kam zuerst."
+      ],
+      "pitfall": "Die Abfahrt geschah zuerst, abfahren bildet das Perfekt mit sein.",
+      "recall": [
+        "Wie lautet das Plusquamperfekt von der Zug fährt ab?",
+        "`der Zug war abgefahren`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "الماضي الأسبق وتسلسل الأحداث",
+      "lead": "بيّن بالماضي الأسبق أيّ حدث وقع أولًا.",
+      "steps": [
+        {
+          "text": "حدث أسبق مع sein",
+          "why": "حدثت المغادرة أولًا، ويأخذ abfahren الفعل sein."
+        },
+        {
+          "text": "أسبقية مع nachdem",
+          "why": "يذكر nachdem الحدث الأسبق ويأتي hatte في آخر الجملة التابعة."
+        },
+        {
+          "text": "الرجوع إلى حدث ماضٍ أسبق",
+          "why": "وقع النسيان قبل الملاحظة، لذا استُعمل Plusquamperfekt."
+        }
+      ],
+      "explain": [
+        "يصف bevor الانتقال اللاحق، وحدث الفحص أولًا."
+      ],
+      "pitfall": "حدثت المغادرة أولًا، ويأخذ abfahren الفعل sein.",
+      "recall": [
+        "ما صيغة الماضي الأسبق للجملة der Zug fährt ab؟",
+        "`der Zug war abgefahren`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "عندما وصلنا كان القطار قد غادر."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Als wir ankamen, {{1}}.",
+      "blanks": [
+        [
+          "war der Zug schon abgefahren"
+        ]
+      ],
+      "id": "b2-plusquamperfekt-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Früheres Ereignis mit sein.",
+          "explain": "Die Abfahrt geschah zuerst, abfahren bildet das Perfekt mit sein.",
+          "hints": [
+            "Früheres Ereignis mit sein"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. حدث أسبق مع sein.",
+          "explain": "حدثت المغادرة أولًا، ويأخذ abfahren الفعل sein.",
+          "hints": [
+            "حدث أسبق مع sein"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Nachdem sie {{1}}, kaufte sie die Fahrkarten.",
+      "blanks": [
+        [
+          "die Unterkunft gebucht hatte"
+        ]
+      ],
+      "id": "b2-plusquamperfekt-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Vorzeitigkeit mit nachdem.",
+          "explain": "Nachdem nennt das frühere Ereignis, hatte steht am Ende des Nebensatzes.",
+          "hints": [
+            "Vorzeitigkeit mit nachdem"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. أسبقية مع nachdem.",
+          "explain": "يذكر nachdem الحدث الأسبق ويأتي hatte في آخر الجملة التابعة.",
+          "hints": [
+            "أسبقية مع nachdem"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Er merkte, dass er {{1}}.",
+      "blanks": [
+        [
+          "seinen Pass vergessen hatte"
+        ]
+      ],
+      "id": "b2-plusquamperfekt-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Rückblick aus der Vergangenheit.",
+          "explain": "Das Vergessen liegt vor dem Bemerken, daher Plusquamperfekt.",
+          "hints": [
+            "Rückblick aus der Vergangenheit"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. الرجوع إلى حدث ماضٍ أسبق.",
+          "explain": "وقع النسيان قبل الملاحظة، لذا استُعمل Plusquamperfekt.",
+          "hints": [
+            "الرجوع إلى حدث ماضٍ أسبق"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Bevor sie die Wohnung bezog, {{1}}.",
+      "blanks": [
+        [
+          "hatte sie sie gründlich geprüft"
+        ]
+      ],
+      "id": "b2-plusquamperfekt-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Das frühere Ereignis im Hauptsatz.",
+          "explain": "Bevor beschreibt den späteren Einzug, das Prüfen kam zuerst.",
+          "hints": [
+            "Das frühere Ereignis im Hauptsatz"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. الحدث الأسبق في الجملة الرئيسية.",
+          "explain": "يصف bevor الانتقال اللاحق، وحدث الفحص أولًا.",
+          "hints": [
+            "الحدث الأسبق في الجملة الرئيسية"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir {{1}} schon alle Tickets gekauft, als die Reise abgesagt wurde.",
+      "blanks": [
+        [
+          "hatten"
+        ]
+      ],
+      "id": "b2-plusquamperfekt-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Kaufen bildet das Perfekt mit haben, hier im Präteritum hatten.",
+          "hints": [
+            "Frühere Handlung mit kaufen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يأخذ kaufen الفعل haben، وهنا بصيغة الماضي hatten.",
+          "hints": [
+            "عمل أسبق باستعمال kaufen"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Das Gepäck {{1}} bereits angekommen, als ich zum Schalter ging.",
+      "blanks": [
+        [
+          "war"
+        ]
+      ],
+      "id": "b2-plusquamperfekt-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Ankommen verlangt sein, in der dritten Person Singular war.",
+          "hints": [
+            "Hilfsverb für ankommen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يأخذ ankommen الفعل sein بصيغة war للمفرد الغائب.",
+          "hints": [
+            "الفعل المساعد لـ ankommen"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Er stieg aus.",
+        "Er rief an.",
+        "Beides geschah gleichzeitig."
+      ],
+      "answer": 0,
+      "id": "b2-plusquamperfekt-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Was passierte zuerst: Nachdem er ausgestiegen war, rief er an?",
+          "explain": "Der nachdem-Satz beschreibt den abgeschlossenen ersten Schritt.",
+          "hints": [
+            "Achte auf das Plusquamperfekt."
+          ]
+        },
+        "ar": {
+          "prompt": "ماذا حدث أولًا في الجملة؟",
+          "explain": "تصف جملة nachdem الخطوة الأولى المكتملة.",
+          "hints": [
+            "لاحظ صيغة الماضي الأسبق."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie hat heute bemerkt, dass sie gestern falsch gebucht {{1}}.",
+      "blanks": [
+        [
+          "hatte"
+        ]
+      ],
+      "id": "b2-plusquamperfekt-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Die frühere Buchung steht im Plusquamperfekt, auch wenn das spätere Ereignis im Perfekt erzählt wird.",
+          "hints": [
+            "Das Buchen liegt vor dem Bemerken."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يأتي الحجز الأسبق بصيغة Plusquamperfekt ولو رُوي الحدث اللاحق بـ Perfekt.",
+          "hints": [
+            "الحجز سابق للملاحظة."
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Nachdem die Reisenden ihr Gepäck gefunden hatten, verließen sie den Flughafen.",
+      "id": "b2-plusquamperfekt-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Verbinde mit nachdem: Die Reisenden fanden ihr Gepäck. Sie verließen den Flughafen.",
+          "explain": "Gefunden hatten ist die vorzeitige Handlung.",
+          "hints": [
+            "Die Suche endete vor dem Verlassen."
+          ]
+        },
+        "ar": {
+          "prompt": "ادمج الجملتين باستعمال nachdem.",
+          "explain": "يمثّل gefunden hatten العمل الأسبق.",
+          "hints": [
+            "انتهى البحث قبل المغادرة."
+          ]
+        }
+      }
+    }
+  ]
+}

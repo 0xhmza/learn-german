@@ -4,9 +4,9 @@ import { isDay } from '../dates.js';
 import { nextLesson, runStars } from './progress.js';
 import { checkBadges, QUESTION_XP, XP, DAILY_GOALS } from './gamification.js';
 import { isRunValid } from './runs.js';
-import { examChoices, isListening, isMatching, lastReadingResult } from './model-exams.js';
+import { examChoices, examResult, isListening, isMatching, lastReadingResult } from './model-exams.js';
 import { normalizeWords } from './words.js';
-import { normalizeLast, LEVELS } from './areas.js';
+import { normalizeLast, DEFAULT_LEVEL, LEVELS } from './areas.js';
 import { normalizeWriting } from './writing.js';
 import { normalizeListening } from './listening.js';
 import { defaultTrainer, normalizeTrainer } from './listening-trainer.js';
@@ -45,6 +45,7 @@ export function defaultState(day) {
     flash: defaultFlash(),
     words: {},
     last: {},
+    lastByLevel: {},
     lastRun: null,
     lastLesson: null,
     islands: {},
@@ -99,6 +100,11 @@ export function normalizeState(raw, ctx, day) {
   state.settings.hideCompleted = settings.hideCompleted === true;
   state.words = normalizeWords(raw.words, isDay);
   state.last = normalizeLast(raw.last, isDay);
+  for (const level of LEVELS) {
+    if (level === DEFAULT_LEVEL) continue;
+    const stops = normalizeLast(raw.lastByLevel?.[level], isDay);
+    if (Object.keys(stops).length) state.lastByLevel[level] = stops;
+  }
   state.writingCourse = normalizeWriting(raw.writingCourse, ctx.writingExercises);
   state.listening = normalizeListening(raw.listening, ctx.listeningScenes);
   state.listenTrainer = normalizeTrainer(raw.listenTrainer, ctx);
@@ -187,10 +193,11 @@ export function normalizeState(raw, ctx, day) {
         responses[item.number] = choice;
         used.add(choice);
       }
-      const checked = !isListening(section) && value.checked === true;
+      const checked = value.checked === true && examResult(section, {}).total > 0;
       const readingResult = checked ? null : lastReadingResult(section, value);
       const previouslyChecked = !isListening(section) && value.previouslyChecked === true;
-      sections[section.id] = { responses, checked, ...(previouslyChecked && { previouslyChecked }), ...(readingResult && { readingResult }) };
+      sections[section.id] = { responses, checked, ...(previouslyChecked && { previouslyChecked }),
+        ...(section.scanOnly && value.reviewed === true && { reviewed: true }), ...(readingResult && { readingResult }) };
     }
     if (Object.keys(sections).length) state.modelExams[id] = sections;
   }

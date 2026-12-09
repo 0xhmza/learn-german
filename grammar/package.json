@@ -2,7 +2,7 @@
   "name": "grammatikinseln",
   "version": "1.0.0",
   "private": true,
-  "description": "Gamified German grammar platform for B1.1 and B1.2 with Arabic and German explanations.",
+  "description": "German grammar and exam practice for B1 and B2 with Arabic and German explanations.",
   "type": "module",
   "engines": {
     "node": ">=22"

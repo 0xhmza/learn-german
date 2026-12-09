@@ -1,0 +1,382 @@
+{
+  "id": "b2-nominalisierung",
+  "level": "B2.1",
+  "island": "b2-lektion-5",
+  "order": 1,
+  "prereqs": [],
+  "emoji": "🌿",
+  "german": "Nominalisierung von Verben",
+  "source": {
+    "lektion": 5,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Verb",
+    "Nominalisierung",
+    "Artikel"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Beim"
+        ],
+        [
+          "hl",
+          "Messen"
+        ],
+        [
+          "n",
+          "der Temperatur ist der Standort wichtig."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die"
+        ],
+        [
+          "hl",
+          "Erwärmung"
+        ],
+        [
+          "n",
+          "der Meere verändert Lebensräume."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Viele Gemeinden verbessern den"
+        ],
+        [
+          "hl",
+          "Schutz"
+        ],
+        [
+          "n",
+          "vor Hochwasser."
+        ]
+      ]
+    }
+  ],
+  "example": "Beim Messen der Temperatur ist der Standort wichtig.",
+  "stepExamples": [
+    "Beim Messen der Temperatur ist der Standort wichtig.",
+    "Die Erwärmung der Meere verändert Lebensräume.",
+    "Viele Gemeinden verbessern den Schutz vor Hochwasser."
+  ],
+  "pitfallPair": "Beim Messung der Temperatur ist der Standort wichtig. → Beim Messen der Temperatur ist der Standort wichtig.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Nominalisierung von Verben",
+      "lead": "Forme Tätigkeiten zu Nomen um und beachte Artikel, Präpositionen und Register.",
+      "steps": [
+        {
+          "text": "Infinitiv als Nomen",
+          "why": "Der substantivierte Infinitiv ist neutral und wird großgeschrieben, beim steht für bei dem."
+        },
+        {
+          "text": "Ableitung auf -ung",
+          "why": "Erwärmung ist eine feminine Ableitung von erwärmen."
+        },
+        {
+          "text": "Eigenständige Ableitung",
+          "why": "Schutz ist eine maskuline Ableitung zu schützen."
+        }
+      ],
+      "explain": [
+        "Vor der Abfahrt kann einen Satz mit bevor ersetzen."
+      ],
+      "pitfall": "Der substantivierte Infinitiv ist neutral und wird großgeschrieben, beim steht für bei dem.",
+      "recall": [
+        "Welchen Artikel hat ein substantivierter Infinitiv?",
+        "`das`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "اشتقاق الأسماء من الأفعال",
+      "lead": "حوّل الأفعال إلى أسماء مع مراعاة أداة التعريف وحرف الجر والأسلوب.",
+      "steps": [
+        {
+          "text": "المصدر اسمًا",
+          "why": "المصدر المستعمل اسمًا محايد ويبدأ بحرف كبير، وbeim اختصار bei dem."
+        },
+        {
+          "text": "اشتقاق بـ -ung",
+          "why": "الاسم Erwärmung مؤنث مشتق من erwärmen."
+        },
+        {
+          "text": "اشتقاق مستقل",
+          "why": "الاسم Schutz مذكّر ومشتق من schützen."
+        }
+      ],
+      "explain": [
+        "يمكن لـ vor der Abfahrt أن تحل محل جملة بـ bevor."
+      ],
+      "pitfall": "المصدر المستعمل اسمًا محايد ويبدأ بحرف كبير، وbeim اختصار bei dem.",
+      "recall": [
+        "ما أداة تعريف المصدر المستعمل اسمًا؟",
+        "`das`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "عند قياس درجة الحرارة يكون الموقع مهمًا."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Beim {{1}} der Temperatur ist der Standort wichtig.",
+      "blanks": [
+        [
+          "Messen"
+        ]
+      ],
+      "id": "b2-nominalisierung-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Infinitiv als Nomen.",
+          "explain": "Der substantivierte Infinitiv ist neutral und wird großgeschrieben, beim steht für bei dem.",
+          "hints": [
+            "Infinitiv als Nomen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. المصدر اسمًا.",
+          "explain": "المصدر المستعمل اسمًا محايد ويبدأ بحرف كبير، وbeim اختصار bei dem.",
+          "hints": [
+            "المصدر اسمًا"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die {{1}} der Meere verändert Lebensräume.",
+      "blanks": [
+        [
+          "Erwärmung"
+        ]
+      ],
+      "id": "b2-nominalisierung-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Ableitung auf -ung.",
+          "explain": "Erwärmung ist eine feminine Ableitung von erwärmen.",
+          "hints": [
+            "Ableitung auf -ung"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اشتقاق بـ -ung.",
+          "explain": "الاسم Erwärmung مؤنث مشتق من erwärmen.",
+          "hints": [
+            "اشتقاق بـ -ung"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Viele Gemeinden verbessern den {{1}} vor Hochwasser.",
+      "blanks": [
+        [
+          "Schutz"
+        ]
+      ],
+      "id": "b2-nominalisierung-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Eigenständige Ableitung.",
+          "explain": "Schutz ist eine maskuline Ableitung zu schützen.",
+          "hints": [
+            "Eigenständige Ableitung"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اشتقاق مستقل.",
+          "explain": "الاسم Schutz مذكّر ومشتق من schützen.",
+          "hints": [
+            "اشتقاق مستقل"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Vor der {{1}} überprüfen wir das Wetter.",
+      "blanks": [
+        [
+          "Abfahrt"
+        ]
+      ],
+      "id": "b2-nominalisierung-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Zeitangabe nominalisieren.",
+          "explain": "Vor der Abfahrt kann einen Satz mit bevor ersetzen.",
+          "hints": [
+            "Zeitangabe nominalisieren"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. حوّل الزمن إلى تركيب اسمي.",
+          "explain": "يمكن لـ vor der Abfahrt أن تحل محل جملة بـ bevor.",
+          "hints": [
+            "حوّل الزمن إلى تركيب اسمي"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Während der {{1}} des Waldes bleiben die Wege gesperrt. (aufforsten)",
+      "blanks": [
+        [
+          "Aufforstung"
+        ]
+      ],
+      "id": "b2-nominalisierung-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Die Ableitung auf -ung heißt Aufforstung.",
+          "hints": [
+            "Feminines Nomen auf -ung"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "الاشتقاق المنتهي بـ -ung هو Aufforstung.",
+          "hints": [
+            "اسم مؤنث ينتهي بـ -ung"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Zum {{1}} von Wasser braucht man geeignete Behälter. (sammeln)",
+      "blanks": [
+        [
+          "Sammeln"
+        ]
+      ],
+      "id": "b2-nominalisierung-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Zum steht für zu dem und leitet hier den substantivierten Infinitiv ein.",
+          "hints": [
+            "Infinitiv als Nomen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تمثّل zum اختصار zu dem وتسبق المصدر المستعمل اسمًا.",
+          "hints": [
+            "المصدر في وظيفة اسم"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Nach der Prüfung der Anlage",
+        "Vor der Prüfung der Anlage",
+        "Trotz der Prüfung der Anlage"
+      ],
+      "answer": 0,
+      "id": "b2-nominalisierung-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Umformung behält die Bedeutung von Nachdem man die Anlage geprüft hatte?",
+          "explain": "Nach drückt aus, dass die Prüfung bereits stattgefunden hat.",
+          "hints": [
+            "Entscheidend ist die zeitliche Reihenfolge."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ صياغة تحافظ على معنى بعد فحص المنشأة؟",
+          "explain": "تفيد nach أن الفحص قد وقع بالفعل.",
+          "hints": [
+            "المهم ترتيب الأحداث."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Stadt investiert in den {{1}} des Radwegenetzes. (ausbauen)",
+      "blanks": [
+        [
+          "Ausbau"
+        ]
+      ],
+      "id": "b2-nominalisierung-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Ausbau ist die maskuline Ableitung von ausbauen.",
+          "hints": [
+            "Maskulines Nomen nach den"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "الاسم Ausbau مذكّر ومشتق من ausbauen.",
+          "hints": [
+            "اسم مذكّر بعد den"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Durch die Pflanzung zusätzlicher Bäume entsteht mehr Schatten.",
+      "id": "b2-nominalisierung-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Formuliere nominal: Weil die Stadt mehr Bäume pflanzt, entsteht mehr Schatten.",
+          "explain": "Durch plus Akkusativ kann hier den auslösenden Vorgang nennen.",
+          "hints": [
+            "Verwende das Nomen Pflanzung."
+          ]
+        },
+        "ar": {
+          "prompt": "حوّل السبب إلى تركيب اسمي.",
+          "explain": "يمكن لـ durch مع الأكوزاتيف تسمية العامل المسبّب.",
+          "hints": [
+            "استعمل الاسم Pflanzung."
+          ]
+        }
+      }
+    }
+  ]
+}

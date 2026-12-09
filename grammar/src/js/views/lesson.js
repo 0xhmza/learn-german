@@ -16,13 +16,14 @@ export const title = (app, route) => lessonTitle(app.ctx.lessons.get(route.key),
 
 function renderGlance(lesson, lang) {
   const roles = t('roles');
+  const hint = lesson.frames.every(frame => frame.k === 'example') ? 'frameFocusHint' : 'framesHint';
   const pattern = `<div class="glance-formula"><h3 class="label">${t('formula')}</h3><div class="pattern" lang="de" dir="ltr">${lesson.pattern.map(token =>
     ['+', ',', '·', '…', '→'].includes(token) ? `<span class="op">${esc(token)}</span>` : `<span class="chip">${esc(token)}</span>`).join('')}</div></div>`;
   return `<div class="glance">${pattern}<div class="glance-structure">
     <h3 class="label">${t('structure')}</h3><div class="frames">${lesson.frames.map(frame => `
     <div class="frame"><span class="frame-kind">${t('kinds')[frame.k]}</span>
       <div class="slots" lang="de" dir="ltr">${frame.parts.map(([role, text]) => `<span class="slot ${role}"><b>${esc(text)}</b>${roles[role] ? `<i lang="${lang}" dir="${lang === 'ar' ? 'rtl' : 'ltr'}">${roles[role]}</i>` : ''}</span>`).join('')}</div></div>`).join('')}
-    </div><p class="frames-hint">${t('framesHint')}</p></div></div>`;
+    </div><p class="frames-hint">${t(hint)}</p></div></div>`;
 }
 
 function wrongRight(pair) {
@@ -194,7 +195,7 @@ export function render(app, route) {
     }));
   } else {
     body = `${index === 0 ? `<div class="lesson-intro-head">
-        <p class="slide-eyebrow"><span>${t('moduleN', num(island.order))} · ${esc(islandName(island, lang))}</span>${levelChip(lesson.level)}</p>
+        <p class="slide-eyebrow"><span>${island.chapter ? t('roadmapChapter', num(island.chapter)) : t('moduleN', num(island.order))} · ${esc(islandName(island, lang))}</span>${levelChip(lesson.level)}</p>
         <h1 class="lesson-title">${prose(view.title)}</h1>
         ${lang === 'ar' ? `<p class="lesson-german" lang="de" dir="ltr">${esc(lesson.german)}</p>` : ''}
       </div>` : ''}

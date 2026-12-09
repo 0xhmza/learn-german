@@ -1,5 +1,6 @@
-import { examChoices, isAnswerable, isListening, isMatching, isScorable } from '../src/js/engine/model-exams.js';
+import { examChoices, hasInlineGaps, isAnswerable, isListening, isMatching, isScorable, objectiveParts } from '../src/js/engine/model-exams.js';
 import { examFeedback } from '../src/js/engine/exam-feedback.js';
+import { CEFR } from '../src/js/cefr.js';
 
 const sections = [
   ['lesen-1', 1, 5], ['lesen-2', 6, 10], ['lesen-3', 11, 20],
@@ -108,6 +109,188 @@ export function validateExamFeedback(data, models, lessons) {
           errors.push(`${model.id}/${section.id}/${item.number} needs a bilingual explanation and a lesson`);
         }
       }
+    }
+  }
+  return errors;
+}
+
+function validateObjectiveSection(errors, label, section, { audited = false } = {}) {
+  const first = section.items?.[0]?.number;
+  const [start, end, codes] = audited ? objectiveParts[section.id] : [first, first + (section.items?.length ?? 0) - 1];
+  if (!Number.isInteger(start) || start < 1 || !numbered(section.items, start, end)) return errors.push(`${label} has invalid question numbers`);
+  if (section.format && !['choice', 'match', 'gap-choice', 'gap-bank', 'true-false'].includes(section.format)) errors.push(`${label} has an unknown format`);
+  if (hasInlineGaps(section)) {
+    const gaps = [...(section.passage ?? []).join(' ').matchAll(/\{(\d+)\}/g)].map(match => Number(match[1]));
+    if (gaps.join() !== section.items.map(item => item.number).join()) errors.push(`${label} has invalid text gaps`);
+  }
+  if (!section.worksheet && ['lesen-1', 'lesen-2'].includes(section.id) && !hasLines(section.passage)) errors.push(`${label} is missing a reading passage`);
+  if (section.ads && (section.ads.some(ad => !hasText(ad.code) || !hasText(ad.title) || !hasText(ad.text)) ||
+    new Set(section.ads.map(ad => ad.code)).size !== section.ads.length)) errors.push(`${label} has an incomplete listing bank`);
+  const used = new Set();
+  for (const item of section.items) {
+    const id = `${label}/${item.number}`;
+    const choices = examChoices(section, item);
+    if ((codes && Object.keys(choices).join('') !== codes) || !isAnswerable(section, item) ||
+        (!section.worksheet && Object.entries(choices).some(([code, value]) => code !== 'x' && !hasText(value)))) errors.push(`${id} has invalid choices or text`);
+    if (audited && !['verified', 'disputed'].includes(item.answerStatus)) errors.push(`${id} is missing an audit status`);
+    if (!hasText(item.explain)) errors.push(`${id} needs an explanation`);
+    if (item.printedAnswer && !Object.hasOwn(choices, item.printedAnswer)) errors.push(`${id} has an invalid printed answer`);
+    if (item.answerStatus === 'disputed') {
+      if (item.answer != null || !item.printedAnswer) errors.push(`${id} must remain outside the score`);
+      continue;
+    }
+    if (!isScorable(section, item) || (isMatching(section) && item.answer !== 'x' && used.has(item.answer))) errors.push(`${id} has an invalid or repeated answer`);
+    used.add(item.answer);
+  }
+}
+
+export function validateAdditionalModels(models = [], reserved = []) {
+  const errors = [];
+  const ids = new Set(reserved);
+  for (const model of models) {
+    const label = model.id;
+    if (!/^[a-z0-9-]+$/.test(label) || ids.has(label) || !CEFR.some(level => level.id === model.level) ||
+      !Number.isSafeInteger(model.number) || model.number < 1 || !hasText(model.title?.de) || !hasText(model.title?.ar)) errors.push(`Invalid exam ${label}`);
+    ids.add(label);
+    const parts = new Set();
+    for (const section of model.sections ?? []) {
+      const part = `${label}/${section.id}`;
+      if (parts.has(section.id)) errors.push(`Duplicate section ${part}`);
+      parts.add(section.id);
+      if (Object.hasOwn(objectiveParts, section.id)) validateObjectiveSection(errors, part, section);
+      else if (section.id === 'schreiben') {
+        const { words, example, ...prompt } = section.writing ?? {};
+        if (!validWriting(prompt, null) || !Number.isSafeInteger(words) || words < 1 || !hasLines(example)) errors.push(`Incomplete writing prompt ${part}`);
+      } else if (section.id === 'sprechen') {
+        if (!section.speaking?.length || section.speaking.some(task => !hasText(task.title) || !hasText(task.prompt))) errors.push(`Incomplete speaking prompt ${part}`);
+      } else errors.push(`Unknown section ${part}`);
+    }
+    if (!parts.size) errors.push(`Exam ${label} needs sections`);
+  }
+  return errors;
+}
+
+export function validateExamArchive(archive, reviews = {}) {
+  if (!Number.isSafeInteger(archive?.sourcePages) || !Array.isArray(archive.sections)) return ['Invalid exam archive'];
+  const errors = [];
+  const seen = new Set();
+  const versions = new Map();
+  const addPage = page => {
+    if (!Number.isInteger(page) || page < 1 || page > archive.sourcePages || seen.has(page)) errors.push(`Invalid or repeated PDF page ${page}`);
+    seen.add(page);
+  };
+  addPage(archive.indexPage);
+  if (archive.sections.map(group => group.id).join() !== Object.keys(objectiveParts).join()) errors.push('Archive sections are out of order');
+  for (const group of archive.sections) {
+    addPage(group.overview);
+    for (const entry of group.exercises ?? []) {
+      const key = `${group.id}/${entry.label}`;
+      if (!/^\d+[a-z]?$/.test(entry.label) || versions.has(key) || !entry.pages?.length) errors.push(`Invalid archive entry ${key}`);
+      versions.set(key, entry);
+      for (const page of entry.pages ?? []) addPage(page);
+    }
+    for (const entry of group.exercises ?? []) {
+      if (entry.related && (!versions.has(`${group.id}/${entry.related}`) || entry.related === entry.label)) errors.push(`Invalid related variant for ${group.id}/${entry.label}`);
+    }
+  }
+  if (seen.size !== archive.sourcePages) errors.push('Archive index does not cover all PDF pages');
+  for (const [key, review] of Object.entries(reviews)) {
+    const section = review.section;
+    if (!versions.has(key) || !hasText(review.title) || section?.id !== key.split('/')[0] ||
+        !Object.hasOwn(objectiveParts, section.id) || !section.source?.length ||
+        section.source.some(page => !seen.has(page)) || !versions.get(key).pages.every(page => section.source.includes(page))) {
+      errors.push(`Invalid reviewed archive entry ${key}`);
+      continue;
+    }
+    if (section.worksheet && (!section.worksheet.pages?.length ||
+      section.worksheet.pages.some(page => !Number.isInteger(page) || page < 1 ||
+        (section.worksheet.edition === 'official' ? page < 8 || page > 16 : !section.source.includes(page))))) {
+      errors.push(`Invalid worksheet pages for ${key}`);
+    }
+    if (section.audio && (!isListening(section) || section.audio !== `/exam-archive/audio/${section.id}.mp3`)) errors.push(`Invalid audio source for ${key}`);
+    validateObjectiveSection(errors, key, section, { audited: true });
+  }
+  return errors;
+}
+
+// The 64 telc Deutsch B2 model tests: Sprachbausteine 2 and Schreiben where a
+// source exists, a placeholder for every other part, a provenance tag per part.
+const B2_PARTS = ['lesen-1', 'lesen-2', 'lesen-3', 'sprache-1', 'sprache-2', 'hoeren-1', 'hoeren-2', 'hoeren-3', 'schreiben'];
+const B2_TAGS = ['telc-official', 'training-book', 'reported'];
+const B2_WHY = ['telc-design', 'telc-footer', 'klett-book', 'klett-imprint', 'langenscheidt', 'sutor', 'brieftraining', 'teacher', 'b1-book', 'candidates'];
+
+function validateOrigin(errors, label, section) {
+  const origin = section.origin;
+  if (!B2_TAGS.includes(section.tag) || !origin || !hasOnly(origin, ['sources', 'reported'])) return errors.push(`${label} needs a tag and an origin`);
+  for (const source of origin.sources ?? []) {
+    if (!hasOnly(source, ['tag', 'publisher', 'why', 'pages']) || !B2_TAGS.includes(source.tag) || !hasText(source.publisher) || !B2_WHY.includes(source.why)
+        || !Array.isArray(source.pages) || source.pages.some(page => !Number.isInteger(page))) errors.push(`${label} has an invalid origin source`);
+  }
+  const { reported } = origin;
+  if (reported && (!hasOnly(reported, ['count', 'years', 'files']) || !Number.isInteger(reported.count) || reported.count < 1
+      || !Array.isArray(reported.years) || !hasLines(reported.files))) errors.push(`${label} has an invalid list of collections`);
+  if (!origin.sources?.length && !reported) errors.push(`${label} has no origin`);
+}
+
+export function validateB2ModelTests(data, reserved = []) {
+  if (data?.schemaVersion !== 3 || data.level !== 'B2' || !Array.isArray(data.models) || data.models.length !== 64
+      || !hasOnly(data, ['schemaVersion', 'level', 'models'])) return ['Invalid telc B2 model-test dataset'];
+  const errors = [];
+  const ids = new Set(reserved);
+  for (const [index, model] of data.models.entries()) {
+    const label = model.id;
+    if (!/^b2-test-\d{2}$/.test(label) || ids.has(label) || model.number !== index + 1 || model.level !== 'B2' || model.pack !== 'b2-model-tests'
+        || !hasOnly(model, ['id', 'number', 'level', 'pack', 'title', 'sections']) || !hasText(model.title?.de) || !hasText(model.title?.ar)) {
+      errors.push(`Invalid model entry ${label}`);
+    }
+    ids.add(label);
+    if (model.sections?.map(part => part.id).join() !== B2_PARTS.join()) {
+      errors.push(`${label} has invalid section order`);
+      continue;
+    }
+    for (const part of model.sections) {
+      const where = `${label}/${part.id}`;
+      if (part.placeholder) {
+        if (!hasOnly(part, ['id', 'placeholder', 'items']) || part.placeholder !== true || part.items?.length !== 0) errors.push(`${where} is an invalid placeholder`);
+        if (part.id === 'schreiben') errors.push(`${where} must be filled in every model test`);
+        continue;
+      }
+      if (part.id === 'schreiben') {
+        const { words, ...writing } = part.writing ?? {};
+        const fields = ['intro', 'greeting', 'body', 'closing', 'instruction', 'points', 'notes'];
+        if (!hasOnly(part, ['id', 'writing', 'items', 'tag', 'origin']) || part.items?.length !== 0
+            || !hasOnly(writing, fields) || !hasText(writing.intro) || !hasText(writing.instruction) || typeof writing.greeting !== 'string'
+            || !hasLines(writing.body) || !Array.isArray(writing.closing) || writing.closing.some(line => !hasText(line))
+            || !hasLines(writing.points) || writing.points.length < 3 || writing.points.length > 5 || !hasLines(writing.notes)
+            || !Number.isSafeInteger(words) || words < 50) errors.push(`${where} needs a complete writing prompt`);
+        validateOrigin(errors, where, part);
+        continue;
+      }
+      if (part.id !== 'sprache-2') {
+        errors.push(`${where} is not available yet and must be a placeholder`);
+        continue;
+      }
+      if (!hasOnly(part, ['id', 'passage', 'choices', 'items', 'tag', 'origin', 'partialBank'])) errors.push(`${where} has unexpected metadata`);
+      const codes = Object.keys(part.choices ?? {});
+      const full = codes.length === 15 && codes.join('') === 'abcdefghijklmno';
+      if (!hasLines(part.passage) || codes.some(code => !/^[a-o]$/.test(code) || !hasText(part.choices[code]))
+          || codes.length < 8 || (part.partialBank === true ? full : !full)) errors.push(`${where} has an invalid text or word list`);
+      const gaps = [...(part.passage ?? []).join(' ').matchAll(/\{(\d+)\}/g)].map(match => Number(match[1]));
+      if (gaps.length !== 10 || gaps.some((n, i) => n !== 31 + i)) errors.push(`${where} has invalid gap markers`);
+      if (!numbered(part.items, 31, 40)) errors.push(`${where} has unexpected question numbers`);
+      const used = new Set();
+      let scored = 0;
+      for (const item of part.items ?? []) {
+        if (item.answerStatus === 'disputed') {
+          if (!hasOnly(item, ['number', 'answerStatus']) || isScorable(part, item)) errors.push(`${where}/${item.number} must stay outside the score`);
+          continue;
+        }
+        if (!hasOnly(item, ['number', 'answer']) || !isScorable(part, item) || used.has(item.answer)) errors.push(`${where}/${item.number} needs a valid, unused answer`);
+        used.add(item.answer);
+        scored += 1;
+      }
+      if (scored < 9) errors.push(`${where} has too many questions outside the score`);
+      validateOrigin(errors, where, part);
     }
   }
   return errors;

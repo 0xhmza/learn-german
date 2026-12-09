@@ -1,0 +1,382 @@
+{
+  "id": "b2-futur",
+  "level": "B2.1",
+  "island": "b2-lektion-4",
+  "order": 1,
+  "prereqs": [],
+  "emoji": "🚆",
+  "german": "Futur I und Futur II",
+  "source": {
+    "lektion": 4,
+    "kind": "toc"
+  },
+  "pattern": [
+    "werden",
+    "Infinitiv",
+    "Partizip II + haben oder sein"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Bis Freitag"
+        ],
+        [
+          "hl",
+          "wird sie die Strecke zurückgelegt haben"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Auf dieser Strecke"
+        ],
+        [
+          "hl",
+          "werden die Busse nächstes Jahr häufiger fahren"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Der Bus"
+        ],
+        [
+          "hl",
+          "wird wohl schon abgefahren sein"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Bis Freitag wird sie die Strecke zurückgelegt haben.",
+  "stepExamples": [
+    "Bis Freitag wird sie die Strecke zurückgelegt haben.",
+    "Auf dieser Strecke werden die Busse nächstes Jahr häufiger fahren.",
+    "Der Bus wird wohl schon abgefahren sein."
+  ],
+  "pitfallPair": "Bis Freitag wird sie die Strecke zurückgelegt hat. → Bis Freitag wird sie die Strecke zurückgelegt haben.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Futur I und Futur II",
+      "lead": "Unterscheide Prognosen, abgeschlossene Vorgänge in der Zukunft und Vermutungen über die Vergangenheit.",
+      "steps": [
+        {
+          "text": "Abschluss bis zu einem Termin",
+          "why": "Das Futur II kombiniert werden mit Partizip II und Infinitiv haben oder sein."
+        },
+        {
+          "text": "Prognose",
+          "why": "Im Futur I steht nach werden der Infinitiv des Vollverbs."
+        },
+        {
+          "text": "Vermutung über Vergangenes",
+          "why": "Wohl und schon machen die Vermutung über eine frühere Abfahrt deutlich."
+        }
+      ],
+      "explain": [
+        "Mit jetzt und dem Infinitiv sein bezieht sich Futur I auf die Gegenwart."
+      ],
+      "pitfall": "Das Futur II kombiniert werden mit Partizip II und Infinitiv haben oder sein.",
+      "recall": [
+        "Welche Form zeigt einen bis zu einem Termin abgeschlossenen Vorgang?",
+        "`Futur II`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "المستقبل البسيط والمكتمل",
+      "lead": "ميّز بين التوقّع وحدث سيكتمل مستقبلًا وتخمين بشأن الماضي.",
+      "steps": [
+        {
+          "text": "اكتمال العمل قبل موعد",
+          "why": "يجمع Futur II بين werden وPartizip II ومصدر haben أو sein."
+        },
+        {
+          "text": "توقّع",
+          "why": "يأتي بعد werden في Futur I مصدر الفعل الرئيسي."
+        },
+        {
+          "text": "تخمين بشأن الماضي",
+          "why": "توضح wohl وschon التخمين بشأن مغادرة سابقة."
+        }
+      ],
+      "explain": [
+        "تشير صيغة Futur I مع jetzt ومصدر sein إلى الحاضر."
+      ],
+      "pitfall": "يجمع Futur II بين werden وPartizip II ومصدر haben أو sein.",
+      "recall": [
+        "أيّ صيغة تدل على عمل سيكتمل قبل موعد؟",
+        "`Futur II`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "بحلول الجمعة ستكون قد قطعت المسافة."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Bis Freitag {{1}}.",
+      "blanks": [
+        [
+          "wird sie die Strecke zurückgelegt haben"
+        ]
+      ],
+      "id": "b2-futur-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Abschluss bis zu einem Termin.",
+          "explain": "Das Futur II kombiniert werden mit Partizip II und Infinitiv haben oder sein.",
+          "hints": [
+            "Abschluss bis zu einem Termin"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اكتمال العمل قبل موعد.",
+          "explain": "يجمع Futur II بين werden وPartizip II ومصدر haben أو sein.",
+          "hints": [
+            "اكتمال العمل قبل موعد"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Auf dieser Strecke {{1}}.",
+      "blanks": [
+        [
+          "werden die Busse nächstes Jahr häufiger fahren"
+        ]
+      ],
+      "id": "b2-futur-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Prognose.",
+          "explain": "Im Futur I steht nach werden der Infinitiv des Vollverbs.",
+          "hints": [
+            "Prognose"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. توقّع.",
+          "explain": "يأتي بعد werden في Futur I مصدر الفعل الرئيسي.",
+          "hints": [
+            "توقّع"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Bus {{1}}.",
+      "blanks": [
+        [
+          "wird wohl schon abgefahren sein"
+        ]
+      ],
+      "id": "b2-futur-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Vermutung über Vergangenes.",
+          "explain": "Wohl und schon machen die Vermutung über eine frühere Abfahrt deutlich.",
+          "hints": [
+            "Vermutung über Vergangenes"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. تخمين بشأن الماضي.",
+          "explain": "توضح wohl وschon التخمين بشأن مغادرة سابقة.",
+          "hints": [
+            "تخمين بشأن الماضي"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Reisenden {{1}}.",
+      "blanks": [
+        [
+          "werden jetzt wohl am Hafen sein"
+        ]
+      ],
+      "id": "b2-futur-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Vermutung über Gegenwärtiges.",
+          "explain": "Mit jetzt und dem Infinitiv sein bezieht sich Futur I auf die Gegenwart.",
+          "hints": [
+            "Vermutung über Gegenwärtiges"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. تخمين عن الحاضر.",
+          "explain": "تشير صيغة Futur I مع jetzt ومصدر sein إلى الحاضر.",
+          "hints": [
+            "تخمين عن الحاضر"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Bis zum Sommer wird die Bahn den Bahnhof renoviert {{1}}.",
+      "blanks": [
+        [
+          "haben"
+        ]
+      ],
+      "id": "b2-futur-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Renovieren bildet das Perfekt mit haben, das hier im Infinitiv steht.",
+          "hints": [
+            "Hilfsverb für renovieren"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يأخذ renovieren الفعل haben، الذي يأتي هنا في المصدر.",
+          "hints": [
+            "الفعل المساعد لـ renovieren"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Bis acht Uhr werdet ihr im Hotel angekommen {{1}}.",
+      "blanks": [
+        [
+          "sein"
+        ]
+      ],
+      "id": "b2-futur-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Ankommen verwendet sein als Hilfsverb.",
+          "hints": [
+            "Hilfsverb für ankommen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يأخذ ankommen الفعل المساعد sein.",
+          "hints": [
+            "الفعل المساعد لـ ankommen"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Sie wird gestern wohl den Anschluss verpasst haben.",
+        "Sie wird morgen den Anschluss verpassen.",
+        "Sie wird gerade wohl am Gleis warten."
+      ],
+      "answer": 0,
+      "id": "b2-futur-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Aussage ist eine Vermutung über gestern?",
+          "explain": "Gestern und das Futur II markieren einen vermuteten Vorgang in der Vergangenheit.",
+          "hints": [
+            "Prüfe die Zeitangabe."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ قول تخمين بشأن الأمس؟",
+          "explain": "يحدّد gestern وFutur II أن التخمين يتعلق بالماضي.",
+          "hints": [
+            "افحص ظرف الزمن."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Ich glaube, dass sie bis Montag angekommen sein {{1}}.",
+      "blanks": [
+        [
+          "wird"
+        ]
+      ],
+      "id": "b2-futur-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Das konjugierte Hilfsverb wird schließt hier den Nebensatz ab.",
+          "hints": [
+            "Futur II im dass-Satz"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يأتي الفعل المصرف wird في نهاية الجملة التابعة.",
+          "hints": [
+            "Futur II في جملة dass"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Bis nächste Woche werden wir den Raum renoviert haben.",
+      "id": "b2-futur-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Formuliere bis nächste Woche als Ziel für eine abgeschlossene Renovierung.",
+          "explain": "Das Futur II markiert den Abschluss vor dem genannten Zeitpunkt.",
+          "hints": [
+            "Kombiniere werden und das Partizip II."
+          ]
+        },
+        "ar": {
+          "prompt": "صُغ هدفًا لإنهاء التجديد بحلول الأسبوع القادم.",
+          "explain": "تفيد صيغة Futur II الاكتمال بحلول الموعد.",
+          "hints": [
+            "اجمع werden مع Partizip II."
+          ]
+        }
+      }
+    }
+  ]
+}

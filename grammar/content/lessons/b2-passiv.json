@@ -1,0 +1,382 @@
+{
+  "id": "b2-passiv",
+  "level": "B2.2",
+  "island": "b2-lektion-7",
+  "order": 1,
+  "prereqs": [],
+  "emoji": "🎓",
+  "german": "Vorgangspassiv, Zustandspassiv und Modalverben",
+  "source": {
+    "lektion": 7,
+    "kind": "toc"
+  },
+  "pattern": [
+    "werden + Partizip II",
+    "sein + Partizip II",
+    "Modalverb + Partizip II + werden"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die Unterlagen"
+        ],
+        [
+          "hl",
+          "müssen geprüft werden"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die Tür"
+        ],
+        [
+          "hl",
+          "wird gerade geöffnet"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die Tür"
+        ],
+        [
+          "hl",
+          "ist schon geöffnet"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Die Unterlagen müssen geprüft werden.",
+  "stepExamples": [
+    "Die Unterlagen müssen geprüft werden.",
+    "Die Tür wird gerade geöffnet.",
+    "Die Tür ist schon geöffnet."
+  ],
+  "pitfallPair": "Die Unterlagen muss geprüft werden. → Die Unterlagen müssen geprüft werden.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bac-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Vorgangspassiv, Zustandspassiv und Modalverben",
+      "lead": "Unterscheide eine Handlung von ihrem Ergebnis und formuliere Vorgaben im Passiv.",
+      "steps": [
+        {
+          "text": "Pflicht für mehrere Unterlagen",
+          "why": "Das Modalverb richtet sich nach dem Pluralsubjekt. Geprüft werden bleibt am Ende."
+        },
+        {
+          "text": "Laufender Vorgang",
+          "why": "Werden plus Partizip II beschreibt den Vorgang."
+        },
+        {
+          "text": "Erreichter Zustand",
+          "why": "Sein plus Partizip II beschreibt das Ergebnis des Öffnens."
+        }
+      ],
+      "explain": [
+        "Im Perfekt des Vorgangspassivs steht worden am Ende."
+      ],
+      "pitfall": "Das Modalverb richtet sich nach dem Pluralsubjekt. Geprüft werden bleibt am Ende.",
+      "recall": [
+        "Woran erkennst du das Zustandspassiv?",
+        "`sein + Partizip II`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "المبني للمجهول للعملية والحالة ومع الأفعال الناقصة",
+      "lead": "ميّز العمل عن نتيجته وصُغ التعليمات بالمبني للمجهول.",
+      "steps": [
+        {
+          "text": "واجب يتعلق بعدة مستندات",
+          "why": "يتوافق الفعل الناقص مع الفاعل الجمع وتأتي geprüft werden في النهاية."
+        },
+        {
+          "text": "عملية جارية",
+          "why": "يصف werden مع Partizip II العملية."
+        },
+        {
+          "text": "الحالة الناتجة",
+          "why": "يصف sein مع Partizip II نتيجة الفتح."
+        }
+      ],
+      "explain": [
+        "تأتي worden في نهاية صيغة Perfekt للمبني للمجهول."
+      ],
+      "pitfall": "يتوافق الفعل الناقص مع الفاعل الجمع وتأتي geprüft werden في النهاية.",
+      "recall": [
+        "بماذا تعرف المبني للمجهول الدال على الحالة؟",
+        "`sein + Partizip II`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "يجب فحص المستندات."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Die Unterlagen {{1}}.",
+      "blanks": [
+        [
+          "müssen geprüft werden"
+        ]
+      ],
+      "id": "b2-passiv-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Pflicht für mehrere Unterlagen.",
+          "explain": "Das Modalverb richtet sich nach dem Pluralsubjekt. Geprüft werden bleibt am Ende.",
+          "hints": [
+            "Pflicht für mehrere Unterlagen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. واجب يتعلق بعدة مستندات.",
+          "explain": "يتوافق الفعل الناقص مع الفاعل الجمع وتأتي geprüft werden في النهاية.",
+          "hints": [
+            "واجب يتعلق بعدة مستندات"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Tür {{1}}.",
+      "blanks": [
+        [
+          "wird gerade geöffnet"
+        ]
+      ],
+      "id": "b2-passiv-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Laufender Vorgang.",
+          "explain": "Werden plus Partizip II beschreibt den Vorgang.",
+          "hints": [
+            "Laufender Vorgang"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. عملية جارية.",
+          "explain": "يصف werden مع Partizip II العملية.",
+          "hints": [
+            "عملية جارية"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Tür {{1}}.",
+      "blanks": [
+        [
+          "ist schon geöffnet"
+        ]
+      ],
+      "id": "b2-passiv-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Erreichter Zustand.",
+          "explain": "Sein plus Partizip II beschreibt das Ergebnis des Öffnens.",
+          "hints": [
+            "Erreichter Zustand"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. الحالة الناتجة.",
+          "explain": "يصف sein مع Partizip II نتيجة الفتح.",
+          "hints": [
+            "الحالة الناتجة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Bewerbungen {{1}}.",
+      "blanks": [
+        [
+          "sind gestern geprüft worden"
+        ]
+      ],
+      "id": "b2-passiv-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Perfekt des Vorgangspassivs.",
+          "explain": "Im Perfekt des Vorgangspassivs steht worden am Ende.",
+          "hints": [
+            "Perfekt des Vorgangspassivs"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. الماضي المركّب للمبني للمجهول.",
+          "explain": "تأتي worden في نهاية صيغة Perfekt للمبني للمجهول.",
+          "hints": [
+            "الماضي المركّب للمبني للمجهول"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Bescheinigung {{1}} morgen ausgestellt. (werden)",
+      "blanks": [
+        [
+          "wird"
+        ]
+      ],
+      "id": "b2-passiv-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Wird bildet mit ausgestellt das Präsens des Passivs.",
+          "hints": [
+            "Vorgang in der dritten Person Singular"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تشكّل wird مع ausgestellt المضارع المبني للمجهول.",
+          "hints": [
+            "عملية والفاعل مفرد غائب"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Alle Anfragen sind beantwortet {{1}}. (Vorgang)",
+      "blanks": [
+        [
+          "worden"
+        ]
+      ],
+      "id": "b2-passiv-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Im Passivperfekt steht worden, ohne ge-.",
+          "hints": [
+            "Perfekt des Vorgangspassivs"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تأتي worden بدون ge- في الماضي المركب للمبني للمجهول.",
+          "hints": [
+            "Perfekt للمبني للمجهول الدال على العملية"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Der Aufzug ist repariert.",
+        "Der Aufzug wird repariert.",
+        "Der Aufzug muss repariert werden."
+      ],
+      "answer": 0,
+      "id": "b2-passiv-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Form bezeichnet den Zustand nach der Reparatur?",
+          "explain": "Ist repariert beschreibt das Ergebnis, wird repariert den Vorgang.",
+          "hints": [
+            "Denke an das fertige Ergebnis."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ صيغة تصف الحالة بعد الإصلاح؟",
+          "explain": "تصف ist repariert النتيجة، وتصف wird repariert العمل.",
+          "hints": [
+            "فكّر في النتيجة المكتملة."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Schulleitung erklärt, dass die Frist eingehalten werden {{1}}. (müssen)",
+      "blanks": [
+        [
+          "muss"
+        ]
+      ],
+      "id": "b2-passiv-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Das finite Modalverb steht im Nebensatz am Ende und folgt auf werden.",
+          "hints": [
+            "Singular und Verbendstellung"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يأتي الفعل الناقص المصرف في آخر الجملة التابعة بعد werden.",
+          "hints": [
+            "المفرد والفعل في النهاية"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Das Formular muss bis Montag verschickt werden.",
+      "id": "b2-passiv-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Formuliere im Passiv: Die Verwaltung muss das Formular bis Montag verschicken.",
+          "explain": "Das Formular wird Subjekt, verschickt werden schließt den Satz ab.",
+          "hints": [
+            "Das Formular steht im Nominativ."
+          ]
+        },
+        "ar": {
+          "prompt": "حوّل إلى المبني للمجهول.",
+          "explain": "يصبح Das Formular فاعلًا وتنهي verschickt werden الجملة.",
+          "hints": [
+            "ضع Das Formular في الرفع."
+          ]
+        }
+      }
+    }
+  ]
+}

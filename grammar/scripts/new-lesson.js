@@ -1,5 +1,5 @@
 // Creates a lesson file with every required field, ready to fill in.
-// Usage: npm run new:lesson -- <id> <island> <B1.1|B1.2> <lektion> [order]
+// Usage: npm run new:lesson -- <id> <island> <level> <lektion> [order]
 // The placeholders fail validation on purpose until they are replaced.
 import { writeFile, access } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -7,14 +7,14 @@ import path from 'node:path';
 import { assembleContent, contentDir } from './assemble-content.js';
 
 const [id, island, level, lektionText, orderText] = process.argv.slice(2);
-const usage = 'Usage: npm run new:lesson -- <id> <island> <B1.1|B1.2> <lektion> [order]';
+const usage = 'Usage: npm run new:lesson -- <id> <island> <level> <lektion> [order]';
 
 async function main() {
   if (!id || !island || !level || !lektionText) throw new Error(usage);
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id)) throw new Error('The id must be lowercase words joined by hyphens.');
   const content = await assembleContent();
   if (!content.islands.some(item => item.id === island)) throw new Error(`Unknown island. Choose one of: ${content.islands.map(item => item.id).join(', ')}`);
-  if (!content.levels.some(item => item.id === level)) throw new Error('Level must be B1.1 or B1.2.');
+  if (!content.levels.some(item => item.id === level)) throw new Error(`Choose one of the course volumes: ${content.levels.map(item => item.id).join(', ')}.`);
   const file = path.join(contentDir, 'lessons', `${id}.json`);
   if (await access(file).then(() => true, () => false)) throw new Error(`${id}.json already exists.`);
   const order = Number(orderText) || content.lessons.filter(lesson => lesson.island === island).length + 1;

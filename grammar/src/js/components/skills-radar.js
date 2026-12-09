@@ -1,9 +1,10 @@
 import { getLang, num, t } from '../i18n/index.js';
 import { esc } from './html.js';
-import { lastReadingResult } from '../engine/model-exams.js';
+import { examResult, isListening, lastReadingResult } from '../engine/model-exams.js';
 import { overall } from '../engine/progress.js';
 import { writingScore } from '../engine/writing.js';
 import { listeningAssessment } from '../engine/listening.js';
+import { currentLevel, modelsFor } from '../engine/areas.js';
 
 const vocabulary = {
   de: { title: 'Dein Fertigkeitsprofil', caption: 'Ergebnisse aus bewerteten Aufgaben', reading: 'Lesen', listening: 'Hören',
@@ -21,23 +22,31 @@ const percent = (correct, total) => total ? Math.round(correct * 100 / total) : 
 export function skillResults(ctx, state) {
   let readingTotal = 0;
   let readingRight = 0;
-  for (const exam of ctx.modelTests.values()) {
+  const examListening = { correct: 0, total: 0 };
+  for (const exam of modelsFor(ctx, state)) {
     for (const section of exam.sections) {
-      const result = lastReadingResult(section, state.modelExams[exam.id]?.[section.id]);
+      const attempt = state.modelExams[exam.id]?.[section.id];
+      if (isListening(section) && attempt?.checked) {
+        const { total, correct } = examResult(section, attempt.responses ?? {});
+        examListening.total += total;
+        examListening.correct += correct;
+      }
+      const result = lastReadingResult(section, attempt);
       if (!result) continue;
       const { total, correct } = result;
       readingTotal += total;
       readingRight += correct;
     }
   }
-  const grammar = overall(ctx, state);
-  const writing = Object.values(state.writingCourse ?? {}).flatMap(attempt => {
+  const level = currentLevel(state);
+  const grammar = overall(ctx, state, level);
+  const writing = Object.values(level === 'B1' ? state.writingCourse ?? {} : {}).flatMap(attempt => {
     const score = writingScore(attempt.secondReview ?? attempt.review);
     return score === null ? [] : [score];
   });
   const writingTotal = writing.reduce((sum, score) => sum + score, 0);
   const training = listeningAssessment(ctx, state);
-  const listening = training.total ? training : state.listeningSample;
+  const listening = training.total ? training : level === 'B1' ? state.listeningSample : examListening;
   return [
     { value: percent(readingRight, readingTotal), count: readingTotal },
     { value: percent(grammar.correct, grammar.attempted), count: grammar.attempted },
@@ -50,7 +59,8 @@ export function skillsRadar(ctx, state) {
   const copy = vocabulary[getLang()];
   const labels = [copy.reading, t('courseGrammar'), t('navWriting'), copy.listening];
   const destinations = ['model-exams', 'grammatik', 'schreiben/bereit', 'hoeren'];
-  const captions = [copy.questions, copy.questions, copy.writing, listeningAssessment(ctx, state).total ? copy.listeningCheck : copy.listeningSample];
+  const hearing = listeningAssessment(ctx, state).total ? copy.listeningCheck : currentLevel(state) === 'B1' ? copy.listeningSample : copy.questions;
+  const captions = [copy.questions, copy.questions, copy.writing, hearing];
   const axes = skillResults(ctx, state);
   const radius = 75;
   const measured = axes.map((axis, i) => axis.value === null ? null : xy(i, radius * axis.value / 100));

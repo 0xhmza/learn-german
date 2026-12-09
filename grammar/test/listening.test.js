@@ -9,7 +9,7 @@ import { createApp } from '../server.js';
 import { loadListeningLibrary } from '../listening-library.js';
 import subtitles from '../../public/subtitles.js';
 import { buildListeningClips } from '../src/js/engine/listening-clips.js';
-import { checkListening, listeningAssessment, makeListeningRun, normalizeListening } from '../src/js/engine/listening.js';
+import { assessmentFor, chaptersFor, checkListening, listeningAssessment, makeListeningRun, normalizeListening } from '../src/js/engine/listening.js';
 import { skillResults } from '../src/js/components/skills-radar.js';
 import { parse } from '../src/js/router.js';
 import { indexContent } from '../src/js/content.js';
@@ -74,6 +74,42 @@ test('Hörcheck results survive reload, and only assessed work reaches the radar
   initial.runs[scene.id].plays = 0;
   state.listening = normalizeListening(initial, ctx.listeningScenes);
   assert.equal(listeningAssessment(ctx, state).total, 0);
+});
+
+test('B2 presents six guided recordings and an independent 5/10/5 Hörcheck', () => {
+  const ctx = context();
+  const state = freshState(ctx);
+  state.settings.level = 'B2';
+  setLang('de');
+  const scenes = chaptersFor(ctx, 'B2').flatMap(chapter => chapter.scenes);
+  assert.equal(scenes.length, 6);
+  assert.equal(scenes.reduce((sum, scene) => sum + scene.tasks.length, 0), 30);
+  const check = assessmentFor(ctx, 'B2');
+  assert.deepEqual(check.map(scene => scene.tasks.length), [5, 10, 5]);
+  assert.ok(check.every(scene => scene.maxPlays === 1 && scene.tasks.every(task => task.kind === 'statement')));
+  const app = { ctx, state };
+  const landing = render(app, parse('#hoeren', ctx));
+  assert.match(landing, /Stadt und Verkehr/);
+  assert.match(landing, /Offizieller telc Übungstest 1/);
+  assert.ok(chaptersFor(ctx, 'B1').every(chapter => !landing.includes('#hoeren/' + chapter.id)));
+  const scene = check[0];
+  const route = parse('#hoeren/' + scene.id, ctx);
+  const before = render(app, route);
+  assert.match(before, /1 Wiedergabe übrig/);
+  assert.doesNotMatch(before, /Gesamten Text lesen|data-action="listen-excerpt"|data-listening-speed/);
+  const answers = scene.tasks.map(task => String(task.answer));
+  const saved = { runs: { [scene.id]: { answers: ['2', ...answers.slice(1)], plays: 2, position: 15, submitted: true } } };
+  state.listening = normalizeListening(saved, ctx.listeningScenes);
+  assert.deepEqual(state.listening.runs[scene.id], {
+    answers: ['', ...answers.slice(1)], plays: 1, position: 15, audioFinished: false, submitted: false
+  });
+  assert.match(render(app, route), /Wiedergabe fortsetzen/);
+  saved.runs[scene.id].answers = answers;
+  state.listening = normalizeListening(saved, ctx.listeningScenes);
+  assert.match(render(app, route), /Gesamten Text lesen/);
+  assert.deepEqual(skillResults(ctx, state)[3], { value: 100, count: 5 });
+  state.settings.level = 'B1';
+  assert.deepEqual(listeningAssessment(ctx, state), { correct: 0, total: 0 });
 });
 
 test('the B1 route hides the transcript and targeted replay before grading a Hörcheck', () => {

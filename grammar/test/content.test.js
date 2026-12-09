@@ -1,7 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { validateContent } from '../scripts/validate-content.js';
-import { examChoices, examResult } from '../src/js/engine/model-exams.js';
+import { archiveModelId, examChoices, examResult } from '../src/js/engine/model-exams.js';
+import { indexContent } from '../src/js/content.js';
+import { parse } from '../src/js/router.js';
 import { raw, context } from './support/context.js';
 import ar from '../src/js/i18n/ar.js';
 import de from '../src/js/i18n/de.js';
@@ -38,14 +40,37 @@ test('mock exams score the reviewed reading and grammar answers and omit listeni
   assert.ok(listening.items.every(item => !Object.hasOwn(item, 'answer')));
 });
 
-test('ten islands hold exactly the planned 51 lessons in order', () => {
+test('the B2 archive preserves numbered variants and scores independently reviewed choices', () => {
+  const content = structuredClone(raw);
+  content.examArchiveAvailable = true;
+  content.examArchiveReviews = {
+    'lesen-2/1': { title: 'Reviewed exercise', section: {
+      id: 'lesen-2', source: [113, 114], choices: { a: 'Choice A', b: 'Choice B' },
+      items: [{ number: 6, answer: 'a', answerStatus: 'verified' },
+        { number: 7, answer: 'b', answerStatus: 'disputed' }]
+    } }
+  };
+  const ctx = indexContent(content);
+  assert.equal([...ctx.examArchive.groups.values()].flatMap(group => group.exercises).length, 410);
+  const id = archiveModelId('lesen-2', '1');
+  const route = parse(`#model-exams/${id}/lesen-2`, ctx);
+  assert.equal(route.section, 'lesen-2');
+  assert.deepEqual(examResult(ctx.modelTests.get(id).sections[0], { 6: 'a', 7: 'b' }), { correct: 1, total: 1 });
+  const scan = ctx.modelTests.get(archiveModelId('lesen-2', '2')).sections[0];
+  assert.deepEqual(scan.source, [116, 117]);
+  assert.deepEqual(examResult(scan, { 6: 'a' }), { correct: 0, total: 0 });
+  assert.equal(parse('#model-exams/archiv-lesen-2', ctx).archive, 'lesen-2');
+});
+
+test('the ten B1 islands hold the planned 51 lessons in order', () => {
   const ctx = context();
-  assert.deepEqual(ctx.islands.map(island => island.id), Object.keys(ROUTE));
+  assert.deepEqual(ctx.islands.filter(island => !island.chapter).map(island => island.id), Object.keys(ROUTE));
   for (const [island, ids] of Object.entries(ROUTE)) {
     assert.deepEqual(ctx.islandLessons(island).map(lesson => lesson.id), ids, island);
   }
-  assert.equal(ctx.lessons.size, 51);
-  const levels = [...ctx.lessons.values()].reduce((count, lesson) => ({ ...count, [lesson.level]: (count[lesson.level] || 0) + 1 }), {});
+  const b1 = ctx.route.filter(lesson => lesson.level.startsWith('B1.'));
+  assert.equal(b1.length, 51);
+  const levels = b1.reduce((count, lesson) => ({ ...count, [lesson.level]: (count[lesson.level] || 0) + 1 }), {});
   assert.deepEqual(levels, { 'B1.1': 28, 'B1.2': 23 });
 });
 

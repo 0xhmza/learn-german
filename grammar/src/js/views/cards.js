@@ -1,5 +1,5 @@
 import { t, num, getLang } from '../i18n/index.js';
-import { inFilter, lessonTitle, islandName, localizeQuestion } from '../content.js';
+import { courseFilter, inFilter, lessonTitle, islandName, localizeQuestion } from '../content.js';
 import { schedule } from '../engine/srs.js';
 import { questionMistake, rememberMistake } from '../engine/mistakes.js';
 import { cardQueue, cardQuestionId } from '../engine/study.js';
@@ -10,12 +10,12 @@ let round = null;
 
 export const title = () => t('cardsTitle');
 
-const queue = (app, key) => cardQueue(app.ctx, app.state, app.day(), app.state.settings.levelFilter, key);
+const queue = (app, key) => cardQueue(app.ctx, app.state, app.day(), courseFilter(app.state), key);
 
 function deckPicker(app, lang) {
   const { ctx, state } = app;
   const options = ctx.islands.map(island => {
-    const entries = ctx.islandLessons(island.id).filter(lesson => ctx.decks.has(lesson.id) && inFilter(lesson, state.settings.levelFilter));
+    const entries = ctx.islandLessons(island.id).filter(lesson => ctx.decks.has(lesson.id) && inFilter(lesson, courseFilter(state)));
     return entries.length ? `<optgroup label="${esc(islandName(island, lang))}">${entries.map(lesson =>
       `<option value="${lesson.id}">${esc(plainText(lessonTitle(lesson, lang)))} · ${t('cardsCount', ctx.decks.get(lesson.id).length)}</option>`).join('')}</optgroup>` : '';
   }).join('');

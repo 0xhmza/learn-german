@@ -1,20 +1,23 @@
 # Deutschpfad · درب الألمانية
 
-A German-learning platform with a level selector from A1 to C2. Its first course, **Grammatikinseln · جُزُر القواعد**, covers B1 grammar.
+A German-learning platform with a level selector from A1 to C2 and bilingual German-Arabic courses for B1 and B2.
 
-German grammar for levels B1.1 and B1.2, explained in Arabic and German. The topics follow the grammar progression of *Auf jeden Fall! Deutsch B1.1 / B1.2* (telc). All explanations, examples and exercises are original.
+The B1 course follows the grammar progression of *Auf jeden Fall! Deutsch B1.1 / B1.2*. B2 follows telc’s *Einfach weiter! Deutsch B2.1 / B2.2*. The course explanations, examples and exercises are original.
 
 - **51 lessons on 10 grammar islands** (28 from B1.1, 23 for B1.2), grouped by grammar topic instead of by book chapter.
+- **B2.1 and B2.2** have 24 grammar lessons, 216 core exercises, 24 worked application questions and 12 chapter vocabulary decks with 96 entries. Lesson 12 opens the exam trainer. [B2 course and audit](docs/telc-b2-course.md)
 - **460 core exercises and 51 additional applications** with worked explanations, plus seven practice sets that combine lessons.
 - **Four Sprachbausteine sets** across three difficulty levels, with ten gaps per letter. In Part 1 every gap in the letter is a dropdown with three choices. In Part 2 words are dragged from the shared word list into the gaps (mouse or finger), or placed by tapping a word and then a gap. The Sprachbausteine parts of the mock exams work the same way. [telc Deutsch B1 sample format](https://shop.telc.net/media/catalog/product/file/telc_deutsch_b1_zd_uebungstest_1.pdf)
 - **Hören B1** has 24 practice recordings, 4 assessment recordings, and 120 exercises. The original German recordings use Piper voices and work offline. **Mit Serien üben** adds 24 short clips from the German dubs of The Simpsons and SpongeBob, with 72 comprehension, gap-fill and dictation exercises. [Piper](https://github.com/OHF-Voice/piper1-gpl)
-- **Karteikarten** (`#karten`, in the side navigation and on the dashboard) is a page only for flashcards. It has 47 decks with 645 cards from A1 to C1: vocabulary, verbs, grammar and phrases.
+- **Karteikarten** (`#karten`, in the side navigation and on the dashboard) has vocabulary, verb, grammar and phrase decks from A1 to C1.
   - Decks and daily reviews follow the level selected in the header. Use the topic filters to narrow the deck list. Each deck shows due cards and mastery.
-  - The B1 grammar decks are built from the 156 lesson flashcards and share their review dates with the lessons.
+  - B1 and B2 grammar decks share their review dates with the lessons.
   - Study opens in focus mode. You can flip the card (Space, or tap), take a four-answer quiz, or type the German word, where nouns need their article.
   - You grade each card Nochmal, Schwer, Gut or Leicht (keys 1–4, or swipe on a phone). A Leitner schedule brings it back the same day, tomorrow, or in 3, 7, 14 or 30 days.
   - Articles are coloured by gender, and German is read aloud with the browser's voices. Each round ends with a summary and a retry of the missed cards.
   - The content is in `content/karten/a1.json` … `c1.json`.
+- **Hören B2** has six guided recordings with 30 exercises and a three-part Hörcheck with 20 true-or-false statements. Guided practice offers audio excerpts and speed controls. The Hörcheck uses one playback per part, with pause and resume. Both include transcripts and explanations after scoring. The original German recordings use Piper voices and work offline. [Kerstin voice](https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/kerstin/low/MODEL_CARD), [Thorsten voice](https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/thorsten/medium/MODEL_CARD)
+
 - **Hörtraining** (`#hoertraining`, linked from Hören) trains recognising words in connected speech, from A2 to B2. It has a placement check of about 12 minutes and a daily round of 10 to 15 minutes. The drills are:
   - dictation of 60 sentences, with each mistake labelled as a sound, an ending, a word boundary, a number, an unknown or a missing word
   - 13 sound contrasts for Arabic speakers, such as `b/p`, `o/u`, `ie/ei`, vowel length and `-en/-em`
@@ -27,9 +30,10 @@ German grammar for levels B1.1 and B1.2, explained in Arabic and German. The top
 - **Three B1 readings** with offline Arabic word glosses, paragraph translations and comprehension checks.
 - **156 grammar flashcards** for recalling endings, irregular forms, connector meanings and word order, with spaced review for every lesson.
 - **telc Deutsch B1 exam trainer** with 17 named mock exams, saved drafts, scored reading and Sprachbausteine sections, and writing practice. Listening statements are available for practice.
+- **telc Deutsch B2 exam trainer** with an original practice set, links to telc’s official mock exam and, on the local server, the imported 609-page exercise archive. Reviewed material offers automatic scoring and explanations. The archive also includes three matching listening recordings from telc Übungstest 1.
 - **Dashboard**: progress cards open the six study areas. The current level card opens the level page and appears above the progress cards on phones.
 - **Area pages** start with **Hier hast du aufgehört**: the last lesson, writing task or exam part with its date and a button to continue. The **Grammatik** page (`#grammatik`) has the course path: each grammar island is a module whose lessons sit on a vertical path that ends with the module exam. **Schreiben** lists every writing task with its status; **Prüfung** shows the checked exam parts; **Vokabeln** the last saved word.
-- **Levels A1 to C2**: switch in the header or on the level page (`#level`). Settings offers A1 to C1. B1 has the grammar course, writing tasks and the telc exam trainer. When the selected level has lessons, its level page also offers a lesson reset.
+- **Levels A1 to C2**: switch in the header or on the level page (`#level`). When the selected level has lessons, its level page also offers a lesson reset.
 - **Own word list**: tap a German word anywhere on the platform, or select it (double-click or long press), and choose **Zur Wortliste**. Words in the readings have the same button in the meaning panel. The exact string is saved with the date in the browser, included in backups, and listed under **Vokabeln → Meine Wörter**, where it can be removed or copied. The button stays hidden while a question is unanswered.
 - **Vokabeln** (`#vokabeln`) has a personal word list that is shared across levels. **Schreiben** (`#schreiben`) links back to the last writing task and shows the status of each task.
 - **Lesson player** in the style of mobile course apps: each lesson is a linear sequence of screens. Short explanation slides are followed by a quick check after the rule, the examples and the typical mistake, then the remaining questions and a completion screen with XP, score and streak. One button sits in the bottom bar; after checking, a green or red answer sheet shows the solution. Practice runs use the same player. Escape or ✕ closes it.
@@ -56,15 +60,19 @@ npm start
 
 Open http://127.0.0.1:4180. On Windows you can also double-click `Start-Grammatik.cmd`.
 
+Select **B2 → Prüfung** on the local server to open the imported exercise archive. Select **B2 → Grammatik** to download the two tables of contents. The local scans, publisher audio and reviewed transcriptions live under `../private/telc-b2/`. The static build contains the original B2 course, listening recordings and practice set. Select **B2 → Hören** for guided practice, the Hörcheck and links to the official listening material.
+
+To regenerate the original B2 audio, install `piper-tts` and `numpy` in Python and put FFmpeg on your path. Run `python -m piper.download_voices --download-dir ../.models/piper de_DE-kerstin-low de_DE-thorsten-medium` and `python scripts/prepare-listening-b2.py` from this directory.
+
 The published clip pack lives in `listening-clips/`. The dev server also lists compatible local episodes under **Weitere Folgen auf diesem Gerät**. The Hörcheck supplies the listening score on the dashboard.
 
 To preview new cuts, run `npm run prepare:series` with FFmpeg on your path and a local editorial file at `.listening-private/editorial.json`. The script reads the German dubs and matching transcripts in `../media-player/media` and `../media`. Run `npm run build:series` and open `dist/mit-serien/Deutsch-Grammatik-B1.html` to review the staged pack. To publish an updated pack, copy the selected MP3 files and their matching manifest into `listening-clips/`, run `npm run build`, and copy `dist/Deutsch-Grammatik-B1.html` to `index.html`.
 
-Offline single file: run `npm run build` once (after `npm install`), then double-click `dist/Deutsch-Grammatik-B1.html`. It contains everything, including the Arabic font.
+For an offline build, run `npm run build` after `npm install`, then open `dist/Deutsch-Grammatik-B1.html`. It includes B1 and B2 course content, original exercises, the embedded listening packs and the Arabic font.
 
 Progress is stored in the browser (`localStorage`), including unfinished practice and Sprachbausteine attempts and flashcard review dates. Back it up under **Settings → Download backup** and restore it in another browser. Progress from the original `Deutsch-B1.1-Arabic.html` page moves over automatically when the new file can read the original storage. You can also restore the results file exported by that page.
 
-The **All topics** page (search button on the course header) lets you switch between grammar islands and the order of the telc books *Auf jeden Fall! Deutsch B1.1* and *B1.2*. Both views share the same progress. The hide-completed filter applies to the topic lists.
+The **All topics** page (search button on the course header) lets you switch between grammar islands and telc book order for the active level. Both views share the same progress. The hide-completed filter applies to the topic lists.
 
 Each lesson opens as a sequence of screens with questions in between. Your place in the lesson is saved, and a finished lesson starts again from the beginning when you open it. The completion screen links to the lesson's flashcards and to a practice round for its mistakes.
 
@@ -94,12 +102,14 @@ Each lesson opens as a sequence of screens with questions in between. Your place
 | `content/readings.json` | B1 passages with a shared glossary and inline `word{Arabic gloss}` annotations |
 | `content/sprachbausteine.json` | Original letters, options and explanations for both exam-style formats |
 | `content/telc-b1-model-tests.json` | Model tests with Arabic and German titles, digital reading ads, and a single answer per scored question |
+| `content/b2-course.json` | B2 volume and chapter metadata, vocabulary decks, example translations, recall cards, and chapter practice |
+| `content/telc-b2-practice.json`, `content/telc-b2-archive.json` | Original B2 practice set and the page index for the local source archive |
 | `content/levels.json`, `content/badges.json` | Levels and badge texts |
 | `content/sources/` | The original B1.1 page (`legacy/`) and the B1.2 grammar list. The publisher PDF stays local and is git-ignored |
 | `content/roadmap.json` | Grammar topic order by chapter, based on the publisher samples listed in `content/levels.json` |
 | `src/index.html`, `src/styles/`, `src/fonts/` | Page shell, stylesheets, Noto Sans Arabic (SIL OFL) |
 | `src/js/engine/` | Pure logic: grading, runs, progress, XP and badges, spaced review, state migration |
-| `src/js/cefr.js` | The five levels and which of them have a course |
+| `src/js/cefr.js` | CEFR levels and course availability |
 | `src/js/views/`, `src/js/components/` | Pages (learn tab, module, lesson player, levels, Vokabeln, Schreiben, all topics, profile) and building blocks (course path, side widgets, icons, map, topic index, toasts) |
 | `scripts/` | Build, validation, lesson scaffold, link check, legacy extraction |
 | `test/` | `node:test` suites |

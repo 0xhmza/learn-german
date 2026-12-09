@@ -17,6 +17,10 @@ export function render(app, route) {
     const heading = `${crumbs([['practice', t('practice')], [null, prose(t('readingsTitle'))]])}
       <section class="simple-banner practice-head"><h1>${prose(t('readingsTitle'))}</h1><p>${t('readingsIntro')}</p></section>`;
     if (!levelHasContent(currentLevel(app.state))) return heading + levelSoonCard();
+    if (currentLevel(app.state) === 'B2') return `${heading}<div class="study-grid">${[...ctx.modelTests.values()].filter(model => model.level === 'B2' && !model.archive).flatMap(model =>
+      model.sections.filter(section => section.id.startsWith('lesen-') && !section.placeholder).map(section => `<article class="panel study-tile">
+        <h2>${t('examPartTitle')[section.id]}</h2><p>${esc(model.title[lang])}</p>
+        ${link(`model-exams/${model.id}/${section.id}`, t('openReading'))}</article>`)).join('')}</div>`;
     return `${heading}
       <div class="study-grid" data-listing>${[...ctx.readings.values()].map(item => {
         const done = app.state.readingChecks[item.id]?.length ?? 0;

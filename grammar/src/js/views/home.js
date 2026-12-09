@@ -3,6 +3,8 @@
 import { t, num } from '../i18n/index.js';
 import { currentLevel, levelHasContent, grammarProgress, writingProgress, testsProgress, vocabProgress } from '../engine/areas.js';
 import { courseProgress as writingCourseProgress } from '../engine/writing.js';
+import { chaptersFor } from '../engine/listening.js';
+import { h } from '../i18n/listening.js';
 import { profile } from '../engine/listening-trainer.js';
 import { totals } from '../engine/flashcards.js';
 import { streakCard, levelCard, progressCard } from '../components/widgets.js';
@@ -13,10 +15,18 @@ export const title = () => t('tabHome');
 
 // Hören: the estimated listening level from the Hörtraining dictations.
 function listeningCard(ctx, state, day) {
-  const info = profile(ctx, state.listenTrainer, currentLevel(state), day);
+  const level = currentLevel(state);
+  const card = { area: 'listen', href: 'hoeren', icon: icons.listen, title: t('navListening') };
+  if (level === 'B2') {
+    const scenes = chaptersFor(ctx, level).flatMap(chapter => chapter.scenes);
+    const done = scenes.filter(scene => state.listening?.runs[scene.id]?.submitted).length;
+    return progressCard({ ...card, detail: h('scenes'), value: `${num(done)} / ${num(scenes.length)}`,
+      percent: Math.round(done / Math.max(1, scenes.length) * 100) });
+  }
+  const info = profile(ctx, state.listenTrainer, level, day);
   const detail = !state.listenTrainer.placed && !info.dictations ? t('lisCardStart')
     : info.due ? t('lisCardDue', num(info.due)) : t('lisCardMinutes', num(info.minutes));
-  return progressCard({ area: 'listen', href: 'hoeren', icon: icons.listen, title: t('navListening'), detail,
+  return progressCard({ ...card, detail,
     ...(info.measured ? { value: info.level } : {}) });
 }
 
@@ -45,7 +55,7 @@ export function render(app) {
     listeningCard(ctx, state, app.day()),
     flashCard(ctx, state, app.day()),
     progressCard({ area: 'writing', href: 'schreiben', icon: icons.writing, title: t('navWriting'),
-      ...courseProgress(ctx.writingCourse ? () => writingCourseProgress(ctx.writingCourse, state) : writingProgress, 'writingDone') }),
+      ...courseProgress(ctx.writingCourse && currentLevel(state) === 'B1' ? () => writingCourseProgress(ctx.writingCourse, state) : writingProgress, 'writingDone') }),
     progressCard({ area: 'tests', href: 'model-exams', icon: icons.exam, title: t('areaTests'),
       ...courseProgress(testsProgress, 'testsDone') })
   ];

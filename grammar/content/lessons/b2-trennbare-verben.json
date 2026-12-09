@@ -1,0 +1,382 @@
+{
+  "id": "b2-trennbare-verben",
+  "level": "B2.1",
+  "island": "b2-lektion-3",
+  "order": 1,
+  "prereqs": [],
+  "emoji": "🧭",
+  "german": "Trennbare und untrennbare Verben",
+  "source": {
+    "lektion": 3,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Vorsilbe",
+    "Verb",
+    "Bedeutung"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Am Montag"
+        ],
+        [
+          "hl",
+          "fangen wir mit der Ausbildung an"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Sie hat das Angebot"
+        ],
+        [
+          "hl",
+          "angenommen"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Er hat die Unterlagen"
+        ],
+        [
+          "hl",
+          "überprüft"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Am Montag fangen wir mit der Ausbildung an.",
+  "stepExamples": [
+    "Am Montag fangen wir mit der Ausbildung an.",
+    "Sie hat das Angebot angenommen.",
+    "Er hat die Unterlagen überprüft."
+  ],
+  "pitfallPair": "Am Montag anfangen wir mit der Ausbildung. → Am Montag fangen wir mit der Ausbildung an.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Trennbare und untrennbare Verben",
+      "lead": "Erkenne trennbare und untrennbare Verben auch bei gleicher Vorsilbe.",
+      "steps": [
+        {
+          "text": "Satzklammer im Hauptsatz",
+          "why": "Das finite fangen steht vorn, die betonte Vorsilbe an am Ende."
+        },
+        {
+          "text": "Partizip eines trennbaren Verbs",
+          "why": "Ge steht zwischen an und dem Verbstamm."
+        },
+        {
+          "text": "Partizip eines untrennbaren Verbs",
+          "why": "Das unbetonte über- bleibt am Verb, das Partizip hat kein ge-."
+        }
+      ],
+      "explain": [
+        "Trennbares UMfahren heißt hier, durch einen Zusammenstoß etwas umzuwerfen."
+      ],
+      "pitfall": "Das finite fangen steht vorn, die betonte Vorsilbe an am Ende.",
+      "recall": [
+        "Wie lautet das Partizip II von anfangen?",
+        "`angefangen`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "الأفعال القابلة وغير القابلة للانفصال",
+      "lead": "ميّز الأفعال القابلة وغير القابلة للانفصال حتى عند تطابق البادئة.",
+      "steps": [
+        {
+          "text": "القوس الفعلي في الرئيسية",
+          "why": "يأتي fangen مصرّفًا في الموقع الثاني وتنتقل البادئة an إلى نهاية الجملة."
+        },
+        {
+          "text": "Partizip لفعل قابل للانفصال",
+          "why": "تأتي ge بين an وجذر الفعل."
+        },
+        {
+          "text": "Partizip لفعل غير قابل للانفصال",
+          "why": "تبقى über غير المشدّدة ملتصقة بالفعل ولا تُضاف ge."
+        }
+      ],
+      "explain": [
+        "يدل UMfahren القابل للانفصال على إسقاط شيء بالاصطدام به."
+      ],
+      "pitfall": "يأتي fangen مصرّفًا في الموقع الثاني وتنتقل البادئة an إلى نهاية الجملة.",
+      "recall": [
+        "ما صيغة Partizip II للفعل anfangen؟",
+        "`angefangen`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "نبدأ التدريب المهني يوم الاثنين."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Am Montag {{1}}.",
+      "blanks": [
+        [
+          "fangen wir mit der Ausbildung an"
+        ]
+      ],
+      "id": "b2-trennbare-verben-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Satzklammer im Hauptsatz.",
+          "explain": "Das finite fangen steht vorn, die betonte Vorsilbe an am Ende.",
+          "hints": [
+            "Satzklammer im Hauptsatz"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. القوس الفعلي في الرئيسية.",
+          "explain": "يأتي fangen مصرّفًا في الموقع الثاني وتنتقل البادئة an إلى نهاية الجملة.",
+          "hints": [
+            "القوس الفعلي في الرئيسية"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie hat das Angebot {{1}}.",
+      "blanks": [
+        [
+          "angenommen"
+        ]
+      ],
+      "id": "b2-trennbare-verben-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Partizip eines trennbaren Verbs.",
+          "explain": "Ge steht zwischen an und dem Verbstamm.",
+          "hints": [
+            "Partizip eines trennbaren Verbs"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. Partizip لفعل قابل للانفصال.",
+          "explain": "تأتي ge بين an وجذر الفعل.",
+          "hints": [
+            "Partizip لفعل قابل للانفصال"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Er hat die Unterlagen {{1}}.",
+      "blanks": [
+        [
+          "überprüft"
+        ]
+      ],
+      "id": "b2-trennbare-verben-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Partizip eines untrennbaren Verbs.",
+          "explain": "Das unbetonte über- bleibt am Verb, das Partizip hat kein ge-.",
+          "hints": [
+            "Partizip eines untrennbaren Verbs"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. Partizip لفعل غير قابل للانفصال.",
+          "explain": "تبقى über غير المشدّدة ملتصقة بالفعل ولا تُضاف ge.",
+          "hints": [
+            "Partizip لفعل غير قابل للانفصال"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Fahrer {{1}}.",
+      "blanks": [
+        [
+          "fährt den Poller um"
+        ]
+      ],
+      "id": "b2-trennbare-verben-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Trennbarkeit und Bedeutung.",
+          "explain": "Trennbares UMfahren heißt hier, durch einen Zusammenstoß etwas umzuwerfen.",
+          "hints": [
+            "Trennbarkeit und Bedeutung"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. الانفصال والمعنى.",
+          "explain": "يدل UMfahren القابل للانفصال على إسقاط شيء بالاصطدام به.",
+          "hints": [
+            "الانفصال والمعنى"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir {{1}} die Baustelle, indem wir die Nebenstraße nehmen.",
+      "blanks": [
+        [
+          "umfahren"
+        ]
+      ],
+      "id": "b2-trennbare-verben-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Untrennbares umFAHREN bedeutet, um etwas herumzufahren.",
+          "hints": [
+            "Die Baustelle bleibt unberührt."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يعني umFAHREN غير القابل للانفصال الالتفاف حول شيء.",
+          "hints": [
+            "تجنّب ملامسة موقع البناء"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Ich hoffe, dass sie die Stelle {{1}}.",
+      "blanks": [
+        [
+          "annimmt"
+        ]
+      ],
+      "id": "b2-trennbare-verben-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Im Nebensatz bleibt die Vorsilbe am konjugierten Verb.",
+          "hints": [
+            "Satz mit dass"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "في الجملة التابعة تبقى البادئة متصلة بالفعل المصرف.",
+          "hints": [
+            "جملة تبدأ بـ dass"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "zu unterschreiben",
+        "unterschreiben zu",
+        "unterzuschreiben"
+      ],
+      "answer": 0,
+      "id": "b2-trennbare-verben-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Infinitiv passt zu Sie hat vergessen, den Vertrag …?",
+          "explain": "Unterschreiben ist in dieser Bedeutung untrennbar, deshalb steht zu davor.",
+          "hints": [
+            "Denke an das Partizip unterschrieben."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ مصدر يلائم جملة نسيان توقيع العقد؟",
+          "explain": "الفعل unterschreiben بهذا المعنى غير قابل للانفصال فتسبقه zu.",
+          "hints": [
+            "تذكّر صيغة unterschrieben."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Ich nehme mir vor, morgen früh {{1}}.",
+      "blanks": [
+        [
+          "aufzustehen"
+        ]
+      ],
+      "id": "b2-trennbare-verben-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Beim trennbaren aufstehen steht zu zwischen auf und stehen.",
+          "hints": [
+            "Infinitiv mit zu von aufstehen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "في الفعل المنفصل aufstehen تقع zu بين البادئة والفعل.",
+          "hints": [
+            "مصدر aufstehen مع zu"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Die Fahrerin umfährt das Hindernis. Die Fahrerin fährt den Poller um.",
+      "id": "b2-trennbare-verben-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Bilde zwei Sätze mit umfahren: einmal im Sinn von ausweichen, einmal im Sinn von zu Fall bringen.",
+          "explain": "Die Betonung ändert Bedeutung und Stellung der Vorsilbe.",
+          "hints": [
+            "Achte auf die Position von um."
+          ]
+        },
+        "ar": {
+          "prompt": "اكتب جملتين باستعمال umfahren: تجنّب شيء ثم إسقاطه.",
+          "explain": "يغيّر موضع النبر المعنى وموضع البادئة.",
+          "hints": [
+            "انتبه إلى موضع um."
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3082 @@
+{
+  "levels": [
+    {
+      "id": "B2.1",
+      "book": "Einfach weiter! Deutsch B2.1",
+      "lektionen": [
+        1,
+        6
+      ],
+      "sample": "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+    },
+    {
+      "id": "B2.2",
+      "book": "Einfach weiter! Deutsch B2.2",
+      "lektionen": [
+        7,
+        12
+      ],
+      "sample": "https://shop.telc.net/media/catalog/product/file/4/0/4009-bac-2501a_bib_1.pdf"
+    }
+  ],
+  "islands": [
+    {
+      "id": "b2-lektion-1",
+      "order": 11,
+      "chapter": 1,
+      "emoji": "🎳",
+      "palette": "lilac",
+      "name": {
+        "de": "Freizeit",
+        "ar": "وقت الفراغ"
+      },
+      "nickname": {
+        "de": "Freizeit",
+        "ar": "وقت الفراغ"
+      },
+      "blurb": {
+        "de": "Freizeit und Arbeitszeit vergleichen und Vorschläge begründen.",
+        "ar": "قارن بين وقت الفراغ والعمل وبرّر اقتراحاتك."
+      },
+      "pos": {
+        "wide": [
+          145,
+          125
+        ],
+        "tall": [
+          160,
+          120
+        ]
+      }
+    },
+    {
+      "id": "b2-lektion-2",
+      "order": 12,
+      "chapter": 2,
+      "emoji": "💼",
+      "palette": "blue",
+      "name": {
+        "de": "Arbeit und Beruf",
+        "ar": "العمل والمهنة"
+      },
+      "nickname": {
+        "de": "Arbeit und Beruf",
+        "ar": "العمل والمهنة"
+      },
+      "blurb": {
+        "de": "Über den Arbeitsalltag sprechen und berufliche Vorschläge formulieren.",
+        "ar": "تحدّث عن العمل واقترح تحسينات مهنية."
+      },
+      "pos": {
+        "wide": [
+          410,
+          125
+        ],
+        "tall": [
+          315,
+          265
+        ]
+      }
+    },
+    {
+      "id": "b2-lektion-3",
+      "order": 13,
+      "chapter": 3,
+      "emoji": "🧭",
+      "palette": "mint",
+      "name": {
+        "de": "Lebenswege",
+        "ar": "مسارات الحياة"
+      },
+      "nickname": {
+        "de": "Lebenswege",
+        "ar": "مسارات الحياة"
+      },
+      "blurb": {
+        "de": "Entscheidungen darstellen und verpasste Möglichkeiten besprechen.",
+        "ar": "صِف قرارات حياتية وناقش الفرص التي فاتت."
+      },
+      "pos": {
+        "wide": [
+          675,
+          125
+        ],
+        "tall": [
+          160,
+          410
+        ]
+      }
+    },
+    {
+      "id": "b2-lektion-4",
+      "order": 14,
+      "chapter": 4,
+      "emoji": "🚆",
+      "palette": "sky",
+      "name": {
+        "de": "Unterwegs",
+        "ar": "السفر والتنقّل"
+      },
+      "nickname": {
+        "de": "Unterwegs",
+        "ar": "السفر والتنقّل"
+      },
+      "blurb": {
+        "de": "Über Reisen, Veränderungen und zeitliche Abfolgen sprechen.",
+        "ar": "تحدّث عن السفر والتغييرات وتسلسل الأحداث."
+      },
+      "pos": {
+        "wide": [
+          940,
+          125
+        ],
+        "tall": [
+          315,
+          555
+        ]
+      }
+    },
+    {
+      "id": "b2-lektion-5",
+      "order": 15,
+      "chapter": 5,
+      "emoji": "🌿",
+      "palette": "teal",
+      "name": {
+        "de": "Klima und Natur",
+        "ar": "المناخ والطبيعة"
+      },
+      "nickname": {
+        "de": "Klima und Natur",
+        "ar": "المناخ والطبيعة"
+      },
+      "blurb": {
+        "de": "Natürliche Zusammenhänge erklären und Schutzmaßnahmen abwägen.",
+        "ar": "اشرح العلاقات الطبيعية ووازن بين تدابير الحماية."
+      },
+      "pos": {
+        "wide": [
+          940,
+          320
+        ],
+        "tall": [
+          160,
+          700
+        ]
+      }
+    },
+    {
+      "id": "b2-lektion-6",
+      "order": 16,
+      "chapter": 6,
+      "emoji": "🌍",
+      "palette": "sand",
+      "name": {
+        "de": "Globalisierung",
+        "ar": "العولمة"
+      },
+      "nickname": {
+        "de": "Globalisierung",
+        "ar": "العولمة"
+      },
+      "blurb": {
+        "de": "Internationale Entwicklungen beschreiben und Vor- und Nachteile diskutieren.",
+        "ar": "صِف تطورات دولية وناقش مزاياها وعيوبها."
+      },
+      "pos": {
+        "wide": [
+          675,
+          320
+        ],
+        "tall": [
+          315,
+          845
+        ]
+      }
+    },
+    {
+      "id": "b2-lektion-7",
+      "order": 17,
+      "chapter": 7,
+      "emoji": "🎓",
+      "palette": "blue",
+      "name": {
+        "de": "Bildung",
+        "ar": "التعليم"
+      },
+      "nickname": {
+        "de": "Bildung",
+        "ar": "التعليم"
+      },
+      "blurb": {
+        "de": "Bildungswege vergleichen und Abläufe in einer Grafik beschreiben.",
+        "ar": "قارن بين مسارات التعليم وصِف العمليات في رسم بياني."
+      },
+      "pos": {
+        "wide": [
+          410,
+          320
+        ],
+        "tall": [
+          160,
+          990
+        ]
+      }
+    },
+    {
+      "id": "b2-lektion-8",
+      "order": 18,
+      "chapter": 8,
+      "emoji": "🤝",
+      "palette": "peach",
+      "name": {
+        "de": "Konflikte",
+        "ar": "النزاعات"
+      },
+      "nickname": {
+        "de": "Konflikte",
+        "ar": "النزاعات"
+      },
+      "blurb": {
+        "de": "Konflikte höflich ansprechen und zwischen Beobachtung und Vermutung unterscheiden.",
+        "ar": "تحدّث عن الخلافات بلباقة وميّز بين الملاحظة والتخمين."
+      },
+      "pos": {
+        "wide": [
+          145,
+          320
+        ],
+        "tall": [
+          315,
+          1135
+        ]
+      }
+    },
+    {
+      "id": "b2-lektion-9",
+      "order": 19,
+      "chapter": 9,
+      "emoji": "🏛️",
+      "palette": "pink",
+      "name": {
+        "de": "Gesellschaft",
+        "ar": "المجتمع"
+      },
+      "nickname": {
+        "de": "Gesellschaft",
+        "ar": "المجتمع"
+      },
+      "blurb": {
+        "de": "Über Teilhabe, Regeln und gesellschaftliche Entscheidungen argumentieren.",
+        "ar": "ناقش المشاركة والقواعد والقرارات المجتمعية."
+      },
+      "pos": {
+        "wide": [
+          145,
+          515
+        ],
+        "tall": [
+          160,
+          1280
+        ]
+      }
+    },
+    {
+      "id": "b2-lektion-10",
+      "order": 20,
+      "chapter": 10,
+      "emoji": "🧠",
+      "palette": "yellow",
+      "name": {
+        "de": "Wissen und Können",
+        "ar": "المعرفة والمهارات"
+      },
+      "nickname": {
+        "de": "Wissen und Können",
+        "ar": "المعرفة والمهارات"
+      },
+      "blurb": {
+        "de": "Lernstrategien erklären und Fähigkeiten einschätzen.",
+        "ar": "اشرح استراتيجيات التعلّم وقيّم المهارات."
+      },
+      "pos": {
+        "wide": [
+          410,
+          515
+        ],
+        "tall": [
+          315,
+          1425
+        ]
+      }
+    },
+    {
+      "id": "b2-lektion-11",
+      "order": 21,
+      "chapter": 11,
+      "emoji": "📚",
+      "palette": "lilac",
+      "name": {
+        "de": "Realität und Fiktion",
+        "ar": "الواقع والخيال"
+      },
+      "nickname": {
+        "de": "Realität und Fiktion",
+        "ar": "الواقع والخيال"
+      },
+      "blurb": {
+        "de": "Aussagen wiedergeben und berichtete Informationen einordnen.",
+        "ar": "انقل الأقوال وقيّم المعلومات المنقولة."
+      },
+      "pos": {
+        "wide": [
+          675,
+          515
+        ],
+        "tall": [
+          160,
+          1570
+        ]
+      }
+    }
+  ],
+  "roadmap": [
+    {
+      "chapter": 1,
+      "title": "Freizeit",
+      "lessons": [
+        "b2-konnektoren",
+        "b2-konjunktiv-ii"
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "Arbeit und Beruf",
+      "lessons": [
+        "b2-praepositionen",
+        "b2-relativsaetze"
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "Lebenswege",
+      "lessons": [
+        "b2-trennbare-verben",
+        "b2-modalverben-vergangenheit"
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "Unterwegs",
+      "lessons": [
+        "b2-futur",
+        "b2-plusquamperfekt"
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "Klima und Natur",
+      "lessons": [
+        "b2-nominalisierung",
+        "b2-nomen-vorsilben"
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": "Globalisierung",
+      "lessons": [
+        "b2-n-deklination",
+        "b2-nomen-verben",
+        "b2-partizip-attribute"
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": "Bildung",
+      "lessons": [
+        "b2-passiv",
+        "b2-negation"
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "Konflikte",
+      "lessons": [
+        "b2-modalpartikeln",
+        "b2-modale-vermutungen"
+      ]
+    },
+    {
+      "chapter": 9,
+      "title": "Gesellschaft",
+      "lessons": [
+        "b2-reflexivpronomen",
+        "b2-infinitivsaetze",
+        "b2-adverbialsaetze"
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": "Wissen und Können",
+      "lessons": [
+        "b2-modalsaetze",
+        "b2-praepositionaladverbien"
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": "Realität und Fiktion",
+      "lessons": [
+        "b2-indirekte-rede",
+        "b2-wortstellung"
+      ]
+    }
+  ],
+  "lessonStudy": {
+    "b2-konnektoren": {
+      "de": "Entweder … oder verbindet hier zwei Infinitive.",
+      "ar": "يربط الزوج هنا مصدرين ويطرح خيارين.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Wir können entweder wandern oder schwimmen.",
+      "alternative": "Wir können entweder wandern sondern schwimmen.",
+      "hint": {
+        "de": "Zwei Möglichkeiten anbieten",
+        "ar": "اقترح خيارين"
+      }
+    },
+    "b2-konjunktiv-ii": {
+      "de": "Nach dem vorangestellten wenn-Satz steht das finite Verb unmittelbar nach dem Komma.",
+      "ar": "بعد الجملة التابعة المتقدمة يأتي الفعل المصرف مباشرة بعد الفاصلة.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Wenn ich jetzt frei wäre, würde ich mitkommen.",
+      "alternative": "Wenn ich jetzt frei wäre, ich würde mitkommen.",
+      "hint": {
+        "de": "Irreale Gegenwart",
+        "ar": "افترض وضعًا مخالفًا للحاضر"
+      }
+    },
+    "b2-praepositionen": {
+      "de": "Sich interessieren verlangt für mit Akkusativ.",
+      "ar": "يتطلب sich interessieren حرف für مع المفعول به.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Ich interessiere mich für flexible Arbeitszeiten.",
+      "alternative": "Ich interessiere mich an flexible Arbeitszeiten.",
+      "hint": {
+        "de": "Interesse ausdrücken",
+        "ar": "عبّر عن الاهتمام"
+      }
+    },
+    "b2-relativsaetze": {
+      "de": "Mit verlangt Dativ, das Bezugswort Kollegin ist feminin.",
+      "ar": "تتطلب mit الداتيف، والاسم Kollegin مؤنث.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Die Kollegin, mit der ich arbeite, ist heute im Büro.",
+      "alternative": "Die Kollegin, der ich mit arbeite, ist heute im Büro.",
+      "hint": {
+        "de": "Ein Nomen mit Präposition wieder aufnehmen",
+        "ar": "أحِل إلى اسم مع حرف جر"
+      }
+    },
+    "b2-trennbare-verben": {
+      "de": "Das finite fangen steht vorn, die betonte Vorsilbe an am Ende.",
+      "ar": "يأتي fangen مصرّفًا في الموقع الثاني وتنتقل البادئة an إلى نهاية الجملة.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Am Montag fangen wir mit der Ausbildung an.",
+      "alternative": "Am Montag anfangen wir mit der Ausbildung.",
+      "hint": {
+        "de": "Satzklammer im Hauptsatz",
+        "ar": "القوس الفعلي في الرئيسية"
+      }
+    },
+    "b2-modalverben-vergangenheit": {
+      "de": "Gehen und können bleiben Infinitive. Hättest trägt Person und Modus.",
+      "ar": "يبقى gehen وkönnen في المصدر، وتحمل hättest الشخص والصيغة.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Du hättest gestern früher gehen können.",
+      "alternative": "Du hättest gestern früher gegangen können.",
+      "hint": {
+        "de": "Verpasste Möglichkeit",
+        "ar": "إمكانية فائتة"
+      }
+    },
+    "b2-futur": {
+      "de": "Das Futur II kombiniert werden mit Partizip II und Infinitiv haben oder sein.",
+      "ar": "يجمع Futur II بين werden وPartizip II ومصدر haben أو sein.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Bis Freitag wird sie die Strecke zurückgelegt haben.",
+      "alternative": "Bis Freitag wird sie die Strecke zurückgelegt hat.",
+      "hint": {
+        "de": "Abschluss bis zu einem Termin",
+        "ar": "اكتمال العمل قبل موعد"
+      }
+    },
+    "b2-plusquamperfekt": {
+      "de": "Die Abfahrt geschah zuerst, abfahren bildet das Perfekt mit sein.",
+      "ar": "حدثت المغادرة أولًا، ويأخذ abfahren الفعل sein.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Als wir ankamen, war der Zug schon abgefahren.",
+      "alternative": "Als wir ankamen, hatte der Zug schon abgefahren.",
+      "hint": {
+        "de": "Früheres Ereignis mit sein",
+        "ar": "حدث أسبق مع sein"
+      }
+    },
+    "b2-nominalisierung": {
+      "de": "Der substantivierte Infinitiv ist neutral und wird großgeschrieben, beim steht für bei dem.",
+      "ar": "المصدر المستعمل اسمًا محايد ويبدأ بحرف كبير، وbeim اختصار bei dem.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Beim Messen der Temperatur ist der Standort wichtig.",
+      "alternative": "Beim Messung der Temperatur ist der Standort wichtig.",
+      "hint": {
+        "de": "Infinitiv als Nomen",
+        "ar": "المصدر اسمًا"
+      }
+    },
+    "b2-nomen-vorsilben": {
+      "de": "Zustand bezeichnet hier die Beschaffenheit des Bodens.",
+      "ar": "يدل Zustand هنا على حالة التربة.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Der Zustand des Bodens wird regelmäßig untersucht.",
+      "alternative": "Der Vorstand des Bodens wird regelmäßig untersucht.",
+      "hint": {
+        "de": "Beschaffenheit beschreiben",
+        "ar": "صِف حالة شيء"
+      }
+    },
+    "b2-n-deklination": {
+      "de": "Experte bekommt im Akkusativ die Endung -n.",
+      "ar": "تُضاف -n إلى Experte في الأكوزاتيف.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Wir fragen den Experten nach seiner Einschätzung.",
+      "alternative": "Wir fragen den Experte nach seiner Einschätzung.",
+      "hint": {
+        "de": "Akkusativ Singular",
+        "ar": "أكوزاتيف المفرد"
+      }
+    },
+    "b2-nomen-verben": {
+      "de": "Die feste Verbindung lautet eine Entscheidung treffen.",
+      "ar": "التعبير الثابت eine Entscheidung treffen.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Das Team trifft eine Entscheidung über den Standort.",
+      "alternative": "Das Team macht eine Entscheidung über den Standort.",
+      "hint": {
+        "de": "Entscheiden neutral ausdrücken",
+        "ar": "عبّر عن اتخاذ قرار"
+      }
+    },
+    "b2-partizip-attribute": {
+      "de": "Geliefert bezieht sich auf Waren, die jemand geliefert hat. Nach die steht im Plural -en.",
+      "ar": "تشير geliefert إلى سلع سلّمها شخص ما، وفي الجمع بعد die نضيف -en.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Die kürzlich gelieferten Waren werden geprüft.",
+      "alternative": "Die kürzlich liefern Waren werden geprüft.",
+      "hint": {
+        "de": "Abgeschlossener Vorgang mit transitivem Verb",
+        "ar": "حدث مكتمل بفعل متعدٍّ"
+      }
+    },
+    "b2-passiv": {
+      "de": "Das Modalverb richtet sich nach dem Pluralsubjekt. Geprüft werden bleibt am Ende.",
+      "ar": "يتوافق الفعل الناقص مع الفاعل الجمع وتأتي geprüft werden في النهاية.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Die Unterlagen müssen geprüft werden.",
+      "alternative": "Die Unterlagen muss geprüft werden.",
+      "hint": {
+        "de": "Pflicht für mehrere Unterlagen",
+        "ar": "واجب يتعلق بعدة مستندات"
+      }
+    },
+    "b2-negation": {
+      "de": "Keine verneint ein artikelloses Nomen im Plural.",
+      "ar": "تنفي keine اسمًا جمعًا بلا أداة.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Für den Kurs braucht man keine Vorkenntnisse.",
+      "alternative": "Für den Kurs braucht man nicht Vorkenntnisse.",
+      "hint": {
+        "de": "Nomen ohne Artikel verneinen",
+        "ar": "انفِ اسمًا بلا أداة"
+      }
+    },
+    "b2-modalpartikeln": {
+      "de": "Unbetontes mal macht die Bitte gesprächssprachlich und kann sie abschwächen.",
+      "ar": "تجعل mal غير المنبورة الطلب أكثر ألفة وقد تخفّف حدّته.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Kannst du mal bitte das Fenster schließen?",
+      "alternative": "Kannst mal du bitte das Fenster schließen?",
+      "hint": {
+        "de": "Eine Bitte lockerer formulieren",
+        "ar": "لطّف الطلب بأسلوب محادثة"
+      }
+    },
+    "b2-modale-vermutungen": {
+      "de": "Subjektives sollen verweist auf andere Quellen, unterschrieben haben auf die Vergangenheit.",
+      "ar": "يشير sollen بهذا المعنى إلى مصادر أخرى، وunterschrieben haben إلى الماضي.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Der Chef soll gestern den Bericht unterschrieben haben.",
+      "alternative": "Der Chef soll gestern den Bericht unterschrieben hat.",
+      "hint": {
+        "de": "Ein Gerücht wiedergeben",
+        "ar": "انقل خبرًا متداولًا"
+      }
+    },
+    "b2-reflexivpronomen": {
+      "de": "Sich einsetzen für verwendet den reflexiven Akkusativ.",
+      "ar": "يأخذ sich einsetzen für ضميرًا انعكاسيًا في الأكوزاتيف.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Ich setze mich für bessere Busverbindungen ein.",
+      "alternative": "Ich setze mir für bessere Busverbindungen ein.",
+      "hint": {
+        "de": "Reflexiver Akkusativ",
+        "ar": "أكوزاتيف انعكاسي"
+      }
+    },
+    "b2-infinitivsaetze": {
+      "de": "Zu steht zwischen auf und nehmen.",
+      "ar": "تقع zu بين auf وnehmen.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Der Verein plant, neue Mitglieder aufzunehmen.",
+      "alternative": "Der Verein plant, neue Mitglieder zu auf nehmen.",
+      "hint": {
+        "de": "Trennbarer Infinitiv",
+        "ar": "مصدر قابل للانفصال"
+      }
+    },
+    "b2-adverbialsaetze": {
+      "de": "Weil gibt den Grund an, das finite Verb steht am Ende des Nebensatzes.",
+      "ar": "تذكر weil السبب ويأتي الفعل المصرف في نهاية الجملة التابعة.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Weil der Raum zu klein ist, treffen wir uns draußen.",
+      "alternative": "Weil der Raum ist zu klein, treffen wir uns draußen.",
+      "hint": {
+        "de": "Einen Grund erklären",
+        "ar": "اشرح سببًا"
+      }
+    },
+    "b2-modalsaetze": {
+      "de": "Indem beschreibt, wie der Erfolg erreicht wird. Verwende steht am Ende.",
+      "ar": "تصف indem كيفية تحقيق النتيجة ويأتي verwende في النهاية.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Ich merke mir Wörter, indem ich sie in Sätzen verwende.",
+      "alternative": "Ich merke mir Wörter, indem ich verwende sie in Sätzen.",
+      "hint": {
+        "de": "Eine Lernmethode erklären",
+        "ar": "اشرح طريقة للتعلّم"
+      }
+    },
+    "b2-praepositionaladverbien": {
+      "de": "Denken an ergibt daran. Vor dem Vokal a steht ein zusätzliches r.",
+      "ar": "ينتج من denken an الشكل daran، وتضاف r قبل الحركة a.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Ich denke daran, morgen früher zu beginnen.",
+      "alternative": "Ich denke daan, morgen früher zu beginnen.",
+      "hint": {
+        "de": "Auf einen folgenden Infinitiv verweisen",
+        "ar": "أحِل إلى مصدر يرد لاحقًا"
+      }
+    },
+    "b2-indirekte-rede": {
+      "de": "Sei ist die Konjunktiv-I-Form in der dritten Person Singular von sein.",
+      "ar": "sei صيغة Konjunktiv I للمفرد الغائب من sein.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Die Autorin sagt, die Figur sei erfunden.",
+      "alternative": "Die Autorin sagt, die Figur seien erfunden.",
+      "hint": {
+        "de": "Aussage einer Quelle zuordnen",
+        "ar": "انسب القول إلى مصدره"
+      }
+    },
+    "b2-wortstellung": {
+      "de": "Die Zeitangabe zählt als ein Satzglied. Das finite Verb bleibt auf Position zwei.",
+      "ar": "يشكّل ظرف الزمن جزءًا واحدًا ويبقى الفعل المصرف في الموقع الثاني.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Nach dem Gespräch hat die Journalistin den Artikel ergänzt.",
+      "alternative": "Nach dem Gespräch die Journalistin hat den Artikel ergänzt.",
+      "hint": {
+        "de": "Zeitangabe im Vorfeld",
+        "ar": "ظرف الزمن في البداية"
+      }
+    }
+  },
+  "learning": {
+    "outcomes": {
+      "b2-konnektoren": {
+        "de": "Gib Alternativen, Ergänzungen und Gegensätze mit Konnektorpaaren wieder.",
+        "ar": "عبّر عن الخيارات والإضافات والتضاد بأدوات ربط مزدوجة."
+      },
+      "b2-konjunktiv-ii": {
+        "de": "Formuliere Wünsche, höfliche Vorschläge und irreale Situationen in zwei Zeitstufen.",
+        "ar": "عبّر عن التمنّي والاقتراح المهذّب وما يخالف الواقع في زمنين."
+      },
+      "b2-praepositionen": {
+        "de": "Lerne feste Verbindungen mit ihrer Präposition und dem passenden Kasus.",
+        "ar": "تعلّم كل تعبير مع حرف الجر وحالته الإعرابية."
+      },
+      "b2-relativsaetze": {
+        "de": "Beziehe dich mit Präposition, dessen und deren auf ein Nomen oder beginne mit wer oder was ohne Bezugsnomen.",
+        "ar": "استعمل حرف الجر أو dessen وderen للإحالة إلى اسم، أو ابدأ بـ wer أو was من دون اسم مرجعي."
+      },
+      "b2-trennbare-verben": {
+        "de": "Erkenne trennbare und untrennbare Verben auch bei gleicher Vorsilbe.",
+        "ar": "ميّز الأفعال القابلة وغير القابلة للانفصال حتى عند تطابق البادئة."
+      },
+      "b2-modalverben-vergangenheit": {
+        "de": "Sprich über Möglichkeiten, Pflichten und Ratschläge, die in der Vergangenheit lagen.",
+        "ar": "تحدّث عن الإمكانات والواجبات والنصائح الماضية."
+      },
+      "b2-futur": {
+        "de": "Unterscheide Prognosen, abgeschlossene Vorgänge in der Zukunft und Vermutungen über die Vergangenheit.",
+        "ar": "ميّز بين التوقّع وحدث سيكتمل مستقبلًا وتخمين بشأن الماضي."
+      },
+      "b2-plusquamperfekt": {
+        "de": "Mache mit dem Plusquamperfekt deutlich, welches vergangene Ereignis zuerst geschah.",
+        "ar": "بيّن بالماضي الأسبق أيّ حدث وقع أولًا."
+      },
+      "b2-nominalisierung": {
+        "de": "Forme Tätigkeiten zu Nomen um und beachte Artikel, Präpositionen und Register.",
+        "ar": "حوّل الأفعال إلى أسماء مع مراعاة أداة التعريف وحرف الجر والأسلوب."
+      },
+      "b2-nomen-vorsilben": {
+        "de": "Unterscheide Nomen mit gleichem Stamm anhand von Bedeutung und typischen Verbindungen.",
+        "ar": "ميّز الأسماء ذات الجذر المشترك بحسب معناها وتراكيبها الشائعة."
+      },
+      "b2-n-deklination": {
+        "de": "Erkenne schwache maskuline Nomen und verwende ihre Endungen in authentischen Verbindungen.",
+        "ar": "ميّز الأسماء المذكرة الضعيفة واستعمل نهاياتها في تعابير طبيعية."
+      },
+      "b2-nomen-verben": {
+        "de": "Formuliere sachlich mit festen Wendungen und wähle die richtige Präposition.",
+        "ar": "عبّر بأسلوب موضوعي بتراكيب ثابتة واختر حرف الجر الصحيح."
+      },
+      "b2-partizip-attribute": {
+        "de": "Kürze Relativsätze zu Partizipialattributen und unterscheide laufende und abgeschlossene Vorgänge.",
+        "ar": "اختصر جمل الوصل باستعمال Partizip، وميّز الحدث المستمر من المكتمل."
+      },
+      "b2-passiv": {
+        "de": "Unterscheide eine Handlung von ihrem Ergebnis und formuliere Vorgaben im Passiv.",
+        "ar": "ميّز العمل عن نتيجته وصُغ التعليمات بالمبني للمجهول."
+      },
+      "b2-negation": {
+        "de": "Verneine Nomen oder gezielt einzelne Angaben und erkenne den Bedeutungsunterschied.",
+        "ar": "انفِ الأسماء أو أجزاء محدّدة من الجملة وميّز أثر ذلك على المعنى."
+      },
+      "b2-modalpartikeln": {
+        "de": "Erkenne, wie Modalpartikeln Bitten abschwächen, an Bekanntes erinnern oder Interesse zeigen.",
+        "ar": "لاحظ كيف تلطّف هذه الأدوات الطلب أو تذكّر بمعلومة أو تعبّر عن الاهتمام."
+      },
+      "b2-modale-vermutungen": {
+        "de": "Unterscheide Vermutung, Fremdaussage und Selbstaussage von Pflicht oder Fähigkeit.",
+        "ar": "ميّز التخمين والخبر المنقول والادعاء الشخصي من الواجب أو القدرة."
+      },
+      "b2-reflexivpronomen": {
+        "de": "Wähle mich oder mir sowie dich oder dir nach der Konstruktion des Verbs.",
+        "ar": "اختر mich أو mir وكذلك dich أو dir حسب تركيب الفعل."
+      },
+      "b2-infinitivsaetze": {
+        "de": "Verwende Infinitivsätze als Ergänzung und unterscheide sie von dass-Sätzen und finalen um-zu-Konstruktionen.",
+        "ar": "استعمل الجمل المصدرية متمّمًا وميّزها من جمل dass ومن تركيب الغرض um … zu."
+      },
+      "b2-adverbialsaetze": {
+        "de": "Begründe, formuliere Ziele oder Folgen und unterscheide Bedingungen sowie Einräumungen.",
+        "ar": "عبّر عن الأسباب والأهداف والنتائج وميّز الشروط من التنازلات."
+      },
+      "b2-modalsaetze": {
+        "de": "Erkläre Mittel und Vorgehen und unterscheide sie von einem irrealen Vergleich.",
+        "ar": "اشرح الوسيلة والطريقة وميّزهما من المقارنة غير الواقعية."
+      },
+      "b2-praepositionaladverbien": {
+        "de": "Verweise mit da-Wörtern auf Sachen und Sachverhalte und bilde entsprechende wo-Fragen.",
+        "ar": "أحِل إلى الأشياء والوقائع بكلمات da، وصُغ الأسئلة المقابلة بكلمات wo."
+      },
+      "b2-indirekte-rede": {
+        "de": "Berichte Aussagen mit klarer Quellenzuordnung und nutze bei Formgleichheit eine Ersatzform.",
+        "ar": "انقل الأقوال مع تحديد مصدرها واستعمل صيغة بديلة إذا تطابقت الصيغ."
+      },
+      "b2-wortstellung": {
+        "de": "Nutze das Vorfeld für den thematischen Anschluss und beachte Verbklammer, Nebensatz und neutrale Objektstellung.",
+        "ar": "استعمل بداية الجملة للربط بالموضوع وراعِ القوس الفعلي والجملة التابعة والترتيب المعتاد للمفاعيل."
+      }
+    },
+    "islands": {
+      "b2-lektion-1": {
+        "de": "Schlage einer Freundin zwei gemeinsame Freizeitaktivitäten vor und erkläre, welche du bevorzugst.",
+        "ar": "اقترح نشاطين لقضاء وقت الفراغ مع صديقة ووضّح أيهما تفضّل.",
+        "model": "Wir könnten entweder am Samstag wandern oder am Sonntag gemeinsam kochen. Ich würde lieber wandern, weil wir dann mehr Zeit an der frischen Luft hätten.",
+        "lesson": "b2-konnektoren"
+      },
+      "b2-lektion-2": {
+        "de": "Schlage im Team eine Änderung der Arbeitszeiten vor und beantworte einen möglichen Einwand.",
+        "ar": "اقترح على فريقك تعديل أوقات العمل وردّ على اعتراض محتمل.",
+        "model": "Ich schlage vor, dass wir mit der Teamsitzung eine Stunde später beginnen. Wer morgens Kundentermine hat, könnte dadurch leichter teilnehmen. Für dringende Fragen bliebe der Chat weiterhin offen.",
+        "lesson": "b2-praepositionen"
+      },
+      "b2-lektion-3": {
+        "de": "Erkläre, wie es zu einer Entscheidung kam und was im Rückblick anders möglich gewesen wäre.",
+        "ar": "اشرح كيف اتخذت قرارًا وما الذي كان ممكنًا بطريقة أخرى.",
+        "model": "Nach der Schule nahm ich sofort eine Stelle an. Rückblickend hätte ich vorher ein Praktikum machen können. Dadurch hätte ich verschiedene Berufe besser kennengelernt.",
+        "lesson": "b2-trennbare-verben"
+      },
+      "b2-lektion-4": {
+        "de": "Berichte über eine Reise, die anders verlief als geplant, und nenne eine Prognose für die nächste Reise.",
+        "ar": "احكِ عن رحلة خالفت خطتك وتوقّع ما سيحدث في الرحلة المقبلة.",
+        "model": "Als wir ankamen, war der letzte Bus bereits abgefahren. Deshalb liefen wir zum Hotel. Beim nächsten Mal werden wir die Verbindungen vor der Abfahrt prüfen.",
+        "lesson": "b2-futur"
+      },
+      "b2-lektion-5": {
+        "de": "Schlage eine konkrete Maßnahme gegen Hitze in deiner Stadt vor und erkläre ihre Wirkung.",
+        "ar": "اقترح إجراءً ملموسًا للحد من الحر في مدينتك واشرح أثره.",
+        "model": "Die Pflanzung zusätzlicher Bäume könnte die Hitze in dicht bebauten Straßen mindern. Durch den Schatten heizen sich Gehwege langsamer auf. Bei der Auswahl der Bäume sollte die Stadt den Wasserbedarf berücksichtigen.",
+        "lesson": "b2-nominalisierung"
+      },
+      "b2-lektion-6": {
+        "de": "Nenne eine Chance und ein Risiko internationaler Lieferketten und ziehe ein Fazit.",
+        "ar": "اذكر فرصةً وخطرًا في سلاسل التوريد الدولية واكتب خلاصة.",
+        "model": "Internationale Lieferketten können den Zugang zu Rohstoffen erleichtern. Sie bringen aber auch Abhängigkeiten mit sich. Unternehmen sollten daher mehrere Bezugsquellen in Betracht ziehen.",
+        "lesson": "b2-n-deklination"
+      },
+      "b2-lektion-7": {
+        "de": "Erkläre, wie man sich für einen Weiterbildungskurs anmeldet und welche Schritte erforderlich sind.",
+        "ar": "اشرح طريقة التسجيل في دورة تدريبية والخطوات المطلوبة.",
+        "model": "Zunächst muss das Formular ausgefüllt werden. Anschließend werden die Nachweise geprüft. Sobald die Anmeldung bestätigt ist, erhalten die Teilnehmenden einen Zugangslink.",
+        "lesson": "b2-passiv"
+      },
+      "b2-lektion-8": {
+        "de": "Formuliere eine höfliche Beschwerde über eine ungeklärte Aufgabenverteilung. Bitte um eine Lösung.",
+        "ar": "اكتب شكوى مهذبة بشأن توزيع مهام غير واضح واطلب حلًا.",
+        "model": "Seit Montag ist unklar, wer die Rückmeldungen sammelt. Dadurch mussten zwei Kolleginnen dieselbe Arbeit erledigen. Könnten wir in der nächsten Sitzung kurz festlegen, wer welche Aufgabe übernimmt?",
+        "lesson": "b2-modalpartikeln"
+      },
+      "b2-lektion-9": {
+        "de": "Begründe mit einem Beispiel, warum deine Stadt ein Bürgerforum anbieten sollte.",
+        "ar": "وضّح بمثال لماذا ينبغي لمدينتك تنظيم منتدى للمواطنين.",
+        "model": "Ein Bürgerforum würde es Anwohnern ermöglichen, sich frühzeitig einzubringen. Wenn etwa ein neuer Radweg geplant wird, könnten sie gefährliche Kreuzungen nennen. So ließen sich praktische Probleme vor Baubeginn erkennen.",
+        "lesson": "b2-reflexivpronomen"
+      },
+      "b2-lektion-10": {
+        "de": "Beschreibe eine Lernstrategie und erkläre anhand eines Beispiels, wie du sie einsetzt.",
+        "ar": "صِف استراتيجية تعلّم واشرح بمثال كيف تستخدمها.",
+        "model": "Ich lerne neue Wörter, indem ich sie in eigenen Sätzen verwende. Dabei achte ich darauf, typische Verbindungen zu übernehmen. So kann ich mich später leichter daran erinnern.",
+        "lesson": "b2-modalsaetze"
+      },
+      "b2-lektion-11": {
+        "de": "Fasse eine Behauptung aus einem Artikel in indirekter Rede zusammen und ordne sie ein.",
+        "ar": "لخّص ادعاءً من مقال بالكلام غير المباشر وأبدِ رأيك فيه.",
+        "model": "Die Autorin schreibt, die Geschichte beruhe auf einer wahren Begebenheit. Sie nennt allerdings keine Quelle. Deshalb lässt sich aus dem Artikel allein nicht ableiten, welche Einzelheiten belegt sind.",
+        "lesson": "b2-indirekte-rede"
+      }
+    }
+  },
+  "practiceSets": [
+    {
+      "id": "set-b2-lektion-1",
+      "title": {
+        "de": "Freizeit",
+        "ar": "وقت الفراغ"
+      },
+      "summary": {
+        "de": "Freizeit und Arbeitszeit vergleichen und Vorschläge begründen.",
+        "ar": "قارن بين وقت الفراغ والعمل وبرّر اقتراحاتك."
+      },
+      "lessons": [
+        "b2-konnektoren",
+        "b2-konjunktiv-ii"
+      ],
+      "additionalQuestions": [
+        "b2-konnektoren-8",
+        "b2-konjunktiv-ii-8"
+      ]
+    },
+    {
+      "id": "set-b2-lektion-2",
+      "title": {
+        "de": "Arbeit und Beruf",
+        "ar": "العمل والمهنة"
+      },
+      "summary": {
+        "de": "Über den Arbeitsalltag sprechen und berufliche Vorschläge formulieren.",
+        "ar": "تحدّث عن العمل واقترح تحسينات مهنية."
+      },
+      "lessons": [
+        "b2-praepositionen",
+        "b2-relativsaetze"
+      ],
+      "additionalQuestions": [
+        "b2-praepositionen-8",
+        "b2-relativsaetze-8"
+      ]
+    },
+    {
+      "id": "set-b2-lektion-3",
+      "title": {
+        "de": "Lebenswege",
+        "ar": "مسارات الحياة"
+      },
+      "summary": {
+        "de": "Entscheidungen darstellen und verpasste Möglichkeiten besprechen.",
+        "ar": "صِف قرارات حياتية وناقش الفرص التي فاتت."
+      },
+      "lessons": [
+        "b2-trennbare-verben",
+        "b2-modalverben-vergangenheit"
+      ],
+      "additionalQuestions": [
+        "b2-trennbare-verben-8",
+        "b2-modalverben-vergangenheit-8"
+      ]
+    },
+    {
+      "id": "set-b2-lektion-4",
+      "title": {
+        "de": "Unterwegs",
+        "ar": "السفر والتنقّل"
+      },
+      "summary": {
+        "de": "Über Reisen, Veränderungen und zeitliche Abfolgen sprechen.",
+        "ar": "تحدّث عن السفر والتغييرات وتسلسل الأحداث."
+      },
+      "lessons": [
+        "b2-futur",
+        "b2-plusquamperfekt"
+      ],
+      "additionalQuestions": [
+        "b2-futur-8",
+        "b2-plusquamperfekt-8"
+      ]
+    },
+    {
+      "id": "set-b2-lektion-5",
+      "title": {
+        "de": "Klima und Natur",
+        "ar": "المناخ والطبيعة"
+      },
+      "summary": {
+        "de": "Natürliche Zusammenhänge erklären und Schutzmaßnahmen abwägen.",
+        "ar": "اشرح العلاقات الطبيعية ووازن بين تدابير الحماية."
+      },
+      "lessons": [
+        "b2-nominalisierung",
+        "b2-nomen-vorsilben"
+      ],
+      "additionalQuestions": [
+        "b2-nominalisierung-8",
+        "b2-nomen-vorsilben-8"
+      ]
+    },
+    {
+      "id": "set-b2-lektion-6",
+      "title": {
+        "de": "Globalisierung",
+        "ar": "العولمة"
+      },
+      "summary": {
+        "de": "Internationale Entwicklungen beschreiben und Vor- und Nachteile diskutieren.",
+        "ar": "صِف تطورات دولية وناقش مزاياها وعيوبها."
+      },
+      "lessons": [
+        "b2-n-deklination",
+        "b2-nomen-verben",
+        "b2-partizip-attribute"
+      ],
+      "additionalQuestions": [
+        "b2-n-deklination-8",
+        "b2-nomen-verben-8",
+        "b2-partizip-attribute-8"
+      ]
+    },
+    {
+      "id": "set-b2-lektion-7",
+      "title": {
+        "de": "Bildung",
+        "ar": "التعليم"
+      },
+      "summary": {
+        "de": "Bildungswege vergleichen und Abläufe in einer Grafik beschreiben.",
+        "ar": "قارن بين مسارات التعليم وصِف العمليات في رسم بياني."
+      },
+      "lessons": [
+        "b2-passiv",
+        "b2-negation"
+      ],
+      "additionalQuestions": [
+        "b2-passiv-8",
+        "b2-negation-8"
+      ]
+    },
+    {
+      "id": "set-b2-lektion-8",
+      "title": {
+        "de": "Konflikte",
+        "ar": "النزاعات"
+      },
+      "summary": {
+        "de": "Konflikte höflich ansprechen und zwischen Beobachtung und Vermutung unterscheiden.",
+        "ar": "تحدّث عن الخلافات بلباقة وميّز بين الملاحظة والتخمين."
+      },
+      "lessons": [
+        "b2-modalpartikeln",
+        "b2-modale-vermutungen"
+      ],
+      "additionalQuestions": [
+        "b2-modalpartikeln-8",
+        "b2-modale-vermutungen-8"
+      ]
+    },
+    {
+      "id": "set-b2-lektion-9",
+      "title": {
+        "de": "Gesellschaft",
+        "ar": "المجتمع"
+      },
+      "summary": {
+        "de": "Über Teilhabe, Regeln und gesellschaftliche Entscheidungen argumentieren.",
+        "ar": "ناقش المشاركة والقواعد والقرارات المجتمعية."
+      },
+      "lessons": [
+        "b2-reflexivpronomen",
+        "b2-infinitivsaetze",
+        "b2-adverbialsaetze"
+      ],
+      "additionalQuestions": [
+        "b2-reflexivpronomen-8",
+        "b2-infinitivsaetze-8",
+        "b2-adverbialsaetze-8"
+      ]
+    },
+    {
+      "id": "set-b2-lektion-10",
+      "title": {
+        "de": "Wissen und Können",
+        "ar": "المعرفة والمهارات"
+      },
+      "summary": {
+        "de": "Lernstrategien erklären und Fähigkeiten einschätzen.",
+        "ar": "اشرح استراتيجيات التعلّم وقيّم المهارات."
+      },
+      "lessons": [
+        "b2-modalsaetze",
+        "b2-praepositionaladverbien"
+      ],
+      "additionalQuestions": [
+        "b2-modalsaetze-8",
+        "b2-praepositionaladverbien-8"
+      ]
+    },
+    {
+      "id": "set-b2-lektion-11",
+      "title": {
+        "de": "Realität und Fiktion",
+        "ar": "الواقع والخيال"
+      },
+      "summary": {
+        "de": "Aussagen wiedergeben und berichtete Informationen einordnen.",
+        "ar": "انقل الأقوال وقيّم المعلومات المنقولة."
+      },
+      "lessons": [
+        "b2-indirekte-rede",
+        "b2-wortstellung"
+      ],
+      "additionalQuestions": [
+        "b2-indirekte-rede-8",
+        "b2-wortstellung-8"
+      ]
+    }
+  ],
+  "flashcards": {
+    "b2-konnektoren": {
+      "beispiel-1": [
+        "Zwei Vorteile nennen. Ergänze: Der Kurs ist ….",
+        "اذكر ميزتين. أكمل: `Der Kurs ist ….`",
+        "sowohl günstig als auch flexibel"
+      ],
+      "beispiel-2": [
+        "Eine Einschränkung formulieren. Ergänze: Die Halle ist ….",
+        "اذكر تحفظًا ثم نقطة مقابلة. أكمل: `Die Halle ist ….`",
+        "zwar klein, aber gut ausgestattet"
+      ],
+      "beispiel-3": [
+        "Beide Punkte verneinen. Ergänze: Der Eintritt ist ….",
+        "انفِ النقطتين. أكمل: `Der Eintritt ist ….`",
+        "weder teuer noch umständlich zu buchen"
+      ]
+    },
+    "b2-konjunktiv-ii": {
+      "beispiel-1": [
+        "Höflich bitten. Ergänze: Könnten Sie mir …?",
+        "اطلب موعدًا بلباقة. أكمل: `Könnten Sie mir …?`",
+        "einen anderen Termin anbieten"
+      ],
+      "beispiel-2": [
+        "Irreale Vergangenheit mit sein. Ergänze: Ohne den Stau ….",
+        "افترض وصولًا لم يحدث. أكمل: `Ohne den Stau ….`",
+        "wären wir früher angekommen"
+      ],
+      "beispiel-3": [
+        "Irreale Vergangenheit mit haben. Ergänze: Wenn ich das Buch dabeigehabt hätte, ….",
+        "افترض نشاطًا لم يحدث. أكمل: `Wenn ich das Buch dabeigehabt hätte, ….`",
+        "hätte ich im Zug gelesen"
+      ]
+    },
+    "b2-praepositionen": {
+      "beispiel-1": [
+        "Einen Bedarf benennen. Ergänze: Der Bedarf … steigt.",
+        "اذكر الحاجة. أكمل: `Der Bedarf … steigt.`",
+        "an qualifizierten Fachkräften"
+      ],
+      "beispiel-2": [
+        "Abhängigkeit ausdrücken. Ergänze: Die Firma ist … angewiesen.",
+        "عبّر عن الاعتماد. أكمل: `Die Firma ist … angewiesen.`",
+        "auf externe Hilfe"
+      ],
+      "beispiel-3": [
+        "Teilnahme ausdrücken. Ergänze: Das Team nimmt … teil.",
+        "عبّر عن المشاركة. أكمل: `Das Team nimmt … teil.`",
+        "an einer Fortbildung"
+      ]
+    },
+    "b2-relativsaetze": {
+      "beispiel-1": [
+        "Zugehörigkeit zum Maskulinum ausdrücken. Ergänze: Der Bewerber, …, ruft an.",
+        "عبّر عن علاقة ملكية لاسم مذكّر. أكمل: `Der Bewerber, …, ruft an.`",
+        "dessen Unterlagen fehlen"
+      ],
+      "beispiel-2": [
+        "Eine Person allgemein meinen. Ergänze: …, kann sich melden.",
+        "أشِر إلى شخص بصورة عامة. أكمل: `…, kann sich melden.`",
+        "Wer Fragen hat"
+      ],
+      "beispiel-3": [
+        "Eine Sache allgemein meinen. Ergänze: Ich notiere, ….",
+        "أشِر إلى شيء غير محدّد. أكمل: `Ich notiere, ….`",
+        "was noch fehlt"
+      ]
+    },
+    "b2-trennbare-verben": {
+      "beispiel-1": [
+        "Partizip eines trennbaren Verbs. Ergänze: Sie hat das Angebot ….",
+        "Partizip لفعل قابل للانفصال. أكمل: `Sie hat das Angebot ….`",
+        "angenommen"
+      ],
+      "beispiel-2": [
+        "Partizip eines untrennbaren Verbs. Ergänze: Er hat die Unterlagen ….",
+        "Partizip لفعل غير قابل للانفصال. أكمل: `Er hat die Unterlagen ….`",
+        "überprüft"
+      ],
+      "beispiel-3": [
+        "Trennbarkeit und Bedeutung. Ergänze: Der Fahrer ….",
+        "الانفصال والمعنى. أكمل: `Der Fahrer ….`",
+        "fährt den Poller um"
+      ]
+    },
+    "b2-modalverben-vergangenheit": {
+      "beispiel-1": [
+        "Rückblickender Rat. Ergänze: Ich ….",
+        "نصيحة بأثر رجعي. أكمل: `Ich ….`",
+        "hätte den Vertrag lesen sollen"
+      ],
+      "beispiel-2": [
+        "Nebensatz mit Ersatzinfinitiv. Ergänze: Sie sagt, dass sie ….",
+        "جملة تابعة بمصدر بديل. أكمل: `Sie sagt, dass sie ….`",
+        "hätte absagen müssen"
+      ],
+      "beispiel-3": [
+        "Fehlende Notwendigkeit. Ergänze: Wir ….",
+        "غياب الضرورة. أكمل: `Wir ….`",
+        "hätten nicht warten müssen"
+      ]
+    },
+    "b2-futur": {
+      "beispiel-1": [
+        "Prognose. Ergänze: Auf dieser Strecke ….",
+        "توقّع. أكمل: `Auf dieser Strecke ….`",
+        "werden die Busse nächstes Jahr häufiger fahren"
+      ],
+      "beispiel-2": [
+        "Vermutung über Vergangenes. Ergänze: Der Bus ….",
+        "تخمين بشأن الماضي. أكمل: `Der Bus ….`",
+        "wird wohl schon abgefahren sein"
+      ],
+      "beispiel-3": [
+        "Vermutung über Gegenwärtiges. Ergänze: Die Reisenden ….",
+        "تخمين عن الحاضر. أكمل: `Die Reisenden ….`",
+        "werden jetzt wohl am Hafen sein"
+      ]
+    },
+    "b2-plusquamperfekt": {
+      "beispiel-1": [
+        "Vorzeitigkeit mit nachdem. Ergänze: Nachdem sie …, kaufte sie die Fahrkarten.",
+        "أسبقية مع nachdem. أكمل: `Nachdem sie …, kaufte sie die Fahrkarten.`",
+        "die Unterkunft gebucht hatte"
+      ],
+      "beispiel-2": [
+        "Rückblick aus der Vergangenheit. Ergänze: Er merkte, dass er ….",
+        "الرجوع إلى حدث ماضٍ أسبق. أكمل: `Er merkte, dass er ….`",
+        "seinen Pass vergessen hatte"
+      ],
+      "beispiel-3": [
+        "Das frühere Ereignis im Hauptsatz. Ergänze: Bevor sie die Wohnung bezog, ….",
+        "الحدث الأسبق في الجملة الرئيسية. أكمل: `Bevor sie die Wohnung bezog, ….`",
+        "hatte sie sie gründlich geprüft"
+      ]
+    },
+    "b2-nominalisierung": {
+      "beispiel-1": [
+        "Ableitung auf -ung. Ergänze: Die … der Meere verändert Lebensräume.",
+        "اشتقاق بـ -ung. أكمل: `Die … der Meere verändert Lebensräume.`",
+        "Erwärmung"
+      ],
+      "beispiel-2": [
+        "Eigenständige Ableitung. Ergänze: Viele Gemeinden verbessern den … vor Hochwasser.",
+        "اشتقاق مستقل. أكمل: `Viele Gemeinden verbessern den … vor Hochwasser.`",
+        "Schutz"
+      ],
+      "beispiel-3": [
+        "Zeitangabe nominalisieren. Ergänze: Vor der … überprüfen wir das Wetter.",
+        "حوّل الزمن إلى تركيب اسمي. أكمل: `Vor der … überprüfen wir das Wetter.`",
+        "Abfahrt"
+      ]
+    },
+    "b2-nomen-vorsilben": {
+      "beispiel-1": [
+        "Anzahl benennen. Ergänze: Die Ranger zählen den … an Brutvögeln.",
+        "سمِّ العدد الموجود. أكمل: `Die Ranger zählen den … an Brutvögeln.`",
+        "Bestand"
+      ],
+      "beispiel-2": [
+        "Entfernung einhalten. Ergänze: Halten Sie beim Beobachten bitte … zu den Tieren.",
+        "حافِظ على المسافة. أكمل: `Halten Sie beim Beobachten bitte … zu den Tieren.`",
+        "Abstand"
+      ],
+      "beispiel-3": [
+        "Schutz finden. Ergänze: Bei einem Gewitter suchen wir einen ….",
+        "اعثر على مأوى. أكمل: `Bei einem Gewitter suchen wir einen ….`",
+        "Unterstand"
+      ]
+    },
+    "b2-n-deklination": {
+      "beispiel-1": [
+        "Dativ Singular. Ergänze: Die Firma verhandelt mit ….",
+        "داتيف المفرد. أكمل: `Die Firma verhandelt mit ….`",
+        "einem Lieferanten"
+      ],
+      "beispiel-2": [
+        "Genitiv Singular. Ergänze: Die Adresse … ist veraltet.",
+        "المضاف إليه المفرد. أكمل: `Die Adresse … ist veraltet.`",
+        "des Kunden"
+      ],
+      "beispiel-3": [
+        "Eine ähnliche Form unterscheiden. Ergänze: Alle … erhalten eine Bestätigung.",
+        "ميّز صيغة مشابهة. أكمل: `Alle … erhalten eine Bestätigung.`",
+        "Teilnehmenden"
+      ]
+    },
+    "b2-nomen-verben": {
+      "beispiel-1": [
+        "Eine Zusammenarbeit anbahnen. Ergänze: Die Firma … zu einem Lieferanten auf.",
+        "ابدأ علاقة عمل. أكمل: `Die Firma … zu einem Lieferanten auf.`",
+        "nimmt Kontakt"
+      ],
+      "beispiel-2": [
+        "Eine Option erwägen. Ergänze: Wir ….",
+        "ادرس خيارًا. أكمل: `Wir ….`",
+        "ziehen einen Wechsel in Betracht"
+      ],
+      "beispiel-3": [
+        "Den Beginn der Geltung nennen. Ergänze: Die Maßnahme ….",
+        "حدّد بداية سريان قاعدة. أكمل: `Die Maßnahme ….`",
+        "tritt im Januar in Kraft"
+      ]
+    },
+    "b2-partizip-attribute": {
+      "beispiel-1": [
+        "Gleichzeitiger Vorgang. Ergänze: Die … Preise belasten Haushalte.",
+        "حدث متزامن. أكمل: `Die … Preise belasten Haushalte.`",
+        "steigenden"
+      ],
+      "beispiel-2": [
+        "Abgeschlossener Vorgang mit sein. Ergänze: Wir prüfen einen … Antrag.",
+        "حدث مكتمل مع sein. أكمل: `Wir prüfen einen … Antrag.`",
+        "bereits eingegangenen"
+      ],
+      "beispiel-3": [
+        "Ein Attribut erweitern. Ergänze: Die … Fahrer melden sich.",
+        "وسّع الصفة. أكمل: `Die … Fahrer melden sich.`",
+        "an der Grenze wartenden"
+      ]
+    },
+    "b2-passiv": {
+      "beispiel-1": [
+        "Laufender Vorgang. Ergänze: Die Tür ….",
+        "عملية جارية. أكمل: `Die Tür ….`",
+        "wird gerade geöffnet"
+      ],
+      "beispiel-2": [
+        "Erreichter Zustand. Ergänze: Die Tür ….",
+        "الحالة الناتجة. أكمل: `Die Tür ….`",
+        "ist schon geöffnet"
+      ],
+      "beispiel-3": [
+        "Perfekt des Vorgangspassivs. Ergänze: Die Bewerbungen ….",
+        "الماضي المركّب للمبني للمجهول. أكمل: `Die Bewerbungen ….`",
+        "sind gestern geprüft worden"
+      ]
+    },
+    "b2-negation": {
+      "beispiel-1": [
+        "Vorgang verneinen. Ergänze: Ich habe die Datei ….",
+        "انفِ العمل. أكمل: `Ich habe die Datei ….`",
+        "nicht heruntergeladen"
+      ],
+      "beispiel-2": [
+        "Zeitangabe gezielt korrigieren. Ergänze: Der Kurs beginnt ….",
+        "صحّح ظرف الزمن تحديدًا. أكمل: `Der Kurs beginnt ….`",
+        "nicht im Mai, sondern im Juni"
+      ],
+      "beispiel-3": [
+        "Aussage einschränken. Ergänze: … Teilnehmenden haben den Test bestanden.",
+        "قيّد القول. أكمل: `… Teilnehmenden haben den Test bestanden.`",
+        "Nicht alle"
+      ]
+    },
+    "b2-modalpartikeln": {
+      "beispiel-1": [
+        "An Bekanntes erinnern. Ergänze: Wir haben … morgen die Teamsitzung.",
+        "ذكّر بمعلومة معروفة. أكمل: `Wir haben … morgen die Teamsitzung.`",
+        "ja"
+      ],
+      "beispiel-2": [
+        "Interesse in einer Frage zeigen. Ergänze: Was ist … passiert?",
+        "أظهر الاهتمام في سؤال. أكمل: `Was ist … passiert?`",
+        "denn"
+      ],
+      "beispiel-3": [
+        "Eine Einladung verstärken. Ergänze: Komm … mit zur Besprechung.",
+        "شجّع بدعوة. أكمل: `Komm … mit zur Besprechung.`",
+        "doch"
+      ]
+    },
+    "b2-modale-vermutungen": {
+      "beispiel-1": [
+        "Aus einem Hinweis folgern. Ergänze: Die Tür ist offen. Jemand ….",
+        "استنتج من قرينة. أكمل: `Die Tür ist offen. Jemand ….`",
+        "muss schon hier sein"
+      ],
+      "beispiel-2": [
+        "Eine Selbstaussage distanziert wiedergeben. Ergänze: Der Techniker ….",
+        "انقل ادعاء الشخص عن نفسه. أكمل: `Der Techniker ….`",
+        "will den Fehler behoben haben"
+      ],
+      "beispiel-3": [
+        "Vorsichtig vermuten. Ergänze: Der Kurs ….",
+        "خمّن بتحفّظ. أكمل: `Der Kurs ….`",
+        "dürfte noch Plätze frei haben"
+      ]
+    },
+    "b2-reflexivpronomen": {
+      "beispiel-1": [
+        "Reflexiver Dativ mit Akkusativobjekt. Ergänze: Du machst ….",
+        "داتيف انعكاسي مع مفعول به. أكمل: `Du machst ….`",
+        "dir Sorgen um die Nachbarschaft"
+      ],
+      "beispiel-2": [
+        "Kasus bei gleicher Form erkennen. Ergänze: Sie wäscht ….",
+        "اعرف الحالة رغم تطابق الصيغة. أكمل: `Sie wäscht ….`",
+        "sich die Hände"
+      ],
+      "beispiel-3": [
+        "Eine Vorstellung formulieren. Ergänze: Ich stelle ….",
+        "عبّر عن تصوّر. أكمل: `Ich stelle ….`",
+        "mir eine gerechtere Verteilung vor"
+      ]
+    },
+    "b2-infinitivsaetze": {
+      "beispiel-1": [
+        "Handelnde aus der Ergänzung erschließen. Ergänze: Wir bitten die Gäste, ….",
+        "استنتج الفاعل من المتمّم. أكمل: `Wir bitten die Gäste, ….`",
+        "leise zu sprechen"
+      ],
+      "beispiel-2": [
+        "Zweck ausdrücken. Ergänze: Wir ändern den Ablauf, ….",
+        "عبّر عن الغرض. أكمل: `Wir ändern den Ablauf, ….`",
+        "um allen die Teilnahme zu ermöglichen"
+      ],
+      "beispiel-3": [
+        "Infinitivgruppe nach einem Nomen. Ergänze: Sie hat den Wunsch, ….",
+        "مجموعة مصدرية بعد اسم. أكمل: `Sie hat den Wunsch, ….`",
+        "häufiger mitzubestimmen"
+      ]
+    },
+    "b2-adverbialsaetze": {
+      "beispiel-1": [
+        "Ein Ziel erklären. Ergänze: Wir erklären die Regeln, ….",
+        "اشرح هدفًا. أكمل: `Wir erklären die Regeln, ….`",
+        "damit alle mitreden können"
+      ],
+      "beispiel-2": [
+        "Eine Folge nennen. Ergänze: Der Saal war voll, ….",
+        "اذكر نتيجةً. أكمل: `Der Saal war voll, ….`",
+        "sodass wir draußen warten mussten"
+      ],
+      "beispiel-3": [
+        "Einen unerwarteten Gegensatz nennen. Ergänze: …, kamen viele Leute.",
+        "اذكر مفارقة غير متوقّعة. أكمل: `…, kamen viele Leute.`",
+        "Obwohl es regnete"
+      ]
+    },
+    "b2-modalsaetze": {
+      "beispiel-1": [
+        "Ein Mittel ausdrücklich hervorheben. Ergänze: Ich lerne ….",
+        "أبرِز الوسيلة. أكمل: `Ich lerne ….`",
+        "dadurch, dass ich Fehler vergleiche"
+      ],
+      "beispiel-2": [
+        "Irrealer Vergleich. Ergänze: Sie spricht, ….",
+        "مقارنة غير واقعية. أكمل: `Sie spricht, ….`",
+        "als ob sie alles wüsste"
+      ],
+      "beispiel-3": [
+        "Fehlenden Begleitumstand nennen. Ergänze: Er beginnt, ….",
+        "اذكر ظرفًا لم يحدث. أكمل: `Er beginnt, ….`",
+        "ohne dass jemand ihn auffordert"
+      ]
+    },
+    "b2-praepositionaladverbien": {
+      "beispiel-1": [
+        "Nach einem Thema fragen. Ergänze: … habt ihr gesprochen?",
+        "اسأل عن موضوع. أكمل: `… habt ihr gesprochen?`",
+        "Worüber"
+      ],
+      "beispiel-2": [
+        "Auf einen dass-Satz verweisen. Ergänze: Ich rechne …, dass das Gespräch länger dauert.",
+        "أحِل إلى جملة dass. أكمل: `Ich rechne …, dass das Gespräch länger dauert.`",
+        "damit"
+      ],
+      "beispiel-3": [
+        "Nach einer Person fragen. Ergänze: … hast du gelernt?",
+        "اسأل عن شخص. أكمل: `… hast du gelernt?`",
+        "Mit wem"
+      ]
+    },
+    "b2-indirekte-rede": {
+      "beispiel-1": [
+        "Vergangenheit wiedergeben. Ergänze: Der Zeuge erklärt, er ….",
+        "انقل قولًا عن الماضي. أكمل: `Der Zeuge erklärt, er ….`",
+        "habe nichts gesehen"
+      ],
+      "beispiel-2": [
+        "Ersatzform bei haben im Plural. Ergänze: Die Sprecher sagen, sie ….",
+        "صيغة بديلة لـ haben في الجمع. أكمل: `Die Sprecher sagen, sie ….`",
+        "hätten keine Unterlagen"
+      ],
+      "beispiel-3": [
+        "Vergangenheit mit sein. Ergänze: Sie meldet, die Gäste ….",
+        "الماضي مع sein. أكمل: `Sie meldet, die Gäste ….`",
+        "seien abgereist"
+      ]
+    },
+    "b2-wortstellung": {
+      "beispiel-1": [
+        "Verbgruppe mit zwei Infinitiven. Ergänze: Sie erklärt, dass sie ….",
+        "مجموعة فعلية بمصدرين. أكمل: `Sie erklärt, dass sie ….`",
+        "den Artikel hätte ergänzen müssen"
+      ],
+      "beispiel-2": [
+        "Unbetontes Pronomen vor Nomen. Ergänze: Sie hat … geschickt.",
+        "ضمير غير منبور قبل الاسم. أكمل: `Sie hat … geschickt.`",
+        "es dem Kollegen"
+      ],
+      "beispiel-3": [
+        "Angaben neutral anordnen. Ergänze: Heute hat sie … recherchiert.",
+        "رتّب الظروف ترتيبًا اعتياديًا. أكمل: `Heute hat sie … recherchiert.`",
+        "aus Zeitgründen nur kurz im Büro"
+      ]
+    }
+  },
+  "lessonExamples": {
+    "b2-konnektoren": {
+      "steps": [
+        "يمكننا إما التنزّه سيرًا أو السباحة.",
+        "الدورة منخفضة الثمن ومرنة أيضًا.",
+        "صحيح أن القاعة صغيرة لكنها مجهّزة جيدًا."
+      ],
+      "examples": [
+        [
+          "Wir können *entweder wandern oder schwimmen*.",
+          "يمكننا إما التنزّه سيرًا أو السباحة."
+        ],
+        [
+          "Der Kurs ist *sowohl günstig als auch flexibel*.",
+          "الدورة منخفضة الثمن ومرنة أيضًا."
+        ],
+        [
+          "Die Halle ist *zwar klein, aber gut ausgestattet*.",
+          "صحيح أن القاعة صغيرة لكنها مجهّزة جيدًا."
+        ],
+        [
+          "Der Eintritt ist *weder teuer noch umständlich zu buchen*.",
+          "الدخول ليس مكلفًا ولا يصعب حجزه."
+        ],
+        [
+          "Die Tour ist *nicht nur günstig, sondern auch gut organisiert*.",
+          "الجولة رخيصة ومنظّمة جيدًا أيضًا."
+        ],
+        [
+          "*Je länger* wir warten, desto voller wird es.",
+          "كلّما طال انتظارنا، ازداد الازدحام."
+        ]
+      ]
+    },
+    "b2-konjunktiv-ii": {
+      "steps": [
+        "لو كنت متفرغًا الآن لرافقتكم.",
+        "هل يمكنكم عرض موعد آخر عليّ؟",
+        "لولا الازدحام لوصلنا أبكر."
+      ],
+      "examples": [
+        [
+          "Wenn ich jetzt frei wäre, *würde ich mitkommen*.",
+          "لو كنت متفرغًا الآن لرافقتكم."
+        ],
+        [
+          "Könnten Sie mir *einen anderen Termin anbieten*?",
+          "هل يمكنكم عرض موعد آخر عليّ؟"
+        ],
+        [
+          "Ohne den Stau *wären wir früher angekommen*.",
+          "لولا الازدحام لوصلنا أبكر."
+        ],
+        [
+          "Wenn ich das Buch dabeigehabt hätte, *hätte ich im Zug gelesen*.",
+          "لو كان الكتاب معي لقرأت في القطار."
+        ],
+        [
+          "An deiner Stelle *würde ich nachfragen*.",
+          "لو كنت مكانك لاستفسرت."
+        ],
+        [
+          "Wenn sie geübt hätte, *wäre sie ruhiger gewesen*.",
+          "لو تدرّبت لكانت أكثر هدوءًا."
+        ]
+      ]
+    },
+    "b2-praepositionen": {
+      "steps": [
+        "أهتمّ بأوقات العمل المرنة.",
+        "تزداد الحاجة إلى موظفين مؤهلين.",
+        "تعتمد الشركة على مساعدة خارجية."
+      ],
+      "examples": [
+        [
+          "Ich interessiere mich *für flexible Arbeitszeiten*.",
+          "أهتمّ بأوقات العمل المرنة."
+        ],
+        [
+          "Der Bedarf *an qualifizierten Fachkräften* steigt.",
+          "تزداد الحاجة إلى موظفين مؤهلين."
+        ],
+        [
+          "Die Firma ist *auf externe Hilfe* angewiesen.",
+          "تعتمد الشركة على مساعدة خارجية."
+        ],
+        [
+          "Das Team nimmt *an einer Fortbildung* teil.",
+          "يشارك الفريق في دورة تطوير مهني."
+        ],
+        [
+          "Wir einigen uns *auf einen späteren Termin*.",
+          "نتّفق على موعد لاحق."
+        ],
+        [
+          "Sie ist *mit der Einführung* zufrieden.",
+          "هي راضية عن التهيئة للعمل."
+        ]
+      ]
+    },
+    "b2-relativsaetze": {
+      "steps": [
+        "الزميلة التي أعمل معها موجودة في المكتب اليوم.",
+        "يتصل المرشّح الذي تنقص مستنداته.",
+        "من لديه أسئلة يمكنه التواصل."
+      ],
+      "examples": [
+        [
+          "Die Kollegin, *mit der ich arbeite*, ist heute im Büro.",
+          "الزميلة التي أعمل معها موجودة في المكتب اليوم."
+        ],
+        [
+          "Der Bewerber, *dessen Unterlagen fehlen*, ruft an.",
+          "يتصل المرشّح الذي تنقص مستنداته."
+        ],
+        [
+          "*Wer Fragen hat*, kann sich melden.",
+          "من لديه أسئلة يمكنه التواصل."
+        ],
+        [
+          "Ich notiere, *was noch fehlt*.",
+          "أدوّن ما لا يزال ناقصًا."
+        ],
+        [
+          "Die Chefin, *deren Team morgen umzieht*, sucht Helfer.",
+          "تبحث المديرة التي سينتقل فريقها غدًا عن مساعدين."
+        ],
+        [
+          "*Wen das Thema interessiert*, den laden wir zum Treffen ein.",
+          "ندعو إلى الاجتماع من يهمّه الموضوع."
+        ]
+      ]
+    },
+    "b2-trennbare-verben": {
+      "steps": [
+        "نبدأ التدريب المهني يوم الاثنين.",
+        "قبلت العرض.",
+        "تحقّق من الوثائق."
+      ],
+      "examples": [
+        [
+          "Am Montag *fangen wir mit der Ausbildung an*.",
+          "نبدأ التدريب المهني يوم الاثنين."
+        ],
+        [
+          "Sie hat das Angebot *angenommen*.",
+          "قبلت العرض."
+        ],
+        [
+          "Er hat die Unterlagen *überprüft*.",
+          "تحقّق من الوثائق."
+        ],
+        [
+          "Der Fahrer *fährt den Poller um*.",
+          "صدم السائق الحاجز القصير وأسقطه."
+        ],
+        [
+          "Sie *setzt mit der Fähre ans andere Ufer über*.",
+          "تعبر بالعبّارة إلى الضفّة الأخرى."
+        ],
+        [
+          "Er hat den Artikel *übersetzt*.",
+          "ترجم المقال."
+        ]
+      ]
+    },
+    "b2-modalverben-vergangenheit": {
+      "steps": [
+        "كان بإمكانك أن تغادر أبكر أمس.",
+        "كان ينبغي لي أن أقرأ العقد.",
+        "تقول إنه كان يجب عليها إلغاء الموعد."
+      ],
+      "examples": [
+        [
+          "Du *hättest gestern früher gehen können*.",
+          "كان بإمكانك أن تغادر أبكر أمس."
+        ],
+        [
+          "Ich *hätte den Vertrag lesen sollen*.",
+          "كان ينبغي لي أن أقرأ العقد."
+        ],
+        [
+          "Sie sagt, dass sie *hätte absagen müssen*.",
+          "تقول إنه كان يجب عليها إلغاء الموعد."
+        ],
+        [
+          "Wir *hätten nicht warten müssen*.",
+          "لم يكن علينا الانتظار."
+        ],
+        [
+          "Man *hätte die Kosten früher klären können*.",
+          "كان من الممكن توضيح التكاليف أبكر."
+        ],
+        [
+          "Der Anbieter weiß, dass er uns *hätte informieren müssen*.",
+          "يعلم مقدّم الخدمة أنه كان يجب عليه إبلاغنا."
+        ]
+      ]
+    },
+    "b2-futur": {
+      "steps": [
+        "بحلول الجمعة ستكون قد قطعت المسافة.",
+        "ستزداد رحلات الحافلات على هذا الخط العام المقبل.",
+        "لعل الحافلة غادرت بالفعل."
+      ],
+      "examples": [
+        [
+          "Bis Freitag *wird sie die Strecke zurückgelegt haben*.",
+          "بحلول الجمعة ستكون قد قطعت المسافة."
+        ],
+        [
+          "Auf dieser Strecke *werden die Busse nächstes Jahr häufiger fahren*.",
+          "ستزداد رحلات الحافلات على هذا الخط العام المقبل."
+        ],
+        [
+          "Der Bus *wird wohl schon abgefahren sein*.",
+          "لعل الحافلة غادرت بالفعل."
+        ],
+        [
+          "Die Reisenden *werden jetzt wohl am Hafen sein*.",
+          "غالبًا يكون المسافرون الآن في الميناء."
+        ],
+        [
+          "In zehn Minuten *wird der Bus eintreffen*.",
+          "ستصل الحافلة خلال عشر دقائق."
+        ],
+        [
+          "Bis zum Monatsende *werden wir umgezogen sein*.",
+          "بحلول نهاية الشهر سنكون قد انتقلنا."
+        ]
+      ]
+    },
+    "b2-plusquamperfekt": {
+      "steps": [
+        "عندما وصلنا كان القطار قد غادر.",
+        "اشترت التذاكر بعدما كانت قد حجزت السكن.",
+        "لاحظ أنه كان قد نسي جوازه."
+      ],
+      "examples": [
+        [
+          "Als wir ankamen, *war der Zug schon abgefahren*.",
+          "عندما وصلنا كان القطار قد غادر."
+        ],
+        [
+          "Nachdem sie *die Unterkunft gebucht hatte*, kaufte sie die Fahrkarten.",
+          "اشترت التذاكر بعدما كانت قد حجزت السكن."
+        ],
+        [
+          "Er merkte, dass er *seinen Pass vergessen hatte*.",
+          "لاحظ أنه كان قد نسي جوازه."
+        ],
+        [
+          "Bevor sie die Wohnung bezog, *hatte sie sie gründlich geprüft*.",
+          "قبل الانتقال إلى الشقة كانت قد فحصتها بدقة."
+        ],
+        [
+          "Der Kurs *hatte schon begonnen*, als ich den Raum betrat.",
+          "كانت الدورة قد بدأت حين دخلت الغرفة."
+        ],
+        [
+          "Die Karten *waren ausverkauft*, bevor wir am Schalter ankamen.",
+          "كانت التذاكر قد نفدت قبل وصولنا إلى الشبّاك."
+        ]
+      ]
+    },
+    "b2-nominalisierung": {
+      "steps": [
+        "عند قياس درجة الحرارة يكون الموقع مهمًا.",
+        "يغيّر احترار البحار المواطن الطبيعية.",
+        "تحسّن بلديات عديدة الحماية من الفيضانات."
+      ],
+      "examples": [
+        [
+          "Beim *Messen* der Temperatur ist der Standort wichtig.",
+          "عند قياس درجة الحرارة يكون الموقع مهمًا."
+        ],
+        [
+          "Die *Erwärmung* der Meere verändert Lebensräume.",
+          "يغيّر احترار البحار المواطن الطبيعية."
+        ],
+        [
+          "Viele Gemeinden verbessern den *Schutz* vor Hochwasser.",
+          "تحسّن بلديات عديدة الحماية من الفيضانات."
+        ],
+        [
+          "Vor der *Abfahrt* überprüfen wir das Wetter.",
+          "قبل الانطلاق نتحقّق من الطقس."
+        ],
+        [
+          "Durch *die Verringerung* des Verkehrs sinkt die Lärmbelastung.",
+          "ينخفض الضجيج نتيجة تقليل حركة المرور."
+        ],
+        [
+          "Beim *Beobachten* der Vögel braucht man Geduld.",
+          "يحتاج المرء إلى الصبر عند مراقبة الطيور."
+        ]
+      ]
+    },
+    "b2-nomen-vorsilben": {
+      "steps": [
+        "تُفحص حالة التربة بانتظام.",
+        "يحصي الحراس أعداد الطيور التي تتكاثر هناك.",
+        "يرجى إبقاء مسافة عن الحيوانات عند مراقبتها."
+      ],
+      "examples": [
+        [
+          "Der *Zustand* des Bodens wird regelmäßig untersucht.",
+          "تُفحص حالة التربة بانتظام."
+        ],
+        [
+          "Die Ranger zählen den *Bestand* an Brutvögeln.",
+          "يحصي الحراس أعداد الطيور التي تتكاثر هناك."
+        ],
+        [
+          "Halten Sie beim Beobachten bitte *Abstand* zu den Tieren.",
+          "يرجى إبقاء مسافة عن الحيوانات عند مراقبتها."
+        ],
+        [
+          "Bei einem Gewitter suchen wir einen *Unterstand*.",
+          "نبحث عن مأوى أثناء العاصفة الرعدية."
+        ],
+        [
+          "Am ersten Arbeitstag gab sie ihren *Einstand* mit einem Frühstück fürs ganze Team.",
+          "قدّمت فطورًا للفريق كله احتفالًا ببدء عملها."
+        ],
+        [
+          "Der *Widerstand* gegen das Bauvorhaben wächst.",
+          "تتزايد معارضة مشروع البناء."
+        ]
+      ]
+    },
+    "b2-n-deklination": {
+      "steps": [
+        "نسأل الخبير عن تقييمه.",
+        "تتفاوض الشركة مع أحد الموردين.",
+        "عنوان العميل قديم."
+      ],
+      "examples": [
+        [
+          "Wir fragen *den Experten* nach seiner Einschätzung.",
+          "نسأل الخبير عن تقييمه."
+        ],
+        [
+          "Die Firma verhandelt mit *einem Lieferanten*.",
+          "تتفاوض الشركة مع أحد الموردين."
+        ],
+        [
+          "Die Adresse *des Kunden* ist veraltet.",
+          "عنوان العميل قديم."
+        ],
+        [
+          "Alle *Teilnehmenden* erhalten eine Bestätigung.",
+          "يتلقّى جميع المشاركين تأكيدًا."
+        ],
+        [
+          "Wir bitten *den Präsidenten* um eine Stellungnahme.",
+          "نطلب من الرئيس إبداء موقف."
+        ],
+        [
+          "Die Berufserfahrung *des äußerst erfahrenen Praktikanten* war entscheidend.",
+          "كانت الخبرة المهنية للمتدرّب المتمرس حاسمة."
+        ]
+      ]
+    },
+    "b2-nomen-verben": {
+      "steps": [
+        "يتخذ الفريق قرارًا بشأن الموقع.",
+        "تتواصل الشركة مع أحد الموردين.",
+        "ندرس إمكانية التغيير."
+      ],
+      "examples": [
+        [
+          "Das Team *trifft eine Entscheidung* über den Standort.",
+          "يتخذ الفريق قرارًا بشأن الموقع."
+        ],
+        [
+          "Die Firma *nimmt Kontakt* zu einem Lieferanten auf.",
+          "تتواصل الشركة مع أحد الموردين."
+        ],
+        [
+          "Wir *ziehen einen Wechsel in Betracht*.",
+          "ندرس إمكانية التغيير."
+        ],
+        [
+          "Die Maßnahme *tritt im Januar in Kraft*.",
+          "يدخل الإجراء حيّز التنفيذ في يناير."
+        ],
+        [
+          "Die Stadt *stellt Räume zur Verfügung*.",
+          "تتيح المدينة قاعاتٍ للاستخدام."
+        ],
+        [
+          "Wir sollten *eine Vereinbarung treffen*.",
+          "ينبغي أن نتوصّل إلى اتفاق."
+        ]
+      ]
+    },
+    "b2-partizip-attribute": {
+      "steps": [
+        "تُفحص السلع التي سُلّمت مؤخرًا.",
+        "تشكّل الأسعار المتزايدة عبئًا على الأسر.",
+        "نفحص طلبًا وصل بالفعل."
+      ],
+      "examples": [
+        [
+          "Die kürzlich *gelieferten* Waren werden geprüft.",
+          "تُفحص السلع التي سُلّمت مؤخرًا."
+        ],
+        [
+          "Die *steigenden* Preise belasten Haushalte.",
+          "تشكّل الأسعار المتزايدة عبئًا على الأسر."
+        ],
+        [
+          "Wir prüfen einen *bereits eingegangenen* Antrag.",
+          "نفحص طلبًا وصل بالفعل."
+        ],
+        [
+          "Die *an der Grenze wartenden* Fahrer melden sich.",
+          "يتواصل السائقون المنتظرون عند الحدود."
+        ],
+        [
+          "Die *im Hafen gelagerten* Waren müssen kontrolliert werden.",
+          "يجب فحص البضائع المخزّنة في الميناء."
+        ],
+        [
+          "Der *seit Monaten sinkende* Umsatz bereitet dem Team Sorgen.",
+          "يثير حجم المبيعات المتراجع منذ أشهر قلق الفريق."
+        ]
+      ]
+    },
+    "b2-passiv": {
+      "steps": [
+        "يجب فحص المستندات.",
+        "يُفتح الباب الآن.",
+        "الباب مفتوح بالفعل."
+      ],
+      "examples": [
+        [
+          "Die Unterlagen *müssen geprüft werden*.",
+          "يجب فحص المستندات."
+        ],
+        [
+          "Die Tür *wird gerade geöffnet*.",
+          "يُفتح الباب الآن."
+        ],
+        [
+          "Die Tür *ist schon geöffnet*.",
+          "الباب مفتوح بالفعل."
+        ],
+        [
+          "Die Bewerbungen *sind gestern geprüft worden*.",
+          "فُحصت الطلبات أمس."
+        ],
+        [
+          "Die Unterlagen *sind unterschrieben*.",
+          "المستندات موقّعة الآن."
+        ],
+        [
+          "Jede Anmeldung *soll einzeln geprüft werden*.",
+          "ينبغي مراجعة كل طلب تسجيلٍ على حدة."
+        ]
+      ]
+    },
+    "b2-negation": {
+      "steps": [
+        "لا تتطلب الدورة معرفة سابقة.",
+        "لم أُنزّل الملف.",
+        "لا تبدأ الدورة في مايو بل في يونيو."
+      ],
+      "examples": [
+        [
+          "Für den Kurs braucht man *keine Vorkenntnisse*.",
+          "لا تتطلب الدورة معرفة سابقة."
+        ],
+        [
+          "Ich habe die Datei *nicht heruntergeladen*.",
+          "لم أُنزّل الملف."
+        ],
+        [
+          "Der Kurs beginnt *nicht im Mai, sondern im Juni*.",
+          "لا تبدأ الدورة في مايو بل في يونيو."
+        ],
+        [
+          "*Nicht alle* Teilnehmenden haben den Test bestanden.",
+          "لم ينجح جميع المشاركين."
+        ],
+        [
+          "Sie arbeitet *nicht mehr* in der Schulverwaltung.",
+          "لم تعد تعمل في الإدارة المدرسية."
+        ],
+        [
+          "Wir haben *noch keinen* Termin vereinbart.",
+          "لم نحدّد موعدًا بعد."
+        ]
+      ]
+    },
+    "b2-modalpartikeln": {
+      "steps": [
+        "هل يمكنك إغلاق النافذة من فضلك؟",
+        "لدينا غدًا اجتماع الفريق، كما تعلم.",
+        "ماذا حدث إذن؟"
+      ],
+      "examples": [
+        [
+          "Kannst du *mal* bitte das Fenster schließen?",
+          "هل يمكنك إغلاق النافذة من فضلك؟"
+        ],
+        [
+          "Wir haben *ja* morgen die Teamsitzung.",
+          "لدينا غدًا اجتماع الفريق، كما تعلم."
+        ],
+        [
+          "Was ist *denn* passiert?",
+          "ماذا حدث إذن؟"
+        ],
+        [
+          "Komm *doch* mit zur Besprechung.",
+          "تعال معنا إلى الاجتماع."
+        ],
+        [
+          "Schau *doch* kurz in deinen Kalender.",
+          "ألقِ نظرة سريعة على تقويمك."
+        ],
+        [
+          "Warum hast du *denn* nichts gesagt?",
+          "لماذا لم تقل شيئًا إذن؟"
+        ]
+      ]
+    },
+    "b2-modale-vermutungen": {
+      "steps": [
+        "يُقال إن المدير وقّع التقرير أمس.",
+        "الباب مفتوح، فلا بدّ أن أحدًا هنا بالفعل.",
+        "يدّعي الفني أنه أصلح العطل."
+      ],
+      "examples": [
+        [
+          "Der Chef *soll gestern den Bericht unterschrieben haben*.",
+          "يُقال إن المدير وقّع التقرير أمس."
+        ],
+        [
+          "Die Tür ist offen. Jemand *muss schon hier sein*.",
+          "الباب مفتوح، فلا بدّ أن أحدًا هنا بالفعل."
+        ],
+        [
+          "Der Techniker *will den Fehler behoben haben*.",
+          "يدّعي الفني أنه أصلح العطل."
+        ],
+        [
+          "Der Kurs *dürfte noch Plätze frei haben*.",
+          "على الأرجح لا تزال في الدورة أماكن شاغرة."
+        ],
+        [
+          "Die Berichte *sollen* bereits fertig sein.",
+          "يُقال إن التقارير جاهزة بالفعل."
+        ],
+        [
+          "Der Zug *könnte* noch am Bahnsteig stehen.",
+          "قد يكون القطار ما زال عند الرصيف."
+        ]
+      ]
+    },
+    "b2-reflexivpronomen": {
+      "steps": [
+        "أعمل من أجل تحسين خطوط الحافلات.",
+        "أنت قلق بشأن الحي.",
+        "تغسل يديها."
+      ],
+      "examples": [
+        [
+          "Ich setze *mich für bessere Busverbindungen ein*.",
+          "أعمل من أجل تحسين خطوط الحافلات."
+        ],
+        [
+          "Du machst *dir Sorgen um die Nachbarschaft*.",
+          "أنت قلق بشأن الحي."
+        ],
+        [
+          "Sie wäscht *sich die Hände*.",
+          "تغسل يديها."
+        ],
+        [
+          "Ich stelle *mir eine gerechtere Verteilung vor*.",
+          "أتخيّل توزيعًا أكثر عدلًا."
+        ],
+        [
+          "Ich kann *mich* heute gut konzentrieren.",
+          "أستطيع التركيز جيدًا اليوم."
+        ],
+        [
+          "Hast du *dir* die Adresse gemerkt?",
+          "هل حفظت العنوان؟"
+        ]
+      ]
+    },
+    "b2-infinitivsaetze": {
+      "steps": [
+        "تخطط الجمعية لقبول أعضاء جدد.",
+        "نطلب من الضيوف أن يتكلموا بهدوء.",
+        "نغيّر ترتيب العمل كي نُتيح المشاركة للجميع."
+      ],
+      "examples": [
+        [
+          "Der Verein plant, neue Mitglieder *aufzunehmen*.",
+          "تخطط الجمعية لقبول أعضاء جدد."
+        ],
+        [
+          "Wir bitten die Gäste, *leise zu sprechen*.",
+          "نطلب من الضيوف أن يتكلموا بهدوء."
+        ],
+        [
+          "Wir ändern den Ablauf, *um allen die Teilnahme zu ermöglichen*.",
+          "نغيّر ترتيب العمل كي نُتيح المشاركة للجميع."
+        ],
+        [
+          "Sie hat den Wunsch, *häufiger mitzubestimmen*.",
+          "لديها رغبة في المشاركة في اتخاذ القرار أكثر."
+        ],
+        [
+          "Sie versprach, *die Unterlagen nachzureichen*.",
+          "وعدت بتقديم الوثائق لاحقًا."
+        ],
+        [
+          "Wir gingen, *ohne die Entscheidung abzuwarten*.",
+          "غادرنا دون انتظار القرار."
+        ]
+      ]
+    },
+    "b2-adverbialsaetze": {
+      "steps": [
+        "نلتقي في الخارج لأن الغرفة صغيرة أكثر مما ينبغي.",
+        "نشرح القواعد لكي يتمكّن الجميع من المشاركة في النقاش.",
+        "كانت القاعة ممتلئة فاضطررنا للانتظار في الخارج."
+      ],
+      "examples": [
+        [
+          "*Weil der Raum zu klein ist*, treffen wir uns draußen.",
+          "نلتقي في الخارج لأن الغرفة صغيرة أكثر مما ينبغي."
+        ],
+        [
+          "Wir erklären die Regeln, *damit alle mitreden können*.",
+          "نشرح القواعد لكي يتمكّن الجميع من المشاركة في النقاش."
+        ],
+        [
+          "Der Saal war voll, *sodass wir draußen warten mussten*.",
+          "كانت القاعة ممتلئة فاضطررنا للانتظار في الخارج."
+        ],
+        [
+          "*Obwohl es regnete*, kamen viele Leute.",
+          "رغم هطول المطر جاء أشخاص كثيرون."
+        ],
+        [
+          "*Seitdem der Platz autofrei ist*, kommen mehr Familien hierher.",
+          "منذ منع السيارات في الساحة يأتي إليها مزيد من العائلات."
+        ],
+        [
+          "Die Gruppe stimmt ab, *falls sie sich nicht einigt*.",
+          "تصوّت المجموعة إذا لم تتوصّل إلى اتفاق."
+        ]
+      ]
+    },
+    "b2-modalsaetze": {
+      "steps": [
+        "أحفظ الكلمات باستعمالها في جمل.",
+        "أتعلّم بمقارنة الأخطاء.",
+        "تتحدث وكأنها تعرف كل شيء."
+      ],
+      "examples": [
+        [
+          "Ich merke mir Wörter, *indem ich sie in Sätzen verwende*.",
+          "أحفظ الكلمات باستعمالها في جمل."
+        ],
+        [
+          "Ich lerne *dadurch, dass ich Fehler vergleiche*.",
+          "أتعلّم بمقارنة الأخطاء."
+        ],
+        [
+          "Sie spricht, *als ob sie alles wüsste*.",
+          "تتحدث وكأنها تعرف كل شيء."
+        ],
+        [
+          "Er beginnt, *ohne dass jemand ihn auffordert*.",
+          "يبدأ من دون أن يطلب منه أحد ذلك."
+        ],
+        [
+          "Wir sparen Zeit, *indem wir die Arbeit aufteilen*.",
+          "نوفّر الوقت بتقسيم العمل."
+        ],
+        [
+          "Sie reagiert, *als ob sie davon nichts gewusst hätte*.",
+          "تتصرّف وكأنّها لم تكن تعرف شيئًا عن الأمر."
+        ]
+      ]
+    },
+    "b2-praepositionaladverbien": {
+      "steps": [
+        "أفكّر في البدء أبكر غدًا.",
+        "عمّ تحدثتم؟",
+        "أتوقّع أن يستغرق الحديث وقتًا أطول."
+      ],
+      "examples": [
+        [
+          "Ich denke *daran*, morgen früher zu beginnen.",
+          "أفكّر في البدء أبكر غدًا."
+        ],
+        [
+          "*Worüber* habt ihr gesprochen?",
+          "عمّ تحدثتم؟"
+        ],
+        [
+          "Ich rechne *damit*, dass das Gespräch länger dauert.",
+          "أتوقّع أن يستغرق الحديث وقتًا أطول."
+        ],
+        [
+          "*Mit wem* hast du gelernt?",
+          "مع من درست؟"
+        ],
+        [
+          "Ich halte *davon* wenig.",
+          "رأيي في ذلك غير إيجابي."
+        ],
+        [
+          "*Womit* beschäftigst du dich gerade?",
+          "بماذا تنشغل الآن؟"
+        ]
+      ]
+    },
+    "b2-indirekte-rede": {
+      "steps": [
+        "تقول الكاتبة إن الشخصية خيالية.",
+        "يصرّح الشاهد بأنه لم ير شيئًا.",
+        "يقول المتحدثون إنه ليست لديهم مستندات."
+      ],
+      "examples": [
+        [
+          "Die Autorin sagt, *die Figur sei erfunden*.",
+          "تقول الكاتبة إن الشخصية خيالية."
+        ],
+        [
+          "Der Zeuge erklärt, er *habe nichts gesehen*.",
+          "يصرّح الشاهد بأنه لم ير شيئًا."
+        ],
+        [
+          "Die Sprecher sagen, sie *hätten keine Unterlagen*.",
+          "يقول المتحدثون إنه ليست لديهم مستندات."
+        ],
+        [
+          "Sie meldet, die Gäste *seien abgereist*.",
+          "تفيد بأن الضيوف غادروا."
+        ],
+        [
+          "Die Expertin erklärt, der Bericht *werde überarbeitet*.",
+          "توضح الخبيرة أن التقرير تجري مراجعته."
+        ],
+        [
+          "Der Veranstalter sagt, der Termin *könne verschoben werden*.",
+          "يقول المنظّم إنّ تأجيل الموعد ممكن."
+        ]
+      ]
+    },
+    "b2-wortstellung": {
+      "steps": [
+        "بعد الحديث أضافت الصحفية معلومات إلى المقال.",
+        "توضح أنه كان ينبغي لها استكمال المقال.",
+        "أرسلته إلى الزميل."
+      ],
+      "examples": [
+        [
+          "Nach dem Gespräch *hat die Journalistin* den Artikel ergänzt.",
+          "بعد الحديث أضافت الصحفية معلومات إلى المقال."
+        ],
+        [
+          "Sie erklärt, dass sie *den Artikel hätte ergänzen müssen*.",
+          "توضح أنه كان ينبغي لها استكمال المقال."
+        ],
+        [
+          "Sie hat *es dem Kollegen* geschickt.",
+          "أرسلته إلى الزميل."
+        ],
+        [
+          "Heute hat sie *aus Zeitgründen nur kurz im Büro* recherchiert.",
+          "بحثت اليوم لفترة وجيزة في المكتب لضيق الوقت."
+        ],
+        [
+          "Mit der Redaktion *hat sie gestern telefoniert*.",
+          "تحدّثت هاتفيًا مع هيئة التحرير أمس."
+        ],
+        [
+          "Sie zeigt *ihn mir* erst morgen.",
+          "لن تريني إياه إلا غدًا."
+        ]
+      ]
+    }
+  },
+  "vocabulary": [
+    {
+      "id": "b2-wortschatz-1",
+      "kind": "vocab",
+      "emoji": "🎳",
+      "tone": "violet",
+      "title": {
+        "de": "Freizeit",
+        "ar": "وقت الفراغ"
+      },
+      "cards": [
+        [
+          "die Freizeitgestaltung",
+          "تنظيم وقت الفراغ",
+          "—",
+          "Die Freizeitgestaltung hängt oft vom verfügbaren Geld ab."
+        ],
+        [
+          "der Ausgleich",
+          "التوازن، التعويض",
+          "—",
+          "Spaziergänge sind für mich ein Ausgleich zur Bildschirmarbeit."
+        ],
+        [
+          "die Erholung",
+          "الاستجمام",
+          "—",
+          "Viele suchen am Wochenende Erholung in der Natur."
+        ],
+        [
+          "die Auslastung",
+          "نسبة الإشغال",
+          "die Auslastungen",
+          "Die Auslastung des Schwimmbads steigt am Abend."
+        ],
+        [
+          "sich etwas vornehmen",
+          "ينوي القيام بشيء",
+          "nahm sich etwas vor",
+          "Sie hat sich vorgenommen, öfter zu lesen."
+        ],
+        [
+          "etwas unternehmen",
+          "يقوم بنشاط",
+          "unternahm etwas",
+          "Wollen wir am Sonntag etwas unternehmen?"
+        ],
+        [
+          "nach Lust und Laune",
+          "حسب الرغبة والمزاج",
+          "Redemittel",
+          "Im Urlaub können wir nach Lust und Laune Ausflüge machen."
+        ],
+        [
+          "auf etwas verzichten",
+          "يستغني عن شيء",
+          "verzichtete darauf",
+          "Unter der Woche verzichte ich auf lange Ausflüge."
+        ]
+      ]
+    },
+    {
+      "id": "b2-wortschatz-2",
+      "kind": "vocab",
+      "emoji": "💼",
+      "tone": "sky",
+      "title": {
+        "de": "Arbeit und Beruf",
+        "ar": "العمل والمهنة"
+      },
+      "cards": [
+        [
+          "die Schicht",
+          "وردية العمل",
+          "die Schichten",
+          "Die Frühschicht beginnt um sechs Uhr."
+        ],
+        [
+          "die Arbeitsbelastung",
+          "عبء العمل",
+          "—",
+          "Ein klarer Dienstplan kann die Arbeitsbelastung senken."
+        ],
+        [
+          "die Zuständigkeit",
+          "المسؤولية، الاختصاص",
+          "die Zuständigkeiten",
+          "Im Team wurden die Zuständigkeiten neu verteilt."
+        ],
+        [
+          "der Aufgabenbereich",
+          "مجال المهام",
+          "die Aufgabenbereiche",
+          "Die Beratung gehört zu ihrem Aufgabenbereich."
+        ],
+        [
+          "die Rückmeldung",
+          "التغذية الراجعة، الردّ",
+          "die Rückmeldungen",
+          "Nach dem Gespräch gab es eine schriftliche Rückmeldung."
+        ],
+        [
+          "der Handlungsspielraum",
+          "هامش التصرّف",
+          "die Handlungsspielräume",
+          "Das Budget gibt dem Team wenig Handlungsspielraum."
+        ],
+        [
+          "eine Bitte äußern",
+          "يعبّر عن طلب",
+          "äußerte eine Bitte",
+          "Die Mitarbeiterin äußerte eine Bitte zur Urlaubsplanung."
+        ],
+        [
+          "einen Vorschlag unterbreiten",
+          "يقدّم اقتراحًا",
+          "unterbreitete einen Vorschlag",
+          "Der Betriebsrat unterbreitete einen Vorschlag zur Arbeitszeit."
+        ]
+      ]
+    },
+    {
+      "id": "b2-wortschatz-3",
+      "kind": "vocab",
+      "emoji": "🧭",
+      "tone": "teal",
+      "title": {
+        "de": "Lebenswege",
+        "ar": "مسارات الحياة"
+      },
+      "cards": [
+        [
+          "der Wendepunkt",
+          "نقطة التحوّل",
+          "die Wendepunkte",
+          "Der Auslandsaufenthalt war ein Wendepunkt für ihn."
+        ],
+        [
+          "die Entscheidung",
+          "القرار",
+          "die Entscheidungen",
+          "Diese Entscheidung hat ihren Berufsweg geprägt."
+        ],
+        [
+          "die Gelegenheit",
+          "الفرصة",
+          "die Gelegenheiten",
+          "Das Praktikum bietet eine Gelegenheit zum Einstieg."
+        ],
+        [
+          "die Laufbahn",
+          "المسار المهني",
+          "die Laufbahnen",
+          "Sie begann ihre Laufbahn in einer kleinen Agentur."
+        ],
+        [
+          "die Voraussetzung",
+          "الشرط المسبق",
+          "die Voraussetzungen",
+          "Eine abgeschlossene Ausbildung ist Voraussetzung für die Stelle."
+        ],
+        [
+          "eine Entscheidung bereuen",
+          "يندم على قرار",
+          "bereute die Entscheidung",
+          "Er bereut die Entscheidung zum Wechsel nicht."
+        ],
+        [
+          "im Nachhinein",
+          "بأثر رجعي، عند النظر إلى الماضي",
+          "Redemittel",
+          "Im Nachhinein hätte ich mehr Fragen stellen sollen."
+        ],
+        [
+          "aus Erfahrung sprechen",
+          "يتحدّث عن تجربة",
+          "sprach aus Erfahrung",
+          "Bei diesem Thema spricht sie aus Erfahrung."
+        ]
+      ]
+    },
+    {
+      "id": "b2-wortschatz-4",
+      "kind": "vocab",
+      "emoji": "🚆",
+      "tone": "sky",
+      "title": {
+        "de": "Unterwegs",
+        "ar": "السفر والتنقّل"
+      },
+      "cards": [
+        [
+          "die Anreise",
+          "الوصول، رحلة الذهاب",
+          "die Anreisen",
+          "Für die Anreise planen wir zwei Stunden ein."
+        ],
+        [
+          "die Unterkunft",
+          "السكن",
+          "die Unterkünfte",
+          "Die Unterkunft liegt gleich neben dem Bahnhof."
+        ],
+        [
+          "der Zwischenstopp",
+          "توقّف في الطريق",
+          "die Zwischenstopps",
+          "In Wien machen wir einen kurzen Zwischenstopp."
+        ],
+        [
+          "die Heimat",
+          "الوطن، الموطن",
+          "die Heimaten",
+          "Nach vielen Jahren besuchte er wieder seine Heimat."
+        ],
+        [
+          "die Einwanderung",
+          "الهجرة إلى بلد",
+          "—",
+          "Der Bericht beschreibt die Geschichte der Einwanderung."
+        ],
+        [
+          "die Anschlussverbindung",
+          "وسيلة النقل اللاحقة",
+          "die Anschlussverbindungen",
+          "Wegen der Verspätung verpassten wir die Anschlussverbindung."
+        ],
+        [
+          "sich zurechtfinden",
+          "يتدبّر أمره، يجد طريقه",
+          "fand sich zurecht",
+          "Mit dem Stadtplan fand sie sich schnell zurecht."
+        ],
+        [
+          "in Betracht kommen",
+          "يَرِد خيارًا ممكنًا",
+          "kam in Betracht",
+          "Für die Fahrt kommen zwei Verbindungen in Betracht."
+        ]
+      ]
+    },
+    {
+      "id": "b2-wortschatz-5",
+      "kind": "vocab",
+      "emoji": "🌿",
+      "tone": "teal",
+      "title": {
+        "de": "Klima und Natur",
+        "ar": "المناخ والطبيعة"
+      },
+      "cards": [
+        [
+          "der Niederschlag",
+          "الهطول",
+          "die Niederschläge",
+          "Im Gebirge nehmen die Niederschläge zu."
+        ],
+        [
+          "die Dürre",
+          "الجفاف",
+          "die Dürren",
+          "Die Dürre hat die Ernte stark beeinträchtigt."
+        ],
+        [
+          "die Artenvielfalt",
+          "التنوّع الحيوي",
+          "—",
+          "Feuchtgebiete tragen zur Artenvielfalt bei."
+        ],
+        [
+          "der Lebensraum",
+          "الموطن الطبيعي",
+          "die Lebensräume",
+          "Alte Bäume bieten vielen Insekten einen Lebensraum."
+        ],
+        [
+          "die Schutzmaßnahme",
+          "إجراء الحماية",
+          "die Schutzmaßnahmen",
+          "Die Gemeinde überprüft ihre Schutzmaßnahmen gegen Hochwasser."
+        ],
+        [
+          "der Wasserstand",
+          "مستوى المياه",
+          "die Wasserstände",
+          "Nach drei Regentagen stieg der Wasserstand."
+        ],
+        [
+          "etwas abwägen",
+          "يوازن بين الخيارات",
+          "wog etwas ab",
+          "Wir müssen Kosten und Nutzen der Maßnahme abwägen."
+        ],
+        [
+          "zum Rückgang beitragen",
+          "يسهم في الانخفاض",
+          "trug zum Rückgang bei",
+          "Der Verlust von Nistplätzen trägt zum Rückgang der Population bei."
+        ]
+      ]
+    },
+    {
+      "id": "b2-wortschatz-6",
+      "kind": "vocab",
+      "emoji": "🌍",
+      "tone": "amber",
+      "title": {
+        "de": "Globalisierung",
+        "ar": "العولمة"
+      },
+      "cards": [
+        [
+          "die Lieferkette",
+          "سلسلة التوريد",
+          "die Lieferketten",
+          "Ein Streik kann die ganze Lieferkette unterbrechen."
+        ],
+        [
+          "der Handelspartner",
+          "الشريك التجاري",
+          "die Handelspartner",
+          "Die Firma sucht neue Handelspartner in Europa."
+        ],
+        [
+          "der Standort",
+          "الموقع",
+          "die Standorte",
+          "Der neue Standort ist gut an die Bahn angebunden."
+        ],
+        [
+          "die Abhängigkeit",
+          "التبعيّة، الاعتماد",
+          "die Abhängigkeiten",
+          "Weitere Lieferanten verringern die Abhängigkeit."
+        ],
+        [
+          "das Abkommen",
+          "الاتفاق",
+          "die Abkommen",
+          "Das Abkommen erleichtert den Austausch von Waren."
+        ],
+        [
+          "die Auswirkung",
+          "الأثر",
+          "die Auswirkungen",
+          "Die Auswirkungen des Preisanstiegs sind regional unterschiedlich."
+        ],
+        [
+          "einen Einwand erheben",
+          "يبدي اعتراضًا",
+          "erhob einen Einwand",
+          "Die Vertreterin erhob einen Einwand gegen den Plan."
+        ],
+        [
+          "in Kraft treten",
+          "يدخل حيّز التنفيذ",
+          "trat in Kraft",
+          "Das Abkommen tritt im Januar in Kraft."
+        ]
+      ]
+    },
+    {
+      "id": "b2-wortschatz-7",
+      "kind": "vocab",
+      "emoji": "🎓",
+      "tone": "sky",
+      "title": {
+        "de": "Bildung",
+        "ar": "التعليم"
+      },
+      "cards": [
+        [
+          "der Bildungsweg",
+          "المسار التعليمي",
+          "die Bildungswege",
+          "Nicht alle Bildungswege führen über das Gymnasium."
+        ],
+        [
+          "die Weiterbildung",
+          "التعليم المستمر، تطوير المهارات",
+          "die Weiterbildungen",
+          "Die Weiterbildung findet an zwei Abenden pro Woche statt."
+        ],
+        [
+          "der Abschluss",
+          "الشهادة، التخرّج",
+          "die Abschlüsse",
+          "Für den Studiengang ist ein anerkannter Abschluss nötig."
+        ],
+        [
+          "die Zulassung",
+          "القبول، الإذن",
+          "die Zulassungen",
+          "Die Zulassung hängt von den eingereichten Nachweisen ab."
+        ],
+        [
+          "die Vorkenntnisse",
+          "المعارف السابقة",
+          "nur Plural",
+          "Für den Kurs sind keine Vorkenntnisse erforderlich."
+        ],
+        [
+          "der Nachweis",
+          "الإثبات، المستند",
+          "die Nachweise",
+          "Die Akademie bittet um einen Nachweis der Berufserfahrung."
+        ],
+        [
+          "einen Antrag stellen",
+          "يقدّم طلبًا",
+          "stellte einen Antrag",
+          "Sie stellt einen Antrag auf Anerkennung ihres Abschlusses."
+        ],
+        [
+          "aus der Grafik hervorgehen",
+          "يتّضح من الرسم البياني",
+          "ging aus der Grafik hervor",
+          "Aus der Grafik geht hervor, dass die Nachfrage gestiegen ist."
+        ]
+      ]
+    },
+    {
+      "id": "b2-wortschatz-8",
+      "kind": "vocab",
+      "emoji": "🤝",
+      "tone": "orange",
+      "title": {
+        "de": "Konflikte",
+        "ar": "النزاعات"
+      },
+      "cards": [
+        [
+          "das Missverständnis",
+          "سوء الفهم",
+          "die Missverständnisse",
+          "Ein kurzes Gespräch konnte das Missverständnis klären."
+        ],
+        [
+          "der Vorwurf",
+          "اللوم، الاتهام",
+          "die Vorwürfe",
+          "Der Vorwurf belastete die Zusammenarbeit."
+        ],
+        [
+          "die Auseinandersetzung",
+          "الخلاف، المواجهة",
+          "die Auseinandersetzungen",
+          "Die Auseinandersetzung begann mit einer unklaren Zuständigkeit."
+        ],
+        [
+          "die Einigung",
+          "التوصّل إلى اتفاق",
+          "die Einigungen",
+          "Eine Einigung war erst nach dem zweiten Gespräch möglich."
+        ],
+        [
+          "die Beschwerde",
+          "الشكوى",
+          "die Beschwerden",
+          "Für die Beschwerde brauchen wir die Auftragsnummer."
+        ],
+        [
+          "die Rücksicht",
+          "مراعاة الآخرين",
+          "—",
+          "Aus Rücksicht auf die Anwohner endet die Probe früher."
+        ],
+        [
+          "jemandem entgegenkommen",
+          "يبدي مرونة تجاه شخص",
+          "kam jemandem entgegen",
+          "Bei der Frist ist uns der Anbieter entgegengekommen."
+        ],
+        [
+          "ein Anliegen vorbringen",
+          "يطرح مطلبًا",
+          "brachte ein Anliegen vor",
+          "Sie brachte ihr Anliegen in der Teamsitzung vor."
+        ]
+      ]
+    },
+    {
+      "id": "b2-wortschatz-9",
+      "kind": "vocab",
+      "emoji": "🏛️",
+      "tone": "pink",
+      "title": {
+        "de": "Gesellschaft",
+        "ar": "المجتمع"
+      },
+      "cards": [
+        [
+          "die Teilhabe",
+          "المشاركة",
+          "—",
+          "Gut erreichbare Räume fördern die gesellschaftliche Teilhabe."
+        ],
+        [
+          "die Abstimmung",
+          "التصويت، التنسيق",
+          "die Abstimmungen",
+          "Bei der Abstimmung gab es eine knappe Mehrheit."
+        ],
+        [
+          "der Gleichheitsgrundsatz",
+          "مبدأ المساواة",
+          "die Gleichheitsgrundsätze",
+          "Die Kritik beruft sich auf den Gleichheitsgrundsatz."
+        ],
+        [
+          "das Gemeinwohl",
+          "الصالح العام",
+          "—",
+          "Die Initiative möchte zum Gemeinwohl beitragen."
+        ],
+        [
+          "die Mitbestimmung",
+          "المشاركة في اتخاذ القرار",
+          "—",
+          "Die Stadt erprobt neue Formen der Mitbestimmung."
+        ],
+        [
+          "das Verbot",
+          "الحظر",
+          "die Verbote",
+          "Das Verbot gilt nur auf diesem Platz."
+        ],
+        [
+          "sich für etwas einsetzen",
+          "يدافع عن شيء، يعمل من أجله",
+          "setzte sich dafür ein",
+          "Der Verein setzt sich für barrierefreie Haltestellen ein."
+        ],
+        [
+          "einen Standpunkt vertreten",
+          "يدافع عن وجهة نظر",
+          "vertrat einen Standpunkt",
+          "Sie vertrat in der Debatte einen klaren Standpunkt."
+        ]
+      ]
+    },
+    {
+      "id": "b2-wortschatz-10",
+      "kind": "vocab",
+      "emoji": "🧠",
+      "tone": "amber",
+      "title": {
+        "de": "Wissen und Können",
+        "ar": "المعرفة والمهارات"
+      },
+      "cards": [
+        [
+          "der Wissenserwerb",
+          "اكتساب المعرفة",
+          "—",
+          "Regelmäßige Wiederholung unterstützt den Wissenserwerb."
+        ],
+        [
+          "die Fertigkeit",
+          "المهارة المكتسبة",
+          "die Fertigkeiten",
+          "Die praktische Prüfung erfasst mehrere Fertigkeiten."
+        ],
+        [
+          "das Vorwissen",
+          "المعرفة السابقة",
+          "—",
+          "Der Kurs baut auf dem Vorwissen der Gruppe auf."
+        ],
+        [
+          "das Urteilsvermögen",
+          "القدرة على الحكم والتقييم",
+          "—",
+          "Fallbeispiele schulen das Urteilsvermögen."
+        ],
+        [
+          "die Herangehensweise",
+          "نهج التعامل",
+          "die Herangehensweisen",
+          "Für dieses Problem brauchen wir eine andere Herangehensweise."
+        ],
+        [
+          "die Einschätzung",
+          "التقييم، التقدير",
+          "die Einschätzungen",
+          "Nach ihrer Einschätzung reicht die Vorbereitungszeit aus."
+        ],
+        [
+          "sich etwas aneignen",
+          "يكتسب شيئًا",
+          "eignete sich etwas an",
+          "Er hat sich die Grundlagen selbst angeeignet."
+        ],
+        [
+          "etwas nachvollziehen",
+          "يفهم تسلسل شيء",
+          "vollzog etwas nach",
+          "Mit dem Schaubild lässt sich der Ablauf nachvollziehen."
+        ]
+      ]
+    },
+    {
+      "id": "b2-wortschatz-11",
+      "kind": "vocab",
+      "emoji": "📚",
+      "tone": "violet",
+      "title": {
+        "de": "Realität und Fiktion",
+        "ar": "الواقع والخيال"
+      },
+      "cards": [
+        [
+          "die Behauptung",
+          "الادّعاء",
+          "die Behauptungen",
+          "Die Redaktion prüft, auf welche Quellen sich die Behauptung stützt."
+        ],
+        [
+          "die Begebenheit",
+          "الواقعة",
+          "die Begebenheiten",
+          "Die Geschichte beruht auf einer wahren Begebenheit."
+        ],
+        [
+          "die Darstellung",
+          "التصوير، العرض",
+          "die Darstellungen",
+          "Die Darstellung der Ereignisse ist umstritten."
+        ],
+        [
+          "die Quelle",
+          "المصدر",
+          "die Quellen",
+          "Der Artikel nennt zwei voneinander unabhängige Quellen."
+        ],
+        [
+          "die Deutung",
+          "التأويل",
+          "die Deutungen",
+          "Das offene Ende lässt mehrere Deutungen zu."
+        ],
+        [
+          "die Glaubwürdigkeit",
+          "المصداقية",
+          "—",
+          "Der Widerspruch schadet der Glaubwürdigkeit des Berichts."
+        ],
+        [
+          "eine Aussage belegen",
+          "يسند قولًا بدليل",
+          "belegte eine Aussage",
+          "Sie belegt ihre Aussage mit Dokumenten aus dem Archiv."
+        ],
+        [
+          "zwischen etwas unterscheiden",
+          "يميّز بين أمرين",
+          "unterschied zwischen etwas",
+          "Der Text unterscheidet zwischen Beobachtung und Vermutung."
+        ]
+      ]
+    },
+    {
+      "id": "b2-wortschatz-12",
+      "kind": "vocab",
+      "emoji": "📝",
+      "tone": "orange",
+      "title": {
+        "de": "Fit für die Prüfung",
+        "ar": "الاستعداد للامتحان"
+      },
+      "cards": [
+        [
+          "die Überschrift",
+          "العنوان",
+          "die Überschriften",
+          "Lies die Überschriften, bevor du die Texte zuordnest."
+        ],
+        [
+          "die Zuordnung",
+          "المطابقة",
+          "die Zuordnungen",
+          "Bei der Zuordnung hilft das Thema des ganzen Absatzes."
+        ],
+        [
+          "die Begründung",
+          "التعليل",
+          "die Begründungen",
+          "Nenne in der Diskussion eine Begründung für deinen Vorschlag."
+        ],
+        [
+          "der Lösungsschlüssel",
+          "مفتاح الإجابات",
+          "die Lösungsschlüssel",
+          "Mit dem Lösungsschlüssel lässt sich die Auswahl überprüfen."
+        ],
+        [
+          "die Stellungnahme",
+          "إبداء الرأي، موقف مكتوب",
+          "die Stellungnahmen",
+          "Ihre Stellungnahme nennt einen Vorteil und einen Nachteil."
+        ],
+        [
+          "einen Leitpunkt bearbeiten",
+          "يتناول نقطة إرشادية",
+          "bearbeitete einen Leitpunkt",
+          "In der E-Mail bearbeitet sie drei Leitpunkte ausführlich."
+        ],
+        [
+          "etwas sinngemäß wiedergeben",
+          "يعيد صياغة المعنى",
+          "gab etwas sinngemäß wieder",
+          "Sie gibt das Argument sinngemäß wieder."
+        ],
+        [
+          "die Bearbeitungszeit einteilen",
+          "يوزّع وقت الحل",
+          "teilte die Bearbeitungszeit ein",
+          "Er teilt die Bearbeitungszeit für Lesen und Sprachbausteine ein."
+        ]
+      ]
+    }
+  ]
+}

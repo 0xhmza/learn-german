@@ -104,20 +104,25 @@ for (const lang of ['ar', 'de']) {
   });
 }
 
-test('the grammar page lists every island and every lesson', () => {
+test('the grammar page lists every island and lesson of the selected level', () => {
   setLang('de');
   const ctx = context();
   const app = fakeApp(ctx, freshState(ctx, day));
-  const html = grammar.render(app, parse('#grammatik', ctx));
-  for (const id of ctx.lessons.keys()) assert.ok(html.includes(`#lesson/${id}"`), id);
-  for (const item of ctx.islands) assert.ok(html.includes(`#island/${item.id}"`), item.id);
+  for (const level of ['B1', 'B2']) {
+    app.state.settings.level = level;
+    const html = grammar.render(app, parse('#grammatik', ctx));
+    for (const lesson of ctx.route) assert.equal(html.includes(`#lesson/${lesson.id}"`), lesson.level.startsWith(`${level}.`), lesson.id);
+    for (const item of ctx.islands) assert.equal(html.includes(`#island/${item.id}"`),
+      ctx.islandLessons(item.id)[0].level.startsWith(`${level}.`), item.id);
+  }
 });
 
 test('all model exams are visible and the chart uses the same progress as the cards', () => {
   setLang('de');
   const ctx = context();
   const state = freshState(ctx, day);
-  const [complete, active, retake] = [...ctx.modelTests.values()];
+  const b1Models = [...ctx.modelTests.values()].filter(model => (model.level ?? 'B1') === 'B1');
+  const [complete, active, retake] = b1Models;
   state.modelExams[complete.id] = Object.fromEntries(complete.sections
     .filter(section => /^(lesen|sprache)-/.test(section.id))
     .map(section => [section.id, { checked: true }]));
@@ -126,8 +131,8 @@ test('all model exams are visible and the chart uses the same progress as the ca
   const app = fakeApp(ctx, state);
   const html = modelExams.render(app, parse('#model-exams', ctx));
   assert.doesNotMatch(html, /<details/);
-  assert.equal((html.match(/class="panel exam-card"/g) || []).length, ctx.modelTests.size);
-  assert.equal((html.match(/class="exam-chart-column /g) || []).length, ctx.modelTests.size);
+  assert.equal((html.match(/class="panel exam-card"/g) || []).length, b1Models.length);
+  assert.equal((html.match(/class="exam-chart-column /g) || []).length, b1Models.length);
   assert.match(html, /exam-chart-column done/);
   assert.equal((html.match(/exam-chart-column started/g) || []).length, 2);
   assert.match(html, /6 von 85 Prüfungsteilen ausgewertet/);
@@ -169,7 +174,7 @@ test('the map marks conquered islands and places the boat', () => {
   const svg = renderMap(app, 'wide');
   assert.match(svg, /class="isle conquered[^"]*" data-island="passiv"/);
   assert.match(svg, /class="token" transform="translate\([\d.]+ [\d.]+\)"/);
-  assert.equal((svg.match(/class="route-seg"/g) || []).length, ctx.islands.length);
+  assert.equal((svg.match(/class="route-seg"/g) || []).length, 10);
 });
 
 test('the Arabic map moves islands, docks and the treasure to mirrored coordinates', () => {
@@ -200,7 +205,7 @@ test('both roadmaps use the same progress and hide completed topics without chan
     state.settings.roadmap = roadmap;
     state.settings.hideCompleted = false;
     const full = renderIndex({ ctx, state });
-    assert.equal(full.count, ctx.lessons.size);
+    assert.equal(full.count, 51);
     assert.match(full.html, /lang="de" dir="ltr">Passiv im Perfekt/);
     assert.match(full.html, /topic-status done/);
     assert.match(full.html, /topic-status started/);
@@ -240,9 +245,11 @@ test('switching the level changes the dashboard and the area pages', () => {
   state.settings.level = 'B2';
   const dashboard = home.render(app, parse('#home', ctx));
   assert.match(dashboard, /href="#level" aria-label="Aktuelle Stufe: B2/);
-  assert.equal((dashboard.match(/Bald verfügbar/g) || []).length, 3, 'grammar, writing and exams wait for content');
-  assert.match(grammar.render(app, parse('#grammatik', ctx)), /<h1>Grammatik<\/h1>[\s\S]*Inhalte in Vorbereitung/);
-  assert.match(writing.render(app), /<h1>Schreiben<\/h1>[\s\S]*Inhalte in Vorbereitung/);
-  assert.match(modelExams.render(app, parse('#model-exams', ctx)), /<h1>Prüfungstraining<\/h1>[\s\S]*Inhalte in Vorbereitung/);
-  assert.match(vocab.render(app), /Meine Wörter/);
+  assert.match(dashboard, /0 von 24 Lektionen gelernt/);
+  assert.match(grammar.render(app, parse('#grammatik', ctx)), /Einfach weiter! Deutsch B2/);
+  assert.match(writing.render(app), /#model-exams\/b2-stadt-und-alltag\/schreiben/);
+  assert.match(modelExams.render(app, parse('#model-exams', ctx)), /Offizieller telc Übungstest mit Audio/);
+  assert.match(vocab.render(app), /Wortschatz nach Lektion/);
+  state.settings.level = 'C2';
+  assert.match(grammar.render(app, parse('#grammatik', ctx)), /Inhalte in Vorbereitung/);
 });

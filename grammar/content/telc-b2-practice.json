@@ -1,0 +1,159 @@
+{
+  "id": "b2-stadt-und-alltag",
+  "level": "B2",
+  "number": 1,
+  "title": { "de": "Stadt und Alltag · Eigener Übungssatz", "ar": "المدينة والحياة اليومية · مجموعة تمارين" },
+  "sections": [
+    {
+      "id": "lesen-1",
+      "passage": [
+        "1 · In der Gemeinde Marbach bekommen Kundinnen und Kunden beim ersten Einkauf in einem teilnehmenden Laden eine leihbare Stofftasche. Wer sie nicht mehr benötigt, gibt sie in einem beliebigen Laden des Netzwerks ab. Ein Pfand soll dafür sorgen, dass die Taschen tatsächlich zurückkommen. Die Organisatoren zählen bei jeder Rückgabe mit und möchten in einem Jahr entscheiden, ob sich das Projekt auf den Wochenmarkt ausweiten lässt.",
+        "2 · Schüler aus drei Dörfern haben Verkehrsdaten gesammelt, weil es in ihrem Tal abends kaum Busverbindungen gibt. Statt eine weitere feste Linie einzurichten, testet der Landkreis nun Rufbusse. Fahrgäste buchen bis eine Stunde vorher telefonisch oder über eine App. Die Route wird aus den eingegangenen Buchungen zusammengestellt, damit leere Fahrten vermieden werden.",
+        "3 · Eine Bibliothek hat ihre stillen Arbeitsplätze mit einfachen Ampeln ausgestattet. Wer eine rote Karte vor sich aufstellt, möchte konzentriert arbeiten. Eine gelbe Karte signalisiert, dass kurze Fragen willkommen sind. Grüne Karten stehen in Räumen, in denen Gruppen miteinander sprechen dürfen. Die Idee stammt von Studierenden, die sich mehr Klarheit über die verschiedenen Arbeitsbereiche gewünscht hatten.",
+        "4 · Ein örtlicher Handwerksbetrieb verliert in den kommenden Jahren mehrere erfahrene Mitarbeitende. Deshalb begleiten Auszubildende gezielt Kolleginnen und Kollegen, die kurz vor dem Ruhestand stehen. Zu besonderen Arbeitsschritten nehmen die Tandems kurze Videos auf. Die Filme ersetzen die Ausbildung am Werkstück nicht, bleiben aber als Nachschlagewerk im Betrieb.",
+        "5 · Auf einem ehemaligen Parkplatz entsteht eine Grünfläche. Mehrere Baumarten werden zunächst in kleinen Gruppen gepflanzt. Sensoren messen die Bodenfeuchtigkeit und zeigen, welche Arten auch in trockenen Wochen wenig zusätzliches Wasser benötigen. Die Messwerte helfen dem Grünflächenamt, weitere Standorte mit ähnlichen Bedingungen zu bepflanzen."
+      ],
+      "choices": {
+        "a": "Ein sozialer Tarif für den öffentlichen Nahverkehr",
+        "b": "Eine Bücherei macht verschiedene Arbeitszonen kenntlich",
+        "c": "Eine Gemeinde erprobt ein Mehrwegsystem beim Einkauf",
+        "d": "Digitale Ausleihe ohne Bibliotheksausweis",
+        "e": "Ein Betrieb dokumentiert das Erfahrungswissen älterer Fachkräfte",
+        "f": "Neue Parkgebühren finanzieren den Ausbau eines Grünflächenamts",
+        "g": "Eine flexible Busverbindung richtet sich nach der Nachfrage",
+        "h": "Schüler gründen einen Betrieb zur Herstellung von Stofftaschen",
+        "i": "Messungen helfen bei der Auswahl geeigneter Stadtbäume",
+        "j": "Eine Werkstatt ersetzt Präsenzunterricht durch Videos"
+      },
+      "items": [
+        { "number": 1, "prompt": "Text 1", "answer": "c", "explain": "Die Taschen werden verliehen und können in mehreren Läden zurückgegeben werden." },
+        { "number": 2, "prompt": "Text 2", "answer": "g", "explain": "Die Rufbusroute entsteht aus den Buchungen. Einen neuen festen Fahrplan gibt es nicht." },
+        { "number": 3, "prompt": "Text 3", "answer": "b", "explain": "Die Farben geben an, ob Fragen oder Gespräche im jeweiligen Bereich willkommen sind." },
+        { "number": 4, "prompt": "Text 4", "answer": "e", "explain": "Die Videos halten Arbeitsschritte fest, bevor erfahrene Mitarbeitende in den Ruhestand gehen." },
+        { "number": 5, "prompt": "Text 5", "answer": "i", "explain": "Die gemessene Bodenfeuchtigkeit hilft, geeignete Arten für weitere Standorte auszuwählen." }
+      ]
+    },
+    {
+      "id": "lesen-2",
+      "passage": [
+        "Werkzeug für alle",
+        "Wer in Nordheim ein Regal anbringen oder sein Fahrrad selbst reparieren möchte, kann seit zwei Jahren Geräte in der Stadtbibliothek ausleihen. Angefangen hat das Projekt mit drei Werkzeugkoffern aus einer Nachbarschaftsinitiative. Die Bibliothek hatte damals kaum noch Platz für weitere Bücher, aber im Keller einen ungenutzten Raum. Dort richtete das Team einen Schalter für die Ausleihe ein. Inzwischen stehen etwa sechzig Geräte zur Verfügung. Die Benutzung kostet für Personen mit Bibliotheksausweis nichts extra.",
+        "Die Idee kam bei den ersten Besucherinnen und Besuchern gut an. Eine Befragung zeigte jedoch, dass gerade Menschen ohne Reparaturerfahrung Schwierigkeiten hatten, passende Geräte auszuwählen. Deshalb schreiben Ehrenamtliche jetzt zu jedem Gerät auf eine Karte, wofür es sich eignet und welche Materialien man benötigt. Jeden zweiten Samstag erklären sie außerdem an einfachen Beispielen, wie die Geräte funktionieren. In diesem Rahmen kann man einzelne Arbeitsschritte unter Anleitung ausprobieren.",
+        "Auch nach der Einführung der Kurse blieb die Ausleihe zunächst ungleich verteilt. Bohrmaschinen waren oft schon am Montag reserviert, während weniger bekannte Geräte wochenlang im Regal lagen. Daraufhin änderte die Bibliothek ihr System. Für einige häufig ausgeliehene Werkzeuge gibt es mehrere Exemplare. Die seltener genutzten Geräte werden regelmäßig in einem Schaufenster vorgestellt. Besucher sehen dort zum Beispiel, wie man mit einem Messgerät stromfressende Haushaltsgeräte findet.",
+        "Die Leitung will im nächsten Jahr vor allem erfahren, ob das Projekt Reparaturen begünstigt, die ohne Ausleihe gar nicht stattgefunden hätten. Dazu fragt das Team die Nutzer nach der Rückgabe freiwillig nach ihrem Vorhaben. Das Ergebnis soll bei der Entscheidung über die weitere Finanzierung helfen. Die Ausleihzahlen allein sagen nach Ansicht der Leitung wenig darüber aus, wie sich der Alltag der Menschen durch das Projekt verändert."
+      ],
+      "items": [
+        { "number": 6, "prompt": "Wie kam das Projekt zustande?", "choices": { "a": "Ein Verein übernahm die gesamte Bibliothek.", "b": "Eine Initiative stellte die ersten Geräte bereit.", "c": "Die Stadt kaufte Geräte für ein neues Kulturzentrum." }, "answer": "b", "explain": "Die drei Werkzeugkoffer kamen von einer Nachbarschaftsinitiative." },
+        { "number": 7, "prompt": "Was ergab die Befragung?", "choices": { "a": "Einsteiger brauchten Unterstützung bei der Auswahl.", "b": "Die Kundschaft hielt den Preis für zu hoch.", "c": "Die Ausleihfrist war für die meisten zu kurz." }, "answer": "a", "explain": "Die Befragten ohne Erfahrung hatten Schwierigkeiten, passende Geräte zu finden." },
+        { "number": 8, "prompt": "Was bieten die Ehrenamtlichen samstags an?", "choices": { "a": "Sie reparieren kaputte Leihgeräte für die Kunden.", "b": "Sie verkaufen Material für geplante Reparaturen.", "c": "Sie lassen Interessierte Arbeitsschritte erproben." }, "answer": "c", "explain": "In den Terminen darf man einzelne Arbeitsschritte unter Anleitung ausprobieren." },
+        { "number": 9, "prompt": "Wie will das Team selten ausgeliehene Geräte bekannter machen?", "choices": { "a": "Es stellt sie mit praktischen Beispielen ins Schaufenster.", "b": "Es bietet sie nur mittwochs mit Preisnachlass an.", "c": "Es ersetzt sie durch häufiger genutzte Modelle." }, "answer": "a", "explain": "Die Geräte werden im Schaufenster anhand konkreter Verwendungen vorgestellt." },
+        { "number": 10, "prompt": "Was möchte die Leitung im nächsten Jahr herausfinden?", "choices": { "a": "Wie viele Bücher sich zusätzlich ausleihen lassen.", "b": "Ob ohne das Angebot manche Reparaturen ausgeblieben wären.", "c": "Wie viel Gewinn die Kurse der Bibliothek bringen." }, "answer": "b", "explain": "Die freiwillige Rückfrage soll zeigen, ob die Ausleihe zusätzliche Reparaturen möglich macht." }
+      ]
+    },
+    {
+      "id": "lesen-3",
+      "ads": [
+        { "code": "a", "title": "Telefonsprechstunde zur Anerkennung", "text": "Haben Sie Ihren Berufsabschluss im Ausland gemacht? In einer kostenlosen Telefonsprechstunde erklären wir, welche Unterlagen Sie für das Anerkennungsverfahren brauchen." },
+        { "code": "b", "title": "Offene Nähwerkstatt", "text": "Samstags reparieren Sie unter Anleitung Löcher und Risse in eigener Kleidung. Die Nähmaschinen können vor Ort benutzt werden. Bringen Sie bitte Ihr Kleidungsstück mit." },
+        { "code": "c", "title": "Frühkurs Stadtfotografie", "text": "Wir fotografieren eine Stunde lang rund um den Bahnhof und besprechen danach die Bilder. Beginn werktags um sieben Uhr. Die Teilnahme ist mit einem Smartphone möglich." },
+        { "code": "d", "title": "Sprachcafé am Sonntag", "text": "An mehreren Tischen unterhalten sich Erwachsene auf Deutsch über Alltagsthemen. Der Eintritt ist kostenlos. Das Treffen beginnt sonntags um 15 Uhr im Rathaus." },
+        { "code": "e", "title": "Pflanzentausch ohne Kauf", "text": "Bringen Sie Ableger oder Saatgut mit und tauschen Sie sie gegen andere Pflanzen. Ein Verkauf findet nicht statt. Wir treffen uns am Freitag im Innenhof des Jugendzentrums." },
+        { "code": "f", "title": "Bühne frei für Kinder", "text": "Unser Ferientheater sucht Kinder zwischen acht und zwölf Jahren. Im Laufe der Woche entwickeln sie ein kurzes Stück und spielen es zum Abschluss vor ihren Familien." },
+        { "code": "g", "title": "Radkoordination für den Arbeitsweg", "text": "Sie möchten mit dem Fahrrad ins Büro fahren? Unsere Ehrenamtlichen schlagen Ihnen eine ruhige Strecke zu Ihrem Betrieb vor und begleiten Sie auf Wunsch bei der ersten Fahrt." },
+        { "code": "h", "title": "Ruhe zum Lernen", "text": "Der Lesesaal im Erdgeschoss ist bis 21 Uhr geöffnet. Die Tische haben Steckdosen. Telefongespräche sind im Saal untersagt. Es ist keine Reservierung nötig." },
+        { "code": "i", "title": "Online-Kurs Tabellenkalkulation", "text": "Dieser Kurs setzt Grundkenntnisse voraus. In drei Abendterminen üben wir, Daten nach Kategorien zusammenzufassen und Diagramme zu erstellen. Aufgaben und Lösungsvideos sind online verfügbar." },
+        { "code": "j", "title": "Konzert im Park", "text": "Das Junge Orchester spielt am Freitagabend Tanzmusik. Der Eintritt ist frei. Bei Regen wird das Konzert in die Stadthalle verlegt. Der Veranstaltungsort wird am Nachmittag bekannt gegeben." },
+        { "code": "k", "title": "Energiesprechstunde für Mietende", "text": "Bringen Sie Ihre letzte Heizkostenabrechnung mit. Wir erklären die wichtigsten Angaben und besprechen, wie sich in einer Mietwohnung ohne Umbau Energie sparen lässt." },
+        { "code": "l", "title": "Veranstaltungsraum mieten", "text": "Der Saal mit 40 Sitzplätzen kann für private Feiern gemietet werden. Eine kleine Küche steht zur Verfügung. Musik muss ab 22 Uhr draußen ausgeschaltet sein." }
+      ],
+      "items": [
+        { "number": 11, "prompt": "Ein Kollege möchte wissen, welche Dokumente für seinen im Ausland erworbenen Abschluss verlangt werden.", "answer": "a", "explain": "Die Sprechstunde erklärt die Unterlagen für die Anerkennung eines ausländischen Abschlusses." },
+        { "number": 12, "prompt": "Sie möchten lernen, wie man einen Riss in der eigenen Jeans näht.", "answer": "b", "explain": "In der Werkstatt reparieren Teilnehmende eigene Kleidungsstücke unter Anleitung." },
+        { "number": 13, "prompt": "Sie möchten sonntags mit Erwachsenen ungezwungen Deutsch sprechen.", "answer": "d", "explain": "Das kostenlose Sprachcafé bietet sonntags Gespräche auf Deutsch an." },
+        { "number": 14, "prompt": "Sie suchen neues Saatgut und möchten dafür eigene Ableger anbieten.", "answer": "e", "explain": "Beim Pflanzentausch werden Saatgut und Ableger getauscht." },
+        { "number": 15, "prompt": "Ihre zehnjährige Tochter möchte in den Ferien selbst auf einer Bühne stehen.", "answer": "f", "explain": "Der Theaterkurs richtet sich an Kinder von acht bis zwölf und endet mit einem Auftritt." },
+        { "number": 16, "prompt": "Sie suchen eine Begleitung für Ihre erste Fahrt mit dem Rad zum Büro.", "answer": "g", "explain": "Die Ehrenamtlichen schlagen ruhige Strecken vor und begleiten die erste Fahrt." },
+        { "number": 17, "prompt": "Sie brauchen nach 19 Uhr einen ruhigen Arbeitsplatz mit Stromanschluss.", "answer": "h", "explain": "Der Lesesaal mit Steckdosen ist bis 21 Uhr geöffnet. Telefonieren ist dort untersagt." },
+        { "number": 18, "prompt": "Sie kennen sich mit einfachen Tabellen aus und möchten abends online Diagramme erstellen lernen.", "answer": "i", "explain": "Der Kurs setzt Grundkenntnisse voraus und behandelt Diagramme in drei Online-Abendterminen." },
+        { "number": 19, "prompt": "Sie suchen einen Wochenendkurs für Fotografie in der Natur.", "answer": "x", "explain": "Der Fotokurs findet werktags rund um den Bahnhof statt." },
+        { "number": 20, "prompt": "Ihre Heizkostenabrechnung ist unklar. Sie möchten erfahren, wie Sie ohne bauliche Maßnahmen sparen können.", "answer": "k", "explain": "Die Energiesprechstunde behandelt Abrechnungen und Spartipps ohne Umbau." }
+      ]
+    },
+    {
+      "id": "sprache-1",
+      "passage": [
+        "Guten Tag,",
+        "vielen Dank für Ihre Anfrage {21} unserem neuen Werkraum. Die Arbeitsplätze, {22} Ausstattung vor Kurzem erneuert wurde, stehen unter der Woche ab 17 Uhr zur Verfügung. Damit der Raum auch für Studierende bezahlbar {23}, übernehmen mehrere Vereine einen Teil der Mietkosten.",
+        "Wer den Raum zum ersten Mal nutzt, {24} vorher eine kurze Einführung besuchen. Die nächsten Termine finden Sie auf der Webseite, auf {25} auch die Hausordnung veröffentlicht ist. Wenn Sie uns bereits gestern geschrieben hätten, {26} wir Ihnen noch einen Platz für morgen anbieten können.",
+        "Inzwischen warten wir {27}, dass einige der reservierten Plätze wieder frei werden. Bitte teilen Sie uns mit, {28} Sie auch an einem späteren Termin teilnehmen könnten. Die Anmeldung gilt erst, nachdem sie per E-Mail bestätigt worden {29}. Sollten Fragen offenbleiben, setzen Sie sich gern {30} uns in Verbindung.",
+        "Freundliche Grüße\nDas Werkraum-Team"
+      ],
+      "items": [
+        { "number": 21, "choices": { "a": "zu", "b": "über", "c": "für" }, "answer": "a", "explain": "Anfrage zu einem Thema ist eine übliche Verbindung. Dem Werkraum steht im Dativ." },
+        { "number": 22, "choices": { "a": "dessen", "b": "deren", "c": "denen" }, "answer": "b", "explain": "Die Ausstattung gehört zu den Arbeitsplätzen. Das Genitiv-Relativpronomen für den Plural lautet deren." },
+        { "number": 23, "choices": { "a": "bleiben", "b": "bleibt", "c": "geblieben" }, "answer": "b", "explain": "Raum ist Singular. Damit leitet den Nebensatz mit finitem Verb am Ende ein." },
+        { "number": 24, "choices": { "a": "müsst", "b": "müssen", "c": "muss" }, "answer": "c", "explain": "Der freie Relativsatz mit wer wird hier im Hauptsatz mit der dritten Person Singular aufgenommen." },
+        { "number": 25, "choices": { "a": "der", "b": "die", "c": "deren" }, "answer": "a", "explain": "Veröffentlicht sein auf bezeichnet den Ort. Auf steht deshalb mit Dativ, Webseite ist feminin." },
+        { "number": 26, "choices": { "a": "hätten", "b": "werden", "c": "wären" }, "answer": "a", "explain": "Eine verpasste Möglichkeit mit Modalverb wird mit hätten + anbieten können ausgedrückt." },
+        { "number": 27, "choices": { "a": "darauf", "b": "daran", "c": "darüber" }, "answer": "a", "explain": "Warten auf ergibt das Präpositionaladverb darauf." },
+        { "number": 28, "choices": { "a": "weil", "b": "damit", "c": "ob" }, "answer": "c", "explain": "Ob leitet eine indirekte Entscheidungsfrage ein." },
+        { "number": 29, "choices": { "a": "hat", "b": "ist", "c": "wird" }, "answer": "b", "explain": "Das Perfekt des Vorgangspassivs lautet ist bestätigt worden." },
+        { "number": 30, "choices": { "a": "an", "b": "mit", "c": "wegen" }, "answer": "b", "explain": "Die feste Wendung lautet sich mit jemandem in Verbindung setzen." }
+      ]
+    },
+    {
+      "id": "sprache-2",
+      "choices": { "a": "ab", "b": "allerdings", "c": "auf", "d": "dadurch", "e": "damit", "f": "davon", "g": "gegenseitig", "h": "in", "i": "nach", "j": "obwohl", "k": "seit", "l": "statt", "m": "über", "n": "um", "o": "mithilfe" },
+      "passage": [
+        "Leihen statt kaufen",
+        "{31} drei Jahren organisiert eine Initiative in unserer Stadt einen regelmäßig geöffneten Leihladen. Die Betreiber wollen den Kauf selten genutzter Gegenstände verringern. Sie organisieren die Ausleihe, {32} Gegenstände häufiger gemeinsam genutzt werden können. Kundinnen und Kunden finden im Laden nicht nur Geräte, sondern auch Hilfe bei ihrer Benutzung.",
+        "Viele erfahren erst {33} eine kleine Ausstellung im Stadtteil von dem Angebot. Die Initiative möchte außerdem Plattformen nutzen, {34} weitere Haushalte zu erreichen. Sie hängt {35} ab, dass genügend Ehrenamtliche Zeit für die Betreuung finden. Daher können manche Termine nur {36} telefonischer Absprache angeboten werden.",
+        "{37} das Projekt während der ersten Monate kaum bekannt war, ist es inzwischen in mehreren Vereinen ein Thema. Manche Leihenden beraten sich {38}, wenn sie ein neues Werkzeug ausprobieren. Die Verantwortlichen setzen bei der Werbung deshalb vor allem {39} persönliche Empfehlungen. {40} dem nächsten Frühjahr soll ein zweiter Laden hinzukommen."
+      ],
+      "items": [
+        { "number": 31, "answer": "k", "explain": "Seit bezeichnet den Beginn eines Vorgangs, der bis in die Gegenwart andauert." },
+        { "number": 32, "answer": "e", "explain": "Damit drückt hier den Zweck aus. Das Modalverb können bezeichnet die angestrebte Möglichkeit." },
+        { "number": 33, "answer": "m", "explain": "Über die Ausstellung bezeichnet hier den Informationsweg." },
+        { "number": 34, "answer": "n", "explain": "Um … zu stellt den Zweck der Nutzung von Plattformen dar." },
+        { "number": 35, "answer": "f", "explain": "Abhängen von ergibt davon vor dem dass-Satz." },
+        { "number": 36, "answer": "i", "explain": "Nach telefonischer Absprache bedeutet, dass vorher ein Termin vereinbart wird." },
+        { "number": 37, "answer": "j", "explain": "Obwohl verbindet die anfänglich geringe Bekanntheit mit dem überraschenden späteren Erfolg." },
+        { "number": 38, "answer": "g", "explain": "Gegenseitig bedeutet, dass die Ausleihenden einander beraten." },
+        { "number": 39, "answer": "c", "explain": "Auf etwas setzen bedeutet, einer Sache besonders zu vertrauen." },
+        { "number": 40, "answer": "a", "explain": "Ab dem nächsten Frühjahr nennt den vorgesehenen Beginn." }
+      ]
+    },
+    {
+      "id": "schreiben",
+      "items": [],
+      "writing": {
+        "intro": "Sie haben auf der Webseite der Stadt einen Platz in einem Weiterbildungskurs gebucht.",
+        "greeting": "Digitale Karten am Wochenende",
+        "body": ["Ein praktischer Einstieg in die Kartenerstellung. An zwei Kurstagen erstellen Sie unter Anleitung eine eigene Stadtkarte. Wir stellen pro Person einen Laptop zur Verfügung und schicken Ihnen nach dem Kurs die bearbeitbaren Projektdateien. Für Anfängerinnen und Anfänger geeignet."],
+        "closing": ["Ihr Team vom Bildungsforum"],
+        "instruction": "Am ersten Tag gab es nur einen Laptop für drei Personen. Der zweite Termin wurde kurzfristig abgesagt. Schreiben Sie eine Beschwerde an das Bildungsforum und schlagen Sie eine faire Lösung vor.",
+        "points": ["Erläutern Sie, warum Sie sich für den Kurs entschieden haben.", "Beschreiben Sie die Auswirkungen der fehlenden Geräte.", "Erklären Sie, welche Folgen die Absage des zweiten Termins hatte.", "Formulieren Sie konkret, welche Lösung Sie erwarten."],
+        "notes": ["Bearbeiten Sie drei Leitpunkte oder zwei Leitpunkte und einen passenden eigenen Aspekt.", "Verfassen Sie eine E-Mail mit Betreff, Anrede, verständlicher Gliederung und Schluss. Schreiben Sie mindestens 150 Wörter."],
+        "words": 150,
+        "example": [
+          "Betreff: Beschwerde zum Wochenendkurs „Digitale Karten“",
+          "Guten Tag,",
+          "ich habe Ihren Wochenendkurs gebucht, weil ich für unseren Nachbarschaftsverein eine Karte mit öffentlichen Trinkbrunnen erstellen möchte. In Ihrer Ankündigung stand, dass auch Personen ohne Vorkenntnisse an einem eigenen Projekt arbeiten können. Gerade deshalb hatte ich mich für Ihr Angebot entschieden.",
+          "Am Samstag mussten sich jedoch jeweils drei Personen einen Laptop teilen. Dadurch blieb für meine Karte kaum Zeit: Ich konnte zwar verfolgen, wie die Kursleiterin die Software erklärte, hatte aber nur wenige Minuten, um die Schritte selbst auszuprobieren. Die versprochenen Projektdateien habe ich bisher ebenfalls nicht erhalten.",
+          "Da der Sonntagstermin erst am Samstagabend abgesagt wurde, konnte ich meine Kinderbetreuung für diesen Tag nicht mehr stornieren. Außerdem ist das Projekt im Verein inzwischen ins Stocken geraten, weil ich die Karte wie vereinbart noch nicht vorlegen konnte.",
+          "Bitte teilen Sie mir mit, ob Sie einen Ersatztermin mit einem Gerät pro Person anbieten. Falls das nicht möglich ist, bitte ich um eine angemessene Erstattung und um die Zusendung der Kursunterlagen.",
+          "Freundliche Grüße\nMara Winter"
+        ]
+      }
+    },
+    {
+      "id": "sprechen",
+      "items": [],
+      "speaking": [
+        { "title": "Über eine Erfahrung sprechen", "prompt": "Berichten Sie von einer Fähigkeit, die Sie außerhalb eines Kurses gelernt haben. Erklären Sie, was Ihnen am Anfang schwerfiel und was Ihnen beim Lernen geholfen hat. Stellen Sie einander Rückfragen." },
+        { "title": "Eine Frage diskutieren", "prompt": "Sollten Stadtbibliotheken auch Gegenstände wie Werkzeug, Spielzeug und Messgeräte verleihen? Tauschen Sie Argumente aus und nennen Sie Beispiele. Gehen Sie auf mindestens einen Einwand Ihres Gegenübers ein." },
+        { "title": "Gemeinsam planen", "prompt": "Sie organisieren einen Reparaturnachmittag im Viertel. Besprechen Sie Ort, Zielgruppe, Werkzeuge, Werbung und die Aufgabenverteilung. Einigen Sie sich auf drei nächste Schritte." }
+      ]
+    }
+  ]
+}

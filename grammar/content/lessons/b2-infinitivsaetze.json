@@ -1,0 +1,382 @@
+{
+  "id": "b2-infinitivsaetze",
+  "level": "B2.2",
+  "island": "b2-lektion-9",
+  "order": 2,
+  "prereqs": [],
+  "emoji": "🏛️",
+  "german": "Infinitivsätze mit zu",
+  "source": {
+    "lektion": 9,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Bezugswort",
+    "Infinitivgruppe",
+    "zu + Infinitiv"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Der Verein plant, neue Mitglieder"
+        ],
+        [
+          "hl",
+          "aufzunehmen"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Wir bitten die Gäste,"
+        ],
+        [
+          "hl",
+          "leise zu sprechen"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Wir ändern den Ablauf,"
+        ],
+        [
+          "hl",
+          "um allen die Teilnahme zu ermöglichen"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Der Verein plant, neue Mitglieder aufzunehmen.",
+  "stepExamples": [
+    "Der Verein plant, neue Mitglieder aufzunehmen.",
+    "Wir bitten die Gäste, leise zu sprechen.",
+    "Wir ändern den Ablauf, um allen die Teilnahme zu ermöglichen."
+  ],
+  "pitfallPair": "Der Verein plant, neue Mitglieder zu auf nehmen. → Der Verein plant, neue Mitglieder aufzunehmen.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bac-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Infinitivsätze mit zu",
+      "lead": "Verwende Infinitivsätze als Ergänzung und unterscheide sie von dass-Sätzen und finalen um-zu-Konstruktionen.",
+      "steps": [
+        {
+          "text": "Trennbarer Infinitiv",
+          "why": "Zu steht zwischen auf und nehmen."
+        },
+        {
+          "text": "Handelnde aus der Ergänzung erschließen",
+          "why": "Die Gäste sind diejenigen, die leise sprechen sollen."
+        },
+        {
+          "text": "Zweck ausdrücken",
+          "why": "Um … zu nennt den Zweck. Hier handelt dieselbe Gruppe in beiden Satzteilen."
+        }
+      ],
+      "explain": [
+        "Die Infinitivgruppe erläutert Wunsch. Das Komma ist hier erforderlich."
+      ],
+      "pitfall": "Zu steht zwischen auf und nehmen.",
+      "recall": [
+        "Wohin kommt zu bei aufnehmen?",
+        "`zwischen Vorsilbe und Verbstamm`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "الجمل المصدرية مع zu",
+      "lead": "استعمل الجمل المصدرية متمّمًا وميّزها من جمل dass ومن تركيب الغرض um … zu.",
+      "steps": [
+        {
+          "text": "مصدر قابل للانفصال",
+          "why": "تقع zu بين auf وnehmen."
+        },
+        {
+          "text": "استنتج الفاعل من المتمّم",
+          "why": "الضيوف هم من ينبغي أن يتكلموا بهدوء."
+        },
+        {
+          "text": "عبّر عن الغرض",
+          "why": "يحدّد um … zu الغرض، وتقوم المجموعة نفسها بالعملين هنا."
+        }
+      ],
+      "explain": [
+        "تشرح المجموعة المصدرية Wunsch، والفاصلة لازمة هنا."
+      ],
+      "pitfall": "تقع zu بين auf وnehmen.",
+      "recall": [
+        "أين تأتي zu مع فعل قابل للانفصال؟",
+        "`zwischen Vorsilbe und Verbstamm`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "تخطط الجمعية لقبول أعضاء جدد."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Der Verein plant, neue Mitglieder {{1}}.",
+      "blanks": [
+        [
+          "aufzunehmen"
+        ]
+      ],
+      "id": "b2-infinitivsaetze-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Trennbarer Infinitiv.",
+          "explain": "Zu steht zwischen auf und nehmen.",
+          "hints": [
+            "Trennbarer Infinitiv"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. مصدر قابل للانفصال.",
+          "explain": "تقع zu بين auf وnehmen.",
+          "hints": [
+            "مصدر قابل للانفصال"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir bitten die Gäste, {{1}}.",
+      "blanks": [
+        [
+          "leise zu sprechen"
+        ]
+      ],
+      "id": "b2-infinitivsaetze-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Handelnde aus der Ergänzung erschließen.",
+          "explain": "Die Gäste sind diejenigen, die leise sprechen sollen.",
+          "hints": [
+            "Handelnde aus der Ergänzung erschließen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. استنتج الفاعل من المتمّم.",
+          "explain": "الضيوف هم من ينبغي أن يتكلموا بهدوء.",
+          "hints": [
+            "استنتج الفاعل من المتمّم"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir ändern den Ablauf, {{1}}.",
+      "blanks": [
+        [
+          "um allen die Teilnahme zu ermöglichen"
+        ]
+      ],
+      "id": "b2-infinitivsaetze-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Zweck ausdrücken.",
+          "explain": "Um … zu nennt den Zweck. Hier handelt dieselbe Gruppe in beiden Satzteilen.",
+          "hints": [
+            "Zweck ausdrücken"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. عبّر عن الغرض.",
+          "explain": "يحدّد um … zu الغرض، وتقوم المجموعة نفسها بالعملين هنا.",
+          "hints": [
+            "عبّر عن الغرض"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie hat den Wunsch, {{1}}.",
+      "blanks": [
+        [
+          "häufiger mitzubestimmen"
+        ]
+      ],
+      "id": "b2-infinitivsaetze-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Infinitivgruppe nach einem Nomen.",
+          "explain": "Die Infinitivgruppe erläutert Wunsch. Das Komma ist hier erforderlich.",
+          "hints": [
+            "Infinitivgruppe nach einem Nomen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. مجموعة مصدرية بعد اسم.",
+          "explain": "تشرح المجموعة المصدرية Wunsch، والفاصلة لازمة هنا.",
+          "hints": [
+            "مجموعة مصدرية بعد اسم"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Gruppe versucht, alle Argumente {{1}}. (berücksichtigen)",
+      "blanks": [
+        [
+          "zu berücksichtigen"
+        ]
+      ],
+      "id": "b2-infinitivsaetze-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Bei berücksichtigen steht zu vor dem untrennbaren Verb.",
+          "hints": [
+            "Untrennbares Verb"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "في berücksichtigen تسبق zu الفعل غير القابل للانفصال.",
+          "hints": [
+            "فعل غير قابل للانفصال"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir nehmen den Bus, {{1}} pünktlich anzukommen.",
+      "blanks": [
+        [
+          "um"
+        ]
+      ],
+      "id": "b2-infinitivsaetze-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Um … zu nennt den Zweck der Busfahrt.",
+          "hints": [
+            "Eine Absicht erklären"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يحدّد um … zu هدف الرحلة بالحافلة.",
+          "hints": [
+            "اشرح الغرض"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Wir erwarten, dass Leon mit abstimmt.",
+        "Wir erwarten, mit abzustimmen.",
+        "Leon erwartet, dass wir mit abstimmen."
+      ],
+      "answer": 0,
+      "id": "b2-infinitivsaetze-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz kündigt an, dass Leon mit abstimmen soll?",
+          "explain": "Nur der dass-Satz der richtigen Option nennt Leon als den Abstimmenden.",
+          "hints": [
+            "Wer führt die Handlung im Nebensatz aus?"
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة تنقل أن ليون سيشارك في التصويت؟",
+          "explain": "تسمّي جملة dass في الخيار الصحيح ليون بوصفه المشارك في التصويت.",
+          "hints": [
+            "من يقوم بالعمل في الجملة التابعة؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie brach auf, ohne sich {{1}}. (verabschieden)",
+      "blanks": [
+        [
+          "zu verabschieden"
+        ]
+      ],
+      "id": "b2-infinitivsaetze-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Ohne … zu leitet die Infinitivgruppe ein und erfordert ein Komma.",
+          "hints": [
+            "Das Verb ist untrennbar."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يبدأ ohne … zu المجموعة المصدرية ويستلزم فاصلة.",
+          "hints": [
+            "الفعل غير قابل للانفصال."
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Die Gruppe hofft, viele Menschen zu erreichen.",
+      "id": "b2-infinitivsaetze-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Kürze mit einem Infinitivsatz: Die Gruppe hofft, dass sie viele Menschen erreicht.",
+          "explain": "Die Gruppe ist in beiden Teilsätzen das gedachte Subjekt.",
+          "hints": [
+            "Verwende erreichen mit zu."
+          ]
+        },
+        "ar": {
+          "prompt": "اختصر بجملة مصدرية.",
+          "explain": "المجموعة هي الفاعل المفهوم في الجزأين.",
+          "hints": [
+            "استعمل erreichen مع zu."
+          ]
+        }
+      }
+    }
+  ]
+}

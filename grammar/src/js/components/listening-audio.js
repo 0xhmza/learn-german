@@ -43,11 +43,11 @@ export function mountListeningAudio(root) {
 
   return {
     setStatus(value) { if (indicator) indicator.textContent = value; },
-    async play(start, end, speed) {
+    async play(start, end, speed, timelineStart = start) {
       if (disposed) return false;
       audio.pause();
       boundary = end;
-      from = start;
+      from = timelineStart;
       audio.playbackRate = speed;
       audio.currentTime = start;
       await audio.play();

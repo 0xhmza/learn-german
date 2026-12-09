@@ -1,0 +1,382 @@
+{
+  "id": "b2-konjunktiv-ii",
+  "level": "B2.1",
+  "island": "b2-lektion-1",
+  "order": 2,
+  "prereqs": [],
+  "emoji": "🎳",
+  "german": "Konjunktiv II in Gegenwart und Vergangenheit",
+  "source": {
+    "lektion": 1,
+    "kind": "toc"
+  },
+  "pattern": [
+    "hätte",
+    "wäre",
+    "würde + Infinitiv"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Wenn ich jetzt frei wäre,"
+        ],
+        [
+          "hl",
+          "würde ich mitkommen"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Könnten Sie mir"
+        ],
+        [
+          "hl",
+          "einen anderen Termin anbieten"
+        ],
+        [
+          "n",
+          "?"
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Ohne den Stau"
+        ],
+        [
+          "hl",
+          "wären wir früher angekommen"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Wenn ich jetzt frei wäre, würde ich mitkommen.",
+  "stepExamples": [
+    "Wenn ich jetzt frei wäre, würde ich mitkommen.",
+    "Könnten Sie mir einen anderen Termin anbieten?",
+    "Ohne den Stau wären wir früher angekommen."
+  ],
+  "pitfallPair": "Wenn ich jetzt frei wäre, ich würde mitkommen. → Wenn ich jetzt frei wäre, würde ich mitkommen.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Konjunktiv II in Gegenwart und Vergangenheit",
+      "lead": "Formuliere Wünsche, höfliche Vorschläge und irreale Situationen in zwei Zeitstufen.",
+      "steps": [
+        {
+          "text": "Irreale Gegenwart",
+          "why": "Nach dem vorangestellten wenn-Satz steht das finite Verb unmittelbar nach dem Komma."
+        },
+        {
+          "text": "Höflich bitten",
+          "why": "Könnten macht die Bitte weniger direkt, der Infinitiv schließt die Frage ab."
+        },
+        {
+          "text": "Irreale Vergangenheit mit sein",
+          "why": "Ankommen bildet hier die Vergangenheit mit wären und dem Partizip angekommen."
+        }
+      ],
+      "explain": [
+        "Lesen verlangt haben, deshalb lautet die Form hätte gelesen."
+      ],
+      "pitfall": "Nach dem vorangestellten wenn-Satz steht das finite Verb unmittelbar nach dem Komma.",
+      "recall": [
+        "Wie bildest du einen irrealen Wunsch zur Vergangenheit?",
+        "`hätte/wäre + Partizip II`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "الشرط والتمنّي في الحاضر والماضي",
+      "lead": "عبّر عن التمنّي والاقتراح المهذّب وما يخالف الواقع في زمنين.",
+      "steps": [
+        {
+          "text": "افترض وضعًا مخالفًا للحاضر",
+          "why": "بعد الجملة التابعة المتقدمة يأتي الفعل المصرف مباشرة بعد الفاصلة."
+        },
+        {
+          "text": "اطلب موعدًا بلباقة",
+          "why": "تلطّف Könnten الطلب، ويأتي المصدر في نهاية السؤال."
+        },
+        {
+          "text": "افترض وصولًا لم يحدث",
+          "why": "يُبنى الماضي غير الواقعي هنا باستخدام wären واسم المفعول angekommen."
+        }
+      ],
+      "explain": [
+        "يأخذ lesen الفعل المساعد haben، لذا تُستعمل صيغة hätte gelesen."
+      ],
+      "pitfall": "بعد الجملة التابعة المتقدمة يأتي الفعل المصرف مباشرة بعد الفاصلة.",
+      "recall": [
+        "كيف تصوغ تمنّيًا مخالفًا للماضي؟",
+        "`hätte/wäre + Partizip II`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "لو كنت متفرغًا الآن لرافقتكم."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Wenn ich jetzt frei wäre, {{1}}.",
+      "blanks": [
+        [
+          "würde ich mitkommen"
+        ]
+      ],
+      "id": "b2-konjunktiv-ii-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Irreale Gegenwart.",
+          "explain": "Nach dem vorangestellten wenn-Satz steht das finite Verb unmittelbar nach dem Komma.",
+          "hints": [
+            "Irreale Gegenwart"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. افترض وضعًا مخالفًا للحاضر.",
+          "explain": "بعد الجملة التابعة المتقدمة يأتي الفعل المصرف مباشرة بعد الفاصلة.",
+          "hints": [
+            "افترض وضعًا مخالفًا للحاضر"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Könnten Sie mir {{1}}?",
+      "blanks": [
+        [
+          "einen anderen Termin anbieten"
+        ]
+      ],
+      "id": "b2-konjunktiv-ii-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Höflich bitten.",
+          "explain": "Könnten macht die Bitte weniger direkt, der Infinitiv schließt die Frage ab.",
+          "hints": [
+            "Höflich bitten"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اطلب موعدًا بلباقة.",
+          "explain": "تلطّف Könnten الطلب، ويأتي المصدر في نهاية السؤال.",
+          "hints": [
+            "اطلب موعدًا بلباقة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Ohne den Stau {{1}}.",
+      "blanks": [
+        [
+          "wären wir früher angekommen"
+        ]
+      ],
+      "id": "b2-konjunktiv-ii-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Irreale Vergangenheit mit sein.",
+          "explain": "Ankommen bildet hier die Vergangenheit mit wären und dem Partizip angekommen.",
+          "hints": [
+            "Irreale Vergangenheit mit sein"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. افترض وصولًا لم يحدث.",
+          "explain": "يُبنى الماضي غير الواقعي هنا باستخدام wären واسم المفعول angekommen.",
+          "hints": [
+            "افترض وصولًا لم يحدث"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wenn ich das Buch dabeigehabt hätte, {{1}}.",
+      "blanks": [
+        [
+          "hätte ich im Zug gelesen"
+        ]
+      ],
+      "id": "b2-konjunktiv-ii-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Irreale Vergangenheit mit haben.",
+          "explain": "Lesen verlangt haben, deshalb lautet die Form hätte gelesen.",
+          "hints": [
+            "Irreale Vergangenheit mit haben"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. افترض نشاطًا لم يحدث.",
+          "explain": "يأخذ lesen الفعل المساعد haben، لذا تُستعمل صيغة hätte gelesen.",
+          "hints": [
+            "افترض نشاطًا لم يحدث"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Ich {{1}} gern etwas mehr Zeit für meine Familie.",
+      "blanks": [
+        [
+          "hätte"
+        ]
+      ],
+      "id": "b2-konjunktiv-ii-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Hätte beschreibt den aktuellen Wunsch.",
+          "hints": [
+            "Wunsch mit haben"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تعبّر hätte عن رغبة حالية.",
+          "hints": [
+            "عبّر عن تمنٍّ بالفعل haben"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wenn sie pünktlich losgefahren wäre, {{1}} sie jetzt schon hier.",
+      "blanks": [
+        [
+          "wäre"
+        ]
+      ],
+      "id": "b2-konjunktiv-ii-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Jetzt verweist auf das Ergebnis in der Gegenwart.",
+          "hints": [
+            "Heutiges Ergebnis mit sein"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تشير jetzt إلى نتيجة في الحاضر.",
+          "hints": [
+            "نتيجة حالية مع sein"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Ich hätte gestern früher aufbrechen sollen.",
+        "Ich sollte morgen früher aufbrechen.",
+        "Ich würde gerade gern aufbrechen."
+      ],
+      "answer": 0,
+      "id": "b2-konjunktiv-ii-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Form drückt ein Bedauern über gestern aus?",
+          "explain": "Der Konjunktiv II der Vergangenheit bezieht sich auf eine verpasste Möglichkeit.",
+          "hints": [
+            "Achte auf den Zeitbezug."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ صيغة تعبّر عن ندم على الأمس؟",
+          "explain": "يشير Konjunktiv II في الماضي إلى فرصة فاتت.",
+          "hints": [
+            "انتبه إلى الزمن."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Ohne die Hilfe meiner Schwester {{1}} ich den Tisch nicht aufgebaut.",
+      "blanks": [
+        [
+          "hätte"
+        ]
+      ],
+      "id": "b2-konjunktiv-ii-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Aufbauen verlangt im Perfekt haben, also hätte plus aufgebaut.",
+          "hints": [
+            "Verpasste Handlung mit aufbauen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يأخذ aufbauen الفعل haben، لذا نقول hätte … aufgebaut.",
+          "hints": [
+            "افترض عدم إنجاز عمل في الماضي"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Wenn wir die Karten rechtzeitig gekauft hätten, wären wir zum Konzert gegangen.",
+      "id": "b2-konjunktiv-ii-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ein Konzert war ausverkauft. Schreibe einen irrealen Satz über das rechtzeitige Kaufen der Karten.",
+          "explain": "Der Nebensatz hat gekauft hätten, der Hauptsatz wären … gegangen.",
+          "hints": [
+            "Beide Handlungen liegen in der Vergangenheit."
+          ]
+        },
+        "ar": {
+          "prompt": "نفدت التذاكر. اكتب جملة افتراضية عن شرائها في الوقت المناسب.",
+          "explain": "تأتي gekauft hätten في الجملة التابعة وwären … gegangen في الرئيسية.",
+          "hints": [
+            "العملان في الماضي."
+          ]
+        }
+      }
+    }
+  ]
+}

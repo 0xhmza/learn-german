@@ -11,13 +11,14 @@ import { context, freshState, seeded } from './support/context.js';
 
 const day = '2026-11-25';
 
-test('every level has decks, and B1 grammar comes from the lesson cards', () => {
+test('every level has decks, and course grammar comes from lesson cards at the matching level', () => {
   const ctx = context();
   for (const level of F.FLASH_LEVELS) assert.ok(ctx.flash.decks.some(deck => deck.level === level), level);
   const islands = ctx.flash.decks.filter(deck => deck.island);
   assert.equal(islands.length, ctx.islands.length);
-  assert.equal(islands.reduce((sum, deck) => sum + deck.cards.length, 0), ctx.cards.size, 'all 156 lesson cards appear');
-  assert.ok(islands.every(deck => deck.level === 'B1' && deck.kind === 'grammar' && deck.cards.every(card => card.store === 'cards')));
+  assert.equal(islands.reduce((sum, deck) => sum + deck.cards.length, 0), ctx.cards.size, 'all lesson cards appear');
+  assert.ok(islands.every(deck => deck.kind === 'grammar' &&
+    deck.cards.every(card => card.store === 'cards' && ctx.lessons.get(card.lesson).level.startsWith(`${deck.level}.`))));
   assert.ok(ctx.flash.cards.size > 600);
   for (const deck of ctx.flash.decks) assert.ok(F.TONES.includes(deck.tone), deck.id);
 });

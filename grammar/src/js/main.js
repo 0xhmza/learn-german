@@ -1,5 +1,5 @@
 // Boot: theme and language → content → state → chrome → router.
-import { indexContent } from './content.js';
+import { courseLevel, indexContent } from './content.js';
 import { createStore, safeGet, safeSet, LANG_KEY, THEME_KEY } from './state.js';
 import { parse } from './router.js';
 import { now, today } from './dates.js';
@@ -10,7 +10,8 @@ import { renderHud } from './components/hud.js';
 import { icons, logo } from './components/icons.js';
 import { mountWordPicker } from './components/wordpick.js';
 import { addWord } from './engine/words.js';
-import { areaOf, currentLevel, LEVELS, levelHasContent, recordVisit } from './engine/areas.js';
+import { areaOf, currentLevel, examLevel, LEVELS, levelHasContent, levelStops, recordVisit } from './engine/areas.js';
+import { parseRunKey } from './engine/runs.js';
 import { levelSoonCard } from './components/widgets.js';
 import { createToaster, describeNotes } from './components/toast.js';
 import { esc, plainText, prose } from './components/html.js';
@@ -65,6 +66,24 @@ const unavailableCourse = {
   title: () => t('levelSoonTitle'),
   render: () => levelSoonCard('h1')
 };
+
+function requiredLevel(ctx, route) {
+  if (route.view === 'model-exams') return route.archive ? 'B2' : route.key ? examLevel(ctx.modelTests.get(route.key)) : null;
+  if (route.view === 'lesson' || route.view === 'cards') return courseLevel(ctx.lessons.get(route.key)?.level);
+  if (route.view === 'island') return courseLevel(ctx.islandLessons(route.key)[0]?.level);
+  if (route.view === 'listening' && route.key) {
+    return ctx.listeningScenes.get(route.key)?.level ?? ctx.listeningChapters.find(chapter => chapter.id === route.key)?.level ?? null;
+  }
+  if (route.view === 'writing' && route.key) return 'B1';
+  if (['readings', 'sprachbausteine'].includes(route.view) && route.key) return 'B1';
+  if (route.view === 'quiz') {
+    const run = parseRunKey(ctx, route.key);
+    const lesson = ctx.lessons.get(run?.id) ?? ctx.islandLessons(run?.id)[0] ??
+      ctx.lessons.get(ctx.practiceSets.get(run?.id)?.lessons[0]);
+    return courseLevel(lesson?.level) ?? (route.key.startsWith('b2-') ? 'B2' : 'B1');
+  }
+  return null;
+}
 // Actions available on every page.
 const globalActions = {
   run: (app, target) => goToRun(app, target.dataset.key),
@@ -238,7 +257,9 @@ async function boot() {
     }
     route = parse(location.hash, ctx);
     const needsCourse = COURSE_VIEWS.has(route.view) || (COURSE_DETAIL_VIEWS.has(route.view) && route.key);
-    const blocked = needsCourse && !levelHasContent(currentLevel(store.state));
+    const activeLevel = currentLevel(store.state);
+    const expectedLevel = requiredLevel(ctx, route);
+    const blocked = (needsCourse && !levelHasContent(activeLevel)) || (expectedLevel && expectedLevel !== activeLevel);
     view = blocked ? unavailableCourse : views[route.view];
     document.body.classList.toggle('player-mode', !blocked && PLAYER_VIEWS.has(route.view));
     document.body.dataset.view = route.view;
@@ -248,7 +269,7 @@ async function boot() {
     const unopened = task?.heldOut && !store.state.writingCourse[task.id];
     const area = blocked || unopened ? null : areaOf(route);
     if (area && !app.redrawing) {
-      const last = store.state.last[area];
+      const last = levelStops(store.state)?.[area];
       const day = today();
       if (last?.hash !== route.hash || last?.day !== day) store.update(state => recordVisit(state, route, day));
     }

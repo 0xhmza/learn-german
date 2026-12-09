@@ -38,7 +38,8 @@ test('the dev server serves the page and the assembled content', async () => {
     assert.ok(Number(compressed.headers.get('content-length')) < Number(identity.headers.get('content-length')));
     const content = await compressed.json();
     assert.deepEqual(content, await identity.json());
-    assert.equal(content.lessons.length, 51);
+    assert.equal(content.lessons.length, 75);
+    assert.equal(content.examArchive.sourcePages, 609);
     assert.equal(content.learning.examSample.listening.audio, SAMPLE_AUDIO_URL);
     const media = await fetch(`http://127.0.0.1:${port}/${SAMPLE_AUDIO_URL}`, {
       headers: { Range: 'bytes=0-63', 'Accept-Encoding': 'gzip' }

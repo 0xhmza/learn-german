@@ -1,0 +1,382 @@
+{
+  "id": "b2-indirekte-rede",
+  "level": "B2.2",
+  "island": "b2-lektion-11",
+  "order": 1,
+  "prereqs": [],
+  "emoji": "📚",
+  "german": "Konjunktiv I in der indirekten Rede",
+  "source": {
+    "lektion": 11,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Quelle",
+    "Konjunktiv I",
+    "Ersatzform"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die Autorin sagt,"
+        ],
+        [
+          "hl",
+          "die Figur sei erfunden"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Der Zeuge erklärt, er"
+        ],
+        [
+          "hl",
+          "habe nichts gesehen"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die Sprecher sagen, sie"
+        ],
+        [
+          "hl",
+          "hätten keine Unterlagen"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Die Autorin sagt, die Figur sei erfunden.",
+  "stepExamples": [
+    "Die Autorin sagt, die Figur sei erfunden.",
+    "Der Zeuge erklärt, er habe nichts gesehen.",
+    "Die Sprecher sagen, sie hätten keine Unterlagen."
+  ],
+  "pitfallPair": "Die Autorin sagt, die Figur seien erfunden. → Die Autorin sagt, die Figur sei erfunden.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bac-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Konjunktiv I in der indirekten Rede",
+      "lead": "Berichte Aussagen mit klarer Quellenzuordnung und nutze bei Formgleichheit eine Ersatzform.",
+      "steps": [
+        {
+          "text": "Aussage einer Quelle zuordnen",
+          "why": "Sei ist die Konjunktiv-I-Form in der dritten Person Singular von sein."
+        },
+        {
+          "text": "Vergangenheit wiedergeben",
+          "why": "Habe plus Partizip II gibt das frühere Sehen in indirekter Rede wieder."
+        },
+        {
+          "text": "Ersatzform bei haben im Plural",
+          "why": "Haben wäre gleich wie im Indikativ. Hätten macht die indirekte Rede sichtbar."
+        }
+      ],
+      "explain": [
+        "Abreisen bildet die Vergangenheit mit sein, im Konjunktiv I Plural seien."
+      ],
+      "pitfall": "Sei ist die Konjunktiv-I-Form in der dritten Person Singular von sein.",
+      "recall": [
+        "Wie lautet Konjunktiv I von sie ist?",
+        "`sie sei`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "صيغة Konjunktiv I في الكلام غير المباشر",
+      "lead": "انقل الأقوال مع تحديد مصدرها واستعمل صيغة بديلة إذا تطابقت الصيغ.",
+      "steps": [
+        {
+          "text": "انسب القول إلى مصدره",
+          "why": "sei صيغة Konjunktiv I للمفرد الغائب من sein."
+        },
+        {
+          "text": "انقل قولًا عن الماضي",
+          "why": "تنقل habe مع Partizip II حدث الرؤية السابق في كلام غير مباشر."
+        },
+        {
+          "text": "صيغة بديلة لـ haben في الجمع",
+          "why": "تطابق haben صيغة الخبر، وتوضح hätten أن الكلام منقول."
+        }
+      ],
+      "explain": [
+        "يأخذ abreisen الفعل sein، وصيغة Konjunktiv I للجمع seien."
+      ],
+      "pitfall": "sei صيغة Konjunktiv I للمفرد الغائب من sein.",
+      "recall": [
+        "ما صيغة Konjunktiv I للجملة sie ist؟",
+        "`sie sei`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "تقول الكاتبة إن الشخصية خيالية."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Die Autorin sagt, {{1}}.",
+      "blanks": [
+        [
+          "die Figur sei erfunden"
+        ]
+      ],
+      "id": "b2-indirekte-rede-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Aussage einer Quelle zuordnen.",
+          "explain": "Sei ist die Konjunktiv-I-Form in der dritten Person Singular von sein.",
+          "hints": [
+            "Aussage einer Quelle zuordnen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. انسب القول إلى مصدره.",
+          "explain": "sei صيغة Konjunktiv I للمفرد الغائب من sein.",
+          "hints": [
+            "انسب القول إلى مصدره"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Zeuge erklärt, er {{1}}.",
+      "blanks": [
+        [
+          "habe nichts gesehen"
+        ]
+      ],
+      "id": "b2-indirekte-rede-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Vergangenheit wiedergeben.",
+          "explain": "Habe plus Partizip II gibt das frühere Sehen in indirekter Rede wieder.",
+          "hints": [
+            "Vergangenheit wiedergeben"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. انقل قولًا عن الماضي.",
+          "explain": "تنقل habe مع Partizip II حدث الرؤية السابق في كلام غير مباشر.",
+          "hints": [
+            "انقل قولًا عن الماضي"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die Sprecher sagen, sie {{1}}.",
+      "blanks": [
+        [
+          "hätten keine Unterlagen"
+        ]
+      ],
+      "id": "b2-indirekte-rede-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Ersatzform bei haben im Plural.",
+          "explain": "Haben wäre gleich wie im Indikativ. Hätten macht die indirekte Rede sichtbar.",
+          "hints": [
+            "Ersatzform bei haben im Plural"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. صيغة بديلة لـ haben في الجمع.",
+          "explain": "تطابق haben صيغة الخبر، وتوضح hätten أن الكلام منقول.",
+          "hints": [
+            "صيغة بديلة لـ haben في الجمع"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie meldet, die Gäste {{1}}.",
+      "blanks": [
+        [
+          "seien abgereist"
+        ]
+      ],
+      "id": "b2-indirekte-rede-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Vergangenheit mit sein.",
+          "explain": "Abreisen bildet die Vergangenheit mit sein, im Konjunktiv I Plural seien.",
+          "hints": [
+            "Vergangenheit mit sein"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. الماضي مع sein.",
+          "explain": "يأخذ abreisen الفعل sein، وصيغة Konjunktiv I للجمع seien.",
+          "hints": [
+            "الماضي مع sein"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Reporter schreibt, das Gebäude {{1}} leer. (sein)",
+      "blanks": [
+        [
+          "sei"
+        ]
+      ],
+      "id": "b2-indirekte-rede-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Sei ist Konjunktiv I Singular.",
+          "hints": [
+            "Dritte Person Singular von sein"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "sei صيغة Konjunktiv I في المفرد.",
+          "hints": [
+            "المفرد الغائب من sein"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Autor schreibt, er {{1}} daran erinnert. (haben, Konjunktiv I)",
+      "blanks": [
+        [
+          "habe"
+        ]
+      ],
+      "id": "b2-indirekte-rede-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Habe markiert die indirekte Rede in der dritten Person Singular.",
+          "hints": [
+            "Im Bericht steht ein Partizip II."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تميّز habe الكلام غير المباشر في المفرد الغائب.",
+          "hints": [
+            "ورد Partizip II في الكلام المنقول."
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Die Sprecherin erklärt, die Datei sei beschädigt.",
+        "Die Datei ist sicher beschädigt.",
+        "Die Datei sollte beschädigt sein."
+      ],
+      "answer": 0,
+      "id": "b2-indirekte-rede-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Fassung ordnet die Aussage klar der Sprecherin zu?",
+          "explain": "Quellenhinweis und Konjunktiv I markieren die Wiedergabe.",
+          "hints": [
+            "Achte sowohl auf die Quelle als auch auf den Modus."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ صيغة تنسب الخبر بوضوح إلى المتحدثة؟",
+          "explain": "يُظهر تحديد المصدر وKonjunktiv I أن القول منقول.",
+          "hints": [
+            "انتبه إلى المصدر وإلى الصيغة معًا."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie behauptet, sie {{1}} die Nachricht bereits erhalten. (haben, Konjunktiv I)",
+      "blanks": [
+        [
+          "habe"
+        ]
+      ],
+      "id": "b2-indirekte-rede-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Habe erhalten ist die Form für das frühere Erhalten.",
+          "hints": [
+            "Bericht über ein früheres Ereignis"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تدل habe erhalten على التسلّم السابق.",
+          "hints": [
+            "نقل قول عن حدث سابق"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Der Zeuge sagt, er sei gestern nach Köln gefahren.",
+      "id": "b2-indirekte-rede-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Gib in indirekter Rede wieder: „Ich bin gestern nach Köln gefahren“, sagt der Zeuge.",
+          "explain": "Aus ich wird er und aus bin wird sei.",
+          "hints": [
+            "Behalte das Partizip gefahren."
+          ]
+        },
+        "ar": {
+          "prompt": "انقل قول الشاهد بصيغة الكلام غير المباشر.",
+          "explain": "يتحوّل ich إلى er وbin إلى sei.",
+          "hints": [
+            "أبقِ Partizip gefahren."
+          ]
+        }
+      }
+    }
+  ]
+}

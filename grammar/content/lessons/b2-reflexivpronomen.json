@@ -1,0 +1,382 @@
+{
+  "id": "b2-reflexivpronomen",
+  "level": "B2.2",
+  "island": "b2-lektion-9",
+  "order": 1,
+  "prereqs": [],
+  "emoji": "🏛️",
+  "german": "Reflexivpronomen im Akkusativ und Dativ",
+  "source": {
+    "lektion": 9,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Subjekt",
+    "Reflexivpronomen",
+    "Ergänzung"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Ich setze"
+        ],
+        [
+          "hl",
+          "mich für bessere Busverbindungen ein"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Du machst"
+        ],
+        [
+          "hl",
+          "dir Sorgen um die Nachbarschaft"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Sie wäscht"
+        ],
+        [
+          "hl",
+          "sich die Hände"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Ich setze mich für bessere Busverbindungen ein.",
+  "stepExamples": [
+    "Ich setze mich für bessere Busverbindungen ein.",
+    "Du machst dir Sorgen um die Nachbarschaft.",
+    "Sie wäscht sich die Hände."
+  ],
+  "pitfallPair": "Ich setze mir für bessere Busverbindungen ein. → Ich setze mich für bessere Busverbindungen ein.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bac-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Reflexivpronomen im Akkusativ und Dativ",
+      "lead": "Wähle mich oder mir sowie dich oder dir nach der Konstruktion des Verbs.",
+      "steps": [
+        {
+          "text": "Reflexiver Akkusativ",
+          "why": "Sich einsetzen für verwendet den reflexiven Akkusativ."
+        },
+        {
+          "text": "Reflexiver Dativ mit Akkusativobjekt",
+          "why": "Sorgen ist das Akkusativobjekt, dir steht im Dativ."
+        },
+        {
+          "text": "Kasus bei gleicher Form erkennen",
+          "why": "Bei die Hände als Objekt steht sich im Dativ. In der dritten Person sehen beide Formen gleich aus."
+        }
+      ],
+      "explain": [
+        "Bei sich etwas vorstellen steht das Reflexivpronomen im Dativ."
+      ],
+      "pitfall": "Sich einsetzen für verwendet den reflexiven Akkusativ.",
+      "recall": [
+        "Welche Form hat das Dativ-Reflexivpronomen zu du?",
+        "`dir`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "الضمائر الانعكاسية في الأكوزاتيف والداتيف",
+      "lead": "اختر mich أو mir وكذلك dich أو dir حسب تركيب الفعل.",
+      "steps": [
+        {
+          "text": "أكوزاتيف انعكاسي",
+          "why": "يأخذ sich einsetzen für ضميرًا انعكاسيًا في الأكوزاتيف."
+        },
+        {
+          "text": "داتيف انعكاسي مع مفعول به",
+          "why": "Sorgen مفعول به وdir في الداتيف."
+        },
+        {
+          "text": "اعرف الحالة رغم تطابق الصيغة",
+          "why": "مع die Hände مفعولًا به تأتي sich في الداتيف، وتتطابق الصيغتان في الغائب."
+        }
+      ],
+      "explain": [
+        "في sich etwas vorstellen يأتي الضمير الانعكاسي في الداتيف."
+      ],
+      "pitfall": "يأخذ sich einsetzen für ضميرًا انعكاسيًا في الأكوزاتيف.",
+      "recall": [
+        "ما ضمير المخاطب المفرد الانعكاسي في الداتيف؟",
+        "`dir`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "أعمل من أجل تحسين خطوط الحافلات."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Ich setze {{1}}.",
+      "blanks": [
+        [
+          "mich für bessere Busverbindungen ein"
+        ]
+      ],
+      "id": "b2-reflexivpronomen-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Reflexiver Akkusativ.",
+          "explain": "Sich einsetzen für verwendet den reflexiven Akkusativ.",
+          "hints": [
+            "Reflexiver Akkusativ"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. أكوزاتيف انعكاسي.",
+          "explain": "يأخذ sich einsetzen für ضميرًا انعكاسيًا في الأكوزاتيف.",
+          "hints": [
+            "أكوزاتيف انعكاسي"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Du machst {{1}}.",
+      "blanks": [
+        [
+          "dir Sorgen um die Nachbarschaft"
+        ]
+      ],
+      "id": "b2-reflexivpronomen-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Reflexiver Dativ mit Akkusativobjekt.",
+          "explain": "Sorgen ist das Akkusativobjekt, dir steht im Dativ.",
+          "hints": [
+            "Reflexiver Dativ mit Akkusativobjekt"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. داتيف انعكاسي مع مفعول به.",
+          "explain": "Sorgen مفعول به وdir في الداتيف.",
+          "hints": [
+            "داتيف انعكاسي مع مفعول به"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie wäscht {{1}}.",
+      "blanks": [
+        [
+          "sich die Hände"
+        ]
+      ],
+      "id": "b2-reflexivpronomen-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Kasus bei gleicher Form erkennen.",
+          "explain": "Bei die Hände als Objekt steht sich im Dativ. In der dritten Person sehen beide Formen gleich aus.",
+          "hints": [
+            "Kasus bei gleicher Form erkennen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. اعرف الحالة رغم تطابق الصيغة.",
+          "explain": "مع die Hände مفعولًا به تأتي sich في الداتيف، وتتطابق الصيغتان في الغائب.",
+          "hints": [
+            "اعرف الحالة رغم تطابق الصيغة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Ich stelle {{1}}.",
+      "blanks": [
+        [
+          "mir eine gerechtere Verteilung vor"
+        ]
+      ],
+      "id": "b2-reflexivpronomen-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Eine Vorstellung formulieren.",
+          "explain": "Bei sich etwas vorstellen steht das Reflexivpronomen im Dativ.",
+          "hints": [
+            "Eine Vorstellung formulieren"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. عبّر عن تصوّر.",
+          "explain": "في sich etwas vorstellen يأتي الضمير الانعكاسي في الداتيف.",
+          "hints": [
+            "عبّر عن تصوّر"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Du interessierst {{1}} für die Abstimmung.",
+      "blanks": [
+        [
+          "dich"
+        ]
+      ],
+      "id": "b2-reflexivpronomen-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Sich interessieren steht mit dem Reflexivpronomen im Akkusativ.",
+          "hints": [
+            "Reflexiver Akkusativ zu du"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يأخذ sich interessieren ضميرًا انعكاسيًا في الأكوزاتيف.",
+          "hints": [
+            "أكوزاتيف انعكاسي مع du"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Ich habe {{1}} die wichtigsten Regeln notiert.",
+      "blanks": [
+        [
+          "mir"
+        ]
+      ],
+      "id": "b2-reflexivpronomen-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Die Regeln ist das Akkusativobjekt, mir benennt die Person, für die ich sie notiere.",
+          "hints": [
+            "Reflexiver Dativ zu ich"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "Die Regeln مفعول به، وتشير mir إلى الشخص الذي أدونها له.",
+          "hints": [
+            "داتيف انعكاسي مع ich"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "mir",
+        "mich",
+        "mich selbst"
+      ],
+      "answer": 0,
+      "id": "b2-reflexivpronomen-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Form passt zu Ich wasche … die Hände?",
+          "explain": "Die Hände ist bereits das Akkusativobjekt, so steht das Reflexivpronomen im Dativ.",
+          "hints": [
+            "Bestimme den Kasus von die Hände."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ صيغة مناسبة في جملة غسل اليدين؟",
+          "explain": "Die Hände مفعول به بالفعل، لذا يأتي الضمير الانعكاسي في الداتيف.",
+          "hints": [
+            "حدّد حالة die Hände."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Zieh {{1}} bitte eine Jacke an.",
+      "blanks": [
+        [
+          "dir"
+        ]
+      ],
+      "id": "b2-reflexivpronomen-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Eine Jacke ist das Akkusativobjekt. Dir steht im Dativ.",
+          "hints": [
+            "Form von du mit weiterem Akkusativobjekt"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تمثّل eine Jacke المفعول به وتأتي dir في الداتيف.",
+          "hints": [
+            "صيغة du مع مفعول به آخر"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Ich nehme mir vor, bei der nächsten Sitzung eine Frage zu stellen.",
+      "id": "b2-reflexivpronomen-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Schreibe einen Satz mit sich etwas vornehmen in der ersten Person Singular.",
+          "explain": "Bei sich etwas vornehmen steht mir im Dativ.",
+          "hints": [
+            "Setze das Reflexivpronomen nach dem finiten Verb."
+          ]
+        },
+        "ar": {
+          "prompt": "اكتب جملة باستخدام sich etwas vornehmen مع المتكلّم المفرد.",
+          "explain": "تأتي mir في الداتيف في تعبير sich etwas vornehmen.",
+          "hints": [
+            "ضع الضمير الانعكاسي بعد الفعل المصرف."
+          ]
+        }
+      }
+    }
+  ]
+}

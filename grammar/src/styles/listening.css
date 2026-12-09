@@ -7,6 +7,7 @@
   padding: clamp(1.35rem, 4.25vw, 3rem); border: 1px solid var(--line); border-radius: 26px;
   background: linear-gradient(132deg, var(--t-mint), var(--t-blue) 85%);
 }
+.listening-b2 .listening-cover { background: linear-gradient(138deg, var(--t-blue), var(--t-mint) 85%); }
 .listening-cover h1 { font-size: clamp(2.15rem, 4.65vw, 3.75rem); line-height: 1.15; letter-spacing: -.035em; }
 [dir="rtl"] .listening-cover h1 { letter-spacing: normal; line-height: 1.42; }
 .listening-cover-progress { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; margin: .85rem 0; font-weight: 725; font-size: .86rem; }
@@ -16,6 +17,9 @@
 .listening-cover-mark svg { inline-size: 58%; block-size: 58%; }
 .listening-chapters, .listening-scene-list, .listening-result-list { display: grid; gap: .65rem; margin: .65rem 0 0; padding: 0; list-style: none; }
 .listening-chapters, .listening-extras { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+@media (min-width: 1150px) {
+  .listening-b2 .listening-chapters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 .listening-chapters a { min-block-size: 100%; display: flex; flex-direction: column; align-items: start; color: var(--ink); gap: .35rem; text-decoration: none; }
 .listening-chapters a:hover { border-color: var(--good); }
 .listening-chapters a small, .listening-scene-list span, .listening-scene-heading span { color: var(--muted); font-size: .87rem; }
@@ -23,10 +27,12 @@
 .listening-chapters a span { color: var(--good); margin-block-start: auto; font-weight: 735; display: inline-flex; align-items: center; gap: .15rem; }
 .listening-chapters a span svg { width: 1em; height: 1em; }
 .listening-extras a, .listening-check-page a { margin-block-start: .65rem; }
+.listening-official .actions { gap: .45rem; }
 .listening-extras p { color: var(--muted); }
 .listening-scene-list li, .listening-scene-heading, .listening-result-list li { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .6rem; }
 .listening-result-list li { border-block-end: 1px solid var(--line); padding-block: .25rem; }
 .listening-scene-list h2 { font-size: 1.15rem; }
+.listening-heading .listening-source-note { color: var(--muted); font-size: .875rem; }
 .listening-scene { display: grid; gap: 1rem; }
 .listening-player { display: grid; gap: .7rem; border-inline-start: 4px solid var(--good); }
 .listening-waves { color: var(--good); display: flex; align-items: center; gap: .28rem; block-size: 1.7rem; }
@@ -47,6 +53,7 @@
 .listening-task legend { font-weight: 780; padding-inline: .35rem; color: var(--ink); }
 .listening-task p { white-space: normal; overflow-wrap: anywhere; }
 .listening-choices { display: grid; gap: .45rem; margin-block-start: .65rem; }
+.listening-binary { grid-template-columns: repeat(2, minmax(0, 1fr)); max-inline-size: 24rem; }
 .listening-choices label { display: flex; align-items: start; gap: .5rem; padding: .5rem .65rem; border: 1px solid var(--line); border-radius: 9px; min-block-size: 38px; }
 .listening-choices label:has(input:checked) { background: var(--brand-soft); border-color: var(--brand); }
 .listening-choices input { accent-color: var(--brand-strong); margin: .22rem 0 0; flex: none; }

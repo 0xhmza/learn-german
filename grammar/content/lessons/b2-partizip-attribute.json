@@ -1,0 +1,382 @@
+{
+  "id": "b2-partizip-attribute",
+  "level": "B2.1",
+  "island": "b2-lektion-6",
+  "order": 3,
+  "prereqs": [],
+  "emoji": "🌍",
+  "german": "Partizip I und II als Attribute",
+  "source": {
+    "lektion": 6,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Partizip",
+    "Adjektivendung",
+    "Nomen"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die kürzlich"
+        ],
+        [
+          "hl",
+          "gelieferten"
+        ],
+        [
+          "n",
+          "Waren werden geprüft."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die"
+        ],
+        [
+          "hl",
+          "steigenden"
+        ],
+        [
+          "n",
+          "Preise belasten Haushalte."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Wir prüfen einen"
+        ],
+        [
+          "hl",
+          "bereits eingegangenen"
+        ],
+        [
+          "n",
+          "Antrag."
+        ]
+      ]
+    }
+  ],
+  "example": "Die kürzlich gelieferten Waren werden geprüft.",
+  "stepExamples": [
+    "Die kürzlich gelieferten Waren werden geprüft.",
+    "Die steigenden Preise belasten Haushalte.",
+    "Wir prüfen einen bereits eingegangenen Antrag."
+  ],
+  "pitfallPair": "Die kürzlich liefern Waren werden geprüft. → Die kürzlich gelieferten Waren werden geprüft.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Partizip I und II als Attribute",
+      "lead": "Kürze Relativsätze zu Partizipialattributen und unterscheide laufende und abgeschlossene Vorgänge.",
+      "steps": [
+        {
+          "text": "Abgeschlossener Vorgang mit transitivem Verb",
+          "why": "Geliefert bezieht sich auf Waren, die jemand geliefert hat. Nach die steht im Plural -en."
+        },
+        {
+          "text": "Gleichzeitiger Vorgang",
+          "why": "Steigend beschreibt Preise, die steigen. Als Adjektiv erhält es die Endung -en."
+        },
+        {
+          "text": "Abgeschlossener Vorgang mit sein",
+          "why": "Eingegangen bezieht sich auf den Antrag, der bereits eingegangen ist."
+        }
+      ],
+      "explain": [
+        "Die Ergänzung an der Grenze steht vor dem Partizip I."
+      ],
+      "pitfall": "Geliefert bezieht sich auf Waren, die jemand geliefert hat. Nach die steht im Plural -en.",
+      "recall": [
+        "Wie lautet das Partizip I von steigen?",
+        "`steigend`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "اسما الفاعل والمفعول في وظيفة الصفة",
+      "lead": "اختصر جمل الوصل باستعمال Partizip، وميّز الحدث المستمر من المكتمل.",
+      "steps": [
+        {
+          "text": "حدث مكتمل بفعل متعدٍّ",
+          "why": "تشير geliefert إلى سلع سلّمها شخص ما، وفي الجمع بعد die نضيف -en."
+        },
+        {
+          "text": "حدث متزامن",
+          "why": "تصف steigend أسعارًا ترتفع، وتأخذ نهاية الصفة -en."
+        },
+        {
+          "text": "حدث مكتمل مع sein",
+          "why": "تشير eingegangen إلى طلب وصل فعلًا."
+        }
+      ],
+      "explain": [
+        "يأتي المتمّم an der Grenze قبل Partizip I."
+      ],
+      "pitfall": "تشير geliefert إلى سلع سلّمها شخص ما، وفي الجمع بعد die نضيف -en.",
+      "recall": [
+        "ما صيغة Partizip I للفعل steigen؟",
+        "`steigend`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "تُفحص السلع التي سُلّمت مؤخرًا."
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Die kürzlich {{1}} Waren werden geprüft.",
+      "blanks": [
+        [
+          "gelieferten"
+        ]
+      ],
+      "id": "b2-partizip-attribute-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Abgeschlossener Vorgang mit transitivem Verb.",
+          "explain": "Geliefert bezieht sich auf Waren, die jemand geliefert hat. Nach die steht im Plural -en.",
+          "hints": [
+            "Abgeschlossener Vorgang mit transitivem Verb"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. حدث مكتمل بفعل متعدٍّ.",
+          "explain": "تشير geliefert إلى سلع سلّمها شخص ما، وفي الجمع بعد die نضيف -en.",
+          "hints": [
+            "حدث مكتمل بفعل متعدٍّ"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die {{1}} Preise belasten Haushalte.",
+      "blanks": [
+        [
+          "steigenden"
+        ]
+      ],
+      "id": "b2-partizip-attribute-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Gleichzeitiger Vorgang.",
+          "explain": "Steigend beschreibt Preise, die steigen. Als Adjektiv erhält es die Endung -en.",
+          "hints": [
+            "Gleichzeitiger Vorgang"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. حدث متزامن.",
+          "explain": "تصف steigend أسعارًا ترتفع، وتأخذ نهاية الصفة -en.",
+          "hints": [
+            "حدث متزامن"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir prüfen einen {{1}} Antrag.",
+      "blanks": [
+        [
+          "bereits eingegangenen"
+        ]
+      ],
+      "id": "b2-partizip-attribute-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Abgeschlossener Vorgang mit sein.",
+          "explain": "Eingegangen bezieht sich auf den Antrag, der bereits eingegangen ist.",
+          "hints": [
+            "Abgeschlossener Vorgang mit sein"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. حدث مكتمل مع sein.",
+          "explain": "تشير eingegangen إلى طلب وصل فعلًا.",
+          "hints": [
+            "حدث مكتمل مع sein"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die {{1}} Fahrer melden sich.",
+      "blanks": [
+        [
+          "an der Grenze wartenden"
+        ]
+      ],
+      "id": "b2-partizip-attribute-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Ein Attribut erweitern.",
+          "explain": "Die Ergänzung an der Grenze steht vor dem Partizip I.",
+          "hints": [
+            "Ein Attribut erweitern"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. وسّع الصفة.",
+          "explain": "يأتي المتمّم an der Grenze قبل Partizip I.",
+          "hints": [
+            "وسّع الصفة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Eine {{1}} Nachfrage erhöht den Preis. (wachsen)",
+      "blanks": [
+        [
+          "wachsende"
+        ]
+      ],
+      "id": "b2-partizip-attribute-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Wachsend bezeichnet einen laufenden Vorgang. Zur femininen Nominativgruppe passt -e.",
+          "hints": [
+            "Ein Prozess läuft noch."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تدل wachsend على حدث مستمر، ونضيف -e للرفع المؤنث.",
+          "hints": [
+            "العملية لا تزال مستمرّة."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Die gestern {{1}} Pakete kommen morgen an. (verschicken)",
+      "blanks": [
+        [
+          "verschickten"
+        ]
+      ],
+      "id": "b2-partizip-attribute-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Verschickt bezeichnet die bereits erfolgte Handlung. Nach die im Plural steht -en.",
+          "hints": [
+            "Die Pakete wurden schon versendet."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يدل verschickt على العمل المنجز، وبعد die في الجمع نضيف -en.",
+          "hints": [
+            "أُرسلت الطرود بالفعل."
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "den gestern ausgewerteten Daten",
+        "den gestern auswertenden Daten",
+        "den gestern auswertet Daten"
+      ],
+      "answer": 0,
+      "id": "b2-partizip-attribute-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Kurzform entspricht den Daten, die gestern ausgewertet wurden?",
+          "explain": "Daten sind Gegenstand der abgeschlossenen Auswertung, daher passt das Partizip II.",
+          "hints": [
+            "Die Daten werten nichts selbst aus."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ صيغة مختصرة تعني البيانات التي حُلّلت أمس؟",
+          "explain": "البيانات هي موضوع التحليل الذي اكتمل، فتناسبها صيغة Partizip II.",
+          "hints": [
+            "البيانات لا تقوم بالتحليل."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Aus den seit Wochen {{1}} Lieferungen entstehen Engpässe. (ausbleiben)",
+      "blanks": [
+        [
+          "ausbleibenden"
+        ]
+      ],
+      "id": "b2-partizip-attribute-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Ausbleibend beschreibt, was seit Wochen fortdauert. Der Dativ Plural verlangt -en.",
+          "hints": [
+            "Ein anhaltender Vorgang im Dativ Plural"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تصف ausbleibend ما يستمر منذ أسابيع، ونهاية الداتيف الجمع -en.",
+          "hints": [
+            "حدث مستمر في داتيف الجمع"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Die in Europa hergestellten Produkte sind teurer.",
+      "id": "b2-partizip-attribute-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Kürze den Relativsatz: Die Produkte, die in Europa hergestellt werden, sind teurer.",
+          "explain": "Der Herstellungsort steht vor dem Partizip II, das sich auf Produkte bezieht.",
+          "hints": [
+            "Stelle den ganzen Ausdruck vor Produkte."
+          ]
+        },
+        "ar": {
+          "prompt": "اختصر جملة الوصل: المنتجات التي تُصنع في أوروبا أغلى.",
+          "explain": "يأتي مكان الإنتاج قبل Partizip II الذي يصف المنتجات.",
+          "hints": [
+            "ضع التركيب كله قبل Produkte."
+          ]
+        }
+      }
+    }
+  ]
+}

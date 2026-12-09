@@ -1,0 +1,382 @@
+{
+  "id": "b2-modalpartikeln",
+  "level": "B2.2",
+  "island": "b2-lektion-8",
+  "order": 1,
+  "prereqs": [],
+  "emoji": "🤝",
+  "german": "Modalpartikeln im Gespräch",
+  "source": {
+    "lektion": 8,
+    "kind": "toc"
+  },
+  "pattern": [
+    "Satztyp",
+    "Modalpartikel",
+    "Gesprächswirkung"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Kannst du"
+        ],
+        [
+          "hl",
+          "mal"
+        ],
+        [
+          "n",
+          "bitte das Fenster schließen?"
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Wir haben"
+        ],
+        [
+          "hl",
+          "ja"
+        ],
+        [
+          "n",
+          "morgen die Teamsitzung."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Was ist"
+        ],
+        [
+          "hl",
+          "denn"
+        ],
+        [
+          "n",
+          "passiert?"
+        ]
+      ]
+    }
+  ],
+  "example": "Kannst du mal bitte das Fenster schließen?",
+  "stepExamples": [
+    "Kannst du mal bitte das Fenster schließen?",
+    "Wir haben ja morgen die Teamsitzung.",
+    "Was ist denn passiert?"
+  ],
+  "pitfallPair": "Kannst mal du bitte das Fenster schließen? → Kannst du mal bitte das Fenster schließen?",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bac-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Modalpartikeln im Gespräch",
+      "lead": "Erkenne, wie Modalpartikeln Bitten abschwächen, an Bekanntes erinnern oder Interesse zeigen.",
+      "steps": [
+        {
+          "text": "Eine Bitte lockerer formulieren",
+          "why": "Unbetontes mal macht die Bitte gesprächssprachlich und kann sie abschwächen."
+        },
+        {
+          "text": "An Bekanntes erinnern",
+          "why": "Unbetontes ja stellt die Information als bekannt dar."
+        },
+        {
+          "text": "Interesse in einer Frage zeigen",
+          "why": "Denn bindet die Frage an die Situation und kann Anteilnahme zeigen."
+        }
+      ],
+      "explain": [
+        "Doch kann einen Vorschlag ermunternd machen. Der Ton entscheidet über die Wirkung."
+      ],
+      "pitfall": "Unbetontes mal macht die Bitte gesprächssprachlich und kann sie abschwächen.",
+      "recall": [
+        "Welche Partikel kann bekanntes Wissen signalisieren?",
+        "`ja`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "أدوات الموقف في الحوار",
+      "lead": "لاحظ كيف تلطّف هذه الأدوات الطلب أو تذكّر بمعلومة أو تعبّر عن الاهتمام.",
+      "steps": [
+        {
+          "text": "لطّف الطلب بأسلوب محادثة",
+          "why": "تجعل mal غير المنبورة الطلب أكثر ألفة وقد تخفّف حدّته."
+        },
+        {
+          "text": "ذكّر بمعلومة معروفة",
+          "why": "تقدّم ja غير المنبورة المعلومة على أنها معروفة."
+        },
+        {
+          "text": "أظهر الاهتمام في سؤال",
+          "why": "تربط denn السؤال بالموقف وقد تظهر الاهتمام."
+        }
+      ],
+      "explain": [
+        "قد تجعل doch الاقتراح مشجّعًا، ويتوقف الأثر على النبرة."
+      ],
+      "pitfall": "تجعل mal غير المنبورة الطلب أكثر ألفة وقد تخفّف حدّته.",
+      "recall": [
+        "أيّ أداة قد تشير إلى معلومة مشتركة؟",
+        "`ja`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "هل يمكنك إغلاق النافذة من فضلك؟"
+    }
+  },
+  "questions": [
+    {
+      "type": "cloze",
+      "text": "Kannst du {{1}} bitte das Fenster schließen?",
+      "blanks": [
+        [
+          "mal"
+        ]
+      ],
+      "id": "b2-modalpartikeln-1",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Eine Bitte lockerer formulieren.",
+          "explain": "Unbetontes mal macht die Bitte gesprächssprachlich und kann sie abschwächen.",
+          "hints": [
+            "Eine Bitte lockerer formulieren"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. لطّف الطلب بأسلوب محادثة.",
+          "explain": "تجعل mal غير المنبورة الطلب أكثر ألفة وقد تخفّف حدّته.",
+          "hints": [
+            "لطّف الطلب بأسلوب محادثة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Wir haben {{1}} morgen die Teamsitzung.",
+      "blanks": [
+        [
+          "ja"
+        ]
+      ],
+      "id": "b2-modalpartikeln-2",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. An Bekanntes erinnern.",
+          "explain": "Unbetontes ja stellt die Information als bekannt dar.",
+          "hints": [
+            "An Bekanntes erinnern"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. ذكّر بمعلومة معروفة.",
+          "explain": "تقدّم ja غير المنبورة المعلومة على أنها معروفة.",
+          "hints": [
+            "ذكّر بمعلومة معروفة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Was ist {{1}} passiert?",
+      "blanks": [
+        [
+          "denn"
+        ]
+      ],
+      "id": "b2-modalpartikeln-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Interesse in einer Frage zeigen.",
+          "explain": "Denn bindet die Frage an die Situation und kann Anteilnahme zeigen.",
+          "hints": [
+            "Interesse in einer Frage zeigen"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. أظهر الاهتمام في سؤال.",
+          "explain": "تربط denn السؤال بالموقف وقد تظهر الاهتمام.",
+          "hints": [
+            "أظهر الاهتمام في سؤال"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Komm {{1}} mit zur Besprechung.",
+      "blanks": [
+        [
+          "doch"
+        ]
+      ],
+      "id": "b2-modalpartikeln-4",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Vervollständige das Beispiel. Eine Einladung verstärken.",
+          "explain": "Doch kann einen Vorschlag ermunternd machen. Der Ton entscheidet über die Wirkung.",
+          "hints": [
+            "Eine Einladung verstärken"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل جملة المثال. شجّع بدعوة.",
+          "explain": "قد تجعل doch الاقتراح مشجّعًا، ويتوقف الأثر على النبرة.",
+          "hints": [
+            "شجّع بدعوة"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Was ist {{1}} heute los? (interessierter Nachfrageton)",
+      "blanks": [
+        [
+          "denn"
+        ]
+      ],
+      "id": "b2-modalpartikeln-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Unbetontes denn ist typisch in Nachfragen.",
+          "hints": [
+            "Eine situative W-Frage"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تشيع denn غير المنبورة في أسئلة الاستيضاح.",
+          "hints": [
+            "سؤال مرتبط بالموقف"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Kannst du {{1}} kurz rüberschauen? (lockere Bitte)",
+      "blanks": [
+        [
+          "mal"
+        ]
+      ],
+      "id": "b2-modalpartikeln-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Mal passt hier zu einer beiläufigen Bitte.",
+          "hints": [
+            "Die Bitte soll locker klingen."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تلائم mal هنا الطلب العابر.",
+          "hints": [
+            "اجعل الطلب وديًا خفيفًا."
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Wir haben ja um drei einen Termin.",
+        "Wir haben etwa um drei einen Termin.",
+        "Wir haben höchstens um drei einen Termin."
+      ],
+      "answer": 0,
+      "id": "b2-modalpartikeln-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Variante erinnert freundlich an einen bekannten Termin?",
+          "explain": "Ja präsentiert den Termin als bekannt, etwa und höchstens verändern die Zeitangabe.",
+          "hints": [
+            "Achte auf die Haltung zum Vorwissen."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة تذكّر بموعد معروف؟",
+          "explain": "تقدّم ja الموعد بوصفه معروفًا، أما etwa وhöchstens فتغيّران معنى الوقت.",
+          "hints": [
+            "انتبه إلى افتراض المعرفة السابقة."
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Es entsteht automatisch ein Vorwurf.",
+        "Die Aufforderung kann weniger förmlich klingen.",
+        "Die Zeitdauer wird genau festgelegt."
+      ],
+      "answer": 1,
+      "id": "b2-modalpartikeln-8",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Wie kann mal in Hör mal kurz zu wirken?",
+          "explain": "Hier ist mal eine Gesprächspartikel, genaue Dauer und Ton ergeben sich aus dem Kontext.",
+          "hints": [
+            "Prüfe die Wirkung im Gespräch."
+          ]
+        },
+        "ar": {
+          "prompt": "ما أثر mal في Hör mal kurz zu؟",
+          "explain": "mal هنا أداة محادثة ويحدّد السياق المدّة والنبرة.",
+          "hints": [
+            "انظر إلى الأثر في الحوار."
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "answer": "Was ist denn passiert?",
+      "id": "b2-modalpartikeln-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Formuliere eine freundliche Rückfrage zum Anlass: Du wirkst besorgt.",
+          "explain": "Denn kann Interesse signalisieren, wenn der Ton freundlich ist.",
+          "hints": [
+            "Nutze eine W-Frage und denn."
+          ]
+        },
+        "ar": {
+          "prompt": "اكتب سؤالًا ودودًا للاستيضاح عندما يبدو الشخص قلقًا.",
+          "explain": "قد تعكس denn الاهتمام حين تكون النبرة ودودة.",
+          "hints": [
+            "استعمل أداة استفهام مع denn."
+          ]
+        }
+      }
+    }
+  ]
+}
