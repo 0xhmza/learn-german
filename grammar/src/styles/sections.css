@@ -83,10 +83,6 @@ body[data-view="progress"] #content > .section-row { margin-block: 26px 12px; }
 .my-words-panel .section-row { margin-block-end: 6px; }
 .count-chip { display: inline-grid; place-items: center; min-inline-size: 28px; block-size: 24px; padding-inline: 8px; margin-inline-start: 6px; border-radius: 99px; background: var(--brand-soft); color: var(--brand-ink); font-size: 13px; vertical-align: middle; }
 .my-words-how { margin-block-end: 12px; max-inline-size: 70ch; }
-.my-words { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 8px; }
-.my-words li { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-2); }
-.my-word { flex: 1; min-inline-size: 0; font-weight: 750; overflow-wrap: anywhere; }
-.my-words small { color: var(--muted); font-size: 12px; white-space: nowrap; }
 .word-remove { inline-size: 36px; block-size: 36px; border-color: transparent; background: transparent; color: var(--muted); }
 .word-remove:hover { color: var(--bad); background: var(--bad-bg); }
 .word-remove svg { inline-size: 16px; block-size: 16px; }
@@ -128,3 +124,26 @@ body[data-view="progress"] #content > .section-row { margin-block: 26px 12px; }
   .level-option { padding: 14px; gap: 12px; }
   .level-option-code { inline-size: 48px; block-size: 48px; font-size: 18px; }
 }
+
+/* Wörter und Sätze: the learner's library. */
+.word-pop-btn:disabled { opacity: 1; cursor: default; background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+.my-words { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; }
+.lib-start { margin-block: 0 14px; }
+.lib-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 16px; align-items: start; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-2); }
+.lib-item.learned { border-color: var(--good); }
+.lib-text { display: grid; gap: 4px; min-inline-size: 0; }
+.my-word { font-weight: 750; overflow-wrap: anywhere; text-align: start; }
+.lib-item.sentence .my-word { font-weight: 650; max-inline-size: 70ch; }
+.lib-ar { color: var(--ink); max-inline-size: 70ch; line-height: 1.7; }
+.lib-ar.pending { color: var(--muted); font-size: 14px; }
+.lib-meta { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 4px 10px; color: var(--muted); font-size: 13px; }
+.lib-badge { display: inline-flex; align-items: center; gap: 4px; color: var(--good); font-weight: 700; }
+.lib-badge .ico { inline-size: 15px; block-size: 15px; }
+.lib-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.lib-actions .word-remove { margin-inline-start: auto; }
+.lib-action .ico { inline-size: 16px; block-size: 16px; }
+.lib-words { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 14px; }
+.lib-words bdi { font-weight: 700; }
+.lib-words span { color: var(--muted); }
+.lib-context { margin-block-start: 4px; padding-inline-start: 12px; border-inline-start: 3px solid var(--line); font-size: 14px; line-height: 1.6; }
+.lib-context small { color: var(--muted); }

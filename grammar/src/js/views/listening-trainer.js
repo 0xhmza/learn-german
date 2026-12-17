@@ -9,7 +9,7 @@ import { icons } from '../components/icons.js';
 import { resumeCard } from '../components/widgets.js';
 import { stopFor } from '../components/stops.js';
 import { currentLevel } from '../engine/areas.js';
-import { wordList } from '../engine/words.js';
+import { library } from '../engine/words.js';
 import { award as awardEvent } from '../engine/gamification.js';
 import * as L from '../engine/listening-trainer.js';
 import { speak, speakLines, playRecording, stopAudio, germanVoices, chooseVoice, speechAvailable, onVoicesChanged } from '../components/speech.js';
@@ -483,7 +483,7 @@ function renderKarten(app) {
   if (!item) {
     const ls = listening(app);
     const upcoming = L.nextDueDay(ls, app.day());
-    const words = wordList(app.state).length;
+    const words = library(app.state, 'words').length;
     return `<section class="panel lis-task lis-empty">
       <span class="empty-icon" aria-hidden="true">${icons.cards}</span>
       <div><h2>${t('lisCardsNone')}</h2><p>${t('lisCardsHow')}</p>
@@ -880,7 +880,7 @@ export const actions = {
   'lis-add-words'(app) {
     let added = 0;
     app.store.update(state => {
-      for (const [word] of wordList(state)) if (L.addCard(state.listenTrainer, word, app.day())) added += 1;
+      for (const { text } of library(state, 'words')) if (L.addCard(state.listenTrainer, text, app.day())) added += 1;
     });
     app.notify(t('lisWordsAdded', num(added)));
     if (live) live.item = null;

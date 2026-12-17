@@ -5,7 +5,7 @@ import { nextLesson, runStars } from './progress.js';
 import { checkBadges, QUESTION_XP, XP, DAILY_GOALS } from './gamification.js';
 import { isRunValid } from './runs.js';
 import { examChoices, examResult, isListening, isMatching, lastReadingResult } from './model-exams.js';
-import { normalizeWords } from './words.js';
+import { normalizeWordMeta, normalizeWords } from './words.js';
 import { normalizeLast, DEFAULT_LEVEL, LEVELS } from './areas.js';
 import { normalizeWriting } from './writing.js';
 import { normalizeListening } from './listening.js';
@@ -44,6 +44,7 @@ export function defaultState(day) {
     listenTrainer: defaultTrainer(),
     flash: defaultFlash(),
     words: {},
+    wordMeta: {},
     last: {},
     lastByLevel: {},
     lastRun: null,
@@ -99,6 +100,7 @@ export function normalizeState(raw, ctx, day) {
   if (settings.roadmap === 'telc') state.settings.roadmap = 'telc';
   state.settings.hideCompleted = settings.hideCompleted === true;
   state.words = normalizeWords(raw.words, isDay);
+  state.wordMeta = normalizeWordMeta(raw.wordMeta, state.words, isDay);
   state.last = normalizeLast(raw.last, isDay);
   for (const level of LEVELS) {
     if (level === DEFAULT_LEVEL) continue;

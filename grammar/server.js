@@ -8,6 +8,7 @@ import { gzip, constants } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { assembleContent, SAMPLE_AUDIO_URL, sampleAudioFile } from './scripts/assemble-content.js';
+import { readTranslations } from './scripts/translation-files.js';
 import { createListeningApi, isLocalListeningRequest, streamListeningAudio } from './listening-library.js';
 import { readSeriesPack, seriesDirectory } from './scripts/series-pack.js';
 import { validateExamArchive } from './scripts/validate-model-tests.js';
@@ -97,6 +98,7 @@ export function createApp({ dist = false, listeningMediaRoots = defaultMediaRoot
         if (!info?.isFile()) return send(404, 'Not found');
         return await streamListeningAudio(req, res, file);
       }
+      if (!dist && pathname === '/translations.json') return send(200, JSON.stringify(await readTranslations()), types['.json']);
       if (!dist && pathname === '/content.json') {
         const local = isLocalListeningRequest(req);
         const [original, listeningSeries] = await Promise.all([

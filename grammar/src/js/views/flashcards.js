@@ -9,6 +9,7 @@ import { currentLevel } from '../engine/areas.js';
 import { award as awardEvent } from '../engine/gamification.js';
 import { rememberMistake } from '../engine/mistakes.js';
 import * as F from '../engine/flashcards.js';
+import { LIBRARY_DECK, libraryDeck } from '../engine/words.js';
 import { speak, stopAudio, chooseVoice, germanVoices } from '../components/speech.js';
 import { listingStatus } from '../components/listing.js';
 
@@ -20,8 +21,17 @@ const pref = { mode: 'flip' };
 
 const flash = app => app.ctx.flash;
 const decksForLevel = app => flash(app).decks.filter(deck => deck.level === currentLevel(app.state));
+const LIBRARY_TITLE = { de: 'Meine Wörter und Sätze', ar: 'كلماتي وجملي' };
+// The learner's own words and sentences (#vokabeln/karten) are a deck too.
+const isLibrary = deck => deck?.id === LIBRARY_DECK;
+const deckById = (app, id) => (id === LIBRARY_DECK
+  ? libraryDeck(app.state, app.translator?.translate ?? (() => null), LIBRARY_TITLE)
+  : flash(app).byId.get(id));
+// Learned entries are left out unless the learner practises everything.
+const dueDeck = deck => (isLibrary(deck) ? { ...deck, cards: deck.cards.filter(card => !card.learned) } : deck);
 const currentDeck = (app, key) => {
-  const deck = flash(app).byId.get(key);
+  const deck = deckById(app, key);
+  if (isLibrary(deck)) return deck;
   return deck?.level === currentLevel(app.state) ? deck : null;
 };
 const lang = () => getLang();
@@ -36,8 +46,8 @@ export function title(app, route) {
 }
 
 // German text with the article coloured by gender.
-function german(text) {
-  const article = F.articleOf(text);
+function german(text, sentence = false) {
+  const article = sentence ? null : F.articleOf(text);
   if (!article) return `<bdi lang="de" dir="ltr">${esc(text)}</bdi>`;
   return `<bdi lang="de" dir="ltr"><span class="fc-art fc-${article}">${esc(text.slice(0, article.length))}</span>${esc(text.slice(article.length))}</bdi>`;
 }
@@ -108,12 +118,12 @@ function deckPage(app, deck) {
   const day = app.day();
   const stats = F.deckStats(app.state, deck, day);
   const mode = modeAvailable(deck, pref.mode) ? pref.mode : 'flip';
-  const studyCount = F.queue(app.state, [deck], day, { newLimit: 12, limit: 25 }).length;
+  const studyCount = F.queue(app.state, [dueDeck(deck)], day, { newLimit: 12, limit: 25 }).length;
   const settings = app.state.flash;
   const card = c => {
     const record = F.recordOf(app.state, c);
     const box = record?.box || 0;
-    const front = deck.kind === 'grammar' ? prose(c[lang()] || c.de) : german(c.de);
+    const front = deck.kind === 'grammar' ? prose(c[lang()] || c.de) : german(c.de, c.sentence);
     const back = deck.kind === 'grammar' ? prose(c.answer[lang()] || c.answer.de) : `<span lang="ar" dir="rtl">${esc(c.ar)}</span>`;
     return `<li class="fc-mini ${record && record.due <= day ? 'due' : ''}">
       <span class="fc-mini-front">${front}</span><span class="fc-mini-back">${back}</span>
@@ -121,7 +131,7 @@ function deckPage(app, deck) {
       ${deck.kind === 'grammar' ? '' : `<button type="button" class="icon-btn fc-say-mini" data-action="fc-say" data-say="${esc(c.de)}" aria-label="${esc(t('fcListen', c.de))}">${icons.play}</button>`}
     </li>`;
   };
-  return `${crumbs([['karten', t('fcTitle')], [null, esc(titleOf(deck))]])}
+  return `${crumbs([isLibrary(deck) ? ['vokabeln', t('navVocab')] : ['karten', t('fcTitle')], [null, esc(titleOf(deck))]])}
     <section class="fc-deck-head tone-${deck.tone}">
       <span class="fc-deck-emoji" aria-hidden="true">${esc(deck.emoji)}</span>
       <div class="fc-deck-copy"><p class="fc-chips"><span class="fc-chip">${kindName(deck.kind)}</span></p>
@@ -143,7 +153,7 @@ function deckPage(app, deck) {
       </div>
       <div class="actions fc-start">
         ${studyCount ? button('fc-start', `${icons.play}<span>${t('fcStart', num(studyCount))}</span>`, 'primary fc-cta') : `<span class="fc-done-today">${icons.check}${t('fcDeckDone')}</span>`}
-        ${button('fc-start-all', t('fcStartAll', num(stats.total)), studyCount ? 'secondary' : 'primary')}
+        ${deck.cards.length ? button('fc-start-all', t('fcStartAll', num(stats.total)), studyCount ? 'secondary' : 'primary') : ''}
       </div>
       <p class="fc-hint">${t('fcKeys')}</p>
     </section>
@@ -168,7 +178,7 @@ function open(app, cards, options, opener = session?.opener) {
   if (!cards.length) return;
   makeSession(app, app.route, cards, options);
   session.opener = opener;
-  if (options.deck) app.store.update(state => { state.flash.lastDeck = options.deck.id; });
+  if (options.deck && !isLibrary(options.deck)) app.store.update(state => { state.flash.lastDeck = options.deck.id; });
   app.rerender({ keepScroll: true });
 }
 
@@ -179,9 +189,9 @@ function prepare(app) {
   session.answered = null;
   session.typed = '';
   if (!card) return;
-  const deck = flash(app).byId.get(card.deck);
-  session.cardMode = session.mode === 'quiz' && F.supportsQuiz(deck) ? 'quiz' : session.mode === 'type' && F.supportsTyping(deck) ? 'type' : 'flip';
-  if (session.cardMode === 'quiz') session.options = F.quizOptions(app.ctx, card, Math.random, app.state.flash.dir === 'de' ? 'ar' : 'de');
+  const deck = deckById(app, card.deck);
+  session.cardMode = session.mode === 'quiz' && F.supportsQuiz(deck) ? 'quiz' : session.mode === 'type' && F.supportsTyping(deck) && !card.sentence ? 'type' : 'flip';
+  if (session.cardMode === 'quiz') session.options = F.quizOptions(app.ctx, card, Math.random, app.state.flash.dir === 'de' ? 'ar' : 'de', deck);
 }
 
 function close(app) {
@@ -198,7 +208,7 @@ function close(app) {
 }
 
 function face(app, card, side) {
-  const deck = flash(app).byId.get(card.deck);
+  const deck = deckById(app, card.deck);
   // Typing always asks for the German word, so the Arabic side comes first.
   const dir = session?.cardMode === 'type' ? 'ar' : app.state.flash.dir;
   const sayBtn = text => `<button type="button" class="fc-say" data-action="fc-say" data-say="${esc(text)}" aria-label="${esc(t('fcListen', text))}">${icons.play}</button>`;
@@ -207,12 +217,12 @@ function face(app, card, side) {
       ? `<span class="fc-kind-label">${kindName('grammar')}</span><p class="fc-prompt">${prose(card[lang()] || card.de)}</p>`
       : `<span class="fc-kind-label">${t('fcAnswer')}</span><p class="fc-answer">${prose(card.answer[lang()] || card.answer.de)}</p>`;
   }
-  const germanSide = `<span class="fc-kind-label">${kindName(deck.kind)}</span><p class="fc-word">${german(card.de)}</p>${sayBtn(card.de)}`;
-  const arabicSide = `<span class="fc-kind-label">${t('fcMeaning')}</span><p class="fc-meaning" lang="ar" dir="rtl">${esc(card.ar)}</p>`;
+  const germanSide = `<span class="fc-kind-label">${kindName(deck.kind)}</span><p class="fc-word${card.sentence ? ' long' : ''}">${german(card.de, card.sentence)}</p>${sayBtn(card.de)}`;
+  const arabicSide = `<span class="fc-kind-label">${t('fcMeaning')}</span><p class="fc-meaning${card.sentence ? ' long' : ''}" lang="ar" dir="rtl">${esc(card.ar)}</p>`;
   const details = `${card.extra && card.extra !== '—' ? `<p class="fc-extra">${deck.kind === 'vocab' && F.articleOf(card.de) ? `${t('fcPlural')} ` : ''}${german(card.extra)}</p>` : ''}
-    ${card.example ? `<p class="fc-example" lang="de" dir="ltr">${esc(card.example)} ${sayBtn(card.example)}</p>` : ''}`;
+    ${card.example ? `<p class="fc-example" lang="de" dir="ltr">${esc(card.example)} ${sayBtn(card.example)}</p>` : ''}${card.exampleAr && card.exampleAr !== card.ar ? `<p class="fc-example" lang="ar" dir="rtl">${esc(card.exampleAr)}</p>` : ''}`;
   if (side === 'front') return dir === 'de' ? germanSide : arabicSide;
-  return dir === 'de' ? `${arabicSide}${details}` : `<span class="fc-kind-label">${kindName(deck.kind)}</span><p class="fc-word">${german(card.de)}</p>${sayBtn(card.de)}${details}`;
+  return dir === 'de' ? `${arabicSide}${details}` : `<span class="fc-kind-label">${kindName(deck.kind)}</span><p class="fc-word${card.sentence ? ' long' : ''}">${german(card.de, card.sentence)}</p>${sayBtn(card.de)}${details}`;
 }
 
 function gradeBar(app, card) {
@@ -227,7 +237,7 @@ function quizBody(app, card) {
   return `<div class="fc-quiz" role="group" aria-label="${esc(t('fcChoose'))}">${session.options.map((option, i) => {
     const state = session.answered ? (option === card ? 'right' : option.id === session.answered ? 'wrong' : '') : '';
     return `<button type="button" class="fc-choice ${state}" data-action="fc-choose" data-card="${esc(option.id)}" ${session.answered ? 'disabled' : ''}
-      ${field === 'ar' ? 'lang="ar" dir="rtl"' : 'lang="de" dir="ltr"'}><kbd aria-hidden="true">${i + 1}</kbd><span>${field === 'ar' ? esc(option.ar) : german(option.de)}</span></button>`;
+      ${field === 'ar' ? 'lang="ar" dir="rtl"' : 'lang="de" dir="ltr"'}><kbd aria-hidden="true">${i + 1}</kbd><span>${field === 'ar' ? esc(option.ar) : german(option.de, option.sentence)}</span></button>`;
   }).join('')}</div>`;
 }
 
@@ -236,7 +246,7 @@ function typeBody(card) {
   return `<form class="fc-type" data-fc-type>
     <label for="fc-typed">${t('fcTypeLabel')}</label>
     <input id="fc-typed" name="answer" lang="de" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(session.typed || '')}" ${result ? 'readonly' : ''}>
-    ${result ? `<p class="fc-type-result ${result.correct ? 'good' : 'bad'}" role="status">${result.correct ? t('fcRight') : t('fcTypeReasons')[result.reason]} · ${german(card.de)}</p>`
+    ${result ? `<p class="fc-type-result ${result.correct ? 'good' : 'bad'}" role="status">${result.correct ? t('fcRight') : t('fcTypeReasons')[result.reason]} · ${german(card.de, card.sentence)}</p>`
       : `<div class="fc-keys">${['ä', 'ö', 'ü', 'ß'].map(ch => `<button type="button" class="fc-key" data-action="fc-char" data-char="${ch}" lang="de">${ch}</button>`).join('')}</div>
          <button type="submit" class="btn primary">${t('fcCheck')}</button>`}
   </form>`;
@@ -245,7 +255,7 @@ function typeBody(card) {
 function sessionMarkup(app) {
   if (session.done) return summary(app);
   const card = session.cards[session.index];
-  const deck = flash(app).byId.get(card.deck);
+  const deck = deckById(app, card.deck);
   const total = session.cards.length;
   const position = session.index + 1;
   const mode = session.cardMode;
@@ -285,7 +295,7 @@ function summary(app) {
   const known = counts.good + counts.easy;
   const percent = Math.round(known / Math.max(1, total) * 100);
   const confetti = reduce(app) ? '' : `<div class="fc-confetti" aria-hidden="true">${Array.from({ length: 28 }, (_, i) => `<i style="--x:${(i * 37) % 100};--d:${(i % 7) * 0.12}s;--r:${(i * 53) % 360}deg;--c:${i % 5}"></i>`).join('')}</div>`;
-  const deck = flash(app).byId.get(session.deck);
+  const deck = deckById(app, session.deck);
   const nextDeck = deck && flash(app).decks.filter(other => other.level === deck.level && other.id !== deck.id).find(other => F.deckStats(app.state, other, app.day()).fresh > 0);
   return `<dialog class="fc-session fc-summary" aria-labelledby="fc-summary-title">
     ${confetti}
@@ -297,14 +307,16 @@ function summary(app) {
       <div class="actions">
         ${session.wrong.length ? button('fc-retry', t('fcRetry', num(session.wrong.length)), 'primary') : ''}
         ${nextDeck ? link(`karten/${nextDeck.id}`, `${esc(nextDeck.emoji)} ${t('fcNextDeck')}`, session.wrong.length ? 'secondary' : 'primary') : ''}
-        ${button('fc-close', t('fcBackToDecks'), 'secondary')}
+        ${button('fc-close', t(isLibrary(deck) ? 'libBack' : 'fcBackToDecks'), 'secondary')}
       </div>
     </div>
   </dialog>`;
 }
 
 function logFlash(app, state, card, correct, actual, options) {
-  const deck = flash(app).byId.get(card.deck);
+  const deck = deckById(app, card.deck);
+  // Translations of saved texts are shown only in their own section.
+  if (isLibrary(deck)) return;
   const mode = session.cardMode;
   const front = mode === 'type' ? 'ar' : state.flash.dir;
   const back = front === 'de' ? 'ar' : 'de';
@@ -394,6 +406,13 @@ function check(app, typed) {
   say(app, card.de);
 }
 
+// Before the translations are loaded, or with nothing to practise.
+function libraryEmpty(app) {
+  return `${crumbs([['vokabeln', t('navVocab')], [null, t('fcTitle')]])}
+    <section class="panel"><h1>${t('libCards')}</h1><p role="status">${app.translator ? t('libNoCards') : app.translationsFailed ? t('libLoadFailed') : t('libLoading')}</p>
+      <div class="actions">${link('vokabeln', t('libBack'), 'secondary')}</div></section>`;
+}
+
 export function render(app, route) {
   if (session && (session.route !== route.hash || session.level !== currentLevel(app.state))) {
     stopAudio();
@@ -405,7 +424,7 @@ export function render(app, route) {
     const cards = todayCards(app);
     if (cards.length) makeSession(app, route, cards, { title: t('fcTodayTitle') });
   }
-  const page = deck ? deckPage(app, deck) : hubPage(app);
+  const page = isLibrary(deck) && !deck.cards.length ? libraryEmpty(app) : deck ? deckPage(app, deck) : hubPage(app);
   return `<div class="fc-page"${session ? ' inert' : ''}>${page}</div>${session ? sessionMarkup(app) : ''}`;
 }
 
@@ -419,15 +438,15 @@ export const actions = {
   },
   'fc-today'(app) { open(app, todayCards(app), { title: t('fcTodayTitle'), mode: 'flip' }, 'fc-today'); },
   'fc-start'(app) {
-    const deck = flash(app).byId.get(app.route.key);
-    open(app, F.queue(app.state, [deck], app.day(), { newLimit: 12, limit: 25 }), { title: titleOf(deck), deck, mode: pref.mode }, 'fc-start');
+    const deck = deckById(app, app.route.key);
+    open(app, F.queue(app.state, [dueDeck(deck)], app.day(), { newLimit: 12, limit: 25 }), { title: titleOf(deck), deck, mode: pref.mode }, 'fc-start');
   },
   'fc-start-all'(app) {
-    const deck = flash(app).byId.get(app.route.key);
+    const deck = deckById(app, app.route.key);
     open(app, [...deck.cards].sort(() => Math.random() - 0.5), { title: titleOf(deck), deck, mode: pref.mode }, 'fc-start-all');
   },
   'fc-retry'(app) {
-    const deck = flash(app).byId.get(session.deck);
+    const deck = deckById(app, session.deck);
     open(app, [...session.wrong], { title: session.heading, deck, mode: session.mode });
   },
   'fc-close': app => close(app),
@@ -538,7 +557,8 @@ function mountSwipe(app) {
   };
 }
 
-export function mount(app) {
+export function mount(app, root, route) {
+  if (route?.key === LIBRARY_DECK) app.loadTranslations?.();
   if (!session) return null;
   const dialog = document.querySelector('.fc-session');
   dialog.showModal();
@@ -556,7 +576,7 @@ export function mount(app) {
   if (card && !session.done && session.spoken !== session.index) {
     session.spoken = session.index;
     focusSession();
-    const deck = flash(app).byId.get(card.deck);
+    const deck = deckById(app, card.deck);
     if (app.state.flash.speak && app.state.flash.dir === 'de' && deck.kind !== 'grammar') say(app, card.de);
   }
   return () => {

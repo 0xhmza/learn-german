@@ -69,6 +69,22 @@ export function predicate(verb, tense, person) {
   }
 }
 
+// Meaning of every verb form in the trainer, for saved words.
+export function verbMeanings(verbs) {
+  const forms = new Map();
+  const add = (form, ar) => { if (form && !forms.has(form)) forms.set(form, ar); };
+  for (const verb of verbs.values()) {
+    add(verb.id, verb.meaning.ar);
+    add(verb.participle, verb.meaning.ar);
+    if (verb.prefix) continue;
+    for (let person = 0; person < 6; person++) {
+      for (const form of presentOf(verb, person)) add(form, verb.meaning.ar);
+      add(pastOf(verb, person), verb.meaning.ar);
+    }
+  }
+  return forms;
+}
+
 const capitalize = text => text[0].toLocaleUpperCase('de') + text.slice(1);
 const phrase = (parts, values) => parts.map((part, i) => part + (values[i] ?? '')).join('');
 const usesThingSubject = (verb, task) => task === 'apply' && verb.subject === 'thing';

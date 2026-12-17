@@ -3,42 +3,78 @@
 import { t, num, getLang } from '../i18n/index.js';
 import { CEFR } from '../cefr.js';
 import { islandName, lessonTitle } from '../content.js';
-import { currentLevel, levelHasContent, writingTasks, writingProgress, vocabProgress } from '../engine/areas.js';
+import { currentLevel, levelHasContent, writingTasks, writingProgress } from '../engine/areas.js';
 import { resetLesson } from '../engine/progress.js';
 import { resumeCard, levelSoonCard } from '../components/widgets.js';
 import { stopFor } from '../components/stops.js';
 import { icons } from '../components/icons.js';
 import { esc, prose, link, button, crumbs, formatDay, plainText } from '../components/html.js';
-import { wordList, removeWord } from '../engine/words.js';
+import { FILTERS, library, removeWord, setBuried, setLearned } from '../engine/words.js';
 import * as writingCourse from './writing-course.js';
 
-// The learner's saved words, newest first.
-function myWords(app) {
-  const words = wordList(app.state);
-  const list = words.length
-    ? `<ul class="my-words" data-listing ${words.length > 50 ? 'data-long-list' : ''} lang="de" dir="ltr">${words.map(([word, day]) => `<li>
-        <span class="my-word">${esc(word)}</span><small lang="${getLang()}" dir="auto">${esc(formatDay(day, 'short'))}</small>
-        <button type="button" class="icon-btn word-remove" data-action="word-remove" data-word="${esc(word)}" aria-label="${esc(t('wordRemove', word))}" title="${esc(t('wordRemove', word))}">${icons.close}</button>
-      </li>`).join('')}</ul>`
-    : `<p class="muted">${t('myWordsEmpty')}</p>`;
+// Wörter und Sätze: everything the learner saved, newest first, with its
+// translation. Learned entries stay until the learner buries them.
+let libraryFilter = 'all';
+
+function translation(app, text) {
+  if (!app.translator) return `<p class="lib-ar pending">${t(app.translationsFailed ? 'libLoadFailed' : 'libLoading')}</p>`;
+  const found = app.translator.translate(text);
+  if (!found) return `<p class="lib-ar pending">${t('libNoTranslation')}</p>`;
+  if (found.exact) return `<p class="lib-ar" lang="ar" dir="rtl">${esc(found.ar)}</p>`;
+  const words = found.words.length ? `<ul class="lib-words">${found.words.map(([word, ar]) =>
+    `<li><bdi lang="de" dir="ltr">${esc(word)}</bdi> <span lang="ar" dir="rtl">${esc(ar)}</span></li>`).join('')}</ul>` : '';
+  const context = found.context ? `<div class="lib-context"><small>${t('libContext')}</small>
+    <p lang="de" dir="ltr">${esc(found.context.de)}</p><p lang="ar" dir="rtl">${esc(found.context.ar)}</p></div>` : '';
+  return words + context;
+}
+
+function libraryItem(app, { text, day, learned, buried, word }) {
+  const lang = getLang();
+  const action = (name, label, icon = '') => `<button type="button" class="btn quiet lib-action" data-action="${name}" data-word="${esc(text)}" aria-label="${esc(`${label}: ${text}`)}">${icon}${label}</button>`;
+  return `<li class="lib-item ${learned ? 'learned' : ''} ${word ? '' : 'sentence'}">
+    <div class="lib-text"><p class="my-word" lang="de" dir="ltr">${esc(text)}</p>${translation(app, text)}</div>
+    <p class="lib-meta">${learned ? `<span class="lib-badge">${icons.check}${t('libLearnedOn', esc(formatDay(learned, 'short')))}</span>` : ''}<small lang="${lang}" dir="auto">${esc(formatDay(day, 'short'))}</small></p>
+    <div class="lib-actions">
+      ${buried ? action('word-unbury', t('libUnbury')) : learned ? `${action('word-bury', t('libBury'))}${action('word-unlearn', t('libUnlearn'))}` : action('word-learned', t('libLearned'), icons.check)}
+      <button type="button" class="icon-btn word-remove" data-action="word-remove" data-word="${esc(text)}" aria-label="${esc(t('wordRemove', text))}" title="${esc(t('wordRemove', text))}">${icons.close}</button>
+    </div></li>`;
+}
+
+function myLibrary(app) {
+  const counts = Object.fromEntries(FILTERS.map(filter => [filter, library(app.state, filter).length]));
+  const saved = counts.all + counts.buried;
+  const entries = library(app.state, libraryFilter);
+  const practice = library(app.state).filter(entry => !entry.learned).length;
   return `<section class="panel my-words-panel" aria-labelledby="my-words-title">
-      <div class="section-row"><h2 id="my-words-title" tabindex="-1">${t('myWords')} <span class="count-chip">${num(words.length)}</span></h2>
-        ${words.length ? button('words-copy', t('wordsCopy'), 'quiet') : ''}</div>
+      <div class="section-row"><h2 id="my-words-title" tabindex="-1">${t('myWords')} <span class="count-chip">${num(counts.all)}</span></h2>
+        ${saved ? button('words-copy', t('wordsCopy'), 'quiet') : ''}</div>
       <p class="muted my-words-how">${t('myWordsHow')}</p>
+      ${counts.all ? `<p class="actions lib-start">${link('vokabeln/karten', `${icons.cards}<span>${practice ? t('libPractise', num(practice)) : t('libCards')}</span>`, 'primary')}</p>` : ''}
+      ${saved ? `<div class="fc-kinds" role="group" aria-label="${esc(t('libFilter'))}">${FILTERS.map(filter =>
+        `<button type="button" class="fc-kind" data-action="lib-filter" data-filter="${filter}" aria-pressed="${filter === libraryFilter}">${t('libFilters')[filter]} <bdi>${num(counts[filter])}</bdi></button>`).join('')}</div>` : ''}
       <p class="sr-only" id="word-list-status" role="status"></p>
-      ${list}
+      ${entries.length ? `<ul class="my-words" ${entries.length > 50 ? 'data-long-list' : ''}>${entries.map(entry => libraryItem(app, entry)).join('')}</ul>`
+        : `<p class="muted">${saved ? t('libFilterEmpty')[libraryFilter] : t('myWordsEmpty')}</p>`}
     </section>`;
+}
+
+// Applies a change to one entry and keeps the keyboard focus in the list.
+function changeEntry(app, target, change, message) {
+  const items = [...document.querySelectorAll('.lib-item')];
+  const index = items.indexOf(target.closest('.lib-item'));
+  const text = target.dataset.word;
+  app.store.update(state => change(state, text));
+  app.rerender();
+  const left = [...document.querySelectorAll('.lib-item')];
+  const item = left.find(entry => entry.querySelector('[data-word]').dataset.word === text) || left[Math.min(index, left.length - 1)];
+  (item?.querySelector('button') || document.querySelector('#my-words-title'))?.focus({ preventScroll: true });
+  const status = document.querySelector('#word-list-status');
+  if (status && message) status.textContent = message;
 }
 
 export const vocab = {
   title: () => t('navVocab'),
   render(app) {
-    const { last, words } = vocabProgress(app.state);
-    const resume = last ? resumeCard({ eyebrow: t('lastWordSaved'), stop: {
-      title: `<bdi lang="de" dir="ltr">${esc(last.word)}</bdi>`,
-      meta: `${t('lastOn', formatDay(last.day, 'long'))} · ${t('wordsSavedCount', num(words))}`,
-      action: ''
-    } }) : '';
     const decks = currentLevel(app.state) === 'B2' ? app.ctx.flash.decks.filter(deck => deck.id.startsWith('b2-wortschatz-')) : [];
     const courseVocab = decks.length ? `<section class="study-followup" aria-labelledby="b2-vocab-heading"><h2 id="b2-vocab-heading">${t('b2CourseVocab')}</h2>
       <div class="archive-groups">${decks.map(deck => `<a href="#karten/${deck.id}" class="panel exam-card">
@@ -47,21 +83,28 @@ export const vocab = {
     return `<section class="area-hero sky">
       <span class="area-icon" aria-hidden="true">${icons.vocab}</span><div><h1>${t('navVocab')}</h1></div>
     </section>
-    ${courseVocab}${resume}${myWords(app)}
-    <p class="actions">${link('karten', t('fcTitle'), 'primary')}${levelHasContent(currentLevel(app.state)) ? link('cards', t(decks.length ? 'cardsTitle' : 'vocabBridge'), 'secondary') : ''}</p>`;
+    ${myLibrary(app)}${courseVocab}
+    <p class="actions">${link('karten', t('fcTitle'), 'secondary')}${levelHasContent(currentLevel(app.state)) ? link('cards', t(decks.length ? 'cardsTitle' : 'vocabBridge'), 'secondary') : ''}</p>`;
   },
+  mount(app) { app.loadTranslations?.(); },
   actions: {
-    'word-remove'(app, target) {
-      const word = target.dataset.word;
-      if (!window.confirm(t('wordRemoveConfirm', word))) return;
-      const index = [...document.querySelectorAll('.word-remove')].indexOf(target);
-      app.store.update(state => removeWord(state, word));
+    'lib-filter'(app, target) {
+      libraryFilter = target.dataset.filter;
       app.rerender();
-      const remaining = document.querySelectorAll('.word-remove');
-      (remaining[Math.min(index, remaining.length - 1)] || document.querySelector('#my-words-title'))?.focus();
+      document.querySelector(`[data-filter="${libraryFilter}"]`)?.focus({ preventScroll: true });
+    },
+    'word-learned': (app, target) => changeEntry(app, target, (state, text) => setLearned(state, text, app.day()), t('libMarked')),
+    'word-unlearn': (app, target) => changeEntry(app, target, (state, text) => setLearned(state, text, null)),
+    'word-bury': (app, target) => changeEntry(app, target, (state, text) => setBuried(state, text, true), t('libBuried')),
+    'word-unbury': (app, target) => changeEntry(app, target, (state, text) => setBuried(state, text, false), t('libUnburied')),
+    'word-remove'(app, target) {
+      if (window.confirm(t('wordRemoveConfirm', target.dataset.word))) changeEntry(app, target, removeWord);
     },
     async 'words-copy'(app, target) {
-      const text = wordList(app.state).map(([word]) => word).join('\n');
+      const text = library(app.state, libraryFilter).map(entry => {
+        const found = app.translator?.translate(entry.text);
+        return found?.exact ? `${entry.text}\t${found.ar}` : entry.text;
+      }).join('\n');
       let message;
       try {
         await navigator.clipboard.writeText(text);

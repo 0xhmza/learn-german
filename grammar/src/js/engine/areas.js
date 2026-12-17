@@ -2,7 +2,7 @@
 // writing, exams): progress per area for the current level, and where the
 // learner stopped last time in each area.
 import { isScorable, lastReadingResult } from './model-exams.js';
-import { wordList } from './words.js';
+import { library } from './words.js';
 import { CEFR } from '../cefr.js';
 import { inFilter } from '../content.js';
 
@@ -106,7 +106,7 @@ export function testsProgress(ctx, state) {
 }
 
 export function vocabProgress(state) {
-  const entries = wordList(state);
-  const [word, day] = entries[0] || [];
-  return { words: entries.length, last: word ? { word, day } : null };
+  const entries = library(state);
+  const [last] = entries;
+  return { words: entries.length, last: last ? { word: last.text, day: last.day } : null };
 }

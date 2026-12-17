@@ -1,3 +1,4 @@
+import { hasWord } from '../engine/words.js';
 import { t, num, getLang } from '../i18n/index.js';
 import { lessonTitle } from '../content.js';
 import { button, esc, de, prose, link, crumbs } from '../components/html.js';
@@ -73,7 +74,7 @@ function showGloss(target, app) {
   meaning.dir = 'rtl';
   meaning.textContent = target.dataset.gloss;
   const save = document.querySelector('#gloss-save');
-  const saved = Boolean(app.state.words[target.textContent]);
+  const saved = hasWord(app.state, target.textContent);
   save.hidden = false;
   save.dataset.word = target.textContent;
   save.disabled = saved;

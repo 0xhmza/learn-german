@@ -3,7 +3,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { setLang } from '../src/js/i18n/index.js';
 import { parse } from '../src/js/router.js';
-import { cleanWord, addWord, removeWord, wordList, MAX_WORDS } from '../src/js/engine/words.js';
+import { cleanWord, cleanText, addWord, removeWord, wordList, library, libraryDeck, metaOf, setLearned, setBuried, MAX_WORDS } from '../src/js/engine/words.js';
+import { buildTranslator } from '../src/js/engine/translate.js';
+import { verbMeanings } from '../src/js/engine/verb-gym.js';
+import * as F from '../src/js/engine/flashcards.js';
+import * as flashcards from '../src/js/views/flashcards.js';
+import { missingTranslations } from '../scripts/translations.js';
 import { normalizeState, exportBackup, importBackup } from '../src/js/engine/migrate.js';
 import { vocab } from '../src/js/views/sections.js';
 import * as sprachbausteine from '../src/js/views/sprachbausteine.js';
@@ -39,7 +44,7 @@ test('words are added once, removed, listed newest first and capped', () => {
   assert.deepEqual(wordList(state).map(([word]) => word), ['Laden', 'Ausweis', 'Umzug']);
   removeWord(state, 'Ausweis');
   assert.deepEqual(Object.keys(state.words), ['Umzug', 'Laden']);
-  assert.equal(addWord(state, 'zwei Wörter', day), null);
+  assert.equal(addWord(state, 'نص عربي', day), null);
   for (let i = 0; i < MAX_WORDS + 5; i++) addWord(state, `Wort${'abcdefghij'[i % 10]}${i}`.replace(/\d/g, d => 'klmnopqrst'[d]), day);
   assert.equal(Object.keys(state.words).length, MAX_WORDS);
   assert.equal(state.words.Umzug, undefined, 'the oldest words go first');
@@ -50,7 +55,7 @@ test('the word list survives saving, loading and backups, and bad entries are dr
   const state = freshState(ctx, day);
   addWord(state, 'Gebäudes', day);
   const raw = JSON.parse(JSON.stringify(state));
-  raw.words['zwei Wörter'] = day;
+  raw.words[' zwei Wörter,'] = day;
   raw.words.Laden = 'gestern';
   raw.words['المبنى'] = day;
   const loaded = normalizeState(raw, ctx, day);
@@ -61,7 +66,7 @@ test('the word list survives saving, loading and backups, and bad entries are dr
 });
 
 for (const lang of ['de', 'ar']) {
-  test(`Meine Wörter lists saved words as German text (${lang})`, () => {
+  test(`the library lists saved words as German text (${lang})`, () => {
     setLang(lang);
     const ctx = context();
     const state = freshState(ctx, day);
@@ -69,11 +74,95 @@ for (const lang of ['de', 'ar']) {
     assert.match(vocab.render(app), /class="muted">[^<]+<\/p>\s*<\/section>/, 'empty list message');
     addWord(state, 'Gebäudes', day);
     const html = vocab.render(app);
-    assert.match(html, /<ul class="my-words"[^>]*lang="de" dir="ltr">/);
+    assert.match(html, /<p class="my-word" lang="de" dir="ltr">Gebäudes<\/p>/);
     assert.match(html, /data-action="word-remove" data-word="Gebäudes"/);
     assert.match(html, /data-action="words-copy"/);
   });
 }
+
+test('any selected text is saved on one line with balanced punctuation', () => {
+  assert.equal(cleanText('Der Eingang des\n  Gebäudes ist zu.'), 'Der Eingang des Gebäudes ist zu.');
+  assert.equal(cleanText(', wenn wir Zeit haben –'), 'wenn wir Zeit haben');
+  assert.equal(cleanText('„Komm doch mit!“'), '„Komm doch mit!“');
+  assert.equal(cleanText('„Komm doch mit!'), 'Komm doch mit!');
+  assert.equal(cleanText('sagte sie“'), 'sagte sie');
+  assert.equal(cleanText('ein Platz (mit Dach)'), 'ein Platz (mit Dach)');
+  assert.equal(cleanText('19 % Mehrwertsteuer'), '19 % Mehrwertsteuer');
+  assert.equal(cleanText('Umzug.'), 'Umzug');
+  assert.equal(cleanText('Das heißt: المبنى'), null);
+  assert.equal(cleanText('1 2 3'), null);
+  assert.equal(cleanText('Wort '.repeat(200)), null);
+  for (const text of ['„Ja“, sagte er.', 'Wie geht’s?', '(a) Er kommt, (b) er geht']) assert.equal(cleanText(cleanText(text)), cleanText(text));
+});
+
+test('learned entries stay until they are buried, and can be dug up again', () => {
+  const ctx = context();
+  const state = freshState(ctx, day);
+  for (const text of ['Umzug', 'Wir ziehen um.', 'Laden']) addWord(state, text, day);
+  const texts = filter => library(state, filter).map(entry => entry.text);
+  assert.deepEqual(texts('sentences'), ['Wir ziehen um.']);
+  setLearned(state, 'Umzug', day);
+  assert.deepEqual(texts('learned'), ['Umzug']);
+  assert.equal(texts('all').length, 3, 'learned entries are kept');
+  setBuried(state, 'Umzug', true);
+  assert.deepEqual(texts('all'), ['Laden', 'Wir ziehen um.']);
+  assert.deepEqual(texts('buried'), ['Umzug']);
+  const loaded = normalizeState(JSON.parse(JSON.stringify(state)), ctx, day);
+  assert.deepEqual(loaded.wordMeta, { Umzug: { learned: day, buried: true } });
+  setBuried(state, 'Umzug', false);
+  assert.deepEqual(texts('learned'), ['Umzug']);
+  removeWord(state, 'Umzug');
+  assert.deepEqual(state.wordMeta, {});
+});
+
+test('translations cover whole sentences, several sentences and pieces of one', () => {
+  const ctx = context();
+  const { translate } = buildTranslator({
+    texts: { 'Der Eingang des Gebäudes ist zu.': 'مدخل المبنى مغلق.', 'Wir warten draußen.': 'ننتظر في الخارج.' },
+    words: { Eingang: 'مدخل', des: 'أداة', Gebäudes: 'مبنى' }
+  }, verbMeanings(ctx.verbs));
+  assert.deepEqual(translate('Eingang'), { ar: 'مدخل', exact: true });
+  assert.equal(translate('Der Eingang des Gebäudes ist zu').ar, 'مدخل المبنى مغلق.');
+  assert.equal(translate('Der Eingang des Gebäudes ist zu. Wir warten draußen.').ar, 'مدخل المبنى مغلق. ننتظر في الخارج.');
+  const part = translate('Eingang des Gebäudes');
+  assert.equal(part.exact, false);
+  assert.equal(part.context.ar, 'مدخل المبنى مغلق.');
+  assert.deepEqual(part.words.map(([word]) => word), ['Eingang', 'des', 'Gebäudes']);
+  assert.equal(translate('gegangen').ar, translate('gehen').ar, 'verb forms have the meaning of the verb');
+  assert.equal(translate('Xyzzy'), null);
+});
+
+test('the library is a flashcard deck without buried entries', () => {
+  const ctx = context();
+  const state = freshState(ctx, day);
+  const entries = ['Umzug', 'Laden', 'Ausweis', 'Wir ziehen um.', 'Schalter'];
+  for (const text of entries) addWord(state, text, day);
+  setLearned(state, 'Laden', day);
+  setLearned(state, 'Ausweis', day);
+  setBuried(state, 'Ausweis', true);
+  const { translate } = buildTranslator({ texts: { 'Wir ziehen um.': 'ننتقل.' }, words: { Umzug: 'انتقال', Laden: 'متجر', Ausweis: 'هوية', Schalter: 'شباك' } });
+  const deck = libraryDeck(state, translate, { de: 'x', ar: 'x' });
+  assert.deepEqual(deck.cards.map(card => card.de), ['Schalter', 'Wir ziehen um.', 'Laden', 'Umzug']);
+  F.grade(state, deck.cards[0], 'good', day);
+  assert.equal(metaOf(state, 'Schalter').card.box, 1);
+  assert.equal(F.deckStats(state, deck, day).learned, 1);
+  assert.deepEqual(normalizeState(JSON.parse(JSON.stringify(state)), ctx, day).wordMeta, state.wordMeta);
+  const route = parse('#vokabeln/karten', ctx);
+  assert.deepEqual(route, { view: 'flashcards', key: 'library', hash: 'vokabeln/karten', tab: 'vocab' });
+  for (const lang of ['ar', 'de']) {
+    setLang(lang);
+    const app = { ...fakeApp(ctx, state), state, route, translator: { translate }, reduceMotion: () => true, rerender() { this.html = flashcards.render(this, route); } };
+    assert.match(flashcards.render(app, route), /data-action="fc-start"/);
+    assert.ok(!/undefined|NaN/.test(flashcards.render(app, route)));
+    assert.match(flashcards.render({ ...app, translator: null }, route), /role="status"/);
+  }
+});
+
+test('every German text that can be selected has an Arabic translation', async () => {
+  const { texts, words } = await missingTranslations();
+  assert.deepEqual(texts.slice(0, 5), [], `${texts.length} texts without a translation; see README, "Translations"`);
+  assert.deepEqual(words.slice(0, 5), [], `${words.length} words without a translation`);
+});
 
 test('Sprachbausteine part 1 has a dropdown in every gap, part 2 drop gaps and a word list', () => {
   setLang('de');

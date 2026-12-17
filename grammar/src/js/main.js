@@ -9,7 +9,9 @@ import { award } from './engine/gamification.js';
 import { renderHud } from './components/hud.js';
 import { icons, logo } from './components/icons.js';
 import { mountWordPicker } from './components/wordpick.js';
-import { addWord } from './engine/words.js';
+import { addWord, hasWord } from './engine/words.js';
+import { buildTranslator } from './engine/translate.js';
+import { verbMeanings } from './engine/verb-gym.js';
 import { areaOf, currentLevel, examLevel, LEVELS, levelHasContent, levelStops, recordVisit } from './engine/areas.js';
 import { parseRunKey } from './engine/runs.js';
 import { levelSoonCard } from './components/widgets.js';
@@ -101,11 +103,17 @@ const themeButton = $('#theme');
 const headerLevel = $('#header-level');
 const storage = (() => { try { return window.localStorage; } catch { return null; } })();
 
-async function loadContent() {
-  const inline = document.getElementById('content-data');
+// Reads a data file: embedded in the single-file version, fetched otherwise.
+async function loadData(name) {
+  const inline = document.getElementById(`${name}-data`);
+  if (inline?.dataset.encoding === 'gzip') {
+    const bytes = Uint8Array.from(atob(inline.textContent), char => char.charCodeAt(0));
+    const json = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+    return new Response(json).json();
+  }
   if (inline) return JSON.parse(inline.textContent);
-  const response = await fetch('content.json');
-  if (!response.ok) throw new Error(`content.json: ${response.status}`);
+  const response = await fetch(`${name}.json`);
+  if (!response.ok) throw new Error(`${name}.json: ${response.status}`);
   return response.json();
 }
 
@@ -153,7 +161,7 @@ async function boot() {
   setLang(initialLang);
   let raw;
   try {
-    raw = await loadContent();
+    raw = await loadData('content');
   } catch (error) {
     applyChrome();
     content.innerHTML = `<section class="panel"><h1>${t('loadErrorTitle')}</h1><p>${prose(t('loadErrorHelp'))}</p><p><small dir="auto">${esc(error.message)}</small></p></section>`;
@@ -174,12 +182,27 @@ async function boot() {
   let picker = null;
   let view = null;
   let cleanup = null;
+  let loading = null;
 
   const app = {
     ctx,
     store,
     get state() { return store.state; },
     get route() { return route; },
+    // Translations are large, so they load when the library is opened.
+    translator: null,
+    translationsFailed: false,
+    loadTranslations() {
+      if (this.translator || loading) return;
+      loading = loadData('translations').then(data => {
+        this.translator = buildTranslator(data, verbMeanings(ctx.verbs));
+        this.translationsFailed = false;
+      }, () => { this.translationsFailed = true; }).then(() => {
+        if (route.tab === 'vocab') this.rerender();
+        // After a failure, the next visit tries again.
+        loading = this.translator ? loading : null;
+      });
+    },
     // True while the current page is redrawn in place (not navigated to).
     redrawing: false,
     day: () => today(),
@@ -295,7 +318,7 @@ async function boot() {
 
   store.subscribe(drawChrome);
 
-  // Word list: any German word on the platform can be saved.
+  // Library: any German word or sentence on the platform can be saved.
   app.notify = (text, icon = '✓') => toaster([{ icon, text, kind: 'goal' }]);
   app.saveWord = word => {
     const saved = store.update(state => addWord(state, word, today()));
@@ -304,7 +327,7 @@ async function boot() {
     return saved;
   };
   picker = mountWordPicker({
-    isSaved: word => Boolean(store.state.words[word]),
+    isSaved: word => hasWord(store.state, word),
     save: word => app.saveWord(word),
     // No lookups while a question is still open.
     blocked: el => Boolean(el.closest('.lesson-quiz') && document.querySelector('[data-check]'))

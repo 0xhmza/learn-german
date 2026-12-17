@@ -17,6 +17,7 @@
     "prepare:series": "node scripts/prepare-series-listening.js",
     "extract:legacy": "node scripts/extract-legacy.js",
     "new:lesson": "node scripts/new-lesson.js",
+    "translations": "node scripts/translations.js",
     "check:links": "node scripts/check-links.js",
     "test:visual": "node scripts/visual-check.js"
   },

@@ -141,6 +141,8 @@
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .fc-kind-label, :root:not([data-theme="light"]) .fc-answer { color: var(--fc-b); } }
 .fc-word { font: 850 clamp(28px, 5.4vw, 44px)/1.2 var(--font-de); color: var(--ink); overflow-wrap: anywhere; }
 .fc-meaning { font: 800 clamp(24px, 4.4vw, 36px)/1.5 var(--font); color: var(--ink); }
+.fc-word.long { font-size: clamp(18px, 3vw, 25px); line-height: 1.4; font-weight: 750; max-inline-size: 34ch; }
+.fc-meaning.long { font-size: clamp(17px, 2.7vw, 23px); line-height: 1.7; font-weight: 700; max-inline-size: 36ch; }
 .fc-prompt, .fc-answer { font-size: clamp(18px, 2.8vw, 23px); font-weight: 750; line-height: 1.55; max-inline-size: 34ch; }
 .fc-answer { color: var(--fc-ink, var(--brand-ink)); }
 :root[data-theme="dark"] .fc-answer { color: var(--fc-b); }

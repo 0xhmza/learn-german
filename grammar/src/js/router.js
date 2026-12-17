@@ -30,6 +30,7 @@ export function parse(hash, ctx) {
   if (view === 'grammatik' && key === 'kurzlektion' && parts.length === 3 && Object.hasOwn(ctx.examFeedback?.guides ?? {}, extra)) {
     return { view: 'grammar-guide', key: extra, hash: raw, tab: 'grammar' };
   }
+  if (view === 'vokabeln' && key === 'karten' && parts.length === 2) return { view: 'flashcards', key: 'library', hash: raw, tab: 'vocab' };
   if (!raw || extra !== undefined) return home;
   if (view === 'vokabeln' && key === undefined) return { view: 'vocab', key: null, hash: raw, tab: 'vocab' };
   if (view === 'schreiben') {

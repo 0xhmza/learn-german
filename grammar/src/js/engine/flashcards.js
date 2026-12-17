@@ -4,6 +4,7 @@
 // share their review dates (state.cards) with the lesson card page.
 import { addDays, isDay } from '../dates.js';
 import { INTERVALS } from './srs.js';
+import { metaOf, setCard } from './words.js';
 
 export const FLASH_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 export const KINDS = ['vocab', 'verbs', 'grammar', 'phrases'];
@@ -72,7 +73,7 @@ export function normalizeFlash(raw, ctx) {
 }
 
 // The saved schedule of a card, wherever it lives.
-export const recordOf = (state, card) => (card.store === 'cards' ? state.cards[card.id] : state.flash.cards[card.id]) || null;
+export const recordOf = (state, card) => (card.store === 'words' ? metaOf(state, card.id).card : card.store === 'cards' ? state.cards[card.id] : state.flash.cards[card.id]) || null;
 
 // Days until the card comes back for each grade, shown on the buttons.
 export function preview(record) {
@@ -92,7 +93,9 @@ export function grade(state, card, value, day) {
   const box = value === 'again' ? 1 : value === 'hard' ? Math.max(1, record.box || 0) : value === 'good' ? Math.min(5, (record.box || 0) + 1) : Math.min(5, (record.box || 0) + 2);
   const next = { box, due: addDays(day, days) };
   if (card.store === 'cards') state.cards[card.id] = next;
-  else {
+  else if (card.store === 'words') {
+    setCard(state, card.id, { ...next, reps: (record.reps || 0) + 1, lapses: (record.lapses || 0) + (value === 'again' && record.box ? 1 : 0) });
+  } else {
     state.flash.cards[card.id] = { ...next, reps: (record.reps || 0) + 1, lapses: (record.lapses || 0) + (value === 'again' && record.box ? 1 : 0) };
     const keys = Object.keys(state.flash.cards);
     for (const old of keys.slice(0, Math.max(0, keys.length - MAX_CARDS))) delete state.flash.cards[old];
@@ -156,11 +159,10 @@ export function cardStreak(state, day) {
 // ── Quiz and typing ─────────────────────────────────────────────────────
 
 export const supportsQuiz = deck => deck.kind !== 'grammar' && deck.cards.length >= 4;
-export const supportsTyping = deck => deck.kind === 'vocab' || deck.kind === 'verbs';
+export const supportsTyping = deck => ['vocab', 'verbs', 'library'].includes(deck.kind);
 
 // Three wrong answers from the same deck, then from the same level.
-export function quizOptions(ctx, card, rng = Math.random, field = 'ar') {
-  const deck = ctx.flash.byId.get(card.deck);
+export function quizOptions(ctx, card, rng = Math.random, field = 'ar', deck = ctx.flash.byId.get(card.deck)) {
   const pool = [...deck.cards, ...ctx.flash.decks.filter(other => other.level === deck.level && other.kind === deck.kind && other !== deck).flatMap(other => other.cards)];
   const seen = new Set([card[field]]);
   const wrong = [];
