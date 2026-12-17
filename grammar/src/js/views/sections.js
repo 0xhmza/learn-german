@@ -4,6 +4,7 @@ import { t, num, getLang } from '../i18n/index.js';
 import { CEFR } from '../cefr.js';
 import { islandName, lessonTitle } from '../content.js';
 import { currentLevel, levelHasContent, writingTasks, writingProgress } from '../engine/areas.js';
+import { isWriting } from '../engine/model-exams.js';
 import { resetLesson } from '../engine/progress.js';
 import { resumeCard, levelSoonCard } from '../components/widgets.js';
 import { stopFor } from '../components/stops.js';
@@ -150,7 +151,7 @@ function writingPage(app, route) {
       <h2 id="exam-tasks">${t('writingExamTasks')}</h2>
       <ul class="task-list" data-listing="rows">${exams.map(task => `<li class="task-row">
         <span class="task-number" aria-hidden="true">${num(task.model.number)}</span>
-        <span class="task-main"><strong>${esc(task.model.title[lang])}</strong><small>${esc(t('examModel', num(task.model.number)))}</small></span>
+        <span class="task-main"><strong>${esc(task.model.title[lang])}</strong><small>${esc(t('examModel', num(task.model.number)))}${task.model.sections.filter(isWriting).length > 1 ? ` · ${esc(t('examVersionTask', task.section.part ? 'B' : 'A'))}` : ''}</small></span>
         <span class="task-status ${task.done ? 'draft' : ''}">${task.done ? t('taskDraft') : t('topicNew')}</span>
         ${link(task.hash, t(task.done ? 'resumeWriting' : 'startHere'), task.done ? 'quiet' : 'secondary')}
       </li>`).join('')}</ul>

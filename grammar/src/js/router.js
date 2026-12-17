@@ -2,6 +2,7 @@
 // links from the original B1.1 file keep working.
 import { parseRunKey } from './engine/runs.js';
 import { cefrBySlug } from './cefr.js';
+import { TAGS, currentExamHash } from './engine/model-exams.js';
 
 // Pages of the Hörtraining (#hoertraining/<key>).
 const TRAINER = new Set(['runde', 'einstufung', 'texte', 'methode', 'diktat', 'laute', 'zahlen', 'satzende', 'alltag', 'karten']);
@@ -12,7 +13,8 @@ export function parse(hash, ctx) {
   const [view, key, extra] = parts;
   const home = { view: 'home', key: null, hash: 'home', tab: 'home' };
   if (view === 'model-exams' && parts.length <= 3) {
-    if (/^tag-(telc-official|training-book|reported)$/.test(key ?? '') && extra === undefined) return { view, key: null, tag: key.slice(4), hash: raw, tab: 'model-exams' };
+    if (ctx.examAliases?.has(key)) return parse(currentExamHash(ctx.examAliases, raw), ctx);
+    if (key?.startsWith('tag-') && TAGS.includes(key.slice(4)) && extra === undefined) return { view, key: null, tag: key.slice(4), hash: raw, tab: 'model-exams' };
     const archive = key?.startsWith('archiv-') && ctx.examArchive?.groups.has(key.slice(7)) ? key.slice(7) : null;
     if (archive && extra === undefined) return { view, key, archive, hash: raw, tab: 'model-exams' };
     const exam = ctx.modelTests.get(key);

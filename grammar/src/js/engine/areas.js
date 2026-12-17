@@ -1,7 +1,7 @@
 // The four learning areas shown on the dashboard (grammar, vocabulary,
 // writing, exams): progress per area for the current level, and where the
 // learner stopped last time in each area.
-import { isScorable, lastReadingResult } from './model-exams.js';
+import { draftOwner, isScorable, isWriting, lastReadingResult, savedDraft } from './model-exams.js';
 import { library } from './words.js';
 import { CEFR } from '../cefr.js';
 import { inFilter } from '../content.js';
@@ -22,7 +22,7 @@ export function areaOf(route) {
   if (route.view === 'writing' && route.task) return 'writing';
   if (route.view === 'listening-trainer') return route.key && !['methode', 'texte'].includes(route.key) ? 'listening' : null;
   // A part that has no task yet is not a place to come back to.
-  if (route.view === 'model-exams' && route.key && route.section) return route.placeholder ? null : route.section === 'schreiben' ? 'writing' : 'tests';
+  if (route.view === 'model-exams' && route.key && route.section) return route.placeholder ? null : route.section.startsWith('schreiben') ? 'writing' : 'tests';
   if (route.view === 'quiz') {
     if (/^write-/.test(route.key)) return 'writing';
     if (/^exam-/.test(route.key) || /^(b2-)?test$/.test(route.key)) return 'tests';
@@ -59,10 +59,10 @@ export function grammarProgress(ctx, state) {
 // Writing tasks: the writing part of every mock exam and the everyday
 // writing task of every grammar island.
 export function writingTasks(ctx, state) {
-  const exams = modelsFor(ctx, state).filter(model => model.sections.some(section => section.id === 'schreiben')).map(model => ({
-    kind: 'exam', id: model.id, model, hash: `model-exams/${model.id}/schreiben`,
-    done: Boolean(state.modelExams[model.id]?.schreiben?.writing?.trim())
-  }));
+  const exams = modelsFor(ctx, state).flatMap(model => model.sections.filter(isWriting).map(section => ({
+    kind: 'exam', id: model.id, model, section, hash: `model-exams/${model.id}/${section.id}`,
+    done: Boolean(savedDraft(state, model, section)?.writing?.trim())
+  })));
   const everyday = [];
   for (const [id, task] of Object.entries(ctx.learning.islands || {})) {
     const key = `write-${task.lesson}`;
@@ -81,29 +81,34 @@ export function writingProgress(ctx, state) {
   return { done: all.filter(task => task.done).length, total: all.length };
 }
 
-// Exam parts that can be checked (reading and Sprachbausteine).
-export function modelProgress(model, state) {
+// Every section of the given exams once. A sheet that an exam shares with the
+// archive has a single set of answers and must not count twice.
+export function examSections(models) {
+  const seen = new Set();
+  return models.flatMap(model => model.sections.flatMap(section => {
+    const key = `${draftOwner(model, section)}/${section.id}`;
+    if (seen.has(key)) return [];
+    seen.add(key);
+    return [{ model, section }];
+  }));
+}
+
+// Exam parts that can be checked (reading, Sprachbausteine, recorded listening).
+function checkedParts(sections, state) {
   let done = 0;
   let total = 0;
-  for (const section of model.sections) {
+  for (const { model, section } of sections) {
     if (!section.items.some(item => isScorable(section, item))) continue;
     total += 1;
-    const draft = state.modelExams[model.id]?.[section.id];
+    const draft = savedDraft(state, model, section);
     if (draft?.checked || draft?.previouslyChecked || lastReadingResult(section, draft)) done += 1;
   }
   return { done, total };
 }
 
-export function testsProgress(ctx, state) {
-  let done = 0;
-  let total = 0;
-  for (const model of modelsFor(ctx, state)) {
-    const progress = modelProgress(model, state);
-    done += progress.done;
-    total += progress.total;
-  }
-  return { done, total };
-}
+export const modelProgress = (model, state) => checkedParts(examSections([model]), state);
+
+export const testsProgress = (ctx, state) => checkedParts(examSections(modelsFor(ctx, state)), state);
 
 export function vocabProgress(state) {
   const entries = library(state);

@@ -3,8 +3,6 @@ import { button, crumbs, esc, link } from '../components/html.js';
 import { icons } from '../components/icons.js';
 import { archiveRoute, isListening } from '../engine/model-exams.js';
 
-export const officialB2 = 'https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/';
-export const officialB2Mock = 'https://www.telc.net/fileadmin/user_upload/mock_exams/Deutsch/telc_deutsch_b2.zip';
 const title = id => t('examPartTitle')[id];
 
 function pageUrl(page, edition) {
@@ -66,6 +64,24 @@ function archiveTabs(app, current) {
     `<a href="#${archiveRoute(id)}" ${current === id ? 'aria-current="location"' : ''}>${title(id)}</a>`).join('')}</nav>`;
 }
 
+// A scanned sheet next to its answer sheet, for the archive and for exams that
+// take a part from it.
+export function scanWorkspace(section, draft, renderItem, partial = false) {
+  return `<p class="notice">${t(partial ? 'examArchivePartialHelp' : 'examArchiveSourceHelp')}</p>
+      ${isListening(section) ? `<p class="notice">${t('examArchiveAudio')}</p>` : ''}
+      ${section.items.length ? `<div class="exam-jump">${button('exam-goto-sheet', t('examToSheet'), 'quiet')}</div>` : ''}
+      <div class="exam-workspace archive-scan-workspace ${section.items.length ? '' : 'no-sheet'}">
+        <div id="exam-task-text" tabindex="-1">${sourcePages(section.source)}</div>
+        ${section.items.length ? `<section class="panel archive-answer-sheet" id="exam-answer-sheet" tabindex="-1">
+          <h2>${t('examAnswerSheet')}</h2><p class="study-meta">${t('examWritingStorage')}</p>
+          <div class="exam-jump">${button('exam-goto-text', t('examToText'), 'quiet')}</div>
+          <div class="archive-response-list">${section.items.map(item => renderItem(section, item, draft.responses || {}, false)).join('')}</div>
+          ${button('exam-self-review', t(draft.reviewed ? 'examUndoReview' : 'examSelfReview'), draft.reviewed ? 'quiet' : 'secondary', `aria-pressed="${!!draft.reviewed}"`)}
+          ${draft.reviewed ? `<p class="study-meta" role="status">${t('examSelfReviewed')}</p>` : ''}
+        </section>` : ''}
+      </div>`;
+}
+
 export function archiveExercise(app, model, section, renderNative, renderItem) {
   const group = app.ctx.examArchive.groups.get(section.id);
   const versions = group.exercises;
@@ -85,20 +101,8 @@ export function archiveExercise(app, model, section, renderNative, renderItem) {
       ${adjacent(versions[index + 1], 'examArchiveNext')}
     </div>
     ${section.scanOnly ? `
-      <p class="notice">${t(entry.status === 'partial' ? 'examArchivePartialHelp' : 'examArchiveSourceHelp')}</p>
-      ${isListening(section) ? `<p class="notice">${t('examArchiveAudio')}</p>` : ''}
+      ${scanWorkspace(section, draft, renderItem, entry.status === 'partial')}
       ${related ? `<p>${link(`model-exams/${related.id}/${section.id}`, t('examArchiveRelated', esc(related.label)), 'quiet')}</p>` : ''}
-      ${section.items.length ? `<div class="exam-jump">${button('exam-goto-sheet', t('examToSheet'), 'quiet')}</div>` : ''}
-      <div class="exam-workspace archive-scan-workspace ${section.items.length ? '' : 'no-sheet'}">
-        <div id="exam-task-text" tabindex="-1">${sourcePages(section.source)}</div>
-        ${section.items.length ? `<section class="panel archive-answer-sheet" id="exam-answer-sheet" tabindex="-1">
-          <h2>${t('examAnswerSheet')}</h2><p class="study-meta">${t('examWritingStorage')}</p>
-          <div class="exam-jump">${button('exam-goto-text', t('examToText'), 'quiet')}</div>
-          <div class="archive-response-list">${section.items.map(item => renderItem(section, item, draft.responses || {}, false)).join('')}</div>
-          ${button('exam-self-review', t(draft.reviewed ? 'examUndoReview' : 'examSelfReview'), draft.reviewed ? 'quiet' : 'secondary', `aria-pressed="${!!draft.reviewed}"`)}
-          ${draft.reviewed ? `<p class="study-meta" role="status">${t('examSelfReviewed')}</p>` : ''}
-        </section>` : ''}
-      </div>
     ` : `${renderNative(app, model, section)}
       <details class="panel exam-source"><summary>${t('examOriginal')}</summary>${sourcePages(section.source)}</details>`}
   `;

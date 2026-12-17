@@ -9,7 +9,7 @@
 <meta name="description" content="Deutsch lernen mit Erklärungen auf Arabisch und Deutsch · تعلّم الألمانية مع شروح بالعربية والألمانية">
 <title>درب الألمانية · تعلّم الألمانية</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%234058d6'/%3E%3Cpath d='M11 30c0-5 6-5 9-8s-1-7 4-9.5' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-dasharray='0.1 6.4'/%3E%3Ccircle cx='27.5' cy='11.5' r='3.6' fill='%23ffd54a'/%3E%3Ccircle cx='11' cy='30' r='2.6' fill='%23fff'/%3E%3C/svg%3E">
-<script>(function(){var d=document.documentElement;try{var t=localStorage.getItem("gi-theme")||localStorage.getItem("deutsch-b11-theme");if(t==="dark"||t==="light")d.dataset.theme=t;if((localStorage.getItem("gi-lang")||localStorage.getItem("deutsch-b11-lang"))==="de"){d.lang="de";d.dir="ltr";}}catch(e){}})();</script>
+<script>(function(){var d=document.documentElement;try{var t=localStorage.getItem("gi-theme")||localStorage.getItem("deutsch-b11-theme");if(t==="dark"||t==="light")d.dataset.theme=t;if((localStorage.getItem("gi-lang")||localStorage.getItem("deutsch-b11-lang"))==="de"){d.lang="de";d.dir="ltr";}if(localStorage.getItem("gi-rail")==="hidden")d.dataset.rail="hidden";var w=localStorage.getItem("gi-exam-index"),s=localStorage.getItem("gi-exam-index-small");if(w)d.dataset.indexWide=w;if(s)d.dataset.indexSmall=s;}catch(e){}})();</script>
 <!-- styles -->
 <link rel="stylesheet" href="styles/tokens.css">
 <link rel="stylesheet" href="styles/base.css">
@@ -37,7 +37,7 @@
 <body>
 <a class="skip" href="#main" data-t="skip"></a>
 <div class="app">
-  <aside class="rail" data-t-aria="navLabel">
+  <aside class="rail" id="rail" data-t-aria="navLabel">
     <a href="#home" class="brand" data-t-aria="brand">
       <span class="brand-icon" data-logo></span>
       <span class="brand-text"><strong data-t="brand"></strong><small data-t="brandSub"></small></span>
@@ -47,6 +47,7 @@
   </aside>
   <div class="app-main">
     <header class="topbar">
+      <button type="button" class="icon-btn rail-toggle" id="rail-toggle" aria-controls="rail" aria-expanded="true"><span data-icon="panel"></span></button>
       <a href="#home" class="brand compact" data-t-aria="brand"><span class="brand-icon" data-logo></span><strong data-t="brand"></strong></a>
       <div class="top-tools">
         <select id="header-level" class="header-level" lang="de" dir="ltr" data-t-aria="setLevel" hidden></select>

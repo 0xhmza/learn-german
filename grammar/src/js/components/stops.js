@@ -4,6 +4,7 @@ import { t, num, getLang } from '../i18n/index.js';
 import { courseLevel, lessonTitle, islandName } from '../content.js';
 import { areaOf, currentLevel, examLevel, levelStops, modelsFor } from '../engine/areas.js';
 import { parse } from '../router.js';
+import { isWriting, partOf, savedDraft } from '../engine/model-exams.js';
 import { esc, prose, link, formatDay } from './html.js';
 
 const when = day => (day ? ` · ${t('lastOn', formatDay(day, 'long'))}` : '');
@@ -12,12 +13,11 @@ const when = day => (day ? ` · ${t('lastOn', formatDay(day, 'long'))}` : '');
 // saved work, shown without a date.
 function earlierWork(ctx, state, area) {
   for (const model of modelsFor(ctx, state)) {
-    const saved = state.modelExams[model.id] || {};
     for (const section of model.sections) {
-      const draft = saved[section.id];
+      const draft = savedDraft(state, model, section);
       if (!draft) continue;
-      const writing = section.id === 'schreiben';
-      if (area === 'writing' && writing && draft.writing?.trim()) return { hash: `model-exams/${model.id}/schreiben`, day: null };
+      const writing = isWriting(section);
+      if (area === 'writing' && writing && draft.writing?.trim()) return { hash: `model-exams/${model.id}/${section.id}`, day: null };
       if (area === 'tests' && !writing && (draft.checked || draft.reviewed || Object.keys(draft.responses || {}).length)) return { hash: `model-exams/${model.id}/${section.id}`, day: null };
     }
   }
@@ -68,7 +68,7 @@ export function stopFor(app, area) {
     const sampleTitle = { 'audio-practice': 'listeningSample', 'speaking-practice': 'speakingSample' }[route.section];
     const section = model.sections.find(part => part.id === route.section);
     const title = section?.title?.[lang] ?? (sampleTitle ? t(sampleTitle)
-      : route.section === 'sprechen' ? t('examGroupSpeak') : t('examPartTitle')[route.section]);
+      : t('examPartTitle')[section ? partOf(section) : route.section]);
     return {
       title: esc(title),
       meta: `${esc(model.archive ? model.title?.[lang] ?? t('examArchiveExercise', model.archive.label) : `${t('examModel', num(model.number))} · ${model.title[lang]}`)}${when(work.day)}`,

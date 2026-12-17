@@ -6,6 +6,7 @@
   "sections": [
     {
       "id": "lesen-1",
+      "tag": "original",
       "passage": [
         "1 · In der Gemeinde Marbach bekommen Kundinnen und Kunden beim ersten Einkauf in einem teilnehmenden Laden eine leihbare Stofftasche. Wer sie nicht mehr benötigt, gibt sie in einem beliebigen Laden des Netzwerks ab. Ein Pfand soll dafür sorgen, dass die Taschen tatsächlich zurückkommen. Die Organisatoren zählen bei jeder Rückgabe mit und möchten in einem Jahr entscheiden, ob sich das Projekt auf den Wochenmarkt ausweiten lässt.",
         "2 · Schüler aus drei Dörfern haben Verkehrsdaten gesammelt, weil es in ihrem Tal abends kaum Busverbindungen gibt. Statt eine weitere feste Linie einzurichten, testet der Landkreis nun Rufbusse. Fahrgäste buchen bis eine Stunde vorher telefonisch oder über eine App. Die Route wird aus den eingegangenen Buchungen zusammengestellt, damit leere Fahrten vermieden werden.",
@@ -35,6 +36,7 @@
     },
     {
       "id": "lesen-2",
+      "tag": "original",
       "passage": [
         "Werkzeug für alle",
         "Wer in Nordheim ein Regal anbringen oder sein Fahrrad selbst reparieren möchte, kann seit zwei Jahren Geräte in der Stadtbibliothek ausleihen. Angefangen hat das Projekt mit drei Werkzeugkoffern aus einer Nachbarschaftsinitiative. Die Bibliothek hatte damals kaum noch Platz für weitere Bücher, aber im Keller einen ungenutzten Raum. Dort richtete das Team einen Schalter für die Ausleihe ein. Inzwischen stehen etwa sechzig Geräte zur Verfügung. Die Benutzung kostet für Personen mit Bibliotheksausweis nichts extra.",
@@ -52,6 +54,7 @@
     },
     {
       "id": "lesen-3",
+      "tag": "original",
       "ads": [
         { "code": "a", "title": "Telefonsprechstunde zur Anerkennung", "text": "Haben Sie Ihren Berufsabschluss im Ausland gemacht? In einer kostenlosen Telefonsprechstunde erklären wir, welche Unterlagen Sie für das Anerkennungsverfahren brauchen." },
         { "code": "b", "title": "Offene Nähwerkstatt", "text": "Samstags reparieren Sie unter Anleitung Löcher und Risse in eigener Kleidung. Die Nähmaschinen können vor Ort benutzt werden. Bringen Sie bitte Ihr Kleidungsstück mit." },
@@ -81,6 +84,7 @@
     },
     {
       "id": "sprache-1",
+      "tag": "original",
       "passage": [
         "Guten Tag,",
         "vielen Dank für Ihre Anfrage {21} unserem neuen Werkraum. Die Arbeitsplätze, {22} Ausstattung vor Kurzem erneuert wurde, stehen unter der Woche ab 17 Uhr zur Verfügung. Damit der Raum auch für Studierende bezahlbar {23}, übernehmen mehrere Vereine einen Teil der Mietkosten.",
@@ -103,6 +107,7 @@
     },
     {
       "id": "sprache-2",
+      "tag": "original",
       "choices": { "a": "ab", "b": "allerdings", "c": "auf", "d": "dadurch", "e": "damit", "f": "davon", "g": "gegenseitig", "h": "in", "i": "nach", "j": "obwohl", "k": "seit", "l": "statt", "m": "über", "n": "um", "o": "mithilfe" },
       "passage": [
         "Leihen statt kaufen",
@@ -123,8 +128,12 @@
         { "number": 40, "answer": "a", "explain": "Ab dem nächsten Frühjahr nennt den vorgesehenen Beginn." }
       ]
     },
+    { "id": "hoeren-1", "tag": "original", "scene": "b2-hoercheck-meldungen" },
+    { "id": "hoeren-2", "tag": "original", "scene": "b2-hoercheck-interview" },
+    { "id": "hoeren-3", "tag": "original", "scene": "b2-hoercheck-durchsagen" },
     {
       "id": "schreiben",
+      "tag": "original",
       "items": [],
       "writing": {
         "intro": "Sie haben auf der Webseite der Stadt einen Platz in einem Weiterbildungskurs gebucht.",
@@ -148,6 +157,7 @@
     },
     {
       "id": "sprechen",
+      "tag": "original",
       "items": [],
       "speaking": [
         { "title": "Über eine Erfahrung sprechen", "prompt": "Berichten Sie von einer Fähigkeit, die Sie außerhalb eines Kurses gelernt haben. Erklären Sie, was Ihnen am Anfang schwerfiel und was Ihnen beim Lernen geholfen hat. Stellen Sie einander Rückfragen." },

@@ -12,7 +12,6 @@ import { libraryActions, libraryChange, libraryInput, libraryPause, libraryPlay,
 import { eachLanguage, rememberMistake } from '../engine/mistakes.js';
 import { listingStatus } from '../components/listing.js';
 import { archiveModelId, archiveRoute } from '../engine/model-exams.js';
-import { officialB2Mock } from './exam-archive.js';
 
 const base = 'hoeren';
 const checkPath = 'hoeren/check';
@@ -47,7 +46,7 @@ function officialPractice(app) {
   return `<section class="panel listening-official"><h2>${esc(h('officialB2Title'))}</h2>
     <p>${esc(h('officialB2Intro'))}</p>
     <div class="actions">${links.join('')}
-      <a href="${officialB2Mock}" class="btn ${links.length ? 'quiet' : 'secondary'}">${esc(h('officialB2Download'))}</a>
+      <a href="${app.ctx.examLevels.B2.mock}" class="btn ${links.length ? 'quiet' : 'secondary'}">${esc(h('officialB2Download'))}</a>
     </div></section>`;
 }
 

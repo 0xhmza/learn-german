@@ -609,7 +609,7 @@
             },
             {
               "number": 8,
-              "prompt": "Die Wissenschaft ist heute der Meinung dass",
+              "prompt": "Die Wissenschaft ist heute der Meinung, dass",
               "choices": {
                 "a": "alle Probleme des Schlafes gelöst sind.",
                 "b": "der Schlaf der körperlichen Erholung dient.",
@@ -1617,7 +1617,7 @@
             "intro": "Sie haben folgende E-Mail von Ihrer Freundin Sophie bekommen:",
             "greeting": "Liebe(r) …,",
             "body": [
-              "wir haben lange nichts mehr voreinander gehört. Ich hoffe, es geht dir gut. Gibt es bei dir Neuigkeiten? Ich bin nun schon seit zwei Monaten in Würzburg, und mein neuer Job gefällt mir sehr gut. In der Firma fühle ich mich wohl, mit meinen Kollegen verstehe ich mich prima und die Arbeit macht mir großen Spaß.",
+              "wir haben lange nichts mehr voneinander gehört. Ich hoffe, es geht dir gut. Gibt es bei dir Neuigkeiten? Ich bin nun schon seit zwei Monaten in Würzburg, und mein neuer Job gefällt mir sehr gut. In der Firma fühle ich mich wohl, mit meinen Kollegen verstehe ich mich prima und die Arbeit macht mir großen Spaß.",
               "Allerdings habe ich ein Problem: Außer meinen Kollegen kenne ich hier in der Stadt noch niemanden. In meiner Freizeit bin ich oft allein und weiß nicht, was ich machen soll. Wie könnte ich neue Leute kennenlernen? Hast du vielleicht einen Tipp für mich? Würzburg ist wirklich eine schöne Stadt mit vielen Sehenswürdigkeiten. Hast du Lust, mich mal an einem Wochenende zu besuchen? Ich würde mich sehr freuen."
             ],
             "closing": [
@@ -1680,7 +1680,7 @@
             {
               "number": 4,
               "prompt": "Am Montag wird in Stuttgart die Bildungsmesse didacta eröffnet. Dort werden vor allem Lehrmaterialien vorgestellt. Bei vielen davon handelt es sich um Bildungssoftware. Für ein gelungenes Softwareprojekt wird der Bildungssoftwarepreis „digita“ vergeben. Dabei handelt es sich um eine wichtige Auszeichnung für Lehr- und Lernprogramme im deutschsprachigen Raum. Der Preis würdigt multimediale Angebote, die inhaltlich und formal als herausragend und beispielhaft gelten.",
-              "answer": "e"
+              "answer": "f"
             },
             {
               "number": 5,
@@ -3728,7 +3728,7 @@
             "greeting": "Liebe(r) …,",
             "body": [
               "wie geht’s dir? Hattest du ein schönes Wochenende? Hier hat es die ganze Zeit geregnet, deshalb bin ich zuhause geblieben.",
-              "Du hattest vorgeschlagen, dass wir im Sommer zusammen verreisen könnten. Die Idee finde ich super! An welches Reiseziel denkst du? Ich bin gerne am Meer, mag aber auch Städterreisen. Wichtig ist für mich nur, dass ich auch ein bisschen Sport machen kann. Die Reise sollte aber nicht zu viel kosten, denn ich habe vor Kurzem schon viel für eine Autoreparatur bezahlen müssen. Was meinst du: Wie können wir günstig Urlaub machen? Es muss ja kein Luxushotel sein.",
+              "Du hattest vorgeschlagen, dass wir im Sommer zusammen verreisen könnten. Die Idee finde ich super! An welches Reiseziel denkst du? Ich bin gerne am Meer, mag aber auch Städtereisen. Wichtig ist für mich nur, dass ich auch ein bisschen Sport machen kann. Die Reise sollte aber nicht zu viel kosten, denn ich habe vor Kurzem schon viel für eine Autoreparatur bezahlen müssen. Was meinst du: Wie können wir günstig Urlaub machen? Es muss ja kein Luxushotel sein.",
               "Schreib mir bald, dann können wir anfangen, zu planen."
             ],
             "closing": [
@@ -4017,7 +4017,7 @@
               "number": 23,
               "choices": {
                 "a": "halbe",
-                "b": "halben halbes",
+                "b": "halben",
                 "c": "halbes"
               },
               "answer": "c"
@@ -5166,7 +5166,7 @@
             "d": "EURE",
             "e": "GANZ",
             "f": "GARANTIEREN",
-            "g": "GESTRN",
+            "g": "GESTERN",
             "h": "KÖNNEN",
             "i": "MACHEN",
             "j": "NUR",
@@ -5612,7 +5612,7 @@
               "choices": {
                 "a": "mein",
                 "b": "meinem",
-                "c": "i"
+                "c": "meinen"
               },
               "answer": "b"
             },
@@ -6450,7 +6450,7 @@
             {
               "number": 4,
               "prompt": "Am Montag wird in Stuttgart die Bildungsmesse didacta eröffnet. Dort werden vor allem Lehrmaterialien vorgestellt. Bei vielen davon handelt es sich um Bildungssoftware. Für ein gelungenes Softwareprojekt wird der Bildungssoftwarepreis „digita“ vergeben. Dabei handelt es sich um eine wichtige Auszeichnung für Lehr- und Lernprogramme im deutschsprachigen Raum. Der Preis würdigt multimediale Angebote, die inhaltlich und formal als herausragend und beispielhaft gelten.",
-              "answer": "e"
+              "answer": "f"
             },
             {
               "number": 5,
@@ -7290,7 +7290,7 @@
             "c": "BESCHREIBEN",
             "d": "FRAGEN",
             "e": "GEEIGNET",
-            "f": "GEGEÜBER",
+            "f": "GEGENÜBER",
             "g": "INFORMATIONEN",
             "h": "KÖNNTEN",
             "i": "STATTFINDEN",
@@ -8995,7 +8995,7 @@
             },
             {
               "number": 53,
-              "prompt": "Es haben jetzt weniger Leute Interesse an der Freie Filmbühne als am Anfang."
+              "prompt": "Es haben jetzt weniger Leute Interesse an der Freien Filmbühne als am Anfang."
             },
             {
               "number": 54,

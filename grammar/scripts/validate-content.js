@@ -5,7 +5,7 @@ import path from 'node:path';
 import { stat } from 'node:fs/promises';
 import { assembleContent, SAMPLE_AUDIO_URL, sampleAudioFile } from './assemble-content.js';
 import { readingWords } from '../src/js/reading-words.js';
-import { validateAdditionalModels, validateB2ModelTests, validateExamArchive, validateExamFeedback, validateModelTests } from './validate-model-tests.js';
+import { validateAdditionalModels, validateB2ModelTests, validateExamLevels, validateExamArchive, validateExamFeedback, validateModelTests } from './validate-model-tests.js';
 import { validateWriting } from './validate-writing.js';
 import { validateListening } from './validate-listening.js';
 
@@ -412,7 +412,8 @@ export function validateContent(content) {
   for (const id of lessonIds) if (!content.lessonExamples?.[id]) fail(`lesson ${id}`, 'has no extra examples in content/lesson-examples/');
   return errors.concat(validateModelTests(content.modelTests), validateExamFeedback(content.examFeedback, content.modelTests, content.lessons),
     validateAdditionalModels(content.additionalModelTests, content.modelTests?.models.map(model => model.id)),
-    validateB2ModelTests(content.b2ModelTests, [...(content.modelTests?.models ?? []), ...(content.additionalModelTests ?? [])].map(model => model.id)),
+    validateB2ModelTests(content.b2ModelTests, [...(content.modelTests?.models ?? []), ...(content.additionalModelTests ?? [])].map(model => model.id), content.examArchive),
+    validateExamLevels(content.examLevels, ['B1', 'B2']),
     validateExamArchive(content.examArchive, content.examArchiveReviews), validateWriting(content.writingCourse),
     validateListening(content.listeningCourse, content.listeningTimings),
     validateListening(content.listeningB2Course, content.listeningB2Timings, { level: 'B2' }));

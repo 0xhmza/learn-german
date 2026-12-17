@@ -36,7 +36,8 @@ export async function assembleContent(dir = contentDir) {
     'levels.json', 'islands.json', 'badges.json', 'lesson-study.json', 'practice-sets.json', 'readings.json',
     'sprachbausteine.json', 'telc-b1-model-tests.json', 'learning.json', 'roadmap.json', 'flashcards.json',
     'writing-b1.json', 'listening-b1.json', 'listening-trainer.json', 'verb-gym.json', 'telc-sprach-feedback.json',
-    'b2-course.json', 'telc-b2-archive.json', 'telc-b2-practice.json', 'listening-b2.json', 'telc-b2-model-tests.json'
+    'b2-course.json', 'telc-b2-archive.json', 'telc-b2-practice.json', 'listening-b2.json', 'telc-b2-model-tests.json',
+    'exam-levels.json'
   ];
   const [data, listeningTimings, listeningB2Timings, examples, flashDecks, lessons] = await Promise.all([
     Promise.all(files.map(name => readJson(path.join(dir, name)))),
@@ -48,7 +49,7 @@ export async function assembleContent(dir = contentDir) {
   ]);
   const [levels, islands, badges, lessonStudy, practiceSets, readings, sprachbausteine, modelTests, learning,
     roadmap, flashcards, writingCourse, listeningCourse, listenTrainer, verbGym, examFeedback,
-    b2, examArchive, b2Practice, listeningB2Course, b2ModelTests] = data;
+    b2, examArchive, b2Practice, listeningB2Course, b2ModelTests, examLevels] = data;
   // The B2 course joins the shared level, island, roadmap and flashcard lists.
   levels.push(...b2.levels);
   islands.push(...b2.islands);
@@ -65,7 +66,7 @@ export async function assembleContent(dir = contentDir) {
   islands.sort((a, b) => a.order - b.order);
   lessons.sort((a, b) => (islandOrder.get(a.island) ?? 99) - (islandOrder.get(b.island) ?? 99) || a.order - b.order);
   const body = { levels, islands, badges, lessons, lessonStudy, practiceSets, readings, sprachbausteine, modelTests, learning, roadmap, flashcards, writingCourse, listeningCourse, listeningTimings, listenTrainer, flashDecks, lessonExamples, verbGym, examFeedback,
-    additionalModelTests: [b2Practice], b2ModelTests, examArchive, listeningB2Course, listeningB2Timings };
+    additionalModelTests: [b2Practice], b2ModelTests, examLevels, examArchive, listeningB2Course, listeningB2Timings };
   const version = createHash('sha256').update(JSON.stringify(body)).digest('hex').slice(0, 12);
   return { version, ...body };
 }

@@ -18,6 +18,7 @@ import { levelSoonCard } from './components/widgets.js';
 import { createToaster, describeNotes } from './components/toast.js';
 import { esc, plainText, prose } from './components/html.js';
 import { bindListingView } from './components/listing.js';
+import { bindRail, watchExamIndex } from './components/panels.js';
 import * as home from './views/home.js';
 import * as grammar from './views/grammar.js';
 import * as grammarGuide from './views/grammar-guide.js';
@@ -100,6 +101,7 @@ const $ = selector => document.querySelector(selector);
 const content = $('#content');
 const main = $('#main');
 const themeButton = $('#theme');
+const drawRailButton = bindRail(root, $('#rail-toggle'));
 const headerLevel = $('#header-level');
 const storage = (() => { try { return window.localStorage; } catch { return null; } })();
 
@@ -153,6 +155,7 @@ function applyChrome() {
   for (const el of document.querySelectorAll('[data-t-title]')) el.title = t(el.dataset.tTitle);
   for (const el of document.querySelectorAll('[data-lang]')) el.setAttribute('aria-pressed', String(el.dataset.lang === lang));
   applyTheme();
+  drawRailButton();
 }
 
 async function boot() {
@@ -279,6 +282,8 @@ async function boot() {
       store.flush();
     }
     route = parse(location.hash, ctx);
+    // An old link to a merged exam moves to the exam that holds its task now.
+    if (ctx.examAliases.has(location.hash.split(/[/?]/)[1])) history.replaceState(history.state, '', `#${route.hash}`);
     const needsCourse = COURSE_VIEWS.has(route.view) || (COURSE_DETAIL_VIEWS.has(route.view) && route.key);
     const activeLevel = currentLevel(store.state);
     const expectedLevel = requiredLevel(ctx, route);
@@ -399,6 +404,7 @@ async function boot() {
   content.addEventListener('input', event => view?.onInput?.(app, event));
   content.addEventListener('change', event => view?.onChange?.(app, event));
 
+  watchExamIndex();
   applyChrome();
   render(true);
 }

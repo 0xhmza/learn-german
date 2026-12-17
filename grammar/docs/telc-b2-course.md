@@ -72,17 +72,23 @@ python grammar/scripts/import-telc-b2.py "C:\path\to\the\original.pdf"
 
 Keep the local `reviewed.json`, `official-pages/`, `audio/` and extracted indexes with the pack to preserve the reviewed exercises and publisher references. The scan importer leaves these assets in place. The versioned catalog and content validator check page coverage, item ranges, choice codes and audited keys.
 
-## 64 model tests with a source tag per part
+## 32 model tests with a source tag per part
 
-`content/telc-b2-model-tests.json` holds 64 B2 model tests in the same layout as the 17 B1 models: nine parts in exam order, a German and an Arabic title, and answers per item. **Sprachbausteine Teil 2** and **Schreiben** are filled. Every other part is a placeholder with `"placeholder": true` and an empty item list, which the exam pages show as "folgt" and which no score, progress count or "last stop" includes.
+`content/telc-b2-model-tests.json` holds 32 B2 model tests (`b2-telc-02` to `b2-telc-33`; number 1 is the original practice set) with the nine parts in exam order. They were merged from 64 partial tests, keeping tasks from the same kind of source together: 1 official telc test, 5 from training books, 26 reported by candidates.
 
-| Part | Status |
+| Part | Content |
 | --- | --- |
-| Sprachbausteine 2 | 48 tests. Tests 49 to 64 have a placeholder, because the collection holds only 49 distinct B2 texts and one of them is too damaged to use. The 15 other distinct texts are B1 and already live in the B1 models. |
-| Schreiben | All 64 tests. The 64 best of 99 checked tasks, chosen by Codex quality rating, strength of source and how many collections carry the task, with a mix of complaints (40), requests (19), applications (3) and others (2). The rest are discarded. |
-| Everything else | Placeholder. |
+| Sprachbausteine 2 | All 48 texts. 16 tests have a second text, `sprache-2-b`. |
+| Schreiben | All 64 tasks, two per test (`schreiben` and `schreiben-b`), as in the exam, where candidates choose one of two. |
+| Lesen 1–3, Sprachbausteine 1, Hören 1–3 | A pointer to one archive sheet (`"placeholder": true`, `"sheet": "<label>"`, `"tag"`). No sheet is used twice. |
 
-Three items of Sprachbausteine 2 are outside the score. Three texts keep only the 10 words their sources printed and carry `partialBank`.
+A section with `part` is a second version of that exam part. The index of an exam shows one entry per part, and the page has a switch between the versions.
+
+Sheets: on the local server `linkSections` in `src/js/engine/model-exams.js` replaces each pointer with the archive exercise, so the test is complete. Answers are saved with the sheet and are the same in the archive. Without the archive the part explains that its sheet is only on the local server, and no score, progress count or "last stop" includes it. The scans are not published.
+
+Old ids: every filled section names the test it came from in `from`. The router sends `#model-exams/b2-test-NN/…` to the right test, and `normalizeState` moves saved answers, drafts, mistakes and stops. Work already saved in a merged test is never overwritten.
+
+Texts with `partialBank` keep only the 10 words their sources printed.
 
 ### Tags
 
@@ -98,6 +104,6 @@ The tags come from what the PDFs show. The compilations mix all three kinds, so 
 
 ### Checks
 
-Codex (`gpt-6.2-sol`) corrected the transcribed texts and chose every answer without seeing the stored key. It agreed with the stored answer on 485 of 490 gaps in the 49 candidate texts. The five disagreements were settled by hand: item 40 of "Online-Sprachkurse" takes Codex's answer, item 34 of "Kaffee und Kuchen" keeps the stored one, item 40 of that text has no fitting word and stays outside the score, item 33 of the ski-slope text was a typo in the word list ("vorsehen" for "vor"), and the damaged garden text was dropped. Placeholders, tags, answers and word lists are validated by `validateB2ModelTests` in `scripts/validate-model-tests.js`.
+Codex (`gpt-6.2-sol`) corrected the transcribed texts and chose every answer without seeing the stored key. It agreed with the stored answer on 485 of 490 gaps in the 49 candidate texts. The five disagreements were settled by hand: item 40 of "Online-Sprachkurse" takes Codex's answer, item 34 of "Kaffee und Kuchen" keeps the stored one, item 40 of that text had no fitting word in the printed list, so its list now has "immer" in place of "dann" (a reconstruction), item 33 of the ski-slope text was a typo in the word list ("vorsehen" for "vor"), and the damaged garden text was dropped. Placeholders, tags, answers and word lists are validated by `validateB2ModelTests` in `scripts/validate-model-tests.js`.
 
-The pack is generated from the local collection in `private/telc-all/`, which git ignores (`build_b2_pack.py`). Edit the JSON directly for small fixes.
+The 64 partial tests were generated from the local collection in `private/telc-all/`, which git ignores (`build_b2_pack.py`). The merged file and its corrections are edited by hand: running the old generator again would overwrite them.

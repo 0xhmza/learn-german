@@ -4,7 +4,7 @@ import { isDay } from '../dates.js';
 import { nextLesson, runStars } from './progress.js';
 import { checkBadges, QUESTION_XP, XP, DAILY_GOALS } from './gamification.js';
 import { isRunValid } from './runs.js';
-import { examChoices, examResult, isListening, isMatching, lastReadingResult } from './model-exams.js';
+import { currentExamHash, examChoices, examMistakeId, examResult, isListening, isMatching, isWriting, lastReadingResult } from './model-exams.js';
 import { normalizeWordMeta, normalizeWords } from './words.js';
 import { normalizeLast, DEFAULT_LEVEL, LEVELS } from './areas.js';
 import { normalizeWriting } from './writing.js';
@@ -86,6 +86,38 @@ function restoreMistake(ctx, state, id, result) {
   state.mistakes[key].streak = Math.min(1, result.streak);
 }
 
+// The B2 model tests were merged into fewer exams. Answers, drafts and
+// mistakes saved under an old test id move to the section that holds the task.
+function moveExams(raw, aliases) {
+  const exams = { ...(plain(raw) ? raw : {}) };
+  for (const [old, parts] of aliases ?? []) {
+    const saved = exams[old];
+    delete exams[old];
+    if (!plain(saved)) continue;
+    for (const [part, target] of Object.entries(parts)) {
+      const [id, section] = target.split('/');
+      if (plain(saved[part]) && !plain(exams[id]?.[section])) exams[id] = { ...exams[id], [section]: saved[part] };
+    }
+  }
+  return exams;
+}
+
+function moveMistakes(raw, ctx) {
+  if (!plain(raw)) return raw;
+  return Object.fromEntries(Object.entries(raw).map(([key, item]) => {
+    const [, old, number] = item?.source === 'exam' && /^(.+)-(\d+)$/.exec(item.id) || [];
+    if (!ctx.examAliases?.has(old)) return [key, item];
+    const href = currentExamHash(ctx.examAliases, String(item.href));
+    const [, id, part] = href.split('/');
+    const model = ctx.modelTests.get(id);
+    const section = model?.sections.find(entry => entry.id === part);
+    return [key, section ? { ...item, href, id: examMistakeId(model, section, number) } : item];
+  }));
+}
+
+const moveStops = (stops, ctx) => Object.fromEntries(Object.entries(stops).map(([area, stop]) =>
+  [area, { ...stop, hash: currentExamHash(ctx.examAliases, stop.hash) }]));
+
 export function normalizeState(raw, ctx, day) {
   const state = defaultState(day);
   if (!plain(raw) || raw.v !== STATE_VERSION) {
@@ -101,10 +133,10 @@ export function normalizeState(raw, ctx, day) {
   state.settings.hideCompleted = settings.hideCompleted === true;
   state.words = normalizeWords(raw.words, isDay);
   state.wordMeta = normalizeWordMeta(raw.wordMeta, state.words, isDay);
-  state.last = normalizeLast(raw.last, isDay);
+  state.last = moveStops(normalizeLast(raw.last, isDay), ctx);
   for (const level of LEVELS) {
     if (level === DEFAULT_LEVEL) continue;
-    const stops = normalizeLast(raw.lastByLevel?.[level], isDay);
+    const stops = moveStops(normalizeLast(raw.lastByLevel?.[level], isDay), ctx);
     if (Object.keys(stops).length) state.lastByLevel[level] = stops;
   }
   state.writingCourse = normalizeWriting(raw.writingCourse, ctx.writingExercises);
@@ -112,7 +144,7 @@ export function normalizeState(raw, ctx, day) {
   state.listenTrainer = normalizeTrainer(raw.listenTrainer, ctx);
   state.flash = normalizeFlash(raw.flash, ctx);
   state.gym = gymState(raw.gym, ctx.verbs, day);
-  state.mistakes = normalizeMistakes(raw.mistakes);
+  state.mistakes = normalizeMistakes(moveMistakes(raw.mistakes, ctx));
   for (const [id, reading] of ctx.readings) {
     const saved = Array.isArray(raw.readingChecks?.[id]) ? raw.readingChecks[id] : [];
     const checked = reading.checks.flatMap((_, index) =>
@@ -175,14 +207,15 @@ export function normalizeState(raw, ctx, day) {
     }
   }
   if (state.runs[raw.lastRun]) state.lastRun = raw.lastRun;
-  for (const [id, saved] of Object.entries(plain(raw.modelExams) ? raw.modelExams : {})) {
+  for (const [id, saved] of Object.entries(moveExams(raw.modelExams, ctx.examAliases))) {
     const model = ctx.modelTests.get(id);
     if (!model || !plain(saved)) continue;
     const sections = {};
     for (const section of model.sections) {
       const value = saved[section.id];
-      if (!plain(value)) continue;
-      if (section.id === 'schreiben') {
+      // Answers on a linked archive sheet are saved with that sheet.
+      if (!plain(value) || section.draft) continue;
+      if (isWriting(section)) {
         if (typeof value.writing === 'string') sections[section.id] = { writing: value.writing.slice(0, 30000) };
         continue;
       }

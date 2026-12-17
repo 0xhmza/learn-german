@@ -15,7 +15,8 @@ import uiAr from '../src/js/i18n/ar.js';
 
 const SKIP = new Set(['id', 'lesson', 'lessons', 'island', 'kind', 'palette', 'tone', 'type', 'links', 'sample', 'additionalQuestions',
   'recording', 'audio', 'rule', 'tags', 'emoji', 'icon', 'k', 'key', 'speaker', 'number', 'version', 'passages', 'listeningTimings',
-  'timings', 'verbGym', 'badge', 'nickname', 'url', 'model_id', 'level', 'segments', 'hash', 'episode', 'linkTitles', 'frames']);
+  'timings', 'verbGym', 'badge', 'nickname', 'url', 'model_id', 'level', 'segments', 'hash', 'episode', 'linkTitles', 'frames',
+  'from', 'scene', 'sheet', 'part', 'official', 'mock']);
 const ABBREVIATION = /(?:^|[\s(„"])(?:z|B|d|h|u|a|o|ä|s|S|v|Chr|bzw|ca|usw|evtl|ggf|inkl|max|min|Min|Mo|Di|Mi|Do|Fr|Sa|So|Dr|Prof|Nr|Str|Tel|St|Std|Mio|Mrd|vgl|etc|Hbf|Abs|Art|Bd|Jh|geb|jährl|mtl|tgl|zzgl|Abt|Hr|Fr|Dipl|Ing|\d{1,2}|[A-ZÄÖÜ])\.$/;
 const segmenter = new Intl.Segmenter('de', { granularity: 'sentence' });
 const LATIN = /[A-Za-zÄÖÜäöüß]{2}/;

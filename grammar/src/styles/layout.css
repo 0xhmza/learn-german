@@ -11,7 +11,7 @@
 .brand-text strong { display: block; font-size: 17px; font-weight: 800; letter-spacing: -.01em; }
 .brand-text small { display: block; color: var(--muted); font-size: 12px; font-weight: 600; }
 .rail > .brand { padding: 4px 10px 18px; }
-.rail-nav { display: grid; gap: 4px; min-block-size: 0; overflow: auto; margin: -4px -6px; margin-inline-start: -14px; padding: 4px 6px; padding-inline-start: 14px; }
+.rail-nav { display: grid; gap: 4px; min-block-size: 0; overflow: hidden auto; margin: -4px -6px; margin-inline-start: -14px; padding: 4px 6px; padding-inline-start: 14px; }
 .rail-link { position: relative; display: flex; align-items: center; gap: 14px; min-block-size: 48px; padding: 8px 14px; border-radius: 12px; color: var(--ink-2); font-size: 15px; font-weight: 700; transition: background-color .15s, color .15s; }
 .rail-link:hover { background: var(--surface-3); color: var(--ink); }
 .rail-link[aria-current] { background: var(--brand-soft); color: var(--brand-ink); }
@@ -37,6 +37,16 @@
 .icon-btn:hover { background: var(--surface-3); color: var(--ink); }
 .icon-btn svg { inline-size: 20px; block-size: 20px; }
 .icon-btn > span { display: inline-grid; }
+
+/* The learner can hide the rail; the top bar then shows the brand. */
+.rail-toggle { display: none; }
+@media (min-width: 768px) {
+  .rail-toggle { display: inline-grid; }
+  .player-mode .rail-toggle { display: none; }
+  :root[data-rail="hidden"] .app { grid-template-columns: minmax(0, 1fr); }
+  :root[data-rail="hidden"] .rail { display: none; }
+  :root[data-rail="hidden"] .brand.compact { display: flex; }
+}
 .settings-btn { display: none; }
 .theme-btn .moon { display: none; }
 :root[data-theme="dark"] .theme-btn .sun { display: none; }

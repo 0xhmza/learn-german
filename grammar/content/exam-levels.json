@@ -1,0 +1,15 @@
+{
+  "B1": {
+    "title": "telc Deutsch B1",
+    "official": "https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/",
+    "mock": "https://www.telc.net/fileadmin/user_upload/mock_exams/Deutsch/telc_deutsch_b1.zip",
+    "minutes": { "read": 90, "hear": 30, "write": 30, "speak": 15, "prepare": 20 }
+  },
+  "B2": {
+    "title": "telc Deutsch B2",
+    "official": "https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/",
+    "mock": "https://www.telc.net/fileadmin/user_upload/mock_exams/Deutsch/telc_deutsch_b2.zip",
+    "minutes": { "read": 90, "hear": 20, "write": 30, "speak": 15, "prepare": 20 },
+    "archive": true
+  }
+}

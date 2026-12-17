@@ -1,7 +1,7 @@
 // Indexes the assembled content and resolves language-specific fields.
 import { buildFlash } from './engine/flashcards.js';
 import { indexVerbs } from './engine/verb-gym.js';
-import { indexArchive } from './engine/model-exams.js';
+import { examAliases, indexArchive, linkSections } from './engine/model-exams.js';
 
 export function indexContent(raw, embeddedRecording = () => null) {
   const islands = [...raw.islands].sort((a, b) => a.order - b.order);
@@ -93,6 +93,8 @@ export function indexContent(raw, embeddedRecording = () => null) {
   const examAudio = raw.learning?.examSample?.listening?.audio;
   const available = raw.examArchiveAvailable === true;
   const archive = indexArchive(raw.examArchive, available, raw.examArchiveReviews);
+  const modelTests = [...linkSections([...(raw.modelTests?.models ?? []), ...(raw.additionalModelTests ?? []), ...(raw.b2ModelTests?.models ?? [])],
+    archive.models, listeningScenes), ...archive.models];
   const ctx = {
     verbs: indexVerbs(raw.verbGym),
     examFeedback: raw.examFeedback,
@@ -121,7 +123,9 @@ export function indexContent(raw, embeddedRecording = () => null) {
     readings: new Map((raw.readings?.texts || []).map(reading => [reading.id, reading])),
     glossary: new Map(Object.entries(raw.readings?.glossary || {})),
     sprachbausteine: new Map((raw.sprachbausteine || []).map(set => [set.id, set])),
-    modelTests: new Map([...(raw.modelTests?.models ?? []), ...(raw.additionalModelTests ?? []), ...(raw.b2ModelTests?.models ?? []), ...archive.models].map(model => [model.id, model])),
+    modelTests: new Map(modelTests.map(model => [model.id, model])),
+    examAliases: examAliases(modelTests),
+    examLevels: raw.examLevels ?? {},
     examArchive: { available, groups: archive.groups, indexPage: raw.examArchive?.indexPage, totalPages: raw.examArchive?.sourcePages },
     listenTrainer: indexTrainer(raw.listenTrainer),
     route,

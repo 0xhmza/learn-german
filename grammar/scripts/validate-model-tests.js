@@ -1,4 +1,4 @@
-import { examChoices, hasInlineGaps, isAnswerable, isListening, isMatching, isScorable, objectiveParts } from '../src/js/engine/model-exams.js';
+import { TAGS, examChoices, hasInlineGaps, isAnswerable, isListening, isMatching, isScorable, objectiveParts, partOf } from '../src/js/engine/model-exams.js';
 import { examFeedback } from '../src/js/engine/exam-feedback.js';
 import { CEFR } from '../src/js/cefr.js';
 
@@ -115,6 +115,11 @@ export function validateExamFeedback(data, models, lessons) {
 }
 
 function validateObjectiveSection(errors, label, section, { audited = false } = {}) {
+  // Recorded scenes are checked with the listening course.
+  if (section.scene) {
+    if (!isListening(section) || !/^b2-hoercheck-[a-z]+$/.test(section.scene) || section.items) errors.push(`${label} has an invalid listening scene`);
+    return;
+  }
   const first = section.items?.[0]?.number;
   const [start, end, codes] = audited ? objectiveParts[section.id] : [first, first + (section.items?.length ?? 0) - 1];
   if (!Number.isInteger(start) || start < 1 || !numbered(section.items, start, end)) return errors.push(`${label} has invalid question numbers`);
@@ -157,6 +162,7 @@ export function validateAdditionalModels(models = [], reserved = []) {
       const part = `${label}/${section.id}`;
       if (parts.has(section.id)) errors.push(`Duplicate section ${part}`);
       parts.add(section.id);
+      if (!TAGS.includes(section.tag)) errors.push(`${part} needs a tag`);
       if (Object.hasOwn(objectiveParts, section.id)) validateObjectiveSection(errors, part, section);
       else if (section.id === 'schreiben') {
         const { words, example, ...prompt } = section.writing ?? {};
@@ -213,10 +219,23 @@ export function validateExamArchive(archive, reviews = {}) {
   return errors;
 }
 
-// The 64 telc Deutsch B2 model tests: Sprachbausteine 2 and Schreiben where a
-// source exists, a placeholder for every other part, a provenance tag per part.
+export function validateExamLevels(levels, available) {
+  const errors = [];
+  for (const level of available) {
+    const info = levels?.[level];
+    if (!hasText(info?.title) || ![info.official, info.mock].every(url => /^https:\/\/www\.telc\.net\//.test(url)) ||
+        !['read', 'hear', 'write', 'speak', 'prepare'].every(key => Number.isSafeInteger(info.minutes?.[key]))) errors.push(`Exam level ${level} is incomplete`);
+  }
+  return errors;
+}
+
+// The telc Deutsch B2 model tests, merged from 64 partial ones (`from`):
+// Sprachbausteine 2 and Schreiben, some of them with a second version, and a
+// pointer to a sheet of the local archive for every other part.
+const B2_EXAMS = 32;
+const B2_SOURCES = 64;
 const B2_PARTS = ['lesen-1', 'lesen-2', 'lesen-3', 'sprache-1', 'sprache-2', 'hoeren-1', 'hoeren-2', 'hoeren-3', 'schreiben'];
-const B2_TAGS = ['telc-official', 'training-book', 'reported'];
+const B2_TAGS = TAGS.filter(tag => tag !== 'original');
 const B2_WHY = ['telc-design', 'telc-footer', 'klett-book', 'klett-imprint', 'langenscheidt', 'sutor', 'brieftraining', 'teacher', 'b1-book', 'candidates'];
 
 function validateOrigin(errors, label, section) {
@@ -232,33 +251,48 @@ function validateOrigin(errors, label, section) {
   if (!origin.sources?.length && !reported) errors.push(`${label} has no origin`);
 }
 
-export function validateB2ModelTests(data, reserved = []) {
-  if (data?.schemaVersion !== 3 || data.level !== 'B2' || !Array.isArray(data.models) || data.models.length !== 64
+export function validateB2ModelTests(data, reserved = [], archive = null) {
+  if (data?.schemaVersion !== 4 || data.level !== 'B2' || !Array.isArray(data.models) || data.models.length !== B2_EXAMS
       || !hasOnly(data, ['schemaVersion', 'level', 'models'])) return ['Invalid telc B2 model-test dataset'];
   const errors = [];
   const ids = new Set(reserved);
+  const sheets = new Set();
+  const origins = { 'sprache-2': new Set(), schreiben: new Set() };
   for (const [index, model] of data.models.entries()) {
     const label = model.id;
-    if (!/^b2-test-\d{2}$/.test(label) || ids.has(label) || model.number !== index + 1 || model.level !== 'B2' || model.pack !== 'b2-model-tests'
+    // Number 1 is the original practice set.
+    if (label !== `b2-telc-${String(index + 2).padStart(2, '0')}` || ids.has(label) || model.number !== index + 2 || model.level !== 'B2' || model.pack !== 'b2-model-tests'
         || !hasOnly(model, ['id', 'number', 'level', 'pack', 'title', 'sections']) || !hasText(model.title?.de) || !hasText(model.title?.ar)) {
       errors.push(`Invalid model entry ${label}`);
     }
     ids.add(label);
-    if (model.sections?.map(part => part.id).join() !== B2_PARTS.join()) {
+    const order = model.sections?.filter(part => !part.part).map(part => part.id).join();
+    if (order !== B2_PARTS.join() || model.sections.some((part, i) => part.part && (part.id !== `${part.part}-b` || model.sections[i - 1]?.id !== part.part))) {
       errors.push(`${label} has invalid section order`);
       continue;
     }
     for (const part of model.sections) {
       const where = `${label}/${part.id}`;
+      const kind = partOf(part);
       if (part.placeholder) {
-        if (!hasOnly(part, ['id', 'placeholder', 'items']) || part.placeholder !== true || part.items?.length !== 0) errors.push(`${where} is an invalid placeholder`);
-        if (part.id === 'schreiben') errors.push(`${where} must be filled in every model test`);
+        const sheet = `${part.id}/${part.sheet}`;
+        if (!hasOnly(part, ['id', 'placeholder', 'sheet', 'tag', 'items']) || part.placeholder !== true || part.items?.length !== 0 || !B2_TAGS.includes(part.tag)) errors.push(`${where} is an invalid placeholder`);
+        if (origins[kind]) errors.push(`${where} must be filled in every model test`);
+        const entry = archive?.sections.find(group => group.id === part.id)?.exercises.find(exercise => exercise.label === part.sheet);
+        if (sheets.has(sheet) || (archive && (!entry || entry.status === 'partial'))) errors.push(`${where} needs its own complete archive sheet`);
+        sheets.add(sheet);
         continue;
       }
-      if (part.id === 'schreiben') {
+      if (!origins[kind]) {
+        errors.push(`${where} is not available yet and must be a placeholder`);
+        continue;
+      }
+      if (!/^b2-test-\d{2}$/.test(part.from) || origins[kind].has(part.from)) errors.push(`${where} needs the id of the test it came from`);
+      origins[kind].add(part.from);
+      if (kind === 'schreiben') {
         const { words, ...writing } = part.writing ?? {};
         const fields = ['intro', 'greeting', 'body', 'closing', 'instruction', 'points', 'notes'];
-        if (!hasOnly(part, ['id', 'writing', 'items', 'tag', 'origin']) || part.items?.length !== 0
+        if (!hasOnly(part, ['id', 'part', 'from', 'writing', 'items', 'tag', 'origin']) || part.items?.length !== 0
             || !hasOnly(writing, fields) || !hasText(writing.intro) || !hasText(writing.instruction) || typeof writing.greeting !== 'string'
             || !hasLines(writing.body) || !Array.isArray(writing.closing) || writing.closing.some(line => !hasText(line))
             || !hasLines(writing.points) || writing.points.length < 3 || writing.points.length > 5 || !hasLines(writing.notes)
@@ -266,11 +300,7 @@ export function validateB2ModelTests(data, reserved = []) {
         validateOrigin(errors, where, part);
         continue;
       }
-      if (part.id !== 'sprache-2') {
-        errors.push(`${where} is not available yet and must be a placeholder`);
-        continue;
-      }
-      if (!hasOnly(part, ['id', 'passage', 'choices', 'items', 'tag', 'origin', 'partialBank'])) errors.push(`${where} has unexpected metadata`);
+      if (!hasOnly(part, ['id', 'part', 'from', 'passage', 'choices', 'items', 'tag', 'origin', 'partialBank'])) errors.push(`${where} has unexpected metadata`);
       const codes = Object.keys(part.choices ?? {});
       const full = codes.length === 15 && codes.join('') === 'abcdefghijklmno';
       if (!hasLines(part.passage) || codes.some(code => !/^[a-o]$/.test(code) || !hasText(part.choices[code]))
@@ -293,5 +323,6 @@ export function validateB2ModelTests(data, reserved = []) {
       validateOrigin(errors, where, part);
     }
   }
+  if (origins.schreiben.size !== B2_SOURCES) errors.push('A writing task of the merged tests is missing');
   return errors;
 }

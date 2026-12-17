@@ -1,10 +1,10 @@
 import { getLang, num, t } from '../i18n/index.js';
 import { esc } from './html.js';
-import { examResult, isListening, lastReadingResult } from '../engine/model-exams.js';
+import { examResult, isListening, lastReadingResult, savedDraft } from '../engine/model-exams.js';
 import { overall } from '../engine/progress.js';
 import { writingScore } from '../engine/writing.js';
 import { listeningAssessment } from '../engine/listening.js';
-import { currentLevel, modelsFor } from '../engine/areas.js';
+import { currentLevel, examSections, modelsFor } from '../engine/areas.js';
 
 const vocabulary = {
   de: { title: 'Dein Fertigkeitsprofil', caption: 'Ergebnisse aus bewerteten Aufgaben', reading: 'Lesen', listening: 'Hören',
@@ -23,20 +23,17 @@ export function skillResults(ctx, state) {
   let readingTotal = 0;
   let readingRight = 0;
   const examListening = { correct: 0, total: 0 };
-  for (const exam of modelsFor(ctx, state)) {
-    for (const section of exam.sections) {
-      const attempt = state.modelExams[exam.id]?.[section.id];
-      if (isListening(section) && attempt?.checked) {
-        const { total, correct } = examResult(section, attempt.responses ?? {});
-        examListening.total += total;
-        examListening.correct += correct;
-      }
-      const result = lastReadingResult(section, attempt);
-      if (!result) continue;
-      const { total, correct } = result;
-      readingTotal += total;
-      readingRight += correct;
+  for (const { model, section } of examSections(modelsFor(ctx, state))) {
+    const attempt = savedDraft(state, model, section);
+    if (isListening(section) && attempt?.checked) {
+      const { total, correct } = examResult(section, attempt.responses ?? {});
+      examListening.total += total;
+      examListening.correct += correct;
     }
+    const result = lastReadingResult(section, attempt);
+    if (!result) continue;
+    readingTotal += result.total;
+    readingRight += result.correct;
   }
   const level = currentLevel(state);
   const grammar = overall(ctx, state, level);

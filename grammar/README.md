@@ -33,6 +33,8 @@ The B1 course follows the grammar progression of *Auf jeden Fall! Deutsch B1.1 /
 - **telc Deutsch B2 exam trainer** with an original practice set, links to telc’s official mock exam and, on the local server, the imported 609-page exercise archive. Reviewed material offers automatic scoring and explanations. The archive also includes three matching listening recordings from telc Übungstest 1.
 - **Dashboard**: progress cards open the six study areas. The current level card opens the level page and appears above the progress cards on phones.
 - **Area pages** start with **Hier hast du aufgehört**: the last lesson, writing task or exam part with its date and a button to continue. The **Grammatik** page (`#grammatik`) has the course path: each grammar island is a module whose lessons sit on a vertical path that ends with the module exam. **Schreiben** lists every writing task with its status; **Prüfung** shows the checked exam parts; **Wörter und Sätze** the saved collection.
+- **One exam page for every level** (`#model-exams`): exam format, progress, filters by source, model tests and, for B2, the local archive. What differs between levels is data in `content/exam-levels.json`.
+- **Panels you can hide.** The button in the top bar hides the main navigation from 768 px up; phones keep the bottom bar. **Prüfungsteile** hides the index of an open exam. Up to 1100 px wide the index starts closed and opens above the exam, so the exam has the full width. Both choices are remembered in the browser.
 - **Levels A1 to C2**: switch in the header or on the level page (`#level`). When the selected level has lessons, its level page also offers a lesson reset.
 - **Wörter und Sätze** (`#vokabeln`): tap a German word anywhere on the platform, or select any piece of German text (a word, a sentence, several sentences), and choose **Zur Sammlung**. Cut-off words at the ends of a selection are completed. Words in the readings have the same button in the meaning panel. The text is saved with the date in the browser and included in backups. Only this page shows the Arabic translation: a whole sentence (or a run of sentences) gets its translation, a part of a sentence gets the meaning of each word and the sentence it comes from. Entries can be marked **Gelernt**; learned entries stay in the collection until they are buried (**Vergraben**) and can be dug up again (**Ausgraben**). Filters show all entries, words, sentences, learned and buried ones. **Mit Karteikarten üben** (`#vokabeln/karten`) studies the collection with the flashcard modes; learned entries come only with „Alle Karten üben“, buried ones never. The button stays hidden while a question is unanswered.
 - **Schreiben** (`#schreiben`) links back to the last writing task and shows the status of each task.
@@ -60,7 +62,7 @@ npm start
 
 Open http://127.0.0.1:4180. On Windows you can also double-click `Start-Grammatik.cmd`.
 
-Select **B2 → Prüfung** on the local server to open the imported exercise archive. Select **B2 → Grammatik** to download the two tables of contents. The local scans, publisher audio and reviewed transcriptions live under `../private/telc-b2/`. The static build contains the original B2 course, listening recordings and practice set. Select **B2 → Hören** for guided practice, the Hörcheck and links to the official listening material.
+Select **B2 → Prüfung** on the local server to open the imported exercise archive. Select **B2 → Grammatik** to download the two tables of contents. The local scans, publisher audio and reviewed transcriptions live under `../private/telc-b2/`. The static build contains the original B2 course, listening recordings, the complete practice set, and Sprachbausteine 2 and Schreiben of 32 model tests. On the local server the other seven parts of those tests show a sheet from the archive; elsewhere they say that the sheet is only available locally. Select **B2 → Hören** for guided practice, the Hörcheck and links to the official listening material.
 
 To regenerate the original B2 audio, install `piper-tts` and `numpy` in Python and put FFmpeg on your path. Run `python -m piper.download_voices --download-dir ../.models/piper de_DE-kerstin-low de_DE-thorsten-medium` and `python scripts/prepare-listening-b2.py` from this directory.
 
@@ -104,7 +106,9 @@ Each lesson opens as a sequence of screens with questions in between. Your place
 | `content/sprachbausteine.json` | Original letters, options and explanations for both exam-style formats |
 | `content/telc-b1-model-tests.json` | Model tests with Arabic and German titles, digital reading ads, and a single answer per scored question |
 | `content/b2-course.json` | B2 volume and chapter metadata, vocabulary decks, example translations, recall cards, and chapter practice |
-| `content/telc-b2-practice.json`, `content/telc-b2-archive.json` | Original B2 practice set and the page index for the local source archive |
+| `content/telc-b2-practice.json`, `content/telc-b2-archive.json` | Original B2 practice set (complete, its listening parts use the Hörcheck recordings) and the page index for the local source archive |
+| `content/telc-b2-model-tests.json` | 32 B2 model tests merged from 64 partial ones. `from` names the old test, so old links and saved answers still work (see `docs/telc-b2-course.md`) |
+| `content/exam-levels.json` | Title, official links and exam times of each level on the exam page |
 | `content/levels.json`, `content/badges.json` | Levels and badge texts |
 | `content/sources/` | The original B1.1 page (`legacy/`) and the B1.2 grammar list. The publisher PDF stays local and is git-ignored |
 | `content/roadmap.json` | Grammar topic order by chapter, based on the publisher samples listed in `content/levels.json` |
