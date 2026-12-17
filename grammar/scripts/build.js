@@ -15,8 +15,9 @@ const src = path.join(root, 'src');
 const dist = path.join(root, 'dist');
 export const singleFile = path.join(dist, 'Deutsch-Grammatik-B1.html');
 // B1 and B2 recordings and series excerpts are embedded for offline use.
-// Translations of all German texts add about 1.5 MB.
-const BUDGET = { single: 9 * 1024 * 1024, script: 480 * 1024 };
+// Translations of all German texts add about 1.5 MB. The games section
+// raised the script budget from 480 to 512 KB.
+const BUDGET = { single: 9 * 1024 * 1024, script: 512 * 1024 };
 
 const between = (text, start, end, replacement) => {
   const a = text.indexOf(start);

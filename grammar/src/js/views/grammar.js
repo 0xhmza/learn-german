@@ -9,7 +9,6 @@ import { resumeCard, levelSoonCard } from '../components/widgets.js';
 import { stopFor } from '../components/stops.js';
 import { icons } from '../components/icons.js';
 import { esc, prose, link, button, crumbs, levelChip } from '../components/html.js';
-import { gymCard } from './verb-gym.js';
 
 export const title = () => t('courseGrammar');
 
@@ -41,7 +40,7 @@ export function render(app) {
   const { ctx, state } = app;
   const level = currentLevel(state);
   const heading = `${crumbs([['home', t('tabHome')], [null, t('courseGrammar')]])}
-    <section class="page-head"><h1>${t('courseGrammar')}</h1></section>${gymCard(app)}`;
+    <section class="page-head"><h1>${t('courseGrammar')}</h1></section>`;
   if (!levelHasContent(level)) return `${heading}${levelSoonCard()}`;
   const filter = courseFilter(state);
   const stats = overall(ctx, state, filter);

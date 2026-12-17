@@ -3,6 +3,7 @@
 import { parseRunKey } from './engine/runs.js';
 import { cefrBySlug } from './cefr.js';
 import { TAGS, currentExamHash } from './engine/model-exams.js';
+import { GAMES } from './engine/games.js';
 
 // Pages of the Hörtraining (#hoertraining/<key>).
 const TRAINER = new Set(['runde', 'einstufung', 'texte', 'methode', 'diktat', 'laute', 'zahlen', 'satzende', 'alltag', 'karten']);
@@ -26,8 +27,13 @@ export function parse(hash, ctx) {
       return { view, key, section, hash: raw, tab: 'model-exams', ...(placeholder && { placeholder }) };
     }
   }
-  if (view === 'grammatik' && key === 'verben-gym' && parts.length <= 3 && (extra === undefined || extra === 'einstellungen')) {
-    return { view: 'verb-gym', key: extra ?? null, hash: raw, tab: 'grammar' };
+  // Games are the same on every level. The Verben-Gym moved here from the grammar page.
+  const setupOrPlay = extra === undefined || extra === 'einstellungen';
+  if (key === 'verben-gym' && parts.length <= 3 && setupOrPlay && (view === 'spiele' || view === 'grammatik')) {
+    return { view: 'verb-gym', key: extra ?? null, hash: ['spiele', ...parts.slice(1)].join('/'), tab: 'games', ...(view === 'grammatik' && { moved: true }) };
+  }
+  if (view === 'spiele' && parts.length <= 3 && (key === undefined ? extra === undefined : GAMES.includes(key) && setupOrPlay)) {
+    return { view: 'games', key: key ?? null, setup: extra === 'einstellungen', hash: raw, tab: 'games' };
   }
   if (view === 'grammatik' && key === 'kurzlektion' && parts.length === 3 && Object.hasOwn(ctx.examFeedback?.guides ?? {}, extra)) {
     return { view: 'grammar-guide', key: extra, hash: raw, tab: 'grammar' };

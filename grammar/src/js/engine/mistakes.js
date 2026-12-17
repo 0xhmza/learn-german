@@ -2,7 +2,7 @@ import { localizeQuestion } from '../content.js';
 import { isDay } from '../dates.js';
 import { model, normalize } from './grading.js';
 
-export const SOURCES = ['gym', 'grammar', 'writing', 'sprach', 'exam', 'listening', 'cards', 'reading'];
+export const SOURCES = ['gym', 'games', 'grammar', 'writing', 'sprach', 'exam', 'listening', 'cards', 'reading'];
 export const pair = (de, ar = de) => ({ de, ar });
 export const eachLanguage = callback => pair(callback('de'), callback('ar'));
 export const mistakeKey = item => `${item.source}:${item.topic}:${item.id}`;

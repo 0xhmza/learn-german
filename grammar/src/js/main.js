@@ -23,6 +23,7 @@ import * as home from './views/home.js';
 import * as grammar from './views/grammar.js';
 import * as grammarGuide from './views/grammar-guide.js';
 import * as verbGym from './views/verb-gym.js';
+import * as games from './views/games.js';
 import * as mistakes from './views/mistakes.js';
 import * as island from './views/island.js';
 import * as topics from './views/topics.js';
@@ -41,7 +42,7 @@ import * as cards from './views/cards.js';
 import * as modelExams from './views/model-exams.js';
 import { goToRun } from './views/practice.js';
 
-const views = { home, grammar, 'grammar-guide': grammarGuide, 'verb-gym': verbGym, mistakes, island, topics, level, vocab, writing, listening, 'listening-trainer': listeningTrainer, flashcards, lesson, practice, quiz, progress, settings, readings, sprachbausteine, cards, 'model-exams': modelExams };
+const views = { home, grammar, 'grammar-guide': grammarGuide, 'verb-gym': verbGym, games, mistakes, island, topics, level, vocab, writing, listening, 'listening-trainer': listeningTrainer, flashcards, lesson, practice, quiz, progress, settings, readings, sprachbausteine, cards, 'model-exams': modelExams };
 // Main navigation: [hash, tab, label key, icon].
 const NAV = [
   ['home', 'home', 'tabHome', 'dashboard'],
@@ -51,6 +52,7 @@ const NAV = [
   ['schreiben', 'writing', 'navWriting', 'writing'],
   ['hoeren', 'listening', 'navListening', 'listen'],
   ['practice', 'practice', 'tabPractice', 'practice'],
+  ['spiele', 'games', 'navGames', 'games'],
   ['fehler', 'mistakes', 'navMistakes', 'repair'],
   ['model-exams', 'model-exams', 'navExam', 'exam'],
   ['progress', 'progress', 'navProfile', 'profile']
@@ -283,7 +285,7 @@ async function boot() {
     }
     route = parse(location.hash, ctx);
     // An old link to a merged exam moves to the exam that holds its task now.
-    if (ctx.examAliases.has(location.hash.split(/[/?]/)[1])) history.replaceState(history.state, '', `#${route.hash}`);
+    if (ctx.examAliases.has(location.hash.split(/[/?]/)[1]) || route.moved) history.replaceState(history.state, '', `#${route.hash}`);
     const needsCourse = COURSE_VIEWS.has(route.view) || (COURSE_DETAIL_VIEWS.has(route.view) && route.key);
     const activeLevel = currentLevel(store.state);
     const expectedLevel = requiredLevel(ctx, route);

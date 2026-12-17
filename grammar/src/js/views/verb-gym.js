@@ -8,7 +8,7 @@ import { pair, rememberMistake } from '../engine/mistakes.js';
 import { GYM_LEVELS, TASKS, TENSES, DIFFICULTIES, ROUND_LENGTHS, gymConfig, gymQuestion, makeGymRound, gymCorrect } from '../engine/verb-gym.js';
 
 export const title = () => g('gym');
-const path = 'grammatik/verben-gym';
+const path = 'spiele/verben-gym';
 
 export function gymCard(app) {
   if (!app.ctx.verbs.size) return '';
@@ -123,7 +123,7 @@ function results(round) {
 
 export function render(app, route = app.route) {
   const round = app.state.gym.round;
-  return `<div class="training-page">${crumbs([['grammatik', t('courseGrammar')], [null, title()]])}
+  return `<div class="training-page">${crumbs([['spiele', g('games')], [null, title()]])}
     ${!round || route.key ? setup(app) : round.position < round.steps.length ? exercise(app, round) : results(round)}</div>`;
 }
 

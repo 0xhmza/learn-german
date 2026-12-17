@@ -12,6 +12,7 @@ import { normalizeListening } from './listening.js';
 import { defaultTrainer, normalizeTrainer } from './listening-trainer.js';
 import { defaultFlash, normalizeFlash } from './flashcards.js';
 import { gymState } from './verb-gym.js';
+import { gamesState } from './games.js';
 import { mistakeKey, normalizeMistakes, questionMistake, rememberMistake } from './mistakes.js';
 
 export const STATE_VERSION = 1;
@@ -33,6 +34,7 @@ export function defaultState(day) {
     results: {},
     mistakes: {},
     gym: gymState(),
+    games: gamesState(),
     runs: {},
     cards: {},
     sprach: {},
@@ -144,6 +146,7 @@ export function normalizeState(raw, ctx, day) {
   state.listenTrainer = normalizeTrainer(raw.listenTrainer, ctx);
   state.flash = normalizeFlash(raw.flash, ctx);
   state.gym = gymState(raw.gym, ctx.verbs, day);
+  state.games = gamesState(raw.games, ctx.games, day);
   state.mistakes = normalizeMistakes(moveMistakes(raw.mistakes, ctx));
   for (const [id, reading] of ctx.readings) {
     const saved = Array.isArray(raw.readingChecks?.[id]) ? raw.readingChecks[id] : [];

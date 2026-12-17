@@ -58,6 +58,7 @@ export default {
   correctWord: 'Richtig',
   incorrectWord: 'Falsch',
   navMistakes: 'Fehler',
+  navGames: 'Spiele',
   examWhy: 'Warum ist diese Antwort richtig?',
   examOpenLesson: 'Lektion in neuem Tab öffnen',
   speakingHow: 'Übt zu zweit und wechselt euch ab. Stellt Rückfragen und einigt euch auf einen gemeinsamen Vorschlag.',

@@ -67,6 +67,7 @@ export default {
   correctWord: 'صحيح',
   incorrectWord: 'خطأ',
   navMistakes: 'الأخطاء',
+  navGames: 'الألعاب',
   examWhy: 'لماذا هذه الإجابة صحيحة؟',
   examOpenLesson: 'افتح الدرس في علامة تبويب جديدة',
   speakingHow: 'تبادلا الأدوار مع شريك. اطرحا أسئلة متابعة واتفقا على خطة مشتركة.',

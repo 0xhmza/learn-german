@@ -1,6 +1,7 @@
 // Indexes the assembled content and resolves language-specific fields.
 import { buildFlash } from './engine/flashcards.js';
 import { indexVerbs } from './engine/verb-gym.js';
+import { buildGameWords } from './engine/games.js';
 import { examAliases, indexArchive, linkSections } from './engine/model-exams.js';
 
 export function indexContent(raw, embeddedRecording = () => null) {
@@ -135,6 +136,7 @@ export function indexContent(raw, embeddedRecording = () => null) {
   };
   // Flashcard decks need the lesson cards, so they are built last.
   ctx.flash = buildFlash(raw.flashDecks, ctx);
+  ctx.games = buildGameWords(ctx.flash, raw.games);
   return ctx;
 }
 

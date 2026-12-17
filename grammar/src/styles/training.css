@@ -14,6 +14,9 @@
 }
 .mistakes-banner .training-mark { background: var(--warn-bg); color: var(--warn); border: 1px solid var(--warn-line); }
 .training-mark .ico { inline-size: 28px; block-size: 28px; }
+.game-list > .training-banner { margin-block-end: 14px; }
+.game-mark { font-weight: 800; font-size: 1.05rem; letter-spacing: -.01em; }
+.game-banner .muted .ico { inline-size: 1em; block-size: 1em; vertical-align: -.12em; }
 .training-config, .training-round, .mistakes-topics, .mistakes-history, .training-empty { padding: clamp(16px, 4vw, 32px); }
 .training-config fieldset { border: 0; border-block-end: 1px solid var(--line); padding: 0 0 14px; margin: 0 0 14px; min-inline-size: 0; }
 .training-config legend { font-weight: 800; margin-block-end: 8px; padding: 0; }

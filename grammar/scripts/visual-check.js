@@ -84,15 +84,19 @@ const SCREENS = [
   ['exam-part2', 'model-exams/petra/sprache-2', 'place:3'],
   ['training-exam-feedback', 'model-exams/petra/sprache-1', 'check-exam-feedback', true],
   ['training-exam-feedback-bank', 'model-exams/tamara/sprache-2', 'check-exam-feedback', true],
-  ['training-gym-setup', 'grammatik/verben-gym'],
-  ['training-gym-review', 'grammatik/verben-gym', 'gym-review', true],
-  ['training-gym-finish', 'grammatik/verben-gym', 'gym-finish'],
+  ['training-gym-setup', 'spiele/verben-gym'],
+  ['training-gym-review', 'spiele/verben-gym', 'gym-review', true],
+  ['training-gym-finish', 'spiele/verben-gym', 'gym-finish'],
+  ['training-gym-moved', 'grammatik/verben-gym', 'gym-moved'],
+  ['games', 'spiele', null, true],
+  ['games-plural', 'spiele/plural', 'game-play', true],
+  ['games-feminin-type', 'spiele/feminin', 'game-type'],
   ['training-slide-word', 'lesson/genitiv', 'example-word'],
   ['training-flashcard', 'karten/b1-insel-zeiten', 'advance-flashcard'],
   ['training-flashcard-focus', 'karten/b1-insel-zeiten', 'flashcard-focus'],
   ['word-pick', 'lesson/genitiv', 'pick']
 ];
-const DARK = new Set(['home', 'exams', 'exams-list', 'lesson-question', 'lesson-wrong', 'lesson-finish', 'profile', 'sprach-part2', 'vocab', 'training-gym-setup', 'training-gym-review', 'training-flashcard']);
+const DARK = new Set(['home', 'exams', 'exams-list', 'lesson-question', 'lesson-wrong', 'lesson-finish', 'profile', 'sprach-part2', 'vocab', 'training-gym-setup', 'training-gym-review', 'training-flashcard', 'games', 'games-plural']);
 
 // A learner with some progress: one island done, one exam, a mistake and a
 // short streak, so every widget has something to show.
@@ -617,6 +621,31 @@ const STEPS = String(async function steps(plan) {
       }
       await wait(190);
       if (get().mistakes[key]?.streak !== 2 || get().gym.round.position !== 1) throw new Error('mistake mastery or the saved round position was lost');
+    }
+    if (name === 'gym-moved') {
+      await wait(100);
+      if (location.hash !== '#spiele/verben-gym' || !document.querySelector('[data-gym-setup]')) throw new Error('the old Verben-Gym link did not open the games section');
+    }
+    if (name === 'game-play' || name === 'game-type') {
+      const { buildFlash } = await import('/js/engine/flashcards.js');
+      const games = await import('/js/engine/games.js');
+      const raw = await (await fetch('/content.json')).json();
+      const words = games.buildGameWords(buildFlash(raw.flashDecks), raw.games);
+      const get = () => JSON.parse(localStorage.getItem('gi-state-v1'));
+      if (name === 'game-type') click('[name="mode"][value="type"]');
+      document.querySelector('[data-game-setup]').requestSubmit();
+      await wait(180);
+      const round = get().games.round;
+      if (round?.steps.length !== 10) throw new Error('the game round did not start');
+      const question = games.gameQuestion(words, round.game, round.steps[0]);
+      const form = document.querySelector('[data-game-answer]');
+      if (name === 'game-type') form.querySelector('[name="answer"]').value = question.accept;
+      else [...form.querySelectorAll('[name="answer"]')].find(input => input.value !== question.answer).click();
+      form.requestSubmit();
+      await wait(180);
+      const mistake = get().mistakes[`games:${round.game}:${question.key}`];
+      if (name === 'game-play' && (mistake?.misses !== 1 || !document.querySelector('#training-feedback.incorrect'))) throw new Error('the wrong plural was not recorded');
+      if (name === 'game-type' && (mistake || !document.querySelector('#training-feedback.correct'))) throw new Error('the typed feminine form was not accepted');
     }
     if (name === 'gym-finish') {
       const { indexVerbs, gymQuestion } = await import('/js/engine/verb-gym.js');

@@ -27,6 +27,7 @@ The B1 course follows the grammar progression of *Auf jeden Fall! Deutsch B1.1 /
   - audio review cards and nine listening texts, each heard for the gist, for details and with the transcript
 
   A listening profile shows the estimated level, replays, speaking rate and mistake types, and a speed ladder suggests when to go faster. The drills use the browser's German speech voices. `#hoertraining/methode` explains the research behind each drill.
+- **Spiele** (`#spiele`, in the side navigation) is the same on every level. **Der, die, das** asks for the article of a noun, **Plural-Profi** for its plural and **Er und sie** for the feminine form of a job, nationality or person. Each round has 10 or 20 words up to a chosen level (A1 to C1), answered by choice or by typing (articles by choice only). The feedback names the pattern behind the answer (plural ending, umlaut, `-in`, endings that tell the article). Mistakes go to **Fehler** for review. Nouns come from the flashcard decks, person nouns from `content/games.json`. The **Verben-Gym** moved here from the grammar page (`#spiele/verben-gym`); old links still open it.
 - **Three B1 readings** with offline Arabic word glosses, paragraph translations and comprehension checks.
 - **156 grammar flashcards** for recalling endings, irregular forms, connector meanings and word order, with spaced review for every lesson.
 - **telc Deutsch B1 exam trainer** with 17 named mock exams, saved drafts, scored reading and Sprachbausteine sections, and writing practice. Listening statements are available for practice.
@@ -109,6 +110,7 @@ Each lesson opens as a sequence of screens with questions in between. Your place
 | `content/telc-b2-practice.json`, `content/telc-b2-archive.json` | Original B2 practice set (complete, its listening parts use the Hörcheck recordings) and the page index for the local source archive |
 | `content/telc-b2-model-tests.json` | 32 B2 model tests merged from 64 partial ones. `from` names the old test, so old links and saved answers still work (see `docs/telc-b2-course.md`) |
 | `content/exam-levels.json` | Title, official links and exam times of each level on the exam page |
+| `content/games.json` | Masculine and feminine person nouns with Arabic meaning and level, for the game **Er und sie** |
 | `content/levels.json`, `content/badges.json` | Levels and badge texts |
 | `content/sources/` | The original B1.1 page (`legacy/`) and the B1.2 grammar list. The publisher PDF stays local and is git-ignored |
 | `content/roadmap.json` | Grammar topic order by chapter, based on the publisher samples listed in `content/levels.json` |
