@@ -6,376 +6,195 @@
   "prereqs": [],
   "emoji": "🌍",
   "german": "n-Deklination",
-  "source": {
-    "lektion": 6,
-    "kind": "toc"
-  },
-  "pattern": [
-    "Nominativ Singular",
-    "Stamm",
-    "andere Fälle + n oder en"
-  ],
+  "source": { "lektion": 6, "kind": "toc" },
+  "pattern": ["Nominativ Singular", "Stamm", "andere Fälle + n oder en"],
   "frames": [
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Wir fragen"
-        ],
-        [
-          "hl",
-          "den Experten"
-        ],
-        [
-          "n",
-          "nach seiner Einschätzung."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Die Firma verhandelt mit"
-        ],
-        [
-          "hl",
-          "einem Lieferanten"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Die Adresse"
-        ],
-        [
-          "hl",
-          "des Kunden"
-        ],
-        [
-          "n",
-          "ist veraltet."
-        ]
-      ]
-    }
+    { "k": "example", "parts": [["n", "Wir fragen"], ["hl", "den Experten"], ["n", "nach seiner Einschätzung."]] },
+    { "k": "example", "parts": [["n", "Die Firma verhandelt mit"], ["hl", "einem Lieferanten"], ["n", "."]] },
+    { "k": "example", "parts": [["n", "Die Adresse"], ["hl", "des Kunden"], ["n", "ist veraltet."]] }
   ],
   "example": "Wir fragen den Experten nach seiner Einschätzung.",
   "stepExamples": [
     "Wir fragen den Experten nach seiner Einschätzung.",
     "Die Firma verhandelt mit einem Lieferanten.",
-    "Die Adresse des Kunden ist veraltet."
+    "Die Adresse des Kunden ist veraltet.",
+    "Der Kunde hat angerufen. Ich rufe den Kunden morgen zurück.",
+    "Wir schreiben Herrn Wagner, weil im Vertrag ein Buchstabe seines Namens fehlt.",
+    "Alle Teilnehmenden erhalten eine Bestätigung."
   ],
   "pitfallPair": "Wir fragen den Experte nach seiner Einschätzung. → Wir fragen den Experten nach seiner Einschätzung.",
-  "links": [
-    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
-  ],
+  "links": ["https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"],
   "i18n": {
     "de": {
       "title": "n-Deklination",
-      "lead": "Erkenne schwache maskuline Nomen und verwende ihre Endungen in authentischen Verbindungen.",
+      "lead": "Eine Gruppe maskuliner Nomen bekommt in allen Kasus außer dem Nominativ Singular die Endung `-n` oder `-en`. Dazu gehören viele Personenbezeichnungen wie `Kunde`, `Kollege`, `Student` oder `Präsident`.",
       "steps": [
-        {
-          "text": "Akkusativ Singular",
-          "why": "Experte bekommt im Akkusativ die Endung -n."
-        },
-        {
-          "text": "Dativ Singular",
-          "why": "Das Nomen Lieferant erhält im Dativ die Endung -en."
-        },
-        {
-          "text": "Genitiv Singular",
-          "why": "Kunde endet im Genitiv auf -n, der Artikel lautet des."
-        }
+        { "text": "Akkusativ Singular", "why": "`fragen` verlangt den Akkusativ. `Experte` ist ein schwaches Nomen auf `-e` und bekommt die Endung `-n`: `den Experten`." },
+        { "text": "Dativ Singular", "why": "Nach `mit` steht der Dativ. Nomen auf `-ant` wie `Lieferant` bekommen `-en`: `einem Lieferanten`." },
+        { "text": "Genitiv Singular ohne -s", "why": "Im Genitiv bekommt `Kunde` nur `-n`: `des Kunden`. Anders als bei starken Nomen kommt kein `-s` dazu." },
+        { "text": "Nur der Nominativ bleibt ohne Endung", "why": "Als Subjekt steht `der Kunde` im Nominativ, ohne Endung. Als Akkusativobjekt von `zurückrufen` heißt es `den Kunden`." },
+        { "text": "Sonderfälle Herr und Name", "why": "`Herr` hat im Singular `-n` (`Herrn Wagner`), im Plural `-en` (`die Herren`). `Name` bekommt im Genitiv `-ns`: `seines Namens`." },
+        { "text": "Ähnlich, aber anders: Partizipien als Nomen", "why": "`Teilnehmende` kommt vom Partizip `teilnehmend` und wird wie ein Adjektiv dekliniert (`ein Teilnehmender`, `die Teilnehmenden`), nicht nach der n-Deklination." }
       ],
       "explain": [
-        "Teilnehmende ist ein substantiviertes Partizip und folgt der Adjektivdeklination."
+        "Zur n-Deklination gehören fast nur maskuline Nomen, meist Personen und Tiere. Du erkennst sie an diesen Gruppen: maskuline Nomen auf `-e` (`der Kunde`, `der Kollege`, `der Experte`, `der Zeuge`, `der Junge`, `der Löwe`), Fremdwörter auf `-ant`, `-ent`, `-ist`, `-at`, `-oge`, `-graf` und `-soph` (`der Lieferant`, `der Student`, `der Journalist`, `der Kandidat`, `der Biologe`, `der Fotograf`, `der Philosoph`) und einige einzelne Wörter wie `der Mensch`, `der Herr`, `der Nachbar`, `der Bauer`, `der Held` und `der Bär`.",
+        "Die Regel ist einfach: In allen Kasus außer dem Nominativ Singular bekommen diese Nomen `-n` oder `-en`, auch im Genitiv – dort ohne zusätzliches `-s` (`des Kunden`). Der Plural endet ebenfalls auf `-(e)n`. Sonderfälle: `Herr` hat im Singular `-n`, im Plural `-en` (`dem Herrn`, `die Herren`). Eine kleine Gruppe bekommt im Genitiv `-ns`: `der Name` → `des Namens`, ebenso `Gedanke`, `Buchstabe`, `Glaube` und `Wille`; das neutrale `das Herz` hat `des Herzens` und `dem Herzen`. In der gesprochenen Sprache fällt die Endung manchmal weg (`mit dem Student`), in Texten und Prüfungen ist sie Pflicht.",
+        "Typische Fehler: das fehlende `-n` im Akkusativ und Dativ (`den Kollege` statt `den Kollegen`), ein zusätzliches `-s` im Genitiv (`des Studentens`) und die Übertragung auf starke Nomen: `der Lehrer`, `der Professor`, `der Direktor` und `der Käse` gehören nicht dazu (`dem Professor`, `des Professors`). Verwechsle die n-Deklination außerdem nicht mit substantivierten Adjektiven und Partizipien wie `der Deutsche`, `der Angestellte` oder `die Teilnehmenden`: Sie werden wie Adjektive dekliniert (`ein Angestellter`, `ein Deutscher`). Feminine Formen wie `die Kollegin` oder `die Studentin` haben im Singular nie eine Endung."
       ],
-      "pitfall": "Experte bekommt im Akkusativ die Endung -n.",
+      "table": [
+        ["Kasus", "der Kunde", "der Student", "der Herr", "der Name"],
+        ["Nominativ", "der Kunde", "der Student", "der Herr", "der Name"],
+        ["Akkusativ", "den Kunden", "den Studenten", "den Herrn", "den Namen"],
+        ["Dativ", "dem Kunden", "dem Studenten", "dem Herrn", "dem Namen"],
+        ["Genitiv", "des Kunden", "des Studenten", "des Herrn", "des Namens"],
+        ["Plural", "die Kunden", "die Studenten", "die Herren", "die Namen"]
+      ],
+      "pitfall": "Schwache Nomen brauchen auch im Akkusativ und Dativ die Endung: `den Experten`, `dem Experten`, `des Experten`.",
       "recall": [
-        "Wie lautet der Akkusativ von der Experte?",
-        "`den Experten`"
+        "Wie lautet der Genitiv von `der Student`, und warum ohne `-s`?",
+        "`des Studenten`: Schwache Nomen bekommen im Genitiv nur `-en`, kein zusätzliches `-s`."
       ],
-      "linkTitles": [
-        "Inhaltsübersicht · telc"
-      ]
+      "linkTitles": ["Inhaltsübersicht · telc"]
     },
     "ar": {
       "title": "تصريف الأسماء المذكرة الضعيفة",
-      "lead": "ميّز الأسماء المذكرة الضعيفة واستعمل نهاياتها في تعابير طبيعية.",
+      "lead": "تأخذ مجموعة من الأسماء المذكرة النهاية `-n` أو `-en` في كل الحالات ما عدا الرفع المفرد، ومنها أسماء كثيرة للأشخاص مثل `Kunde` و`Kollege` و`Student` و`Präsident`.",
+      "translation": "نسأل الخبير عن تقييمه.",
       "steps": [
-        {
-          "text": "أكوزاتيف المفرد",
-          "why": "تُضاف -n إلى Experte في الأكوزاتيف."
-        },
-        {
-          "text": "داتيف المفرد",
-          "why": "تُضاف -en إلى Lieferant في الداتيف."
-        },
-        {
-          "text": "المضاف إليه المفرد",
-          "why": "تُضاف -n إلى Kunde وأداة التعريف des."
-        }
+        { "text": "الأكوزاتيف المفرد", "why": "يتطلب `fragen` الأكوزاتيف. و`Experte` اسم ضعيف منتهٍ بـ `-e`، فيأخذ النهاية `-n`: `den Experten`." },
+        { "text": "الداتيف المفرد", "why": "بعد `mit` يأتي الداتيف. والأسماء المنتهية بـ `-ant` مثل `Lieferant` تأخذ `-en`: `einem Lieferanten`." },
+        { "text": "المضاف إليه المفرد بلا -s", "why": "في حالة المضاف إليه يأخذ `Kunde` النهاية `-n` فقط: `des Kunden`، ولا تُضاف `-s` كما في الأسماء القوية." },
+        { "text": "الرفع وحده بلا نهاية", "why": "`der Kunde` فاعل في حالة الرفع، فلا نهاية له. أما مفعول `zurückrufen` في الأكوزاتيف فهو `den Kunden`." },
+        { "text": "حالتان خاصتان: Herr وName", "why": "يأخذ `Herr` في المفرد `-n` (`Herrn Wagner`) وفي الجمع `-en` (`die Herren`). ويأخذ `Name` في حالة المضاف إليه النهاية `-ns`: `seines Namens`." },
+        { "text": "تشبهها لكنها مختلفة: اسم الفاعل المستعمل اسمًا", "why": "`Teilnehmende` مأخوذ من اسم الفاعل `teilnehmend` ويُصرَّف كالصفة (`ein Teilnehmender`، `die Teilnehmenden`)، لا وفق n-Deklination." }
       ],
       "explain": [
-        "Teilnehmende اسم فاعل مستعمل اسمًا ويتبع تصريف الصفات."
+        "تنتمي إلى n-Deklination أسماء مذكرة في الغالب، وأكثرها لأشخاص أو حيوانات. ويمكنك التعرّف إليها من هذه المجموعات: المذكر المنتهي بـ `-e` (`der Kunde`، `der Kollege`، `der Experte`، `der Zeuge`، `der Junge`، `der Löwe`)، والكلمات الأجنبية المنتهية بـ `-ant` و`-ent` و`-ist` و`-at` و`-oge` و`-graf` و`-soph` (`der Lieferant`، `der Student`، `der Journalist`، `der Kandidat`، `der Biologe`، `der Fotograf`، `der Philosoph`)، وبعض الكلمات المفردة مثل `der Mensch` و`der Herr` و`der Nachbar` و`der Bauer` و`der Held` و`der Bär`.",
+        "القاعدة بسيطة: في كل الحالات ما عدا الرفع المفرد تأخذ هذه الأسماء `-n` أو `-en`، حتى في حالة المضاف إليه، ولكن دون `-s` إضافية (`des Kunden`). وينتهي الجمع كذلك بـ `-(e)n`. حالات خاصة: يأخذ `Herr` في المفرد `-n` وفي الجمع `-en` (`dem Herrn`، `die Herren`). ومجموعة صغيرة تأخذ في حالة المضاف إليه `-ns`: `der Name` يصبح `des Namens`، وكذلك `Gedanke` و`Buchstabe` و`Glaube` و`Wille`، أما الاسم المحايد `das Herz` فيصبح `des Herzens` و`dem Herzen`. وفي الكلام الدارج قد تسقط النهاية (`mit dem Student`)، لكنها لازمة في الكتابة والامتحان.",
+        "أخطاء شائعة: نسيان `-n` في الأكوزاتيف والداتيف (`den Kollege` بدل `den Kollegen`)، وإضافة `-s` في حالة المضاف إليه (`des Studentens`)، وتطبيق القاعدة على أسماء قوية: فـ `der Lehrer` و`der Professor` و`der Direktor` و`der Käse` ليست من هذه المجموعة (`dem Professor`، `des Professors`). ولا تخلط بين n-Deklination والصفات واسم الفاعل المستعملة أسماءً مثل `der Deutsche` و`der Angestellte` و`die Teilnehmenden`، فهي تُصرَّف كالصفات (`ein Angestellter`، `ein Deutscher`). والصيغ المؤنثة مثل `die Kollegin` و`die Studentin` لا تأخذ أي نهاية في المفرد."
       ],
-      "pitfall": "تُضاف -n إلى Experte في الأكوزاتيف.",
+      "table": [
+        ["الحالة", "der Kunde", "der Student", "der Herr", "der Name"],
+        ["Nominativ (الرفع)", "der Kunde", "der Student", "der Herr", "der Name"],
+        ["Akkusativ (المفعول به)", "den Kunden", "den Studenten", "den Herrn", "den Namen"],
+        ["Dativ (المفعول غير المباشر)", "dem Kunden", "dem Studenten", "dem Herrn", "dem Namen"],
+        ["Genitiv (المضاف إليه)", "des Kunden", "des Studenten", "des Herrn", "des Namens"],
+        ["الجمع", "die Kunden", "die Studenten", "die Herren", "die Namen"]
+      ],
+      "pitfall": "تحتاج الأسماء الضعيفة إلى النهاية في الأكوزاتيف والداتيف أيضًا: `den Experten`، `dem Experten`، `des Experten`.",
       "recall": [
-        "ما صيغة الأكوزاتيف لـ der Experte؟",
-        "`den Experten`"
+        "ما صيغة المضاف إليه من `der Student`، ولماذا بلا `-s`؟",
+        "`des Studenten`: الأسماء الضعيفة تأخذ في حالة المضاف إليه `-en` فقط، بلا `-s` إضافية."
       ],
-      "linkTitles": [
-        "الفهرس · telc"
-      ],
-      "translation": "نسأل الخبير عن تقييمه."
+      "linkTitles": ["الفهرس · telc"]
     }
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Wir fragen {{1}} nach seiner Einschätzung.",
-      "blanks": [
-        [
-          "den Experten"
-        ]
-      ],
-      "id": "b2-n-deklination-1",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Akkusativ Singular.",
-          "explain": "Experte bekommt im Akkusativ die Endung -n.",
-          "hints": [
-            "Akkusativ Singular"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. أكوزاتيف المفرد.",
-          "explain": "تُضاف -n إلى Experte في الأكوزاتيف.",
-          "hints": [
-            "أكوزاتيف المفرد"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Die Firma verhandelt mit {{1}}.",
-      "blanks": [
-        [
-          "einem Lieferanten"
-        ]
-      ],
-      "id": "b2-n-deklination-2",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Dativ Singular.",
-          "explain": "Das Nomen Lieferant erhält im Dativ die Endung -en.",
-          "hints": [
-            "Dativ Singular"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. داتيف المفرد.",
-          "explain": "تُضاف -en إلى Lieferant في الداتيف.",
-          "hints": [
-            "داتيف المفرد"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Die Adresse {{1}} ist veraltet.",
-      "blanks": [
-        [
-          "des Kunden"
-        ]
-      ],
-      "id": "b2-n-deklination-3",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Genitiv Singular.",
-          "explain": "Kunde endet im Genitiv auf -n, der Artikel lautet des.",
-          "hints": [
-            "Genitiv Singular"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. المضاف إليه المفرد.",
-          "explain": "تُضاف -n إلى Kunde وأداة التعريف des.",
-          "hints": [
-            "المضاف إليه المفرد"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Alle {{1}} erhalten eine Bestätigung.",
-      "blanks": [
-        [
-          "Teilnehmenden"
-        ]
-      ],
-      "id": "b2-n-deklination-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Eine ähnliche Form unterscheiden.",
-          "explain": "Teilnehmende ist ein substantiviertes Partizip und folgt der Adjektivdeklination.",
-          "hints": [
-            "Eine ähnliche Form unterscheiden"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. ميّز صيغة مشابهة.",
-          "explain": "Teilnehmende اسم فاعل مستعمل اسمًا ويتبع تصريف الصفات.",
-          "hints": [
-            "ميّز صيغة مشابهة"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
+      "id": "b2-n-deklination-1", "type": "cloze", "difficulty": 1,
       "text": "Wir danken dem {{1}} für seine Hinweise. (Kollege)",
-      "blanks": [
-        [
-          "Kollegen"
-        ]
-      ],
-      "id": "b2-n-deklination-5",
-      "difficulty": 2,
+      "blanks": [["Kollegen"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Im Dativ Singular wird Kollege zu Kollegen.",
-          "hints": [
-            "Nach danken steht der Dativ."
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تتحوّل Kollege إلى Kollegen في الداتيف.",
-          "hints": [
-            "يأتي الداتيف بعد danken."
-          ]
-        }
+        "de": { "prompt": "Setze `Kollege` in die richtige Form.", "explain": "`danken` verlangt den Dativ. `Kollege` ist ein schwaches Nomen auf `-e`, also `dem Kollegen`.", "hints": ["Welchen Kasus verlangt `danken`?"] },
+        "ar": { "prompt": "ضع `Kollege` في الصيغة الصحيحة.", "explain": "يتطلب `danken` الداتيف، و`Kollege` اسم ضعيف منتهٍ بـ `-e`، فنقول `dem Kollegen`.", "hints": ["أيّ حالة يتطلبها `danken`؟"] }
       }
     },
     {
-      "type": "cloze",
+      "id": "b2-n-deklination-2", "type": "cloze", "difficulty": 1,
       "text": "Die Fragen des {{1}} waren sehr genau. (Journalist)",
-      "blanks": [
-        [
-          "Journalisten"
-        ]
-      ],
-      "id": "b2-n-deklination-6",
-      "difficulty": 2,
+      "blanks": [["Journalisten"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Journalist gehört zu den schwachen maskulinen Nomen auf -ist.",
-          "hints": [
-            "Genitiv nach des"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "ينتمي Journalist إلى الأسماء المذكرة الضعيفة المنتهية بـ -ist.",
-          "hints": [
-            "المضاف إليه بعد des"
-          ]
-        }
+        "de": { "prompt": "Setze `Journalist` in den Genitiv.", "explain": "Nomen auf `-ist` gehören zur n-Deklination. Im Genitiv heißt es `des Journalisten` – mit `-en`, ohne `-s`.", "hints": ["Achte auf die Endung `-ist`."] },
+        "ar": { "prompt": "ضع `Journalist` في حالة المضاف إليه.", "explain": "الأسماء المنتهية بـ `-ist` من مجموعة n-Deklination، فنقول `des Journalisten`، بـ `-en` ودون `-s`.", "hints": ["انتبه إلى النهاية `-ist`."] }
       }
     },
     {
-      "type": "mcq",
-      "options": [
-        "mit dem Lehrer",
-        "mit dem Student",
-        "mit dem Zeuge"
-      ],
+      "id": "b2-n-deklination-3", "type": "mcq", "difficulty": 1,
+      "options": ["mit dem Lehrer", "mit dem Student", "mit dem Zeuge"],
       "answer": 0,
-      "id": "b2-n-deklination-7",
-      "difficulty": 2,
       "i18n": {
-        "de": {
-          "prompt": "Welches Nomen bleibt in diesem Dativ ohne zusätzliche Endung?",
-          "explain": "Lehrer ist stark. Die anderen Formen lauten Studenten und Zeugen.",
-          "hints": [
-            "Vergleiche die Wörter im Nominativ."
-          ]
-        },
-        "ar": {
-          "prompt": "أيّ اسم يبقى بلا نهاية إضافية في الداتيف؟",
-          "explain": "Lehrer اسم قوي، والصيغتان الأخريان Studenten وZeugen.",
-          "hints": [
-            "قارن الكلمات في الرفع."
-          ]
-        }
+        "de": { "prompt": "Welche Dativform ist korrekt?", "explain": "`Lehrer` ist ein starkes Nomen und bleibt im Dativ Singular ohne Endung. Richtig wären auch `mit dem Studenten` und `mit dem Zeugen`.", "hints": ["Zwei der Nomen gehören zur n-Deklination."] },
+        "ar": { "prompt": "أيّ صيغة داتيف صحيحة؟", "explain": "`Lehrer` اسم قوي يبقى بلا نهاية في الداتيف المفرد. والصحيح في الخيارين الآخرين `mit dem Studenten` و`mit dem Zeugen`.", "hints": ["اسمان من الثلاثة ينتميان إلى n-Deklination."] }
       }
     },
     {
-      "type": "cloze",
+      "id": "b2-n-deklination-4", "type": "cloze", "difficulty": 1,
+      "text": "Der {{1}} hat gestern angerufen. Heute rufe ich den {{2}} zurück. (Kunde)",
+      "blanks": [["Kunde"], ["Kunden"]],
+      "i18n": {
+        "de": { "prompt": "Setze `Kunde` zweimal in die richtige Form.", "explain": "Im ersten Satz ist `der Kunde` Subjekt im Nominativ, ohne Endung. Im zweiten ist er Akkusativobjekt: `den Kunden`.", "hints": ["Nur im Nominativ Singular bleibt das Nomen ohne Endung."] },
+        "ar": { "prompt": "ضع `Kunde` مرتين في الصيغة الصحيحة.", "explain": "في الجملة الأولى `der Kunde` فاعل في حالة الرفع بلا نهاية، وفي الثانية مفعول به في الأكوزاتيف: `den Kunden`.", "hints": ["في الرفع المفرد وحده يبقى الاسم بلا نهاية."] }
+      }
+    },
+    {
+      "id": "b2-n-deklination-5", "type": "cloze", "difficulty": 2,
       "text": "Wir berücksichtigen die Meinung des {{1}}. (Kandidat)",
-      "blanks": [
-        [
-          "Kandidaten"
-        ]
-      ],
-      "id": "b2-n-deklination-8",
-      "difficulty": 3,
+      "blanks": [["Kandidaten"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Kandidat wird im Genitiv Singular zu Kandidaten.",
-          "hints": [
-            "Kandidat gehört zur schwachen Gruppe."
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تتحوّل Kandidat إلى Kandidaten في المضاف إليه.",
-          "hints": [
-            "Kandidat من مجموعة الأسماء الضعيفة."
-          ]
-        }
+        "de": { "prompt": "Setze `Kandidat` in den Genitiv.", "explain": "Nomen auf `-at` wie `Kandidat` oder `Soldat` gehören zur n-Deklination: `des Kandidaten`, ohne `-s`.", "hints": ["Vergleiche mit `der Soldat`."] },
+        "ar": { "prompt": "ضع `Kandidat` في حالة المضاف إليه.", "explain": "الأسماء المنتهية بـ `-at` مثل `Kandidat` و`Soldat` من مجموعة n-Deklination: `des Kandidaten`، بلا `-s`.", "hints": ["قارن مع `der Soldat`."] }
       }
     },
     {
-      "type": "text",
-      "answer": "Wir haben dem Kunden den Liefertermin bestätigt.",
-      "id": "b2-n-deklination-9",
-      "difficulty": 3,
+      "id": "b2-n-deklination-6", "type": "order", "difficulty": 2,
+      "items": ["Die Adresse", "des neuen Kunden", "ist", "leider", "veraltet."],
       "i18n": {
-        "de": {
-          "prompt": "Setze der Kunde in den Dativ und verwende die Form in einem Satz über eine Lieferung.",
-          "explain": "Kunden hat im Dativ die Endung -n.",
-          "hints": [
-            "Nutze jemandem etwas bestätigen."
-          ]
-        },
-        "ar": {
-          "prompt": "ضع der Kunde في الداتيف واستعمل الصيغة في جملة عن التسليم.",
-          "explain": "تنتهي Kunden بـ -n في الداتيف.",
-          "hints": [
-            "استعمل jemandem etwas bestätigen."
-          ]
-        }
+        "de": { "prompt": "Ordne den Satz. Beginne mit `Die Adresse`.", "explain": "Der Genitiv `des neuen Kunden` steht direkt nach dem Nomen, zu dem er gehört. Dann folgt das Verb `ist` auf Position 2.", "hints": ["Der Genitiv folgt seinem Bezugswort."] },
+        "ar": { "prompt": "رتّب الجملة، وابدأ بـ `Die Adresse`.", "explain": "يأتي المضاف إليه `des neuen Kunden` مباشرة بعد الاسم الذي يتبعه، ثم الفعل `ist` في الموقع الثاني.", "hints": ["المضاف إليه يتبع الاسم الذي يتعلق به."] }
+      }
+    },
+    {
+      "id": "b2-n-deklination-7", "type": "mcq", "difficulty": 2,
+      "options": ["der Professor", "der Fotograf", "der Kollege", "der Mensch"],
+      "answer": 0,
+      "i18n": {
+        "de": { "prompt": "Welches Nomen gehört NICHT zur n-Deklination?", "explain": "`Professor` endet auf `-or` und ist stark: `dem Professor`, `des Professors`. Die anderen sind schwach: `dem Fotografen`, `dem Kollegen`, `dem Menschen`.", "hints": ["Vergleiche die Endungen mit den typischen Gruppen der n-Deklination."] },
+        "ar": { "prompt": "أيّ اسم لا ينتمي إلى n-Deklination؟", "explain": "`Professor` ينتهي بـ `-or` وهو اسم قوي: `dem Professor`، `des Professors`. أما البقية فضعيفة: `dem Fotografen`، `dem Kollegen`، `dem Menschen`.", "hints": ["قارن النهايات بالمجموعات المعتادة في n-Deklination."] }
+      }
+    },
+    {
+      "id": "b2-n-deklination-8", "type": "text", "difficulty": 2,
+      "context": "Ich helfe (der Nachbar) beim Umzug.",
+      "answer": "Ich helfe dem Nachbarn beim Umzug.",
+      "i18n": {
+        "de": { "prompt": "Schreib den Satz mit der richtigen Form von `der Nachbar`.", "explain": "`helfen` verlangt den Dativ. `Nachbar` ist ein schwaches Nomen, deshalb `dem Nachbarn`.", "hints": ["Welchen Kasus verlangt `helfen`?"] },
+        "ar": { "prompt": "اكتب الجملة بالصيغة الصحيحة من `der Nachbar`.", "explain": "يتطلب `helfen` الداتيف، و`Nachbar` اسم ضعيف، لذلك نقول `dem Nachbarn`.", "hints": ["أيّ حالة يتطلبها `helfen`؟"] }
+      }
+    },
+    {
+      "id": "b2-n-deklination-9", "type": "mcq", "difficulty": 3,
+      "options": ["ein Angestellter", "ein Angestellten", "ein Angestellte"],
+      "answer": 0,
+      "i18n": {
+        "de": { "prompt": "Was ist korrekt? `Am Empfang wartet ___.`", "explain": "`der Angestellte` ist ein substantiviertes Partizip und wird wie ein Adjektiv dekliniert: `ein Angestellter`, wie `ein alter Mann`. Die Endung `-n` der n-Deklination passt hier nicht.", "hints": ["Wie heißt es mit einem Adjektiv: `ein alt___ Mann`?"] },
+        "ar": { "prompt": "ما الصحيح؟ `Am Empfang wartet ___.`", "explain": "`der Angestellte` اسم مفعول مستعمل اسمًا، ويُصرَّف كالصفة: `ein Angestellter`، مثل `ein alter Mann`. ونهاية `-n` الخاصة بـ n-Deklination لا تناسب هنا.", "hints": ["كيف تقول مع صفة: `ein alt___ Mann`؟"] }
+      }
+    },
+    {
+      "id": "b2-n-deklination-10", "type": "cloze", "difficulty": 3,
+      "text": "Sehr geehrter {{1}} Wagner, im Vertrag fehlt ein Buchstabe meines {{2}}. (Herr, Name)",
+      "blanks": [["Herr"], ["Namens"]],
+      "i18n": {
+        "de": { "prompt": "Setze `Herr` und `Name` in die richtige Form.", "explain": "In der Anrede steht `Herr` im Nominativ, also ohne Endung. `Name` gehört zu der kleinen Gruppe mit Genitiv auf `-ns`: `meines Namens`.", "hints": ["Die Anrede steht im Nominativ.", "`Name` hat im Genitiv eine besondere Endung."] },
+        "ar": { "prompt": "ضع `Herr` و`Name` في الصيغة الصحيحة.", "explain": "في صيغة المخاطبة يأتي `Herr` في حالة الرفع بلا نهاية. و`Name` من المجموعة الصغيرة التي تأخذ في حالة المضاف إليه `-ns`: `meines Namens`.", "hints": ["صيغة المخاطبة في حالة الرفع.", "لـ `Name` نهاية خاصة في حالة المضاف إليه."] }
+      }
+    },
+    {
+      "id": "b2-n-deklination-11", "type": "text", "difficulty": 3,
+      "context": "Der Präsident begrüßt den Student und gibt dem Journalist ein Interview.",
+      "answer": "Der Präsident begrüßt den Studenten und gibt dem Journalisten ein Interview.",
+      "i18n": {
+        "de": { "prompt": "Korrigiere die zwei Fehler und schreib den ganzen Satz.", "explain": "`Student` und `Journalist` sind schwache Nomen: im Akkusativ `den Studenten`, im Dativ `dem Journalisten`. `Der Präsident` ist Nominativ und bleibt ohne Endung.", "hints": ["Prüfe jedes Nomen, das nicht im Nominativ steht."] },
+        "ar": { "prompt": "صحّح الخطأين واكتب الجملة كاملة.", "explain": "`Student` و`Journalist` اسمان ضعيفان: في الأكوزاتيف `den Studenten`، وفي الداتيف `dem Journalisten`. أما `Der Präsident` ففاعل في حالة الرفع يبقى بلا نهاية.", "hints": ["افحص كل اسم ليس في حالة الرفع."] }
+      }
+    },
+    {
+      "id": "b2-n-deklination-12", "type": "text", "difficulty": 3,
+      "context": "Das Büro von dem Präsidenten ist im dritten Stock.",
+      "answer": "Das Büro des Präsidenten ist im dritten Stock.",
+      "i18n": {
+        "de": { "prompt": "Ersetze `von dem Präsidenten` durch den Genitiv und schreib den ganzen Satz.", "explain": "Im Genitiv heißt es `des Präsidenten`: Der Artikel wird `des`, das Nomen behält nur `-en`, ohne `-s`.", "hints": ["Starke Nomen bekommen im Genitiv `-s`. Gilt das auch hier?"] },
+        "ar": { "prompt": "استبدل بـ `von dem Präsidenten` صيغة المضاف إليه، واكتب الجملة كاملة.", "explain": "في حالة المضاف إليه نقول `des Präsidenten`: تصبح الأداة `des`، ويحتفظ الاسم بـ `-en` فقط بلا `-s`.", "hints": ["الأسماء القوية تأخذ `-s` في حالة المضاف إليه. هل ينطبق ذلك هنا؟"] }
       }
     }
   ]

@@ -6,376 +6,198 @@
   "prereqs": [],
   "emoji": "🌿",
   "german": "Nominalisierung von Verben",
-  "source": {
-    "lektion": 5,
-    "kind": "toc"
-  },
-  "pattern": [
-    "Verb",
-    "Nominalisierung",
-    "Artikel"
-  ],
+  "source": { "lektion": 5, "kind": "toc" },
+  "pattern": ["Verb", "Nominalisierung", "Artikel"],
   "frames": [
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Beim"
-        ],
-        [
-          "hl",
-          "Messen"
-        ],
-        [
-          "n",
-          "der Temperatur ist der Standort wichtig."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Die"
-        ],
-        [
-          "hl",
-          "Erwärmung"
-        ],
-        [
-          "n",
-          "der Meere verändert Lebensräume."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Viele Gemeinden verbessern den"
-        ],
-        [
-          "hl",
-          "Schutz"
-        ],
-        [
-          "n",
-          "vor Hochwasser."
-        ]
-      ]
-    }
+    { "k": "example", "parts": [["n", "Beim"], ["hl", "Messen"], ["n", "der Temperatur ist der Standort wichtig."]] },
+    { "k": "example", "parts": [["n", "Die"], ["hl", "Erwärmung"], ["n", "der Meere verändert Lebensräume."]] },
+    { "k": "example", "parts": [["n", "Viele Gemeinden verbessern den"], ["hl", "Schutz"], ["n", "vor Hochwasser."]] }
   ],
   "example": "Beim Messen der Temperatur ist der Standort wichtig.",
   "stepExamples": [
     "Beim Messen der Temperatur ist der Standort wichtig.",
     "Die Erwärmung der Meere verändert Lebensräume.",
-    "Viele Gemeinden verbessern den Schutz vor Hochwasser."
+    "Viele Gemeinden verbessern den Schutz vor Hochwasser.",
+    "Vor der Abfahrt überprüfen wir das Wetter.",
+    "Die Prüfung der Anlage durch die Technikerin dauerte zwei Stunden."
   ],
   "pitfallPair": "Beim Messung der Temperatur ist der Standort wichtig. → Beim Messen der Temperatur ist der Standort wichtig.",
-  "links": [
-    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
-  ],
+  "links": ["https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"],
   "i18n": {
     "de": {
       "title": "Nominalisierung von Verben",
-      "lead": "Forme Tätigkeiten zu Nomen um und beachte Artikel, Präpositionen und Register.",
+      "lead": "Im Nominalstil wird aus einem Verb ein Nomen und aus einem Nebensatz eine Präpositionalgruppe. So klingen Berichte, Fachtexte und Prüfungsaufsätze sachlich und knapp.",
       "steps": [
-        {
-          "text": "Infinitiv als Nomen",
-          "why": "Der substantivierte Infinitiv ist neutral und wird großgeschrieben, beim steht für bei dem."
-        },
-        {
-          "text": "Ableitung auf -ung",
-          "why": "Erwärmung ist eine feminine Ableitung von erwärmen."
-        },
-        {
-          "text": "Eigenständige Ableitung",
-          "why": "Schutz ist eine maskuline Ableitung zu schützen."
-        }
+        { "text": "Infinitiv als Nomen", "why": "`das Messen` ist ein substantivierter Infinitiv: immer neutral und großgeschrieben. `beim` steht für `bei dem` und ersetzt einen Satz mit `wenn` oder `während`." },
+        { "text": "Ableitung auf -ung", "why": "`die Erwärmung` kommt von `erwärmen`; Nomen auf `-ung` sind immer feminin. Das Subjekt des Verbs (`die Meere erwärmen sich`) wird zum Genitiv `der Meere`." },
+        { "text": "Nomen ohne Endung", "why": "`der Schutz` ist der reine Stamm von `schützen`; solche Nomen sind meist maskulin. Die Präposition des Verbs bleibt erhalten: `schützen vor` → `der Schutz vor`." },
+        { "text": "Nebensatz wird Präpositionalgruppe", "why": "`vor der Abfahrt` ersetzt `bevor wir abfahren`. Aus dem Subjunktor wird eine Präposition (`bevor` → `vor` + Dativ), aus dem Verb ein Nomen." },
+        { "text": "Objekt und Täter im Nominalstil", "why": "Das Objekt von `prüfen` wird zum Genitiv (`der Anlage`), die handelnde Person steht mit `durch` + Akkusativ (`durch die Technikerin`)." }
       ],
       "explain": [
-        "Vor der Abfahrt kann einen Satz mit bevor ersetzen."
+        "Aus einem Verb wird auf drei Hauptwegen ein Nomen. Erstens der Infinitiv, großgeschrieben und immer neutral: `das Messen`, `beim Messen`, `zum Sammeln`. Zweitens eine Endung, vor allem `-ung` (immer feminin: `die Erwärmung`, `die Prüfung`), aber auch `-e` (`die Suche`) oder `-ion` bei Fremdwörtern (`reagieren` → `die Reaktion`). Drittens der Verbstamm ohne Endung, oft mit Vokalwechsel und meist maskulin: `der Schutz`, `der Ausbau`, `der Flug`, `der Anstieg`. Manche Formen musst du einfach lernen: `ankommen` → `die Ankunft`, `abfahren` → `die Abfahrt`.",
+        "Beim Umformen ändern sich auch die anderen Satzteile. Das Akkusativobjekt wird zum Genitiv (`die Anlage prüfen` → `die Prüfung der Anlage`); ohne Artikel steht `von` (`Wasser sammeln` → `das Sammeln von Wasser`). Das Subjekt eines intransitiven Verbs wird ebenfalls zum Genitiv (`der Zug fährt ab` → `die Abfahrt des Zuges`) oder zum Possessivartikel (`wir kommen an` → `unsere Ankunft`); den Täter bei transitiven Verben nennst du mit `durch`. Aus Adverbien werden Adjektive (`stark steigen` → `der starke Anstieg`). Der Nominalstil ist typisch für Berichte, Fachtexte, Nachrichten und den schriftlichen Prüfungsteil; im Gespräch klingt der Verbalstil natürlicher.",
+        "Typische Fehler: `beim Messung` mischt zwei Formen – richtig ist `beim Messen` oder `bei der Messung`. Ein substantivierter Infinitiv hat immer den Artikel `das`. Nach `wegen`, `trotz` und `während` steht der Genitiv (`wegen des Anstiegs`), und die Präposition muss zur Bedeutung des Subjunktors passen: `nachdem` → `nach`, `bevor` → `vor`, `obwohl` → `trotz`, `indem` → `durch`. Häufe nicht zu viele Genitive hintereinander; dann ist ein Nebensatz oft klarer."
       ],
-      "pitfall": "Der substantivierte Infinitiv ist neutral und wird großgeschrieben, beim steht für bei dem.",
+      "table": [
+        ["Verbalstil (Nebensatz)", "Nominalstil (Präposition)", "Beispiel"],
+        ["weil / da", "wegen + Genitiv", "wegen der Schließung der Brücke"],
+        ["obwohl", "trotz + Genitiv", "trotz der Warnung der Behörden"],
+        ["wenn / als (gleichzeitig)", "bei + Dativ", "beim Messen der Temperatur"],
+        ["bevor", "vor + Dativ", "vor der Abfahrt des Zuges"],
+        ["nachdem", "nach + Dativ", "nach der Prüfung der Anlage"],
+        ["während", "während + Genitiv", "während der Aufforstung des Waldes"],
+        ["um … zu / damit", "zu + Dativ / für + Akkusativ", "zum Sammeln von Wasser"],
+        ["indem", "durch + Akkusativ", "durch die Pflanzung neuer Bäume"]
+      ],
+      "pitfall": "Nach `beim` steht der Infinitiv als Nomen (`beim Messen`), nach `bei der` das Nomen auf `-ung` (`bei der Messung`). `beim Messung` mischt beides.",
       "recall": [
-        "Welchen Artikel hat ein substantivierter Infinitiv?",
-        "`das`"
+        "Wie formulierst du `bevor wir abfahren` nominal?",
+        "`vor der Abfahrt`: `bevor` wird zu `vor` + Dativ, `abfahren` zu `die Abfahrt`."
       ],
-      "linkTitles": [
-        "Inhaltsübersicht · telc"
-      ]
+      "linkTitles": ["Inhaltsübersicht · telc"]
     },
     "ar": {
       "title": "اشتقاق الأسماء من الأفعال",
-      "lead": "حوّل الأفعال إلى أسماء مع مراعاة أداة التعريف وحرف الجر والأسلوب.",
+      "lead": "في الأسلوب الاسمي يتحوّل الفعل إلى اسم، والجملة التابعة إلى مجموعة يتصدّرها حرف جر. وبهذا تبدو التقارير والنصوص المتخصصة ومقالات الامتحان موضوعية وموجزة.",
+      "translation": "عند قياس درجة الحرارة يكون الموقع مهمًا.",
       "steps": [
-        {
-          "text": "المصدر اسمًا",
-          "why": "المصدر المستعمل اسمًا محايد ويبدأ بحرف كبير، وbeim اختصار bei dem."
-        },
-        {
-          "text": "اشتقاق بـ -ung",
-          "why": "الاسم Erwärmung مؤنث مشتق من erwärmen."
-        },
-        {
-          "text": "اشتقاق مستقل",
-          "why": "الاسم Schutz مذكّر ومشتق من schützen."
-        }
+        { "text": "المصدر اسمًا", "why": "`das Messen` مصدر مستعمل اسمًا: محايد دائمًا ويُكتب بحرف كبير. و`beim` اختصار `bei dem`، وهي تحلّ محل جملة بـ `wenn` أو `während`." },
+        { "text": "الاشتقاق بـ -ung", "why": "`die Erwärmung` مشتق من `erwärmen`، والأسماء المنتهية بـ `-ung` مؤنثة دائمًا. ويصبح فاعل الفعل (`die Meere erwärmen sich`) مضافًا إليه: `der Meere`." },
+        { "text": "اسم بلا لاحقة", "why": "`der Schutz` هو جذر `schützen` المجرد، وهذه الأسماء مذكرة في الغالب. ويبقى حرف الجر الملازم للفعل: `schützen vor` يصبح `der Schutz vor`." },
+        { "text": "الجملة التابعة تصبح مجموعة جر", "why": "تحلّ `vor der Abfahrt` محل `bevor wir abfahren`: أداة الربط تصبح حرف جر (`bevor` يصبح `vor` مع الداتيف)، والفعل يصبح اسمًا." },
+        { "text": "المفعول والفاعل في الأسلوب الاسمي", "why": "يصبح مفعول `prüfen` مضافًا إليه (`der Anlage`)، ويُذكر من قام بالفعل بـ `durch` مع الأكوزاتيف (`durch die Technikerin`)." }
       ],
       "explain": [
-        "يمكن لـ vor der Abfahrt أن تحل محل جملة بـ bevor."
+        "يتحوّل الفعل إلى اسم بثلاث طرق رئيسية. الأولى: المصدر بحرف كبير، وهو محايد دائمًا: `das Messen`، `beim Messen`، `zum Sammeln`. الثانية: لاحقة، وأهمها `-ung` (مؤنثة دائمًا: `die Erwärmung`، `die Prüfung`)، وكذلك `-e` (`die Suche`) و`-ion` في الكلمات الأجنبية (`reagieren` يصبح `die Reaktion`). الثالثة: جذر الفعل بلا لاحقة، غالبًا مع تغيّر في الحرف الصوتي، وهو مذكر في الغالب: `der Schutz`، `der Ausbau`، `der Flug`، `der Anstieg`. وبعض الصيغ لا بد من حفظها: `ankommen` يصبح `die Ankunft`، و`abfahren` يصبح `die Abfahrt`.",
+        "عند التحويل تتغيّر أجزاء الجملة الأخرى أيضًا: يصبح المفعول به مضافًا إليه (`die Anlage prüfen` تصبح `die Prüfung der Anlage`)، وإذا لم تكن هناك أداة تعريف نستعمل `von` (`Wasser sammeln` تصبح `das Sammeln von Wasser`). ويصبح فاعل الفعل اللازم مضافًا إليه كذلك (`der Zug fährt ab` تصبح `die Abfahrt des Zuges`) أو أداة ملكية (`wir kommen an` تصبح `unsere Ankunft`)، أما فاعل الفعل المتعدي فيُذكر بـ `durch`. وتتحوّل الظروف إلى صفات (`stark steigen` تصبح `der starke Anstieg`). ويشيع الأسلوب الاسمي في التقارير والنصوص المتخصصة والأخبار وفي الجزء الكتابي من الامتحان، أما في الحديث فالأسلوب الفعلي أكثر طبيعية.",
+        "أخطاء شائعة: `beim Messung` تخلط بين صيغتين، والصحيح `beim Messen` أو `bei der Messung`. والمصدر المستعمل اسمًا أداته `das` دائمًا. وبعد `wegen` و`trotz` و`während` يأتي المضاف إليه (`wegen des Anstiegs`)، ويجب أن يوافق حرف الجر معنى أداة الربط: `nachdem` يقابلها `nach`، و`bevor` يقابلها `vor`، و`obwohl` يقابلها `trotz`، و`indem` يقابلها `durch`. ولا تُكثر من المضاف إليه المتتابع، فالجملة التابعة تكون حينئذ أوضح."
       ],
-      "pitfall": "المصدر المستعمل اسمًا محايد ويبدأ بحرف كبير، وbeim اختصار bei dem.",
+      "table": [
+        ["الأسلوب الفعلي (جملة تابعة)", "الأسلوب الاسمي (حرف جر)", "مثال"],
+        ["weil / da", "wegen + Genitiv", "wegen der Schließung der Brücke"],
+        ["obwohl", "trotz + Genitiv", "trotz der Warnung der Behörden"],
+        ["wenn / als (للتزامن)", "bei + Dativ", "beim Messen der Temperatur"],
+        ["bevor", "vor + Dativ", "vor der Abfahrt des Zuges"],
+        ["nachdem", "nach + Dativ", "nach der Prüfung der Anlage"],
+        ["während", "während + Genitiv", "während der Aufforstung des Waldes"],
+        ["um … zu / damit", "zu + Dativ / für + Akkusativ", "zum Sammeln von Wasser"],
+        ["indem", "durch + Akkusativ", "durch die Pflanzung neuer Bäume"]
+      ],
+      "pitfall": "بعد `beim` يأتي المصدر اسمًا (`beim Messen`)، وبعد `bei der` يأتي الاسم المنتهي بـ `-ung` (`bei der Messung`). أما `beim Messung` فتخلط بين الصيغتين.",
       "recall": [
-        "ما أداة تعريف المصدر المستعمل اسمًا؟",
-        "`das`"
+        "كيف تحوّل `bevor wir abfahren` إلى الأسلوب الاسمي؟",
+        "`vor der Abfahrt`: تصبح `bevor` حرف الجر `vor` مع الداتيف، ويصبح `abfahren` الاسم `die Abfahrt`."
       ],
-      "linkTitles": [
-        "الفهرس · telc"
-      ],
-      "translation": "عند قياس درجة الحرارة يكون الموقع مهمًا."
+      "linkTitles": ["الفهرس · telc"]
     }
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Beim {{1}} der Temperatur ist der Standort wichtig.",
-      "blanks": [
-        [
-          "Messen"
-        ]
-      ],
-      "id": "b2-nominalisierung-1",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Infinitiv als Nomen.",
-          "explain": "Der substantivierte Infinitiv ist neutral und wird großgeschrieben, beim steht für bei dem.",
-          "hints": [
-            "Infinitiv als Nomen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. المصدر اسمًا.",
-          "explain": "المصدر المستعمل اسمًا محايد ويبدأ بحرف كبير، وbeim اختصار bei dem.",
-          "hints": [
-            "المصدر اسمًا"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Die {{1}} der Meere verändert Lebensräume.",
-      "blanks": [
-        [
-          "Erwärmung"
-        ]
-      ],
-      "id": "b2-nominalisierung-2",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Ableitung auf -ung.",
-          "explain": "Erwärmung ist eine feminine Ableitung von erwärmen.",
-          "hints": [
-            "Ableitung auf -ung"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. اشتقاق بـ -ung.",
-          "explain": "الاسم Erwärmung مؤنث مشتق من erwärmen.",
-          "hints": [
-            "اشتقاق بـ -ung"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Viele Gemeinden verbessern den {{1}} vor Hochwasser.",
-      "blanks": [
-        [
-          "Schutz"
-        ]
-      ],
-      "id": "b2-nominalisierung-3",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Eigenständige Ableitung.",
-          "explain": "Schutz ist eine maskuline Ableitung zu schützen.",
-          "hints": [
-            "Eigenständige Ableitung"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. اشتقاق مستقل.",
-          "explain": "الاسم Schutz مذكّر ومشتق من schützen.",
-          "hints": [
-            "اشتقاق مستقل"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Vor der {{1}} überprüfen wir das Wetter.",
-      "blanks": [
-        [
-          "Abfahrt"
-        ]
-      ],
-      "id": "b2-nominalisierung-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Zeitangabe nominalisieren.",
-          "explain": "Vor der Abfahrt kann einen Satz mit bevor ersetzen.",
-          "hints": [
-            "Zeitangabe nominalisieren"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. حوّل الزمن إلى تركيب اسمي.",
-          "explain": "يمكن لـ vor der Abfahrt أن تحل محل جملة بـ bevor.",
-          "hints": [
-            "حوّل الزمن إلى تركيب اسمي"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Während der {{1}} des Waldes bleiben die Wege gesperrt. (aufforsten)",
-      "blanks": [
-        [
-          "Aufforstung"
-        ]
-      ],
-      "id": "b2-nominalisierung-5",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Die Ableitung auf -ung heißt Aufforstung.",
-          "hints": [
-            "Feminines Nomen auf -ung"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "الاشتقاق المنتهي بـ -ung هو Aufforstung.",
-          "hints": [
-            "اسم مؤنث ينتهي بـ -ung"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
+      "id": "b2-nominalisierung-1", "type": "cloze", "difficulty": 1,
       "text": "Zum {{1}} von Wasser braucht man geeignete Behälter. (sammeln)",
-      "blanks": [
-        [
-          "Sammeln"
-        ]
-      ],
-      "id": "b2-nominalisierung-6",
-      "difficulty": 2,
+      "blanks": [["Sammeln"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Zum steht für zu dem und leitet hier den substantivierten Infinitiv ein.",
-          "hints": [
-            "Infinitiv als Nomen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تمثّل zum اختصار zu dem وتسبق المصدر المستعمل اسمًا.",
-          "hints": [
-            "المصدر في وظيفة اسم"
-          ]
-        }
+        "de": { "prompt": "Mach aus `sammeln` ein Nomen.", "explain": "`zum` steht für `zu dem`; danach folgt der substantivierte Infinitiv `Sammeln`, großgeschrieben und neutral.", "hints": ["`dem` zeigt: Das Nomen ist neutral.", "Nomen schreibt man groß."] },
+        "ar": { "prompt": "حوّل `sammeln` إلى اسم.", "explain": "`zum` اختصار `zu dem`، ويليها المصدر المستعمل اسمًا `Sammeln` بحرف كبير، وهو محايد.", "hints": ["`dem` تدل على أن الاسم محايد.", "الأسماء تُكتب بحرف كبير."] }
       }
     },
     {
-      "type": "mcq",
-      "options": [
-        "Nach der Prüfung der Anlage",
-        "Vor der Prüfung der Anlage",
-        "Trotz der Prüfung der Anlage"
-      ],
+      "id": "b2-nominalisierung-2", "type": "cloze", "difficulty": 1,
+      "text": "Während der {{1}} des Waldes bleiben die Wege gesperrt. (aufforsten)",
+      "blanks": [["Aufforstung"]],
+      "i18n": {
+        "de": { "prompt": "Mach aus `aufforsten` ein Nomen auf `-ung`.", "explain": "`der` nach `während` ist hier Genitiv feminin. Das passende Nomen ist `die Aufforstung`.", "hints": ["Die Vorsilbe `auf` bleibt im Nomen erhalten."] },
+        "ar": { "prompt": "حوّل `aufforsten` إلى اسم ينتهي بـ `-ung`.", "explain": "`der` بعد `während` هنا مضاف إليه مؤنث، والاسم المناسب `die Aufforstung`.", "hints": ["تبقى البادئة `auf` في الاسم."] }
+      }
+    },
+    {
+      "id": "b2-nominalisierung-3", "type": "mcq", "difficulty": 1,
+      "options": ["Das", "Die", "Der"],
       "answer": 0,
-      "id": "b2-nominalisierung-7",
-      "difficulty": 2,
       "i18n": {
-        "de": {
-          "prompt": "Welche Umformung behält die Bedeutung von Nachdem man die Anlage geprüft hatte?",
-          "explain": "Nach drückt aus, dass die Prüfung bereits stattgefunden hat.",
-          "hints": [
-            "Entscheidend ist die zeitliche Reihenfolge."
-          ]
-        },
-        "ar": {
-          "prompt": "أيّ صياغة تحافظ على معنى بعد فحص المنشأة؟",
-          "explain": "تفيد nach أن الفحص قد وقع بالفعل.",
-          "hints": [
-            "المهم ترتيب الأحداث."
-          ]
-        }
+        "de": { "prompt": "Welcher Artikel passt? `___ Lesen langer Texte ist anstrengend.`", "explain": "Ein substantivierter Infinitiv ist immer neutral: `das Lesen`.", "hints": ["Aus welcher Wortart kommt `Lesen`?"] },
+        "ar": { "prompt": "أيّ أداة تعريف تناسب؟ `___ Lesen langer Texte ist anstrengend.`", "explain": "المصدر المستعمل اسمًا محايد دائمًا: `das Lesen`.", "hints": ["من أيّ نوع من الكلمات جاءت `Lesen`؟"] }
       }
     },
     {
-      "type": "cloze",
+      "id": "b2-nominalisierung-4", "type": "cloze", "difficulty": 1,
+      "text": "Bei der {{1}} der Temperatur ist der Standort wichtig. (messen)",
+      "blanks": [["Messung"]],
+      "i18n": {
+        "de": { "prompt": "Mach aus `messen` ein feminines Nomen.", "explain": "Nach `bei der` brauchst du ein feminines Nomen: `die Messung`. Mit `beim` hieße es `beim Messen`.", "hints": ["Welche Endung macht ein Nomen immer feminin?"] },
+        "ar": { "prompt": "حوّل `messen` إلى اسم مؤنث.", "explain": "بعد `bei der` تحتاج إلى اسم مؤنث: `die Messung`. أما مع `beim` فنقول `beim Messen`.", "hints": ["أيّ لاحقة تجعل الاسم مؤنثًا دائمًا؟"] }
+      }
+    },
+    {
+      "id": "b2-nominalisierung-5", "type": "cloze", "difficulty": 2,
       "text": "Die Stadt investiert in den {{1}} des Radwegenetzes. (ausbauen)",
-      "blanks": [
-        [
-          "Ausbau"
-        ]
-      ],
-      "id": "b2-nominalisierung-8",
-      "difficulty": 3,
+      "blanks": [["Ausbau"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Ausbau ist die maskuline Ableitung von ausbauen.",
-          "hints": [
-            "Maskulines Nomen nach den"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "الاسم Ausbau مذكّر ومشتق من ausbauen.",
-          "hints": [
-            "اسم مذكّر بعد den"
-          ]
-        }
+        "de": { "prompt": "Mach aus `ausbauen` ein Nomen.", "explain": "`den` zeigt ein maskulines Nomen im Akkusativ. `der Ausbau` ist der reine Verbstamm von `ausbauen`, ohne Endung.", "hints": ["Der Artikel `den` passt nicht zu einem Nomen auf `-ung`."] },
+        "ar": { "prompt": "حوّل `ausbauen` إلى اسم.", "explain": "تدل `den` على اسم مذكر في الأكوزاتيف، و`der Ausbau` هو جذر `ausbauen` المجرد بلا لاحقة.", "hints": ["الأداة `den` لا تناسب اسمًا منتهيًا بـ `-ung`."] }
       }
     },
     {
-      "type": "text",
-      "answer": "Durch die Pflanzung zusätzlicher Bäume entsteht mehr Schatten.",
-      "id": "b2-nominalisierung-9",
-      "difficulty": 3,
+      "id": "b2-nominalisierung-6", "type": "mcq", "difficulty": 2,
+      "options": ["Nach der Prüfung der Anlage", "Vor der Prüfung der Anlage", "Trotz der Prüfung der Anlage"],
+      "answer": 0,
       "i18n": {
-        "de": {
-          "prompt": "Formuliere nominal: Weil die Stadt mehr Bäume pflanzt, entsteht mehr Schatten.",
-          "explain": "Durch plus Akkusativ kann hier den auslösenden Vorgang nennen.",
-          "hints": [
-            "Verwende das Nomen Pflanzung."
-          ]
-        },
-        "ar": {
-          "prompt": "حوّل السبب إلى تركيب اسمي.",
-          "explain": "يمكن لـ durch مع الأكوزاتيف تسمية العامل المسبّب.",
-          "hints": [
-            "استعمل الاسم Pflanzung."
-          ]
-        }
+        "de": { "prompt": "Welche Umformung behält die Bedeutung von `Nachdem man die Anlage geprüft hatte, …`?", "explain": "`nachdem` wird zu `nach` + Dativ: Die Prüfung hat schon stattgefunden. `vor` entspricht `bevor`, `trotz` entspricht `obwohl`.", "hints": ["Entscheidend ist die zeitliche Reihenfolge."] },
+        "ar": { "prompt": "أيّ تحويل يحافظ على معنى `Nachdem man die Anlage geprüft hatte, …`؟", "explain": "تصبح `nachdem` حرف الجر `nach` مع الداتيف: الفحص قد تمّ. أما `vor` فتقابل `bevor`، و`trotz` تقابل `obwohl`.", "hints": ["المهم ترتيب الأحداث في الزمن."] }
+      }
+    },
+    {
+      "id": "b2-nominalisierung-7", "type": "cloze", "difficulty": 2,
+      "text": "Die {{1}} {{2}} Brücke dauert zwei Jahre. (die Brücke sanieren)",
+      "blanks": [["Sanierung"], ["der"]],
+      "i18n": {
+        "de": { "prompt": "Formuliere `die Brücke sanieren` nominal.", "explain": "`sanieren` wird zu `die Sanierung`. Das Akkusativobjekt `die Brücke` wird zum Genitiv: `der Brücke`.", "hints": ["Das Objekt des Verbs wird zum Genitiv."] },
+        "ar": { "prompt": "حوّل `die Brücke sanieren` إلى الأسلوب الاسمي.", "explain": "يصبح `sanieren` الاسم `die Sanierung`، ويصبح المفعول به `die Brücke` مضافًا إليه: `der Brücke`.", "hints": ["مفعول الفعل يصبح مضافًا إليه."] }
+      }
+    },
+    {
+      "id": "b2-nominalisierung-8", "type": "order", "difficulty": 2,
+      "items": ["Wegen", "der Schließung", "der Brücke", "fahren", "die Busse", "einen Umweg."],
+      "i18n": {
+        "de": { "prompt": "Ordne den Satz. Er bedeutet: `Weil die Brücke geschlossen wurde, fahren die Busse einen Umweg.`", "explain": "`Wegen der Schließung der Brücke` ist eine Gruppe auf Position 1; der Genitiv `der Brücke` steht nach dem Nomen, zu dem er gehört. Dann folgen das Verb `fahren` und das Subjekt.", "hints": ["Der Genitiv steht hinter dem Nomen, zu dem er gehört."] },
+        "ar": { "prompt": "رتّب الجملة. معناها: `Weil die Brücke geschlossen wurde, fahren die Busse einen Umweg.`", "explain": "`Wegen der Schließung der Brücke` مجموعة واحدة في الموقع الأول، والمضاف إليه `der Brücke` يأتي بعد الاسم الذي يتبعه. ثم يأتي الفعل `fahren` ثم الفاعل.", "hints": ["المضاف إليه يأتي بعد الاسم الذي يتعلق به."] }
+      }
+    },
+    {
+      "id": "b2-nominalisierung-9", "type": "mcq", "difficulty": 3,
+      "options": ["Wegen des starken Anstiegs der Preise", "Wegen des stark Anstiegs der Preise", "Wegen dem starken Steigen die Preise"],
+      "answer": 0,
+      "i18n": {
+        "de": { "prompt": "Welche nominale Form passt zu `Weil die Preise stark gestiegen sind, …`?", "explain": "Das Adverb `stark` wird zum Adjektiv mit Endung (`des starken`), `steigen` wird zu `der Anstieg` im Genitiv (`des Anstiegs`), und das Subjekt `die Preise` wird zum Genitiv `der Preise`.", "hints": ["Vor einem Nomen braucht `stark` eine Endung.", "Was wird aus dem Subjekt des Verbs?"] },
+        "ar": { "prompt": "أيّ صيغة اسمية تناسب `Weil die Preise stark gestiegen sind, …`؟", "explain": "يصبح الظرف `stark` صفة لها نهاية (`des starken`)، ويصبح `steigen` الاسم `der Anstieg` في حالة المضاف إليه (`des Anstiegs`)، ويصبح الفاعل `die Preise` مضافًا إليه: `der Preise`.", "hints": ["قبل الاسم تحتاج `stark` إلى نهاية.", "ماذا يصبح فاعل الفعل؟"] }
+      }
+    },
+    {
+      "id": "b2-nominalisierung-10", "type": "text", "difficulty": 3,
+      "context": "Weil die Stadt zusätzliche Bäume pflanzt, entsteht mehr Schatten.",
+      "answer": "Durch die Pflanzung zusätzlicher Bäume entsteht mehr Schatten.",
+      "i18n": {
+        "de": { "prompt": "Formuliere nominal. Beginne mit `Durch die Pflanzung` und lass `die Stadt` weg.", "explain": "`die Pflanzung` ersetzt `pflanzt`; das Objekt `zusätzliche Bäume` wird ohne Artikel zum Genitiv Plural `zusätzlicher Bäume`. Danach folgt direkt das Verb `entsteht`.", "hints": ["Im Genitiv Plural ohne Artikel endet das Adjektiv auf `-er`."] },
+        "ar": { "prompt": "حوّل الجملة إلى الأسلوب الاسمي، وابدأ بـ `Durch die Pflanzung` واحذف `die Stadt`.", "explain": "تحلّ `die Pflanzung` محل `pflanzt`، ويصبح المفعول `zusätzliche Bäume` بلا أداة مضافًا إليه في الجمع: `zusätzlicher Bäume`. ثم يأتي الفعل `entsteht` مباشرة.", "hints": ["في المضاف إليه الجمع بلا أداة تنتهي الصفة بـ `-er`."] }
+      }
+    },
+    {
+      "id": "b2-nominalisierung-11", "type": "text", "difficulty": 3,
+      "context": "Nachdem der Zug angekommen war, stiegen alle aus.",
+      "answer": "Nach der Ankunft des Zuges stiegen alle aus.",
+      "i18n": {
+        "de": { "prompt": "Formuliere nominal mit `nach` und dem Nomen `die Ankunft`.", "explain": "`nachdem` wird zu `nach` + Dativ (`nach der Ankunft`), das Subjekt `der Zug` wird zum Genitiv `des Zuges`. Die Gruppe besetzt Position 1, dann folgt `stiegen`.", "hints": ["Was wird aus dem Subjekt `der Zug`?"] },
+        "ar": { "prompt": "حوّل الجملة إلى الأسلوب الاسمي باستعمال `nach` والاسم `die Ankunft`.", "explain": "تصبح `nachdem` حرف الجر `nach` مع الداتيف (`nach der Ankunft`)، ويصبح الفاعل `der Zug` مضافًا إليه: `des Zuges`. وتشغل المجموعة الموقع الأول، ثم يأتي `stiegen`.", "hints": ["ماذا يصبح الفاعل `der Zug`؟"] }
+      }
+    },
+    {
+      "id": "b2-nominalisierung-12", "type": "text", "difficulty": 3,
+      "context": "Obwohl die Behörden gewarnt hatten, gingen viele Menschen ins Wasser.",
+      "answer": "Trotz der Warnung der Behörden gingen viele Menschen ins Wasser.",
+      "i18n": {
+        "de": { "prompt": "Formuliere nominal mit `trotz` und dem Nomen `die Warnung` (Singular).", "explain": "`obwohl` wird zu `trotz` + Genitiv: `trotz der Warnung`. Das Subjekt `die Behörden` wird zum Genitiv Plural `der Behörden`.", "hints": ["`trotz` verlangt den Genitiv."] },
+        "ar": { "prompt": "حوّل الجملة إلى الأسلوب الاسمي باستعمال `trotz` والاسم `die Warnung` (مفردًا).", "explain": "تصبح `obwohl` حرف الجر `trotz` مع المضاف إليه: `trotz der Warnung`. ويصبح الفاعل `die Behörden` مضافًا إليه في الجمع: `der Behörden`.", "hints": ["`trotz` تتطلب المضاف إليه."] }
       }
     }
   ]

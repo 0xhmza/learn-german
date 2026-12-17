@@ -72,7 +72,8 @@
   "stepExamples": [
     "Ich merke mir Wörter, indem ich sie in Sätzen verwende.",
     "Ich lerne dadurch, dass ich Fehler vergleiche.",
-    "Sie spricht, als ob sie alles wüsste."
+    "Sie spricht, als ob sie alles wüsste.",
+    "Er beginnt, ohne dass ihn jemand dazu auffordert."
   ],
   "pitfallPair": "Ich merke mir Wörter, indem ich verwende sie in Sätzen. → Ich merke mir Wörter, indem ich sie in Sätzen verwende.",
   "links": [
@@ -81,28 +82,33 @@
   "i18n": {
     "de": {
       "title": "Modalsätze mit indem, dadurch dass und als ob",
-      "lead": "Erkläre Mittel und Vorgehen und unterscheide sie von einem irrealen Vergleich.",
+      "lead": "Modalsätze beschreiben, wie etwas geschieht: durch welches Mittel (`indem`, `dadurch, dass`), ohne welchen Umstand (`ohne dass`) oder als ob etwas der Fall wäre (`als ob`).",
       "steps": [
         {
-          "text": "Eine Lernmethode erklären",
-          "why": "Indem beschreibt, wie der Erfolg erreicht wird. Verwende steht am Ende."
+          "text": "Das Mittel mit indem",
+          "why": "`indem` beantwortet die Frage Wie? oder Wodurch?: Das Verwenden in Sätzen ist die Methode. Das finite Verb `verwende` steht am Ende."
         },
         {
-          "text": "Ein Mittel ausdrücklich hervorheben",
-          "why": "Dadurch verweist auf den dass-Satz und nennt gemeinsam mit ihm das Mittel."
+          "text": "Das Mittel betonen: dadurch, dass",
+          "why": "`dadurch` steht im Hauptsatz und verweist auf den dass-Satz. Zusammen nennen sie das Mittel und betonen es stärker als `indem`."
         },
         {
-          "text": "Irrealer Vergleich",
-          "why": "Als ob leitet einen Vergleich ein. Wüsste markiert hier die Distanz zur Annahme."
+          "text": "Irrealer Vergleich mit als ob",
+          "why": "`als ob` vergleicht mit etwas, das nicht stimmt: Sie weiß nicht alles. Der Konjunktiv II `wüsste` zeigt diese Irrealität."
+        },
+        {
+          "text": "Fehlender Umstand: ohne dass",
+          "why": "`ohne dass` nennt etwas, das nicht geschieht. Der Nebensatz hat ein eigenes Subjekt (`jemand`), darum geht `ohne … zu` hier nicht."
         }
       ],
       "explain": [
-        "Ohne dass kann einen ausbleibenden Umstand mit eigenem Subjekt ausdrücken."
+        "`indem` nennt das Mittel oder die Methode und beantwortet die Frage Wie? oder Wodurch?: `Ich merke mir Wörter, indem ich sie verwende.` Dieselbe Bedeutung hat `dadurch, dass`: `dadurch` steht im Hauptsatz und betont das Mittel, der dass-Satz folgt. In beiden Nebensätzen steht das finite Verb am Ende. Als Nominalform passt `durch` + Akkusativ: `durch regelmäßiges Wiederholen`. Verwechsle `indem` nicht mit `in dem` (Präposition + Artikel oder Relativpronomen): `das Haus, in dem ich wohne`.",
+        "`als ob` und `als wenn` leiten einen irrealen Vergleich ein: Es wirkt nur so. Meist folgt der Konjunktiv II (`als ob sie alles wüsste`), für die Vergangenheit `als ob sie nichts gewusst hätte`. Mit `als` allein steht das finite Verb direkt danach: `als wüsste sie alles`. `ohne dass` nennt einen Umstand, der fehlt, `(an)statt dass` eine Alternative. Ist das Subjekt in beiden Teilen gleich, verkürzt man zu `ohne … zu` und `statt … zu`: `Sie ging, ohne sich zu verabschieden.`"
       ],
-      "pitfall": "Indem beschreibt, wie der Erfolg erreicht wird. Verwende steht am Ende.",
+      "pitfall": "Nach `indem` steht das finite Verb am Ende des Nebensatzes: `indem ich sie in Sätzen verwende`.",
       "recall": [
-        "Welcher Konnektor beantwortet die Frage Auf welche Weise?",
-        "`indem`"
+        "Welche Konjunktion beantwortet die Frage Auf welche Weise?",
+        "`indem`: Ich merke mir Wörter, indem ich sie verwende."
       ],
       "linkTitles": [
         "Inhaltsübersicht · telc"
@@ -110,28 +116,33 @@
     },
     "ar": {
       "title": "جمل الطريقة مع indem وdadurch dass وals ob",
-      "lead": "اشرح الوسيلة والطريقة وميّزهما من المقارنة غير الواقعية.",
+      "lead": "تصف جمل الكيفية كيف يحدث الشيء: بأي وسيلة (`indem`، `dadurch, dass`)، ومن دون أي ظرف (`ohne dass`)، أو كأن شيئًا ما واقع (`als ob`).",
       "steps": [
         {
-          "text": "اشرح طريقة للتعلّم",
-          "why": "تصف indem كيفية تحقيق النتيجة ويأتي verwende في النهاية."
+          "text": "الوسيلة مع indem",
+          "why": "تجيب `indem` عن سؤال «كيف؟» أو «بأي وسيلة؟»: الاستعمال في جمل هو الطريقة. ويأتي الفعل المصرّف `verwende` في الآخر."
         },
         {
-          "text": "أبرِز الوسيلة",
-          "why": "تحيل dadurch إلى جملة dass وتحددان الوسيلة معًا."
+          "text": "إبراز الوسيلة: dadurch, dass",
+          "why": "تأتي `dadurch` في الجملة الرئيسية وتحيل إلى جملة `dass`. وهما معًا تذكران الوسيلة وتبرزانها أكثر من `indem`."
         },
         {
-          "text": "مقارنة غير واقعية",
-          "why": "تبدأ als ob المقارنة وتعبّر wüsste عن عدم الجزم بصدقها."
+          "text": "مقارنة غير واقعية مع als ob",
+          "why": "تقارن `als ob` بأمر غير صحيح: هي لا تعرف كل شيء. وتبيّن صيغة Konjunktiv II `wüsste` أن المقارنة غير واقعية."
+        },
+        {
+          "text": "ظرف لم يحدث: ohne dass",
+          "why": "تذكر `ohne dass` أمرًا لا يحدث. وللجملة التابعة فاعل خاص بها (`jemand`)، لذلك لا يصح هنا `ohne … zu`."
         }
       ],
       "explain": [
-        "تُعبّر ohne dass عن ظرف لم يحدث ويمكن أن يكون لها فاعل مستقل."
+        "تذكر `indem` الوسيلة أو الطريقة وتجيب عن سؤال «كيف؟» أو «بأي وسيلة؟»: `Ich merke mir Wörter, indem ich sie verwende.` وللتركيب `dadurch, dass` المعنى نفسه: تأتي `dadurch` في الجملة الرئيسية وتبرز الوسيلة، ثم تتبعها جملة `dass`. وفي الجملتين التابعتين يأتي الفعل المصرّف في الآخر. وفي الصيغة الاسمية تستعمل `durch` مع Akkusativ: `durch regelmäßiges Wiederholen`. ولا تخلط `indem` بـ `in dem` (حرف جر مع أداة تعريف أو ضمير وصل): `das Haus, in dem ich wohne`.",
+        "تفتتح `als ob` و`als wenn` مقارنة غير واقعية: الأمر يبدو كذلك فقط. ويأتي بعدهما غالبًا Konjunktiv II (`als ob sie alles wüsste`)، وللماضي `als ob sie nichts gewusst hätte`. ومع `als` وحدها يأتي الفعل المصرّف بعدها مباشرة: `als wüsste sie alles`. وتذكر `ohne dass` ظرفًا غائبًا، و`(an)statt dass` بديلًا. وإذا كان الفاعل واحدًا في الجزأين اختصرت إلى `ohne … zu` و`statt … zu`: `Sie ging, ohne sich zu verabschieden.`"
       ],
-      "pitfall": "تصف indem كيفية تحقيق النتيجة ويأتي verwende في النهاية.",
+      "pitfall": "بعد `indem` يأتي الفعل المصرّف في آخر الجملة التابعة: `indem ich sie in Sätzen verwende`.",
       "recall": [
-        "أيّ أداة ربط تجيب عن سؤال «بأي طريقة»؟",
-        "`indem`"
+        "أي أداة ربط تجيب عن سؤال «بأي طريقة؟»",
+        "`indem`: Ich merke mir Wörter, indem ich sie verwende."
       ],
       "linkTitles": [
         "الفهرس · telc"
@@ -142,190 +153,144 @@
   "questions": [
     {
       "type": "cloze",
-      "text": "Ich merke mir Wörter, {{1}}.",
+      "text": "Wir verbessern unsere Aussprache, {{1}} wir kurze Aufnahmen vergleichen.",
       "blanks": [
         [
-          "indem ich sie in Sätzen verwende"
+          "indem"
         ]
       ],
       "id": "b2-modalsaetze-1",
       "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Vervollständige das Beispiel. Eine Lernmethode erklären.",
-          "explain": "Indem beschreibt, wie der Erfolg erreicht wird. Verwende steht am Ende.",
+          "prompt": "Ergänze die Konjunktion, die die Methode nennt.",
+          "explain": "Das Vergleichen der Aufnahmen ist das Mittel, mit dem wir die Aussprache verbessern: `indem`.",
           "hints": [
-            "Eine Lernmethode erklären"
+            "Frag: Wie verbessern wir die Aussprache?"
           ]
         },
         "ar": {
-          "prompt": "أكمل جملة المثال. اشرح طريقة للتعلّم.",
-          "explain": "تصف indem كيفية تحقيق النتيجة ويأتي verwende في النهاية.",
+          "prompt": "أكمل بأداة الربط التي تذكر الطريقة.",
+          "explain": "مقارنة التسجيلات هي الوسيلة التي نحسّن بها النطق: `indem`.",
           "hints": [
-            "اشرح طريقة للتعلّم"
+            "اسأل: كيف نحسّن النطق؟"
           ]
         }
       }
     },
     {
       "type": "cloze",
-      "text": "Ich lerne {{1}}.",
+      "text": "Ich lerne {{1}}, dass ich meine Fehler mit der Lösung vergleiche.",
       "blanks": [
         [
-          "dadurch, dass ich Fehler vergleiche"
+          "dadurch"
         ]
       ],
       "id": "b2-modalsaetze-2",
       "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Vervollständige das Beispiel. Ein Mittel ausdrücklich hervorheben.",
-          "explain": "Dadurch verweist auf den dass-Satz und nennt gemeinsam mit ihm das Mittel.",
+          "prompt": "Ergänze das Verweiswort im Hauptsatz.",
+          "explain": "`dadurch` steht im Hauptsatz und kündigt den dass-Satz an, der das Mittel nennt: `dadurch, dass`.",
           "hints": [
-            "Ein Mittel ausdrücklich hervorheben"
+            "Das Wort bildet mit `dass` ein Paar.",
+            "Es beginnt mit `da-`."
           ]
         },
         "ar": {
-          "prompt": "أكمل جملة المثال. أبرِز الوسيلة.",
-          "explain": "تحيل dadurch إلى جملة dass وتحددان الوسيلة معًا.",
+          "prompt": "أكمل بكلمة الإحالة في الجملة الرئيسية.",
+          "explain": "تأتي `dadurch` في الجملة الرئيسية وتمهّد لجملة `dass` التي تذكر الوسيلة: `dadurch, dass`.",
           "hints": [
-            "أبرِز الوسيلة"
+            "تكوّن الكلمة مع `dass` زوجًا.",
+            "تبدأ بـ `da-`."
           ]
         }
       }
     },
     {
       "type": "cloze",
-      "text": "Sie spricht, {{1}}.",
+      "text": "Sie spricht, als {{1}} sie alles wüsste.",
       "blanks": [
         [
-          "als ob sie alles wüsste"
+          "ob",
+          "wenn"
         ]
       ],
       "id": "b2-modalsaetze-3",
       "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Vervollständige das Beispiel. Irrealer Vergleich.",
-          "explain": "Als ob leitet einen Vergleich ein. Wüsste markiert hier die Distanz zur Annahme.",
+          "prompt": "Ergänze das Wort, das mit `als` einen irrealen Vergleich bildet.",
+          "explain": "`als ob` (oder `als wenn`) leitet einen Vergleich mit etwas Unwirklichem ein. Das Verb `wüsste` steht am Ende.",
           "hints": [
-            "Irrealer Vergleich"
+            "Das Verb steht am Ende, also fehlt eine Konjunktion."
           ]
         },
         "ar": {
-          "prompt": "أكمل جملة المثال. مقارنة غير واقعية.",
-          "explain": "تبدأ als ob المقارنة وتعبّر wüsste عن عدم الجزم بصدقها.",
+          "prompt": "أكمل بالكلمة التي تكوّن مع `als` مقارنة غير واقعية.",
+          "explain": "تفتتح `als ob` (أو `als wenn`) مقارنة بأمر غير واقعي، ويأتي الفعل `wüsste` في الآخر.",
           "hints": [
-            "مقارنة غير واقعية"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Er beginnt, {{1}}.",
-      "blanks": [
-        [
-          "ohne dass jemand ihn auffordert"
-        ]
-      ],
-      "id": "b2-modalsaetze-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Fehlenden Begleitumstand nennen.",
-          "explain": "Ohne dass kann einen ausbleibenden Umstand mit eigenem Subjekt ausdrücken.",
-          "hints": [
-            "Fehlenden Begleitumstand nennen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. اذكر ظرفًا لم يحدث.",
-          "explain": "تُعبّر ohne dass عن ظرف لم يحدث ويمكن أن يكون لها فاعل مستقل.",
-          "hints": [
-            "اذكر ظرفًا لم يحدث"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Wir verbessern die Aussprache, {{1}} wir kurze Aufnahmen vergleichen. (Methode)",
-      "blanks": [
-        [
-          "indem"
-        ]
-      ],
-      "id": "b2-modalsaetze-5",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Indem nennt die Art und Weise des Lernens.",
-          "hints": [
-            "Frage nach dem Wie."
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تحدّد indem طريقة التعلّم.",
-          "hints": [
-            "اطرح سؤال «كيف؟»."
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Er tut so, als ob er uns nicht {{1}}. (hören im Konjunktiv II)",
-      "blanks": [
-        [
-          "hörte",
-          "hören würde"
-        ]
-      ],
-      "id": "b2-modalsaetze-6",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Hörte kann hier Konjunktiv II sein, auch hören würde ist möglich.",
-          "hints": [
-            "Unwirklicher Vergleich"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يمكن أن تكون hörte هنا صيغة Konjunktiv II، كما تلائم hören würde.",
-          "hints": [
-            "مقارنة افتراضية"
+            "الفعل في الآخر، فالناقص أداة ربط."
           ]
         }
       }
     },
     {
       "type": "mcq",
-      "options": [
-        "die Methode, mit der sie Zeit spart",
-        "den Zeitpunkt, zu dem sie Zeit spart",
-        "das Ziel, für das sie Zeit spart"
-      ],
       "answer": 0,
-      "id": "b2-modalsaetze-7",
-      "difficulty": 2,
+      "id": "b2-modalsaetze-4",
+      "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Was beschreibt in Sie spart Zeit, indem sie Notizen sortiert der Nebensatz?",
-          "explain": "Das Sortieren ist das Mittel zum Zeitsparen.",
+          "prompt": "Was beschreibt der Nebensatz in `Sie spart Zeit, indem sie ihre Notizen sortiert`?",
+          "options": [
+            "die Methode, mit der sie Zeit spart",
+            "den Zeitpunkt, zu dem sie Zeit spart",
+            "den Grund, warum sie Zeit sparen will"
+          ],
+          "explain": "`indem` nennt das Mittel: Durch das Sortieren spart sie Zeit. Für einen Zeitpunkt stünde `wenn` oder `als`, für einen Grund `weil`.",
           "hints": [
-            "Wodurch wird Zeit gespart?"
+            "Welche Frage beantwortet `indem`?"
           ]
         },
         "ar": {
-          "prompt": "ما وظيفة الجملة التابعة في المثال؟",
-          "explain": "الفرز وسيلة لتوفير الوقت.",
+          "prompt": "ماذا تصف الجملة التابعة في `Sie spart Zeit, indem sie ihre Notizen sortiert`؟",
+          "options": [
+            "الطريقة التي توفّر بها الوقت",
+            "الوقت الذي توفّر فيه الوقت",
+            "سبب رغبتها في توفير الوقت"
+          ],
+          "explain": "تذكر `indem` الوسيلة: بترتيب الملاحظات توفّر الوقت. وللزمن تأتي `wenn` أو `als`، وللسبب `weil`.",
           "hints": [
-            "بماذا توفّر الوقت؟"
+            "عن أي سؤال تجيب `indem`؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Er tut so, als ob er uns nicht {{1}}. (hören, Konjunktiv II)",
+      "blanks": [
+        [
+          "hörte",
+          "hören würde"
+        ]
+      ],
+      "id": "b2-modalsaetze-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze `hören` im Konjunktiv II.",
+          "explain": "Nach `als ob` steht meist der Konjunktiv II: `hörte` oder `hören würde`. Er hört uns in Wirklichkeit.",
+          "hints": [
+            "Bei regelmäßigen Verben ist `würde` + Infinitiv üblich."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفعل `hören` بصيغة Konjunktiv II.",
+          "explain": "بعد `als ob` يأتي غالبًا Konjunktiv II: `hörte` أو `hören würde`. وهو في الحقيقة يسمعنا.",
+          "hints": [
+            "مع الأفعال المنتظمة يشيع `würde` مع المصدر."
           ]
         }
       }
@@ -338,43 +303,184 @@
           "dass"
         ]
       ],
-      "id": "b2-modalsaetze-8",
-      "difficulty": 3,
+      "id": "b2-modalsaetze-6",
+      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Ohne dass leitet den Nebensatz mit dem Subjekt ich ein.",
+          "prompt": "Ergänze das fehlende Wort nach `ohne`.",
+          "explain": "Der Nebensatz hat ein eigenes Subjekt (`ich`) und ein finites Verb am Ende. Darum `ohne dass`, nicht `ohne … zu`.",
           "hints": [
-            "Die Subjekte sind verschieden."
+            "Wer geht, und wer erfährt davon?"
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تفتتح ohne dass الجملة التابعة ذات الفاعل ich.",
+          "prompt": "أكمل بالكلمة الناقصة بعد `ohne`.",
+          "explain": "للجملة التابعة فاعل خاص بها (`ich`) وفعل مصرّف في الآخر، لذلك `ohne dass` لا `ohne … zu`.",
           "hints": [
-            "يختلف الفاعلان."
+            "من الذي ذهب، ومن الذي علم بذلك؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Sie verließ den Raum, ohne ein Wort zu sagen.",
+        "Sie verließ den Raum, ohne dass sie ein Wort zu sagen.",
+        "Sie verließ den Raum, ohne ein Wort sagt."
+      ],
+      "answer": 0,
+      "id": "b2-modalsaetze-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz ist richtig?",
+          "explain": "Das Subjekt ist in beiden Teilen gleich, also passt `ohne … zu` mit dem Infinitiv am Ende. `ohne dass` braucht ein finites Verb ohne `zu`, und `ohne` allein steht nicht mit einem konjugierten Verb.",
+          "hints": [
+            "Mischt der Satz zwei Konstruktionen?"
+          ]
+        },
+        "ar": {
+          "prompt": "أي جملة صحيحة؟",
+          "explain": "الفاعل واحد في الجزأين، فيناسب `ohne … zu` مع المصدر في الآخر. أما `ohne dass` فتحتاج إلى فعل مصرّف بلا `zu`، و`ohne` وحدها لا تأتي مع فعل مصرّف.",
+          "hints": [
+            "هل تخلط الجملة بين تركيبين؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "order",
+      "items": [
+        "Er",
+        "hält",
+        "sich",
+        "fit,",
+        "indem",
+        "er",
+        "täglich",
+        "Rad",
+        "fährt."
+      ],
+      "id": "b2-modalsaetze-8",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ordne den Satz. Beginne mit `Er`.",
+          "explain": "Erst der Hauptsatz `Er hält sich fit`, dann der Nebensatz mit `indem`. `Rad fahren` bleibt zusammen, `fährt` steht ganz am Ende.",
+          "hints": [
+            "Welches Verb steht im Nebensatz am Ende?"
+          ]
+        },
+        "ar": {
+          "prompt": "رتّب الجملة وابدأ بـ `Er`.",
+          "explain": "أولًا الجملة الرئيسية `Er hält sich fit`، ثم الجملة التابعة مع `indem`. تبقى `Rad` قريبة من الفعل، ويأتي `fährt` في الآخر تمامًا.",
+          "hints": [
+            "أي فعل يأتي في آخر الجملة التابعة؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie tut so, als {{1}} sie alles. (wissen, Konjunktiv II)",
+      "blanks": [
+        [
+          "wüsste"
+        ]
+      ],
+      "id": "b2-modalsaetze-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze `wissen` im Konjunktiv II. Achte auf die Stellung nach `als`.",
+          "explain": "Mit `als` allein (ohne `ob`) steht das finite Verb direkt nach `als`: `als wüsste sie alles`. Das bedeutet dasselbe wie `als ob sie alles wüsste`.",
+          "hints": [
+            "Nach der Lücke steht schon das Subjekt `sie`.",
+            "Konjunktiv II von `wissen` hat einen Umlaut."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل `wissen` بصيغة Konjunktiv II. انتبه إلى موقعه بعد `als`.",
+          "explain": "مع `als` وحدها (دون `ob`) يأتي الفعل المصرّف مباشرة بعد `als`: `als wüsste sie alles`، والمعنى مثل `als ob sie alles wüsste`.",
+          "hints": [
+            "بعد الفراغ يأتي الفاعل `sie` بالفعل.",
+            "في صيغة Konjunktiv II من `wissen` حرف Umlaut."
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "gewesen wäre",
+        "gewesen ist",
+        "sein würde"
+      ],
+      "answer": 0,
+      "id": "b2-modalsaetze-10",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Das Treffen war gestern, und er war dabei. Was passt? `Jetzt tut er so, als ob er nicht dabei ___.`",
+          "explain": "Der Vergleich ist irreal und betrifft die Vergangenheit: Konjunktiv II Vergangenheit, `gewesen wäre`. `gewesen ist` ist Indikativ und zeigt keine Irrealität, `sein würde` bezieht sich nicht auf die Vergangenheit.",
+          "hints": [
+            "Zwei Fragen: irreal oder real? Vergangenheit oder Gegenwart?"
+          ]
+        },
+        "ar": {
+          "prompt": "كان الاجتماع أمس وكان هو حاضرًا. ما المناسب؟ `Jetzt tut er so, als ob er nicht dabei ___.`",
+          "explain": "المقارنة غير واقعية وتخص الماضي: Konjunktiv II للماضي، أي `gewesen wäre`. أما `gewesen ist` فصيغة خبرية لا تدل على عدم الواقعية، و`sein würde` لا تشير إلى الماضي.",
+          "hints": [
+            "سؤالان: واقعي أم غير واقعي؟ ماضٍ أم حاضر؟"
           ]
         }
       }
     },
     {
       "type": "text",
-      "answer": "Ich bereite mich vor, indem ich den Vortrag zweimal laut probe.",
-      "id": "b2-modalsaetze-9",
+      "context": "Wir sparen Zeit. Wir teilen die Arbeit auf.",
+      "answer": "Wir sparen Zeit, indem wir die Arbeit aufteilen.",
+      "id": "b2-modalsaetze-11",
       "difficulty": 3,
       "i18n": {
         "de": {
-          "prompt": "Erkläre mit indem, wie du dich auf eine Präsentation vorbereitest.",
-          "explain": "Der Nebensatz nennt die konkrete Vorgehensweise.",
+          "prompt": "Verbinde die Sätze mit `indem`. Der zweite Satz nennt das Mittel.",
+          "explain": "Das Aufteilen ist das Mittel zum Zeitsparen. Im Nebensatz steht das trennbare Verb zusammen am Ende: `aufteilen`.",
           "hints": [
-            "Beginne mit Ich bereite mich vor."
+            "Was passiert mit `teilen … auf` im Nebensatz?"
           ]
         },
         "ar": {
-          "prompt": "اشرح بـ indem طريقة الاستعداد لعرض.",
-          "explain": "تحدّد الجملة التابعة الطريقة العملية.",
+          "prompt": "اربط الجملتين بـ `indem`. الجملة الثانية تذكر الوسيلة.",
+          "explain": "تقسيم العمل هو وسيلة توفير الوقت. وفي الجملة التابعة يجتمع الفعل القابل للانفصال في الآخر: `aufteilen`.",
           "hints": [
-            "ابدأ بـ Ich bereite mich vor."
+            "ماذا يحدث لـ `teilen … auf` في الجملة التابعة؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "context": "Er unterschrieb den Vertrag, ohne dass er ihn gelesen hatte.",
+      "answer": "Er unterschrieb den Vertrag, ohne ihn gelesen zu haben.",
+      "id": "b2-modalsaetze-12",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Formuliere den Nebensatz mit `ohne … zu` um.",
+          "explain": "Das Subjekt ist in beiden Teilen `er`, also geht `ohne … zu`. Das Lesen lag vor dem Unterschreiben, darum steht der Infinitiv Perfekt: `gelesen zu haben`.",
+          "hints": [
+            "Lass `dass er` weg.",
+            "Die Handlung im Nebensatz liegt zeitlich davor."
+          ]
+        },
+        "ar": {
+          "prompt": "أعد صياغة الجملة التابعة بـ `ohne … zu`.",
+          "explain": "الفاعل في الجزأين هو `er`، فيصح `ohne … zu`. والقراءة كانت قبل التوقيع، لذلك يأتي المصدر التام: `gelesen zu haben`.",
+          "hints": [
+            "احذف `dass er`.",
+            "الحدث في الجملة التابعة سابق زمنيًا."
           ]
         }
       }

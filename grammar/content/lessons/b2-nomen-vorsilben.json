@@ -6,376 +6,171 @@
   "prereqs": [],
   "emoji": "🌿",
   "german": "Nomen mit Vorsilben",
-  "source": {
-    "lektion": 5,
-    "kind": "toc"
-  },
-  "pattern": [
-    "Vorsilbe",
-    "Wortstamm",
-    "Bedeutung"
-  ],
+  "source": { "lektion": 5, "kind": "toc" },
+  "pattern": ["Vorsilbe", "Wortstamm", "Bedeutung"],
   "frames": [
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Der"
-        ],
-        [
-          "hl",
-          "Zustand"
-        ],
-        [
-          "n",
-          "des Bodens wird regelmäßig untersucht."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Die Ranger zählen den"
-        ],
-        [
-          "hl",
-          "Bestand"
-        ],
-        [
-          "n",
-          "an Brutvögeln."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Halten Sie beim Beobachten bitte"
-        ],
-        [
-          "hl",
-          "Abstand"
-        ],
-        [
-          "n",
-          "zu den Tieren."
-        ]
-      ]
-    }
+    { "k": "example", "parts": [["n", "Der"], ["hl", "Zustand"], ["n", "des Bodens wird regelmäßig untersucht."]] },
+    { "k": "example", "parts": [["n", "Die Ranger zählen den"], ["hl", "Bestand"], ["n", "an Brutvögeln."]] },
+    { "k": "example", "parts": [["n", "Halten Sie beim Beobachten bitte"], ["hl", "Abstand"], ["n", "zu den Tieren."]] }
   ],
   "example": "Der Zustand des Bodens wird regelmäßig untersucht.",
   "stepExamples": [
     "Der Zustand des Bodens wird regelmäßig untersucht.",
     "Die Ranger zählen den Bestand an Brutvögeln.",
-    "Halten Sie beim Beobachten bitte Abstand zu den Tieren."
+    "Halten Sie beim Beobachten bitte Abstand zu den Tieren.",
+    "Unter diesen Umständen verschieben wir die Exkursion."
   ],
   "pitfallPair": "Der Vorstand des Bodens wird regelmäßig untersucht. → Der Zustand des Bodens wird regelmäßig untersucht.",
-  "links": [
-    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
-  ],
+  "links": ["https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"],
   "i18n": {
     "de": {
       "title": "Nomen mit Vorsilben",
-      "lead": "Unterscheide Nomen mit gleichem Stamm anhand von Bedeutung und typischen Verbindungen.",
+      "lead": "Viele Nomen haben denselben Stamm und unterscheiden sich nur durch die Vorsilbe: `Zustand`, `Bestand`, `Abstand`, `Umstand`. Die Vorsilbe verändert die Bedeutung, deshalb lernst du jedes Wort mit seiner typischen Verbindung.",
       "steps": [
-        {
-          "text": "Beschaffenheit beschreiben",
-          "why": "Zustand bezeichnet hier die Beschaffenheit des Bodens."
-        },
-        {
-          "text": "Anzahl benennen",
-          "why": "Bestand bezeichnet in diesem Kontext die vorhandene Population."
-        },
-        {
-          "text": "Entfernung einhalten",
-          "why": "Abstand halten ist eine feste Verbindung für Distanz."
-        }
+        { "text": "Beschaffenheit beschreiben", "why": "`der Zustand` nennt, wie etwas gerade ist: gut, schlecht, kritisch. Er steht oft mit Genitiv: `der Zustand des Bodens`." },
+        { "text": "Vorhandene Menge benennen", "why": "`der Bestand` ist das, was an Tieren, Pflanzen oder Waren vorhanden ist. Die typische Verbindung lautet `der Bestand an` + Dativ." },
+        { "text": "Entfernung einhalten", "why": "`der Abstand` bezeichnet eine Distanz. Die feste Verbindung `Abstand halten` steht mit `zu` oder `von` + Dativ." },
+        { "text": "Bedingungen nennen, Plural mit Umlaut", "why": "`der Umstand` bezeichnet eine Bedingung oder Tatsache; `unter diesen Umständen` ist eine feste Wendung. Der Plural aller `-stand`-Nomen lautet `-stände`, im Dativ `-ständen`." }
       ],
       "explain": [
-        "Unterstand bezeichnet einen geschützten Platz, etwa ein offenes Dach."
+        "Viele Nomen entstehen aus demselben Stamm mit verschiedenen Vorsilben. Aus `der Stand` (zu `stehen`) werden zum Beispiel `der Zustand`, `der Bestand`, `der Abstand`, `der Umstand`, `der Vorstand`, `der Aufstand`, `der Widerstand`, `der Verstand` und `der Unterstand`. Das Genus bleibt gleich: Alle sind maskulin, und der Plural hat Umlaut (`die Zustände`, `die Umstände`). Dasselbe Prinzip gilt für andere Stämme: `der Fall` → `der Unfall`, `der Zufall`, `der Einfall`; `der Zug` → `der Umzug`, `der Anzug`, `der Vorzug`.",
+        "Die Bedeutung lässt sich nicht immer aus den Teilen erraten, deshalb lernst du jedes Nomen mit seiner typischen Verbindung: `der Zustand` + Genitiv (Beschaffenheit), `der Bestand an` (vorhandene Menge), `Abstand halten zu` (Distanz), `unter Umständen` (vielleicht), `der Vorstand` (Leitung eines Vereins oder einer Firma), `Widerstand leisten gegen` (sich wehren), `der Aufstand gegen` (Erhebung gegen die Macht), `im Rückstand sein` (zu spät sein, Schulden haben). Wörter wie `Vorstand` und `Bestand` gehören eher zur Sprache von Verwaltung und Wirtschaft, `Abstand` und `Zustand` brauchst du auch im Alltag."
       ],
-      "pitfall": "Zustand bezeichnet hier die Beschaffenheit des Bodens.",
+      "pitfall": "`der Vorstand` ist die Leitung eines Vereins oder einer Firma. Für die Beschaffenheit von etwas steht `der Zustand`.",
       "recall": [
-        "Welches Wort bezeichnet die Beschaffenheit von etwas?",
-        "`der Zustand`"
+        "Welches Nomen nennt die Beschaffenheit von etwas, welches die vorhandene Menge?",
+        "`der Zustand` (Beschaffenheit) und `der Bestand` (vorhandene Menge, oft mit `an`)."
       ],
-      "linkTitles": [
-        "Inhaltsübersicht · telc"
-      ]
+      "linkTitles": ["Inhaltsübersicht · telc"]
     },
     "ar": {
       "title": "الأسماء مع البادئات",
-      "lead": "ميّز الأسماء ذات الجذر المشترك بحسب معناها وتراكيبها الشائعة.",
+      "lead": "لأسماء كثيرة جذر واحد ولا تختلف إلا في البادئة: `Zustand` و`Bestand` و`Abstand` و`Umstand`. والبادئة تغيّر المعنى، لذلك احفظ كل كلمة مع التركيب الذي تأتي فيه عادة.",
+      "translation": "تُفحص حالة التربة بانتظام.",
       "steps": [
-        {
-          "text": "صِف حالة شيء",
-          "why": "يدل Zustand هنا على حالة التربة."
-        },
-        {
-          "text": "سمِّ العدد الموجود",
-          "why": "يدل Bestand في هذا السياق على الجماعة الحيوانية الموجودة."
-        },
-        {
-          "text": "حافِظ على المسافة",
-          "why": "تعبير Abstand halten يعني إبقاء مسافة."
-        }
+        { "text": "وصف الحالة", "why": "يدل `der Zustand` على حال الشيء الآن: جيدة أو سيئة أو حرجة. ويأتي غالبًا مع المضاف إليه: `der Zustand des Bodens`." },
+        { "text": "تسمية الكمية الموجودة", "why": "يدل `der Bestand` على ما هو موجود من حيوانات أو نباتات أو بضائع. والتركيب المعتاد `der Bestand an` مع الداتيف." },
+        { "text": "الحفاظ على مسافة", "why": "يدل `der Abstand` على مسافة. ويأتي التعبير الثابت `Abstand halten` مع `zu` أو `von` والداتيف." },
+        { "text": "ذكر الظروف، والجمع مع Umlaut", "why": "يدل `der Umstand` على ظرف أو واقعة، و`unter diesen Umständen` تعبير ثابت. وجمع كل الأسماء المنتهية بـ `-stand` هو `-stände`، وفي الداتيف `-ständen`." }
       ],
       "explain": [
-        "يدل Unterstand على مكان يحمي من الطقس، مثل مظلة مفتوحة."
+        "تنشأ أسماء كثيرة من جذر واحد مع بادئات مختلفة. فمن `der Stand` (المأخوذ من `stehen`) تتكوّن مثلًا `der Zustand` و`der Bestand` و`der Abstand` و`der Umstand` و`der Vorstand` و`der Aufstand` و`der Widerstand` و`der Verstand` و`der Unterstand`. ويبقى الجنس واحدًا: كلها مذكرة، وجمعها يأخذ Umlaut (`die Zustände`، `die Umstände`). والمبدأ نفسه يسري على جذور أخرى: من `der Fall` تأتي `der Unfall` و`der Zufall` و`der Einfall`، ومن `der Zug` تأتي `der Umzug` و`der Anzug` و`der Vorzug`.",
+        "لا يمكن دائمًا استنتاج المعنى من الأجزاء، لذلك احفظ كل اسم مع تركيبه المعتاد: `der Zustand` مع المضاف إليه (الحالة)، و`der Bestand an` (الكمية الموجودة)، و`Abstand halten zu` (المسافة)، و`unter Umständen` (ربما)، و`der Vorstand` (مجلس إدارة جمعية أو شركة)، و`Widerstand leisten gegen` (المقاومة)، و`der Aufstand gegen` (التمرّد على السلطة)، و`im Rückstand sein` (التأخّر أو تراكم الديون). وتنتمي كلمات مثل `Vorstand` و`Bestand` غالبًا إلى لغة الإدارة والاقتصاد، أما `Abstand` و`Zustand` فتحتاجهما في الحياة اليومية أيضًا."
       ],
-      "pitfall": "يدل Zustand هنا على حالة التربة.",
+      "pitfall": "`der Vorstand` هو مجلس إدارة جمعية أو شركة، أما حالة الشيء فيُعبَّر عنها بـ `der Zustand`.",
       "recall": [
-        "ما الكلمة التي تصف حالة شيء؟",
-        "`der Zustand`"
+        "ما الاسم الذي يدل على حالة الشيء، وما الاسم الذي يدل على الكمية الموجودة؟",
+        "`der Zustand` (الحالة) و`der Bestand` (الكمية الموجودة، وغالبًا مع `an`)."
       ],
-      "linkTitles": [
-        "الفهرس · telc"
-      ],
-      "translation": "تُفحص حالة التربة بانتظام."
+      "linkTitles": ["الفهرس · telc"]
     }
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Der {{1}} des Bodens wird regelmäßig untersucht.",
-      "blanks": [
-        [
-          "Zustand"
-        ]
-      ],
-      "id": "b2-nomen-vorsilben-1",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Beschaffenheit beschreiben.",
-          "explain": "Zustand bezeichnet hier die Beschaffenheit des Bodens.",
-          "hints": [
-            "Beschaffenheit beschreiben"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. صِف حالة شيء.",
-          "explain": "يدل Zustand هنا على حالة التربة.",
-          "hints": [
-            "صِف حالة شيء"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Die Ranger zählen den {{1}} an Brutvögeln.",
-      "blanks": [
-        [
-          "Bestand"
-        ]
-      ],
-      "id": "b2-nomen-vorsilben-2",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Anzahl benennen.",
-          "explain": "Bestand bezeichnet in diesem Kontext die vorhandene Population.",
-          "hints": [
-            "Anzahl benennen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. سمِّ العدد الموجود.",
-          "explain": "يدل Bestand في هذا السياق على الجماعة الحيوانية الموجودة.",
-          "hints": [
-            "سمِّ العدد الموجود"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Halten Sie beim Beobachten bitte {{1}} zu den Tieren.",
-      "blanks": [
-        [
-          "Abstand"
-        ]
-      ],
-      "id": "b2-nomen-vorsilben-3",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Entfernung einhalten.",
-          "explain": "Abstand halten ist eine feste Verbindung für Distanz.",
-          "hints": [
-            "Entfernung einhalten"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. حافِظ على المسافة.",
-          "explain": "تعبير Abstand halten يعني إبقاء مسافة.",
-          "hints": [
-            "حافِظ على المسافة"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Bei einem Gewitter suchen wir einen {{1}}.",
-      "blanks": [
-        [
-          "Unterstand"
-        ]
-      ],
-      "id": "b2-nomen-vorsilben-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Schutz finden.",
-          "explain": "Unterstand bezeichnet einen geschützten Platz, etwa ein offenes Dach.",
-          "hints": [
-            "Schutz finden"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. اعثر على مأوى.",
-          "explain": "يدل Unterstand على مكان يحمي من الطقس، مثل مظلة مفتوحة.",
-          "hints": [
-            "اعثر على مأوى"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
+      "id": "b2-nomen-vorsilben-1", "type": "cloze", "difficulty": 1,
       "text": "Der {{1}} des Naturschutzvereins beschließt das Jahresprogramm.",
-      "blanks": [
-        [
-          "Vorstand"
-        ]
-      ],
-      "id": "b2-nomen-vorsilben-5",
-      "difficulty": 2,
+      "blanks": [["Vorstand"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Vorstand bezeichnet das gewählte Leitungsgremium.",
-          "hints": [
-            "Die Leitung eines Vereins"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يدل Vorstand على الهيئة الإدارية المنتخبة.",
-          "hints": [
-            "قيادة جمعية"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Nomen für die gewählte Leitung eines Vereins.", "explain": "`der Vorstand` ist das Gremium, das einen Verein oder eine Firma leitet und Beschlüsse fasst.", "hints": ["Die Vorsilbe bedeutet „vorne“."] },
+        "ar": { "prompt": "أكمل بالاسم الذي يدل على الهيئة المنتخبة لإدارة جمعية.", "explain": "`der Vorstand` هو الهيئة التي تدير جمعية أو شركة وتتخذ القرارات.", "hints": ["البادئة تعني «في المقدّمة»."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Aus diesem {{1}} ergibt sich ein Problem. (Tatsache)",
-      "blanks": [
-        [
-          "Umstand"
-        ]
-      ],
-      "id": "b2-nomen-vorsilben-6",
-      "difficulty": 2,
+      "id": "b2-nomen-vorsilben-2", "type": "cloze", "difficulty": 1,
+      "text": "Bei einem Gewitter suchen wir schnell einen {{1}}.",
+      "blanks": [["Unterstand"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "In diesem Zusammenhang bedeutet Umstand eine mitwirkende Tatsache.",
-          "hints": [
-            "Ein Faktor, der die Lage beeinflusst"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يعني Umstand هنا ظرفًا أو واقعًا مؤثّرًا.",
-          "hints": [
-            "عامل يؤثّر في الوضع"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Nomen für einen überdachten Platz, an dem man vor Regen geschützt ist.", "explain": "`der Unterstand` ist ein Platz mit Dach, etwa eine Hütte, unter dem man Schutz findet.", "hints": ["Die Vorsilbe ist eine Präposition des Ortes."] },
+        "ar": { "prompt": "أكمل بالاسم الذي يدل على مكان مسقوف يحمي من المطر.", "explain": "`der Unterstand` مكان له سقف، كالكوخ، يحتمي المرء تحته.", "hints": ["البادئة حرف جر يدل على المكان."] }
       }
     },
     {
-      "type": "mcq",
-      "options": [
-        "Die Luft ist in besserem Zustand als früher.",
-        "Der Bestand an Luft ist gesunken.",
-        "Der Abstand zur Luft ist gewachsen."
-      ],
+      "id": "b2-nomen-vorsilben-3", "type": "cloze", "difficulty": 1,
+      "text": "Bitte halten Sie mindestens zwei Meter {{1}} zu den Tieren.",
+      "blanks": [["Abstand"]],
+      "i18n": {
+        "de": { "prompt": "Ergänze das Nomen für eine Distanz.", "explain": "`Abstand halten` ist eine feste Verbindung: eine Distanz einhalten. `zu` + Dativ nennt, zu wem.", "hints": ["Das Nomen bildet mit `halten` eine feste Verbindung."] },
+        "ar": { "prompt": "أكمل بالاسم الذي يدل على مسافة.", "explain": "`Abstand halten` تعبير ثابت يعني الحفاظ على مسافة، و`zu` مع الداتيف تحدد الطرف الآخر.", "hints": ["يكوّن الاسم مع `halten` تعبيرًا ثابتًا."] }
+      }
+    },
+    {
+      "id": "b2-nomen-vorsilben-4", "type": "mcq", "difficulty": 1,
+      "options": ["die Zustände", "die Zustanden", "die Zustands"],
       "answer": 0,
-      "id": "b2-nomen-vorsilben-7",
-      "difficulty": 2,
       "i18n": {
-        "de": {
-          "prompt": "Welcher Ausdruck beschreibt ausdrücklich eine Verbesserung der Luftqualität?",
-          "explain": "Zustand bezieht sich auf die Qualität, die weiteren Nomen auf Menge oder Distanz.",
-          "hints": [
-            "Gesucht ist ein Wort für Beschaffenheit."
-          ]
-        },
-        "ar": {
-          "prompt": "أيّ تعبير يدلّ صراحة على تحسّن جودة الهواء؟",
-          "explain": "تدل Zustand على الحالة، بينما تدل الكلمات الأخرى على الكمية أو المسافة.",
-          "hints": [
-            "ابحث عن كلمة تعني الحالة."
-          ]
-        }
+        "de": { "prompt": "Wie lautet der Plural von `der Zustand`?", "explain": "Alle Nomen auf `-stand` bilden den Plural mit Umlaut und `-e`: `die Zustände`, wie `die Stände`.", "hints": ["Denk an den Plural von `der Stand`."] },
+        "ar": { "prompt": "ما جمع `der Zustand`؟", "explain": "كل الأسماء المنتهية بـ `-stand` تُجمع مع Umlaut و`-e`: `die Zustände`، مثل `die Stände`.", "hints": ["فكّر في جمع `der Stand`."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Der {{1}} gegen die Regierung begann in der Hauptstadt.",
-      "blanks": [
-        [
-          "Aufstand"
-        ]
-      ],
-      "id": "b2-nomen-vorsilben-8",
-      "difficulty": 3,
+      "id": "b2-nomen-vorsilben-5", "type": "cloze", "difficulty": 2,
+      "text": "Am Sonntag fährt kein Bus. Aus diesem {{1}} ergibt sich ein Problem für unseren Ausflug.",
+      "blanks": [["Umstand"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Aufstand bezeichnet eine Erhebung gegen die bestehende Macht.",
-          "hints": [
-            "Organisierte Erhebung"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يدل Aufstand على تمرد ضد السلطة القائمة.",
-          "hints": [
-            "تمرّد منظّم"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Nomen für eine Tatsache, die die Situation beeinflusst.", "explain": "`der Umstand` bezeichnet eine Tatsache oder Bedingung. Nach `diesem` steht der Dativ Singular, das Nomen bleibt ohne Endung.", "hints": ["Gesucht ist ein Nomen auf `-stand`."] },
+        "ar": { "prompt": "أكمل بالاسم الذي يدل على واقعة تؤثّر في الوضع.", "explain": "يدل `der Umstand` على واقعة أو ظرف. وبعد `diesem` يأتي الداتيف المفرد، ويبقى الاسم بلا نهاية.", "hints": ["المطلوب اسم ينتهي بـ `-stand`."] }
       }
     },
     {
-      "type": "text",
-      "answer": "Der Zustand des Waldes hat sich verbessert. Der Bestand an alten Buchen wächst.",
-      "id": "b2-nomen-vorsilben-9",
-      "difficulty": 3,
+      "id": "b2-nomen-vorsilben-6", "type": "mcq", "difficulty": 2,
+      "options": ["Unter Umständen kommen wir später.", "Unter Zuständen kommen wir später.", "Im Umstand kommen wir später."],
+      "answer": 0,
       "i18n": {
-        "de": {
-          "prompt": "Schreibe je einen Satz mit Zustand und Bestand über einen Wald.",
-          "explain": "Zustand beschreibt die Beschaffenheit, Bestand eine vorhandene Menge.",
-          "hints": [
-            "Unterscheide Qualität und Anzahl."
-          ]
-        },
-        "ar": {
-          "prompt": "اكتب جملة بكلّ من Zustand وBestand عن الغابة.",
-          "explain": "تصف Zustand الحالة، وتدل Bestand على الكمية الموجودة.",
-          "hints": [
-            "ميّز بين الحالة والعدد."
-          ]
-        }
+        "de": { "prompt": "Welcher Satz bedeutet: „Vielleicht kommen wir später“?", "explain": "`unter Umständen` ist eine feste Wendung und bedeutet „vielleicht, wenn bestimmte Bedingungen eintreten“. `Zustand` passt nicht, und `im Umstand` gibt es so nicht.", "hints": ["Die Wendung steht im Plural."] },
+        "ar": { "prompt": "أيّ جملة تعني: «ربما نأتي لاحقًا»؟", "explain": "`unter Umständen` تعبير ثابت يعني «ربما، إذا تحققت ظروف معينة». أما `Zustand` فلا يناسب، و`im Umstand` غير مستعمل بهذا المعنى.", "hints": ["التعبير يأتي بصيغة الجمع."] }
+      }
+    },
+    {
+      "id": "b2-nomen-vorsilben-7", "type": "mcq", "difficulty": 2,
+      "options": ["gegen", "an", "zu"],
+      "answer": 0,
+      "i18n": {
+        "de": { "prompt": "Welche Präposition passt? `Der Widerstand ___ das neue Gesetz wächst.`", "explain": "`Widerstand` richtet sich gegen etwas: `der Widerstand gegen` + Akkusativ. `an` gehört zu `Bestand`, `zu` zu `Abstand`.", "hints": ["Denk an die Bedeutung: sich wehren."] },
+        "ar": { "prompt": "أيّ حرف جر يناسب؟ `Der Widerstand ___ das neue Gesetz wächst.`", "explain": "المقاومة تكون ضد شيء: `der Widerstand gegen` مع الأكوزاتيف. أما `an` فتلازم `Bestand`، و`zu` تلازم `Abstand`.", "hints": ["فكّر في المعنى: الدفاع عن النفس والاعتراض."] }
+      }
+    },
+    {
+      "id": "b2-nomen-vorsilben-8", "type": "order", "difficulty": 2,
+      "items": ["Der Bestand", "an", "alten Buchen", "ist", "in den letzten Jahren", "gewachsen."],
+      "i18n": {
+        "de": { "prompt": "Ordne den Satz. Beginne mit `Der Bestand`.", "explain": "`Der Bestand an alten Buchen` ist das Subjekt auf Position 1; `an` + Dativ gehört direkt zu `Bestand`. Dann folgen `ist` und am Ende das Partizip `gewachsen`.", "hints": ["`an` steht direkt nach `Bestand`."] },
+        "ar": { "prompt": "رتّب الجملة، وابدأ بـ `Der Bestand`.", "explain": "`Der Bestand an alten Buchen` فاعل في الموقع الأول، و`an` مع الداتيف تتبع `Bestand` مباشرة. ثم يأتي `ist`، وفي الآخر اسم المفعول `gewachsen`.", "hints": ["`an` تأتي مباشرة بعد `Bestand`."] }
+      }
+    },
+    {
+      "id": "b2-nomen-vorsilben-9", "type": "cloze", "difficulty": 3,
+      "text": "Der {{1}} gegen die Regierung begann in der Hauptstadt und breitete sich schnell im ganzen Land aus.",
+      "blanks": [["Aufstand"]],
+      "i18n": {
+        "de": { "prompt": "Ergänze das Nomen für eine offene Erhebung der Bevölkerung gegen die Macht.", "explain": "`der Aufstand` bezeichnet eine Erhebung gegen die bestehende Macht. `Widerstand` ist allgemeiner und kann auch friedlich und klein sein.", "hints": ["Nicht `Widerstand`: Gemeint ist eine offene, oft gewaltsame Erhebung."] },
+        "ar": { "prompt": "أكمل بالاسم الذي يدل على انتفاضة علنية للسكان على السلطة.", "explain": "يدل `der Aufstand` على تمرّد على السلطة القائمة. أما `Widerstand` فأعمّ، وقد يكون سلميًا ومحدودًا.", "hints": ["ليس `Widerstand`: المقصود انتفاضة علنية، وكثيرًا ما تكون عنيفة."] }
+      }
+    },
+    {
+      "id": "b2-nomen-vorsilben-10", "type": "cloze", "difficulty": 3,
+      "text": "Der {{1}} an Wölfen ist gestiegen, aber der {{2}} des Waldes bleibt kritisch.",
+      "blanks": [["Bestand"], ["Zustand"]],
+      "i18n": {
+        "de": { "prompt": "Ergänze zwei Nomen: einmal eine Menge, einmal eine Beschaffenheit.", "explain": "`der Bestand an` + Dativ nennt die vorhandene Menge (Wölfe), `der Zustand` + Genitiv die Beschaffenheit (des Waldes).", "hints": ["Achte auf `an` nach der ersten Lücke."] },
+        "ar": { "prompt": "أكمل باسمين: أحدهما للكمية والآخر للحالة.", "explain": "يدل `der Bestand an` مع الداتيف على الكمية الموجودة (الذئاب)، ويدل `der Zustand` مع المضاف إليه على الحالة (حالة الغابة).", "hints": ["انتبه إلى `an` بعد الفراغ الأول."] }
+      }
+    },
+    {
+      "id": "b2-nomen-vorsilben-11", "type": "text", "difficulty": 3,
+      "context": "Wie ist die Brücke? Das wird regelmäßig geprüft.",
+      "answer": "Der Zustand der Brücke wird regelmäßig geprüft.",
+      "i18n": {
+        "de": { "prompt": "Fasse die zwei Sätze in einem zusammen. Beginne mit `Der Zustand` und benutze den Genitiv von `die Brücke`.", "explain": "`der Zustand` + Genitiv beschreibt die Beschaffenheit: `der Zustand der Brücke`. Das Verb bleibt im Passiv: `wird … geprüft`.", "hints": ["Im Genitiv ändert sich der Artikel von `die Brücke`."] },
+        "ar": { "prompt": "اجمع الجملتين في جملة واحدة، وابدأ بـ `Der Zustand`، واستعمل `die Brücke` في حالة المضاف إليه.", "explain": "يصف `der Zustand` مع المضاف إليه الحالة: `der Zustand der Brücke`. ويبقى الفعل مبنيًا للمجهول: `wird … geprüft`.", "hints": ["في حالة المضاف إليه تتغيّر أداة `die Brücke`."] }
+      }
+    },
+    {
+      "id": "b2-nomen-vorsilben-12", "type": "text", "difficulty": 3,
+      "context": "Viele Bürger wehren sich gegen den Bau der Straße.",
+      "answer": "Viele Bürger leisten Widerstand gegen den Bau der Straße.",
+      "i18n": {
+        "de": { "prompt": "Formuliere mit `Widerstand leisten`. Beginne mit `Viele Bürger`.", "explain": "`sich wehren gegen` entspricht `Widerstand leisten gegen` + Akkusativ. `leisten` wird konjugiert, `Widerstand` steht ohne Artikel.", "hints": ["Die Präposition bleibt gleich."] },
+        "ar": { "prompt": "أعد الصياغة باستعمال `Widerstand leisten`، وابدأ بـ `Viele Bürger`.", "explain": "يقابل `sich wehren gegen` التعبيرَ `Widerstand leisten gegen` مع الأكوزاتيف. ويُصرَّف `leisten`، ويأتي `Widerstand` بلا أداة.", "hints": ["حرف الجر يبقى كما هو."] }
       }
     }
   ]

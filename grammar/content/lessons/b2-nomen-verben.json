@@ -6,376 +6,171 @@
   "prereqs": [],
   "emoji": "🌍",
   "german": "Nomen-Verb-Verbindungen",
-  "source": {
-    "lektion": 6,
-    "kind": "toc"
-  },
-  "pattern": [
-    "Nomen",
-    "festes Verb",
-    "passende Ergänzung"
-  ],
+  "source": { "lektion": 6, "kind": "toc" },
+  "pattern": ["Nomen", "festes Verb", "passende Ergänzung"],
   "frames": [
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Das Team"
-        ],
-        [
-          "hl",
-          "trifft eine Entscheidung"
-        ],
-        [
-          "n",
-          "über den Standort."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Die Firma"
-        ],
-        [
-          "hl",
-          "nimmt Kontakt"
-        ],
-        [
-          "n",
-          "zu einem Lieferanten auf."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Wir"
-        ],
-        [
-          "hl",
-          "ziehen einen Wechsel in Betracht"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    }
+    { "k": "example", "parts": [["n", "Das Team"], ["hl", "trifft eine Entscheidung"], ["n", "über den Standort."]] },
+    { "k": "example", "parts": [["n", "Die Firma"], ["hl", "nimmt Kontakt"], ["n", "zu einem Lieferanten auf."]] },
+    { "k": "example", "parts": [["n", "Wir"], ["hl", "ziehen einen Wechsel in Betracht"], ["n", "."]] }
   ],
   "example": "Das Team trifft eine Entscheidung über den Standort.",
   "stepExamples": [
     "Das Team trifft eine Entscheidung über den Standort.",
     "Die Firma nimmt Kontakt zu einem Lieferanten auf.",
-    "Wir ziehen einen Wechsel in Betracht."
+    "Wir ziehen einen Wechsel in Betracht.",
+    "Die Stadt stellt den Vereinen Räume zur Verfügung."
   ],
   "pitfallPair": "Das Team macht eine Entscheidung über den Standort. → Das Team trifft eine Entscheidung über den Standort.",
-  "links": [
-    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
-  ],
+  "links": ["https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"],
   "i18n": {
     "de": {
       "title": "Nomen-Verb-Verbindungen",
-      "lead": "Formuliere sachlich mit festen Wendungen und wähle die richtige Präposition.",
+      "lead": "Nomen-Verb-Verbindungen sind feste Paare wie `eine Entscheidung treffen` oder `in Betracht ziehen`. Das Nomen trägt die Bedeutung, das Verb die Grammatik. Sie klingen sachlich und sind typisch für Berichte, Briefe und Prüfungstexte.",
       "steps": [
-        {
-          "text": "Entscheiden neutral ausdrücken",
-          "why": "Die feste Verbindung lautet eine Entscheidung treffen."
-        },
-        {
-          "text": "Eine Zusammenarbeit anbahnen",
-          "why": "Kontakt aufnehmen verbindet sich mit zu und Dativ, auch mit und Dativ ist möglich."
-        },
-        {
-          "text": "Eine Option erwägen",
-          "why": "In Betracht ziehen bezeichnet eine Prüfung von Möglichkeiten."
-        }
+        { "text": "Akkusativ-Nomen + Verb", "why": "`eine Entscheidung treffen` bedeutet `entscheiden`. Das Nomen trägt die Bedeutung, `trifft` zeigt Person und Zeit; das Thema folgt mit `über` + Akkusativ." },
+        { "text": "Mit trennbarem Verb und Präposition", "why": "In `Kontakt aufnehmen` ist `aufnehmen` trennbar: `nimmt` steht auf Position 2, `auf` am Satzende. Die Person folgt mit `zu` + Dativ (auch: `mit`)." },
+        { "text": "Präposition + Nomen + Verb", "why": "`in Betracht ziehen` bedeutet `erwägen`. Das Objekt `einen Wechsel` steht vor dem festen Teil `in Betracht`, der ans Satzende rückt." },
+        { "text": "Handlung oder Zustand", "why": "`zur Verfügung stellen` heißt: Jemand gibt etwas (wem? Dativ, was? Akkusativ). `zur Verfügung stehen` heißt: Etwas ist verfügbar. Das Verb ändert hier die Perspektive." }
       ],
       "explain": [
-        "In Kraft treten bezeichnet den Zeitpunkt, ab dem eine Regel gilt."
+        "Eine Nomen-Verb-Verbindung (auch Funktionsverbgefüge) besteht aus einem Nomen, das die Bedeutung trägt, und einem Verb mit wenig eigener Bedeutung, etwa `treffen`, `nehmen`, `stellen`, `bringen`, `ziehen`, `stehen`, `leisten` oder `treten`. Es gibt zwei Typen: Akkusativ-Nomen + Verb (`eine Entscheidung treffen`, `einen Beitrag leisten`, `Kritik üben`, `Einfluss nehmen auf`) und Präposition + Nomen + Verb (`in Betracht ziehen`, `zur Sprache bringen`, `in Kraft treten`, `zur Verfügung stehen`). Das Verb wird konjugiert und steht auf Position 2, der Nomenteil rückt ans Ende, ein trennbares Präfix ganz ans Ende: `Die Firma nimmt morgen Kontakt zu uns auf.` Verneint wird der erste Typ meist mit `kein` (`keine Entscheidung treffen`), der zweite mit `nicht` (`nicht in Frage kommen`).",
+        "Viele Verbindungen haben ein einfaches Verb als Entsprechung (`entscheiden`, `erwägen`, `ansprechen`, `beeinflussen`), klingen aber sachlicher. Sie sind typisch für Berichte, Behördentexte, Geschäftsbriefe und den schriftlichen Prüfungsteil. Manche Paare zeigen eine andere Perspektive: `zur Verfügung stellen` (jemand gibt) und `zur Verfügung stehen` (etwas ist da), `in Gang bringen` (jemand startet etwas) und `in Gang kommen` (etwas beginnt). Verb und Präposition sind fest und lassen sich nicht austauschen: `eine Entscheidung treffen`, nicht `machen`; `Kritik üben an`, nicht `Kritik machen`; `Einfluss nehmen auf` + Akkusativ. Lerne deshalb immer die ganze Verbindung."
       ],
-      "pitfall": "Die feste Verbindung lautet eine Entscheidung treffen.",
+      "pitfall": "Das Verb ist fest: Zu `Entscheidung` gehört `treffen`, nicht `machen`.",
       "recall": [
-        "Welches Verb gehört zu eine Entscheidung?",
-        "`treffen`"
+        "Welches Verb gehört zu `eine Entscheidung`?",
+        "`treffen`: `eine Entscheidung treffen` (= entscheiden)."
       ],
-      "linkTitles": [
-        "Inhaltsübersicht · telc"
-      ]
+      "linkTitles": ["Inhaltsübersicht · telc"]
     },
     "ar": {
       "title": "التراكيب الثابتة بين الاسم والفعل",
-      "lead": "عبّر بأسلوب موضوعي بتراكيب ثابتة واختر حرف الجر الصحيح.",
+      "lead": "التراكيب الثابتة بين الاسم والفعل أزواج محددة مثل `eine Entscheidung treffen` و`in Betracht ziehen`؛ الاسم يحمل المعنى والفعل يحمل القواعد. وهي تمنح الأسلوب طابعًا موضوعيًا، وتشيع في التقارير والرسائل ونصوص الامتحان.",
+      "translation": "يتخذ الفريق قرارًا بشأن الموقع.",
       "steps": [
-        {
-          "text": "عبّر عن اتخاذ قرار",
-          "why": "التعبير الثابت eine Entscheidung treffen."
-        },
-        {
-          "text": "ابدأ علاقة عمل",
-          "why": "يأتي Kontakt aufnehmen مع zu أو mit والداتيف."
-        },
-        {
-          "text": "ادرس خيارًا",
-          "why": "يفيد in Betracht ziehen النظر في الإمكانات."
-        }
+        { "text": "اسم في الأكوزاتيف + فعل", "why": "`eine Entscheidung treffen` تعني `entscheiden`. الاسم يحمل المعنى، و`trifft` يبيّن الشخص والزمن، ويأتي الموضوع مع `über` والأكوزاتيف." },
+        { "text": "مع فعل منفصل وحرف جر", "why": "في `Kontakt aufnehmen` الفعل `aufnehmen` منفصل: `nimmt` في الموقع الثاني و`auf` في آخر الجملة. ويُذكر الطرف الآخر مع `zu` والداتيف (أو `mit`)." },
+        { "text": "حرف جر + اسم + فعل", "why": "`in Betracht ziehen` تعني `erwägen`. يأتي المفعول `einen Wechsel` قبل الجزء الثابت `in Betracht` الذي ينتقل إلى آخر الجملة." },
+        { "text": "فعل أم حال", "why": "`zur Verfügung stellen` تعني أن أحدًا يقدّم شيئًا (لمن؟ داتيف، وماذا؟ أكوزاتيف)، و`zur Verfügung stehen` تعني أن الشيء متاح. فالفعل هنا يغيّر زاوية النظر." }
       ],
       "explain": [
-        "يدل in Kraft treten على بدء سريان قاعدة."
+        "يتكوّن التركيب الثابت بين الاسم والفعل (ويسمّى أيضًا Funktionsverbgefüge) من اسم يحمل المعنى، وفعل قليل المعنى في ذاته مثل `treffen` و`nehmen` و`stellen` و`bringen` و`ziehen` و`stehen` و`leisten` و`treten`. وله نوعان: اسم في الأكوزاتيف مع فعل (`eine Entscheidung treffen`، `einen Beitrag leisten`، `Kritik üben`، `Einfluss nehmen auf`)، وحرف جر مع اسم وفعل (`in Betracht ziehen`، `zur Sprache bringen`، `in Kraft treten`، `zur Verfügung stehen`). يُصرَّف الفعل ويأتي في الموقع الثاني، وينتقل الجزء الاسمي إلى آخر الجملة، والبادئة المنفصلة إلى الآخر تمامًا: `Die Firma nimmt morgen Kontakt zu uns auf.` ويُنفى النوع الأول غالبًا بـ `kein` (`keine Entscheidung treffen`)، والنوع الثاني بـ `nicht` (`nicht in Frage kommen`).",
+        "لكثير من هذه التراكيب فعل بسيط يقابلها (`entscheiden`، `erwägen`، `ansprechen`، `beeinflussen`)، لكنها أكثر رسمية وموضوعية، وتشيع في التقارير والنصوص الإدارية والمراسلات التجارية والجزء الكتابي من الامتحان. وبعض الأزواج تُظهر زاوية نظر مختلفة: `zur Verfügung stellen` (أحدٌ يقدّم) و`zur Verfügung stehen` (الشيء متاح)، و`in Gang bringen` (أحدٌ يُطلق أمرًا) و`in Gang kommen` (الأمر يبدأ). والفعل وحرف الجر ثابتان لا يُستبدلان: `eine Entscheidung treffen` لا `machen`، و`Kritik üben an` لا `Kritik machen`، و`Einfluss nehmen auf` مع الأكوزاتيف. لذلك احفظ التركيب كاملًا دائمًا."
       ],
-      "pitfall": "التعبير الثابت eine Entscheidung treffen.",
+      "pitfall": "الفعل ثابت: مع `Entscheidung` نستعمل `treffen` لا `machen`.",
       "recall": [
-        "ما الفعل الملازم لتعبير eine Entscheidung؟",
-        "`treffen`"
+        "ما الفعل الملازم لـ `eine Entscheidung`؟",
+        "`treffen`: `eine Entscheidung treffen` (أي: `entscheiden`)."
       ],
-      "linkTitles": [
-        "الفهرس · telc"
-      ],
-      "translation": "يتخذ الفريق قرارًا بشأن الموقع."
+      "linkTitles": ["الفهرس · telc"]
     }
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Das Team {{1}} über den Standort.",
-      "blanks": [
-        [
-          "trifft eine Entscheidung"
-        ]
-      ],
-      "id": "b2-nomen-verben-1",
-      "difficulty": 1,
+      "id": "b2-nomen-verben-1", "type": "cloze", "difficulty": 1,
+      "text": "Das Team {{1}} heute eine Entscheidung über den Standort.",
+      "blanks": [["trifft"]],
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Entscheiden neutral ausdrücken.",
-          "explain": "Die feste Verbindung lautet eine Entscheidung treffen.",
-          "hints": [
-            "Entscheiden neutral ausdrücken"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. عبّر عن اتخاذ قرار.",
-          "explain": "التعبير الثابت eine Entscheidung treffen.",
-          "hints": [
-            "عبّر عن اتخاذ قرار"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Verb, das zu `eine Entscheidung` gehört.", "explain": "Die feste Verbindung ist `eine Entscheidung treffen`; zu `das Team` (3. Person Singular) passt `trifft`.", "hints": ["Nicht `macht`: Das Verb ist fest.", "Achte auf den Vokalwechsel in der 3. Person Singular."] },
+        "ar": { "prompt": "أكمل بالفعل الملازم لـ `eine Entscheidung`.", "explain": "التركيب الثابت `eine Entscheidung treffen`، ومع `das Team` (المفرد الغائب) نقول `trifft`.", "hints": ["ليس `macht`: الفعل ثابت.", "انتبه إلى تغيّر الحرف الصوتي مع المفرد الغائب."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Die Firma {{1}} zu einem Lieferanten auf.",
-      "blanks": [
-        [
-          "nimmt Kontakt"
-        ]
-      ],
-      "id": "b2-nomen-verben-2",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Eine Zusammenarbeit anbahnen.",
-          "explain": "Kontakt aufnehmen verbindet sich mit zu und Dativ, auch mit und Dativ ist möglich.",
-          "hints": [
-            "Eine Zusammenarbeit anbahnen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. ابدأ علاقة عمل.",
-          "explain": "يأتي Kontakt aufnehmen مع zu أو mit والداتيف.",
-          "hints": [
-            "ابدأ علاقة عمل"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Wir {{1}}.",
-      "blanks": [
-        [
-          "ziehen einen Wechsel in Betracht"
-        ]
-      ],
-      "id": "b2-nomen-verben-3",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Eine Option erwägen.",
-          "explain": "In Betracht ziehen bezeichnet eine Prüfung von Möglichkeiten.",
-          "hints": [
-            "Eine Option erwägen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. ادرس خيارًا.",
-          "explain": "يفيد in Betracht ziehen النظر في الإمكانات.",
-          "hints": [
-            "ادرس خيارًا"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Die Maßnahme {{1}}.",
-      "blanks": [
-        [
-          "tritt im Januar in Kraft"
-        ]
-      ],
-      "id": "b2-nomen-verben-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Den Beginn der Geltung nennen.",
-          "explain": "In Kraft treten bezeichnet den Zeitpunkt, ab dem eine Regel gilt.",
-          "hints": [
-            "Den Beginn der Geltung nennen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. حدّد بداية سريان قاعدة.",
-          "explain": "يدل in Kraft treten على بدء سريان قاعدة.",
-          "hints": [
-            "حدّد بداية سريان قاعدة"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Die Expertin {{1}} einen Beitrag zur Debatte. (leisten)",
-      "blanks": [
-        [
-          "leistet"
-        ]
-      ],
-      "id": "b2-nomen-verben-5",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Einen Beitrag leisten heißt, sich an einer gemeinsamen Sache zu beteiligen.",
-          "hints": [
-            "Feste Verbindung mit Beitrag"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يعني einen Beitrag leisten الإسهام في أمر مشترك.",
-          "hints": [
-            "تعبير ثابت مع Beitrag"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
+      "id": "b2-nomen-verben-2", "type": "cloze", "difficulty": 1,
       "text": "Wir müssen die Risiken in Kauf {{1}}.",
-      "blanks": [
-        [
-          "nehmen"
-        ]
-      ],
-      "id": "b2-nomen-verben-6",
-      "difficulty": 2,
+      "blanks": [["nehmen"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "In Kauf nehmen bedeutet, Nachteile bewusst zu akzeptieren.",
-          "hints": [
-            "Nachteile akzeptieren"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يعني in Kauf nehmen قبول أوجه الضرر عن علم.",
-          "hints": [
-            "اقبل العيوب"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Verb der festen Verbindung für „Nachteile bewusst akzeptieren“.", "explain": "`in Kauf nehmen` bedeutet, einen Nachteil bewusst zu akzeptieren. Nach `müssen` steht der Infinitiv `nehmen`.", "hints": ["Nach einem Modalverb steht der Infinitiv."] },
+        "ar": { "prompt": "أكمل بفعل التركيب الثابت الذي يعني «قبول العيوب عن وعي».", "explain": "`in Kauf nehmen` تعني قبول ضرر ما عن وعي، وبعد `müssen` يأتي المصدر `nehmen`.", "hints": ["بعد الفعل الناقص يأتي المصدر."] }
       }
     },
     {
-      "type": "mcq",
-      "options": [
-        "Wir bringen das Thema zur Sprache.",
-        "Wir bringen das Thema zum Abschluss.",
-        "Wir nehmen das Thema in Kauf."
-      ],
+      "id": "b2-nomen-verben-3", "type": "cloze", "difficulty": 1,
+      "text": "Die Expertin {{1}} einen wichtigen Beitrag zur Debatte.",
+      "blanks": [["leistet"]],
+      "i18n": {
+        "de": { "prompt": "Ergänze das Verb, das zu `einen Beitrag` gehört.", "explain": "Die feste Verbindung lautet `einen Beitrag leisten` (= beitragen). Zu `die Expertin` passt `leistet`.", "hints": ["Dasselbe Verb passt auch zu `Hilfe` und `Widerstand`."] },
+        "ar": { "prompt": "أكمل بالفعل الملازم لـ `einen Beitrag`.", "explain": "التركيب الثابت `einen Beitrag leisten` (أي: `beitragen`)، ومع `die Expertin` نقول `leistet`.", "hints": ["الفعل نفسه يأتي أيضًا مع `Hilfe` و`Widerstand`."] }
+      }
+    },
+    {
+      "id": "b2-nomen-verben-4", "type": "mcq", "difficulty": 1,
+      "options": ["etwas zum Abschluss bringen", "etwas zur Sprache bringen", "etwas in Betracht ziehen"],
       "answer": 0,
-      "id": "b2-nomen-verben-7",
-      "difficulty": 2,
       "i18n": {
-        "de": {
-          "prompt": "Welche Formulierung bedeutet, dass ein Thema angesprochen wird?",
-          "explain": "Zur Sprache bringen heißt ansprechen.",
-          "hints": [
-            "Die Diskussion soll beginnen."
-          ]
-        },
-        "ar": {
-          "prompt": "أيّ صياغة تعني طرح موضوع للنقاش؟",
-          "explain": "يعني zur Sprache bringen طرح موضوع للنقاش.",
-          "hints": [
-            "يُراد بدء النقاش."
-          ]
-        }
+        "de": { "prompt": "Welche Verbindung bedeutet „etwas beenden“?", "explain": "`zum Abschluss bringen` heißt beenden. `zur Sprache bringen` heißt ansprechen, `in Betracht ziehen` heißt erwägen.", "hints": ["Welches Nomen bedeutet „Ende“?"] },
+        "ar": { "prompt": "أيّ تركيب يعني «إنهاء شيء»؟", "explain": "`zum Abschluss bringen` تعني الإنهاء، و`zur Sprache bringen` تعني طرح موضوع، و`in Betracht ziehen` تعني النظر في إمكانية.", "hints": ["أيّ اسم يعني «النهاية»؟"] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Diese Zahlen {{1}} zur Verfügung. (stehen)",
-      "blanks": [
-        [
-          "stehen"
-        ]
-      ],
-      "id": "b2-nomen-verben-8",
-      "difficulty": 3,
+      "id": "b2-nomen-verben-5", "type": "cloze", "difficulty": 2,
+      "text": "Die neue Regel {{1}} am 1. Januar in {{2}}.",
+      "blanks": [["tritt"], ["Kraft"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Zur Verfügung stehen bedeutet verfügbar sein.",
-          "hints": [
-            "Verfügbarkeit ausdrücken"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يعني zur Verfügung stehen أن الشيء متاح.",
-          "hints": [
-            "عبّر عن الإتاحة"
-          ]
-        }
+        "de": { "prompt": "Ergänze die Verbindung für „ab dann gilt die Regel“.", "explain": "`in Kraft treten` nennt den Zeitpunkt, ab dem eine Regel gilt. `treten` wechselt in der 3. Person Singular zu `tritt`.", "hints": ["Das Verb bedeutet wörtlich „einen Schritt machen“."] },
+        "ar": { "prompt": "أكمل التركيب الذي يعني «تصبح القاعدة سارية من ذلك الحين».", "explain": "`in Kraft treten` تحدد بدء سريان قاعدة، ويصبح `treten` مع المفرد الغائب `tritt`.", "hints": ["الفعل يعني حرفيًا «يخطو»."] }
       }
     },
     {
-      "type": "text",
+      "id": "b2-nomen-verben-6", "type": "mcq", "difficulty": 2,
+      "options": ["zu", "an", "für"],
+      "answer": 0,
+      "i18n": {
+        "de": { "prompt": "Welche Präposition passt? `Die Firma nimmt Kontakt ___ einem neuen Lieferanten auf.`", "explain": "`Kontakt aufnehmen` steht mit `zu` + Dativ (oder `mit` + Dativ). `an` und `für` passen nicht.", "hints": ["Nach der Lücke steht ein Dativ."] },
+        "ar": { "prompt": "أيّ حرف جر يناسب؟ `Die Firma nimmt Kontakt ___ einem neuen Lieferanten auf.`", "explain": "يأتي `Kontakt aufnehmen` مع `zu` والداتيف (أو `mit` والداتيف)، ولا يناسب `an` ولا `für`.", "hints": ["بعد الفراغ اسم في الداتيف."] }
+      }
+    },
+    {
+      "id": "b2-nomen-verben-7", "type": "order", "difficulty": 2,
+      "items": ["Wir", "ziehen", "einen Umzug", "nach Berlin", "in Betracht."],
+      "i18n": {
+        "de": { "prompt": "Ordne den Satz.", "explain": "`ziehen` steht auf Position 2. Das Objekt `einen Umzug nach Berlin` steht im Mittelfeld, der feste Teil `in Betracht` am Ende.", "hints": ["Der Präpositionalteil der Verbindung steht am Satzende."] },
+        "ar": { "prompt": "رتّب الجملة.", "explain": "يأتي `ziehen` في الموقع الثاني، ثم المفعول `einen Umzug nach Berlin` في وسط الجملة، والجزء الثابت `in Betracht` في آخرها.", "hints": ["الجزء المبدوء بحرف جر من التركيب يأتي في آخر الجملة."] }
+      }
+    },
+    {
+      "id": "b2-nomen-verben-8", "type": "cloze", "difficulty": 2,
+      "text": "Die Opposition {{1}} scharfe Kritik {{2}} dem Plan.",
+      "blanks": [["übt"], ["an"]],
+      "i18n": {
+        "de": { "prompt": "Ergänze Verb und Präposition der Verbindung mit `Kritik`.", "explain": "Es heißt `Kritik üben an` + Dativ: `übt Kritik an dem Plan` (= kritisiert den Plan). `Kritik machen` ist falsch.", "hints": ["Das Verb ist nicht `machen`.", "Nach der zweiten Lücke steht ein Dativ."] },
+        "ar": { "prompt": "أكمل بفعل التركيب مع `Kritik` وحرف الجر الملازم له.", "explain": "نقول `Kritik üben an` مع الداتيف: `übt Kritik an dem Plan` (أي: تنتقد الخطة). أما `Kritik machen` فخطأ.", "hints": ["الفعل ليس `machen`.", "بعد الفراغ الثاني اسم في الداتيف."] }
+      }
+    },
+    {
+      "id": "b2-nomen-verben-9", "type": "mcq", "difficulty": 3,
+      "options": ["Ab Montag stehen den Studierenden neue Räume zur Verfügung.", "Ab Montag stellen den Studierenden neue Räume zur Verfügung.", "Ab Montag stehen die Studierenden neue Räume zur Verfügung."],
+      "answer": 0,
+      "i18n": {
+        "de": { "prompt": "Welcher Satz ist korrekt?", "explain": "Die Räume sind verfügbar (Zustand), also `zur Verfügung stehen`; für wen, steht im Dativ: `den Studierenden`. `stellen` braucht jemanden, der etwas gibt: `Die Uni stellt den Studierenden Räume zur Verfügung.`", "hints": ["Wer ist das Subjekt: die Räume oder eine Person, die etwas gibt?"] },
+        "ar": { "prompt": "أيّ جملة صحيحة؟", "explain": "القاعات متاحة (حال)، لذلك نقول `zur Verfügung stehen`، ومن تُتاح له يأتي في الداتيف: `den Studierenden`. أما `stellen` فيحتاج إلى من يقدّم الشيء: `Die Uni stellt den Studierenden Räume zur Verfügung.`", "hints": ["ما الفاعل: القاعات أم شخص يقدّم شيئًا؟"] }
+      }
+    },
+    {
+      "id": "b2-nomen-verben-10", "type": "cloze", "difficulty": 3,
+      "text": "Nach langem Streit sind die Verhandlungen endlich in Gang {{1}}.",
+      "blanks": [["gekommen"]],
+      "i18n": {
+        "de": { "prompt": "Ergänze das Partizip II. Die Verhandlungen beginnen, ohne dass jemand genannt wird, der sie startet.", "explain": "`in Gang kommen` heißt „beginnen“ und bildet das Perfekt mit `sein`: `sind … in Gang gekommen`. `in Gang bringen` bräuchte jemanden, der etwas startet, und das Hilfsverb `haben`.", "hints": ["Achte auf das Hilfsverb `sind`."] },
+        "ar": { "prompt": "أكمل باسم المفعول. المفاوضات تبدأ دون ذكر من أطلقها.", "explain": "`in Gang kommen` تعني «يبدأ»، وتُصرَّف في Perfekt مع `sein`: `sind … in Gang gekommen`. أما `in Gang bringen` فتحتاج إلى من يُطلق الأمر، ومع الفعل المساعد `haben`.", "hints": ["انتبه إلى الفعل المساعد `sind`."] }
+      }
+    },
+    {
+      "id": "b2-nomen-verben-11", "type": "text", "difficulty": 3,
+      "context": "Handelsregeln beeinflussen die Preise.",
       "answer": "Handelsregeln nehmen Einfluss auf die Preise.",
-      "id": "b2-nomen-verben-9",
-      "difficulty": 3,
       "i18n": {
-        "de": {
-          "prompt": "Formuliere mit Einfluss: Handelsregeln beeinflussen die Preise.",
-          "explain": "Einfluss nehmen steht mit auf und Akkusativ.",
-          "hints": [
-            "Achte auf die Präposition zu Preise."
-          ]
-        },
-        "ar": {
-          "prompt": "أعد الصياغة باستخدام Einfluss.",
-          "explain": "يأتي Einfluss nehmen مع auf والأكوزاتيف.",
-          "hints": [
-            "انتبه إلى حرف الجر قبل Preise."
-          ]
-        }
+        "de": { "prompt": "Formuliere mit der Verbindung `Einfluss nehmen`.", "explain": "`beeinflussen` + Akkusativ wird zu `Einfluss nehmen auf` + Akkusativ: `nehmen Einfluss auf die Preise`.", "hints": ["Welche Präposition steht bei `Einfluss`?"] },
+        "ar": { "prompt": "أعد الصياغة باستعمال التركيب `Einfluss nehmen`.", "explain": "يتحوّل `beeinflussen` مع الأكوزاتيف إلى `Einfluss nehmen auf` مع الأكوزاتيف: `nehmen Einfluss auf die Preise`.", "hints": ["أيّ حرف جر يلازم `Einfluss`؟"] }
+      }
+    },
+    {
+      "id": "b2-nomen-verben-12", "type": "text", "difficulty": 3,
+      "context": "In der Sitzung spricht die Leiterin das Problem an.",
+      "answer": "In der Sitzung bringt die Leiterin das Problem zur Sprache.",
+      "i18n": {
+        "de": { "prompt": "Formuliere mit `zur Sprache bringen`. Beginne mit `In der Sitzung`.", "explain": "`ansprechen` wird zu `zur Sprache bringen`. `bringt` steht auf Position 2, `zur Sprache` am Satzende.", "hints": ["Nach `In der Sitzung` steht das Verb auf Position 2."] },
+        "ar": { "prompt": "أعد الصياغة باستعمال `zur Sprache bringen`، وابدأ بـ `In der Sitzung`.", "explain": "يتحوّل `ansprechen` إلى `zur Sprache bringen`، فيأتي `bringt` في الموقع الثاني و`zur Sprache` في آخر الجملة.", "hints": ["بعد `In der Sitzung` يأتي الفعل في الموقع الثاني."] }
       }
     }
   ]

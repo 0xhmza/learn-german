@@ -73,7 +73,8 @@
   "stepExamples": [
     "Nach dem Gespräch hat die Journalistin den Artikel ergänzt.",
     "Sie erklärt, dass sie den Artikel hätte ergänzen müssen.",
-    "Sie hat es dem Kollegen geschickt."
+    "Sie hat es dem Kollegen geschickt.",
+    "Heute hat sie aus Zeitgründen nur kurz im Büro recherchiert."
   ],
   "pitfallPair": "Nach dem Gespräch die Journalistin hat den Artikel ergänzt. → Nach dem Gespräch hat die Journalistin den Artikel ergänzt.",
   "links": [
@@ -82,28 +83,33 @@
   "i18n": {
     "de": {
       "title": "Wortstellung und Informationsstruktur",
-      "lead": "Nutze das Vorfeld für den thematischen Anschluss und beachte Verbklammer, Nebensatz und neutrale Objektstellung.",
+      "lead": "Nutze das Vorfeld für den Anschluss an das Vorherige und halte die Verbklammer ein. Im Mittelfeld stehen Pronomen früh, Angaben meist in der Reihenfolge Zeit, Grund, Art, Ort.",
       "steps": [
         {
           "text": "Zeitangabe im Vorfeld",
-          "why": "Die Zeitangabe zählt als ein Satzglied. Das finite Verb bleibt auf Position zwei."
+          "why": "`Nach dem Gespräch` ist ein Satzglied und besetzt Position 1. Das finite Verb `hat` bleibt auf Position 2, das Subjekt folgt danach."
         },
         {
-          "text": "Verbgruppe mit zwei Infinitiven",
-          "why": "Im eingebetteten Satz steht hätte vor den beiden Infinitiven."
+          "text": "Zwei Infinitive im Nebensatz",
+          "why": "Ein Modalverb im Perfekt steht als Infinitiv: `ergänzen müssen`. Vor diesen beiden Infinitiven steht das finite `hätte`, ausnahmsweise nicht am Ende des Nebensatzes."
         },
         {
-          "text": "Unbetontes Pronomen vor Nomen",
-          "why": "Das unbetonte Akkusativpronomen steht hier vor der nominalen Dativergänzung."
+          "text": "Pronomen vor Nomen",
+          "why": "Das unbetonte Pronomen `es` (Akkusativ) steht vor dem Nomen `dem Kollegen` (Dativ). Pronomen stehen im Mittelfeld früh."
+        },
+        {
+          "text": "Angaben im Mittelfeld",
+          "why": "Neutrale Reihenfolge der Angaben: temporal (`heute`), kausal (`aus Zeitgründen`), modal (`nur kurz`), lokal (`im Büro`). Das Partizip `recherchiert` schließt die Satzklammer."
         }
       ],
       "explain": [
-        "Die Reihenfolge Zeit, Grund, Art und Ort ist eine häufige neutrale Reihenfolge. Kontext und Betonung erlauben Varianten."
+        "Im Aussagesatz steht das finite Verb auf Position 2. Davor steht im Vorfeld genau ein Satzglied, das auch lang sein oder ein ganzer Nebensatz sein kann: `Nach dem Gespräch hat …`, `Weil es regnete, fiel …`. Infinitiv, Partizip oder Verbzusatz stehen am Satzende und bilden mit dem finiten Verb die Satzklammer. Im Nebensatz steht das finite Verb am Ende. Ausnahme: Bei zwei Infinitiven (Ersatzinfinitiv) steht `hat` oder `hätte` vor ihnen: `dass sie den Artikel hätte ergänzen müssen`, `weil er nicht hat kommen können`.",
+        "Im Mittelfeld gilt eine neutrale Reihenfolge: Pronomen stehen vor Nomen (`es dem Kollegen`, `ihm den Artikel`), bei zwei Pronomen der Akkusativ vor dem Dativ (`Sie hat es ihm geschickt`), bei zwei Nomen meist der Dativ vor dem Akkusativ (`Sie hat dem Kollegen den Artikel geschickt`). Angaben folgen oft der Reihenfolge temporal, kausal, modal, lokal (`heute aus Zeitgründen nur kurz im Büro`). Bekanntes steht eher vorn, neue oder wichtige Information eher hinten. Ins Vorfeld stellst du, woran der Satz anschließt; das Subjekt rückt dann hinter das finite Verb."
       ],
-      "pitfall": "Die Zeitangabe zählt als ein Satzglied. Das finite Verb bleibt auf Position zwei.",
+      "pitfall": "Nach einem Satzglied im Vorfeld folgt sofort das finite Verb, das Subjekt rückt dahinter.",
       "recall": [
         "Welche Position hat das finite Verb im Aussagesatz?",
-        "`Position 2`"
+        "`Position 2`, auch wenn ein anderes Satzglied als das Subjekt vorn steht."
       ],
       "linkTitles": [
         "Inhaltsübersicht · telc"
@@ -111,28 +117,33 @@
     },
     "ar": {
       "title": "ترتيب الكلمات وبنية المعلومات",
-      "lead": "استعمل بداية الجملة للربط بالموضوع وراعِ القوس الفعلي والجملة التابعة والترتيب المعتاد للمفاعيل.",
+      "lead": "استعمل صدر الجملة للربط بما سبق والتزم بالقوس الفعلي. وفي وسط الجملة تأتي الضمائر مبكرًا، والظروف غالبًا بترتيب الزمن ثم السبب ثم الكيفية ثم المكان.",
       "steps": [
         {
-          "text": "ظرف الزمن في البداية",
-          "why": "يشكّل ظرف الزمن جزءًا واحدًا ويبقى الفعل المصرف في الموقع الثاني."
+          "text": "ظرف الزمن في صدر الجملة",
+          "why": "`Nach dem Gespräch` ركن واحد يشغل الموقع الأول. ويبقى الفعل المصرّف `hat` في الموقع الثاني، ثم يأتي الفاعل بعده."
         },
         {
-          "text": "مجموعة فعلية بمصدرين",
-          "why": "في الجملة التابعة تسبق hätte المصدرين."
+          "text": "مصدران في الجملة التابعة",
+          "why": "يأتي الفعل الناقص في الماضي التام بصيغة المصدر: `ergänzen müssen`. ويأتي الفعل المصرّف `hätte` قبل هذين المصدرين، استثناءً من قاعدة وقوعه في آخر الجملة التابعة."
         },
         {
-          "text": "ضمير غير منبور قبل الاسم",
-          "why": "يسبق ضمير الأكوزاتيف غير المنبور متمّم الداتيف الاسمي."
+          "text": "الضمير قبل الاسم",
+          "why": "يأتي الضمير غير المنبور `es` (Akkusativ) قبل الاسم `dem Kollegen` (Dativ). فالضمائر تأتي مبكرًا في وسط الجملة."
+        },
+        {
+          "text": "الظروف في وسط الجملة",
+          "why": "الترتيب المحايد للظروف: الزمن (`heute`) ثم السبب (`aus Zeitgründen`) ثم الكيفية (`nur kurz`) ثم المكان (`im Büro`). ويغلق Partizip `recherchiert` القوس الفعلي."
         }
       ],
       "explain": [
-        "يشيع ترتيب الزمن ثم السبب ثم الطريقة ثم المكان، وقد يتغيّر بالسياق والنبر."
+        "في الجملة الخبرية يقع الفعل المصرّف في الموقع الثاني. وقبله في صدر الجملة ركن واحد فقط، وقد يكون طويلًا أو جملة تابعة كاملة: `Nach dem Gespräch hat …`، `Weil es regnete, fiel …`. ويأتي المصدر أو Partizip أو البادئة المنفصلة في آخر الجملة، فتكوّن مع الفعل المصرّف القوس الفعلي. وفي الجملة التابعة يأتي الفعل المصرّف في الآخر، إلا مع وجود مصدرين (المصدر البديل)، فيأتي `hat` أو `hätte` قبلهما: `dass sie den Artikel hätte ergänzen müssen`، `weil er nicht hat kommen können`.",
+        "في وسط الجملة ترتيب محايد: الضمائر قبل الأسماء (`es dem Kollegen`، `ihm den Artikel`)، ومع ضميرين يأتي Akkusativ قبل Dativ (`Sie hat es ihm geschickt`)، ومع اسمين يأتي Dativ غالبًا قبل Akkusativ (`Sie hat dem Kollegen den Artikel geschickt`). وتتبع الظروف غالبًا ترتيب الزمن ثم السبب ثم الكيفية ثم المكان (`heute aus Zeitgründen nur kurz im Büro`). والمعلوم يأتي أقرب إلى البداية، والجديد أو المهم أقرب إلى النهاية. وفي صدر الجملة تضع ما تربط به الجملة بما قبلها، فينتقل الفاعل إلى ما بعد الفعل المصرّف."
       ],
-      "pitfall": "يشكّل ظرف الزمن جزءًا واحدًا ويبقى الفعل المصرف في الموقع الثاني.",
+      "pitfall": "بعد الركن الذي في صدر الجملة يأتي الفعل المصرّف فورًا، وينتقل الفاعل إلى ما بعده.",
       "recall": [
-        "أين يأتي الفعل المصرف في الجملة الخبرية؟",
-        "`Position 2`"
+        "في أي موقع يقع الفعل المصرّف في الجملة الخبرية؟",
+        "`Position 2`، حتى لو تقدّم ركن غير الفاعل."
       ],
       "linkTitles": [
         "الفهرس · telc"
@@ -143,189 +154,27 @@
   "questions": [
     {
       "type": "cloze",
-      "text": "Nach dem Gespräch {{1}} den Artikel ergänzt.",
-      "blanks": [
-        [
-          "hat die Journalistin"
-        ]
-      ],
-      "id": "b2-wortstellung-1",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Zeitangabe im Vorfeld.",
-          "explain": "Die Zeitangabe zählt als ein Satzglied. Das finite Verb bleibt auf Position zwei.",
-          "hints": [
-            "Zeitangabe im Vorfeld"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. ظرف الزمن في البداية.",
-          "explain": "يشكّل ظرف الزمن جزءًا واحدًا ويبقى الفعل المصرف في الموقع الثاني.",
-          "hints": [
-            "ظرف الزمن في البداية"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Sie erklärt, dass sie {{1}}.",
-      "blanks": [
-        [
-          "den Artikel hätte ergänzen müssen"
-        ]
-      ],
-      "id": "b2-wortstellung-2",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Verbgruppe mit zwei Infinitiven.",
-          "explain": "Im eingebetteten Satz steht hätte vor den beiden Infinitiven.",
-          "hints": [
-            "Verbgruppe mit zwei Infinitiven"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. مجموعة فعلية بمصدرين.",
-          "explain": "في الجملة التابعة تسبق hätte المصدرين.",
-          "hints": [
-            "مجموعة فعلية بمصدرين"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Sie hat {{1}} geschickt.",
-      "blanks": [
-        [
-          "es dem Kollegen"
-        ]
-      ],
-      "id": "b2-wortstellung-3",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Unbetontes Pronomen vor Nomen.",
-          "explain": "Das unbetonte Akkusativpronomen steht hier vor der nominalen Dativergänzung.",
-          "hints": [
-            "Unbetontes Pronomen vor Nomen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. ضمير غير منبور قبل الاسم.",
-          "explain": "يسبق ضمير الأكوزاتيف غير المنبور متمّم الداتيف الاسمي.",
-          "hints": [
-            "ضمير غير منبور قبل الاسم"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Heute hat sie {{1}} recherchiert.",
-      "blanks": [
-        [
-          "aus Zeitgründen nur kurz im Büro"
-        ]
-      ],
-      "id": "b2-wortstellung-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Angaben neutral anordnen.",
-          "explain": "Die Reihenfolge Zeit, Grund, Art und Ort ist eine häufige neutrale Reihenfolge. Kontext und Betonung erlauben Varianten.",
-          "hints": [
-            "Angaben neutral anordnen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. رتّب الظروف ترتيبًا اعتياديًا.",
-          "explain": "يشيع ترتيب الزمن ثم السبب ثم الطريقة ثم المكان، وقد يتغيّر بالسياق والنبر.",
-          "hints": [
-            "رتّب الظروف ترتيبًا اعتياديًا"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
       "text": "In diesem Artikel {{1}} die Autorin zwei Quellen. (vergleichen)",
       "blanks": [
         [
           "vergleicht"
         ]
       ],
-      "id": "b2-wortstellung-5",
-      "difficulty": 2,
+      "id": "b2-wortstellung-1",
+      "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Nach der Orts- bzw. Rahmenangabe im Vorfeld folgt das finite Verb.",
+          "prompt": "Ergänze das Verb in der richtigen Form.",
+          "explain": "`In diesem Artikel` besetzt das Vorfeld. Das finite Verb `vergleicht` steht auf Position 2, das Subjekt `die Autorin` folgt.",
           "hints": [
-            "Das Vorfeld ist bereits besetzt."
+            "Was steht direkt nach dem ersten Satzglied?"
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يلي الفعل المصرف عبارة الإطار الموجودة في بداية الجملة.",
+          "prompt": "أكمل الفعل بالصيغة الصحيحة.",
+          "explain": "يشغل `In diesem Artikel` صدر الجملة، فيأتي الفعل المصرّف `vergleicht` في الموقع الثاني ثم الفاعل `die Autorin`.",
           "hints": [
-            "الموقع الأول مشغول بالفعل."
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Sie erklärte, warum sie die Geschichte anders erzählt {{1}}. (haben)",
-      "blanks": [
-        [
-          "hat"
-        ]
-      ],
-      "id": "b2-wortstellung-6",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Das finite Hilfsverb schließt den indirekten Fragesatz ab.",
-          "hints": [
-            "Verbendstellung in einer indirekten Frage"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "ينهي الفعل المساعد المصرف الجملة الاستفهامية غير المباشرة.",
-          "hints": [
-            "الفعل في نهاية السؤال غير المباشر"
-          ]
-        }
-      }
-    },
-    {
-      "type": "mcq",
-      "options": [
-        "In der Einleitung nennt die Autorin das Thema.",
-        "In der Einleitung die Autorin nennt das Thema.",
-        "In der Einleitung das Thema nennt die Autorin."
-      ],
-      "answer": 0,
-      "id": "b2-wortstellung-7",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Welche Variante setzt mit In der Einleitung ein und hält Verbzweitstellung ein?",
-          "explain": "Nach der vorangestellten Angabe kommt nennt an zweiter Stelle.",
-          "hints": [
-            "Die erste Einheit besteht aus mehreren Wörtern."
-          ]
-        },
-        "ar": {
-          "prompt": "أيّ صياغة تبدأ بـ In der Einleitung وتضع الفعل ثانيًا؟",
-          "explain": "تأتي nennt في الموقع الثاني بعد العبارة المقدّمة.",
-          "hints": [
-            "الوحدة الأولى مؤلّفة من عدّة كلمات."
+            "ماذا يأتي مباشرة بعد الركن الأول؟"
           ]
         }
       }
@@ -338,43 +187,298 @@
           "will"
         ]
       ],
-      "id": "b2-wortstellung-8",
-      "difficulty": 3,
+      "id": "b2-wortstellung-2",
+      "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Bei Infinitiv und finitem Modalverb im ob-Satz steht will zuletzt.",
+          "prompt": "Ergänze das Modalverb im Nebensatz.",
+          "explain": "Im ob-Satz steht das finite Verb am Ende, also nach dem Infinitiv: `lesen will`.",
           "hints": [
-            "Der Satz ist mit ob eingeleitet."
+            "Wer liest? Das Subjekt ist `er`."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يأتي will أخيرًا في جملة ob التي تتضمن مصدرًا وفعلًا ناقصًا.",
+          "prompt": "أكمل الفعل الناقص في الجملة التابعة.",
+          "explain": "في جملة `ob` يأتي الفعل المصرّف في الآخر بعد المصدر: `lesen will`.",
           "hints": [
-            "تبدأ الجملة التابعة بـ ob."
+            "من يقرأ؟ الفاعل `er`."
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "In der Einleitung nennt die Autorin das Thema.",
+        "In der Einleitung die Autorin nennt das Thema.",
+        "In der Einleitung das Thema nennt die Autorin."
+      ],
+      "answer": 0,
+      "id": "b2-wortstellung-3",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz beginnt mit `In der Einleitung` und hat das Verb auf Position 2?",
+          "explain": "Nach der Angabe im Vorfeld kommt sofort das finite Verb `nennt`, dann das Subjekt.",
+          "hints": [
+            "Zähle die Satzglieder vor dem Verb."
+          ]
+        },
+        "ar": {
+          "prompt": "أي جملة تبدأ بـ `In der Einleitung` وفعلها في الموقع الثاني؟",
+          "explain": "بعد الظرف في صدر الجملة يأتي الفعل المصرّف `nennt` فورًا ثم الفاعل.",
+          "hints": [
+            "عُدّ الأركان التي قبل الفعل."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie erklärte, warum sie die Geschichte anders erzählt {{1}}. (haben)",
+      "blanks": [
+        [
+          "hat"
+        ]
+      ],
+      "id": "b2-wortstellung-4",
+      "difficulty": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze das Hilfsverb.",
+          "explain": "Im indirekten Fragesatz mit `warum` steht das finite Hilfsverb `hat` am Ende, nach dem Partizip.",
+          "hints": [
+            "`warum` leitet hier einen Nebensatz ein."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفعل المساعد.",
+          "explain": "في السؤال غير المباشر مع `warum` يأتي الفعل المساعد المصرّف `hat` في الآخر بعد Partizip.",
+          "hints": [
+            "تفتتح `warum` هنا جملة تابعة."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Hast du dem Kollegen den Artikel geschickt? – Ja, ich habe {{1}} {{2}} gestern geschickt.",
+      "blanks": [
+        [
+          "ihn"
+        ],
+        [
+          "ihm"
+        ]
+      ],
+      "id": "b2-wortstellung-5",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ersetze `den Artikel` und `dem Kollegen` durch Pronomen.",
+          "explain": "Bei zwei Pronomen steht der Akkusativ vor dem Dativ: `ihn ihm`.",
+          "hints": [
+            "Welches Pronomen ist Akkusativ, welches Dativ?",
+            "Bei Pronomen: Akkusativ zuerst."
+          ]
+        },
+        "ar": {
+          "prompt": "ضع ضميرين مكان `den Artikel` و`dem Kollegen`.",
+          "explain": "مع ضميرين يأتي Akkusativ قبل Dativ: `ihn ihm`.",
+          "hints": [
+            "أي ضمير في Akkusativ وأيهما في Dativ؟",
+            "مع الضمائر: Akkusativ أولًا."
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Sie hat dem Kollegen den Artikel geschickt.",
+        "Sie hat den Artikel ihm geschickt.",
+        "Sie hat geschickt dem Kollegen den Artikel."
+      ],
+      "answer": 0,
+      "id": "b2-wortstellung-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Wortstellung ist neutral und richtig?",
+          "explain": "Zwei Nomen stehen meist im Dativ vor Akkusativ, das Partizip am Ende. Ein Pronomen wie `ihm` müsste vor dem Nomen stehen: `ihm den Artikel`.",
+          "hints": [
+            "Wo steht das Partizip?",
+            "Steht ein Pronomen vor oder nach einem Nomen?"
+          ]
+        },
+        "ar": {
+          "prompt": "أي ترتيب محايد وصحيح؟",
+          "explain": "مع اسمين يأتي Dativ غالبًا قبل Akkusativ، وPartizip في الآخر. أما الضمير مثل `ihm` فيجب أن يسبق الاسم: `ihm den Artikel`.",
+          "hints": [
+            "أين يقع Partizip؟",
+            "هل يأتي الضمير قبل الاسم أم بعده؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "order",
+      "items": [
+        "Wir",
+        "sind",
+        "gestern",
+        "wegen des Staus",
+        "langsam",
+        "nach Hause",
+        "gefahren."
+      ],
+      "id": "b2-wortstellung-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ordne den Satz in neutraler Reihenfolge. Beginne mit `Wir`.",
+          "explain": "Nach `Wir sind` folgen die Angaben in der Reihenfolge temporal, kausal, modal, lokal: `gestern`, `wegen des Staus`, `langsam`, `nach Hause`. Das Partizip schließt den Satz.",
+          "hints": [
+            "Wann? Warum? Wie? Wohin?"
+          ]
+        },
+        "ar": {
+          "prompt": "رتّب الجملة ترتيبًا محايدًا وابدأ بـ `Wir`.",
+          "explain": "بعد `Wir sind` تأتي الظروف بترتيب الزمن ثم السبب ثم الكيفية ثم المكان: `gestern`، `wegen des Staus`، `langsam`، `nach Hause`. ويختم Partizip الجملة.",
+          "hints": [
+            "متى؟ لماذا؟ كيف؟ إلى أين؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Weil es stark regnete, {{1}} das Konzert {{2}}. (ausfallen, Präteritum)",
+      "blanks": [
+        [
+          "fiel"
+        ],
+        [
+          "aus"
+        ]
+      ],
+      "id": "b2-wortstellung-8",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze `ausfallen` im Präteritum.",
+          "explain": "Der Nebensatz besetzt Position 1, also folgt das finite Verb `fiel` sofort. Der Verbzusatz `aus` steht am Ende und schließt die Satzklammer.",
+          "hints": [
+            "`ausfallen` ist trennbar."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل `ausfallen` بصيغة Präteritum.",
+          "explain": "تشغل الجملة التابعة الموقع الأول، فيأتي الفعل المصرّف `fiel` فورًا، وتأتي البادئة `aus` في الآخر لتغلق القوس الفعلي.",
+          "hints": [
+            "الفعل `ausfallen` قابل للانفصال."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie sagt, dass sie den Artikel früher {{1}}. (müssen, hätte, ergänzen)",
+      "blanks": [
+        [
+          "hätte ergänzen müssen"
+        ]
+      ],
+      "id": "b2-wortstellung-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Bring die drei Verbformen in die richtige Reihenfolge.",
+          "explain": "Bei zwei Infinitiven im Nebensatz steht das finite Verb davor: `hätte ergänzen müssen`. Das Modalverb steht ganz am Ende.",
+          "hints": [
+            "Hier gilt eine Ausnahme von „Verb am Ende“.",
+            "Welcher Infinitiv hängt vom anderen ab?"
+          ]
+        },
+        "ar": {
+          "prompt": "رتّب صيغ الأفعال الثلاث ترتيبًا صحيحًا.",
+          "explain": "مع مصدرين في الجملة التابعة يأتي الفعل المصرّف قبلهما: `hätte ergänzen müssen`، ويأتي الفعل الناقص في الآخر تمامًا.",
+          "hints": [
+            "هنا استثناء من قاعدة «الفعل في الآخر».",
+            "أي المصدرين يتعلّق بالآخر؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "…, weil er nicht hat kommen können.",
+        "…, weil er nicht kommen können hat.",
+        "…, weil er nicht hat können kommen."
+      ],
+      "answer": 0,
+      "id": "b2-wortstellung-10",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Nebensatz ist richtig?",
+          "explain": "Im Perfekt mit Modalverb stehen zwei Infinitive. Das finite `hat` steht vor ihnen, das Modalverb `können` ganz am Ende.",
+          "hints": [
+            "Wo steht das finite Verb, wenn zwei Infinitive folgen?"
+          ]
+        },
+        "ar": {
+          "prompt": "أي جملة تابعة صحيحة؟",
+          "explain": "في Perfekt مع فعل ناقص يأتي مصدران، ويأتي الفعل المصرّف `hat` قبلهما، والفعل الناقص `können` في الآخر تمامًا.",
+          "hints": [
+            "أين يقع الفعل المصرّف إذا تبعه مصدران؟"
           ]
         }
       }
     },
     {
       "type": "text",
+      "context": "Die Redaktion hat den Fehler am nächsten Morgen korrigiert.",
       "answer": "Am nächsten Morgen hat die Redaktion den Fehler korrigiert.",
-      "id": "b2-wortstellung-9",
+      "id": "b2-wortstellung-11",
       "difficulty": 3,
       "i18n": {
         "de": {
-          "prompt": "Stelle am nächsten Morgen ins Vorfeld: Die Redaktion hat den Fehler am nächsten Morgen korrigiert.",
-          "explain": "Nach der Zeitangabe folgt das finite Verb, dann das Subjekt.",
+          "prompt": "Stell `am nächsten Morgen` ins Vorfeld.",
+          "explain": "Nach der Zeitangabe folgt das finite Verb `hat`, dann das Subjekt `die Redaktion`. Das Partizip bleibt am Ende.",
           "hints": [
-            "Halte die Verbklammer zusammen."
+            "Was steht direkt nach der Zeitangabe?"
           ]
         },
         "ar": {
-          "prompt": "ضع am nächsten Morgen في أول الجملة.",
-          "explain": "يتبع ظرف الزمن الفعل المصرف ثم الفاعل.",
+          "prompt": "ضع `am nächsten Morgen` في صدر الجملة.",
+          "explain": "بعد ظرف الزمن يأتي الفعل المصرّف `hat` ثم الفاعل `die Redaktion`، ويبقى Partizip في الآخر.",
           "hints": [
-            "راعِ القوس الفعلي."
+            "ماذا يأتي مباشرة بعد ظرف الزمن؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "context": "Ich gebe meiner Schwester morgen das Buch.",
+      "answer": "Ich gebe es ihr morgen.",
+      "id": "b2-wortstellung-12",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ersetze `meiner Schwester` und `das Buch` durch Pronomen.",
+          "explain": "`das Buch` → `es` (Akkusativ), `meiner Schwester` → `ihr` (Dativ). Bei zwei Pronomen steht der Akkusativ zuerst, und beide stehen vor `morgen`.",
+          "hints": [
+            "Welche Reihenfolge gilt bei zwei Pronomen?"
+          ]
+        },
+        "ar": {
+          "prompt": "ضع ضميرين مكان `meiner Schwester` و`das Buch`.",
+          "explain": "`das Buch` → `es` (Akkusativ)، و`meiner Schwester` → `ihr` (Dativ). ومع ضميرين يأتي Akkusativ أولًا، ويقع الاثنان قبل `morgen`.",
+          "hints": [
+            "ما الترتيب مع ضميرين؟"
           ]
         }
       }

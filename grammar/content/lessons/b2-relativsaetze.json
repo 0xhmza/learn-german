@@ -6,70 +6,20 @@
   "prereqs": [],
   "emoji": "💼",
   "german": "Relativsätze mit Präposition, Genitiv und ohne Bezugsnomen",
-  "source": {
-    "lektion": 2,
-    "kind": "toc"
-  },
-  "pattern": [
-    "Bezugswort",
-    "Komma",
-    "Relativausdruck",
-    "Verb am Ende"
-  ],
+  "source": { "lektion": 2, "kind": "toc" },
+  "pattern": ["Bezugswort", "Komma", "Relativausdruck", "Verb am Ende"],
   "frames": [
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Die Kollegin,"
-        ],
-        [
-          "hl",
-          "mit der ich arbeite"
-        ],
-        [
-          "n",
-          ", ist heute im Büro."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Der Bewerber,"
-        ],
-        [
-          "hl",
-          "dessen Unterlagen fehlen"
-        ],
-        [
-          "n",
-          ", ruft an."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "hl",
-          "Wer Fragen hat"
-        ],
-        [
-          "n",
-          ", kann sich melden."
-        ]
-      ]
-    }
+    { "k": "example", "parts": [["n", "Die Kollegin,"], ["hl", "mit der ich arbeite"], ["n", ", ist heute im Büro."]] },
+    { "k": "example", "parts": [["n", "Der Bewerber,"], ["hl", "dessen Unterlagen fehlen"], ["n", ", ruft an."]] },
+    { "k": "example", "parts": [["hl", "Wer Fragen hat"], ["n", ", kann sich melden."]] }
   ],
   "example": "Die Kollegin, mit der ich arbeite, ist heute im Büro.",
   "stepExamples": [
     "Die Kollegin, mit der ich arbeite, ist heute im Büro.",
     "Der Bewerber, dessen Unterlagen fehlen, ruft an.",
-    "Wer Fragen hat, kann sich melden."
+    "Die Kunden, denen wir helfen, sind zufrieden.",
+    "Wer Fragen hat, kann sich melden.",
+    "Er hat die Prüfung bestanden, worüber sich alle freuen."
   ],
   "pitfallPair": "Die Kollegin, der ich mit arbeite, ist heute im Büro. → Die Kollegin, mit der ich arbeite, ist heute im Büro.",
   "links": [
@@ -78,301 +28,174 @@
   "i18n": {
     "de": {
       "title": "Relativsätze mit Präposition, Genitiv und ohne Bezugsnomen",
-      "lead": "Beziehe dich mit Präposition, dessen und deren auf ein Nomen oder beginne mit wer oder was ohne Bezugsnomen.",
+      "lead": "Relativsätze beschreiben ein Nomen näher. Eine Präposition steht vor dem Relativpronomen, Besitz zeigen `dessen` und `deren`, und ohne Bezugsnomen beginnt der Satz mit `wer` oder `was`.",
       "steps": [
-        {
-          "text": "Ein Nomen mit Präposition wieder aufnehmen",
-          "why": "Mit verlangt Dativ, das Bezugswort Kollegin ist feminin."
-        },
-        {
-          "text": "Zugehörigkeit zum Maskulinum ausdrücken",
-          "why": "Dessen bezieht sich auf Bewerber und steht vor Unterlagen."
-        },
-        {
-          "text": "Eine Person allgemein meinen",
-          "why": "Wer leitet einen freien Relativsatz ohne Bezugsnomen ein."
-        }
+        { "text": "Ein Nomen mit Präposition aufnehmen", "why": "Die Präposition `mit` steht vor dem Relativpronomen und bestimmt den Kasus: Dativ. Genus und Zahl kommen vom Bezugswort `Kollegin`: feminin Singular, also `der`." },
+        { "text": "Besitz ausdrücken", "why": "`dessen` zeigt Besitz und richtet sich nach dem Besitzer `Bewerber` (maskulin). Danach folgt das Nomen ohne Artikel: `dessen Unterlagen`." },
+        { "text": "Dativ Plural bilden", "why": "`helfen` verlangt den Dativ. Im Dativ Plural heißt das Relativpronomen `denen`, nicht `den` oder `die`." },
+        { "text": "Eine Person allgemein meinen", "why": "`wer` leitet einen Relativsatz ohne Bezugsnomen ein: jede Person, die Fragen hat. Der wer-Satz besetzt Position 1, danach folgt das Verb `kann`." },
+        { "text": "Auf einen ganzen Satz verweisen", "why": "Bezieht sich der Relativsatz auf den ganzen Satz, steht `was` oder `wo(r)` + Präposition: aus `sich freuen über` wird `worüber`." }
       ],
       "explain": [
-        "Was bezeichnet hier eine unbestimmte Sache ohne Bezugsnomen."
+        "Das Relativpronomen richtet sich in Genus und Zahl nach dem Bezugswort, im Kasus nach seiner Rolle im Relativsatz oder nach der Präposition davor. Die Formen gleichen meist dem bestimmten Artikel. Anders sind nur der Dativ Plural `denen` und der Genitiv `dessen` (maskulin, neutrum) und `deren` (feminin, Plural). Eine Präposition steht immer am Anfang des Relativsatzes, vor dem Pronomen: `mit der`, `für den`, `von denen`. Beim Genitiv folgt das Nomen ohne Artikel; ein Adjektiv dazwischen bekommt die starke Endung: `dessen neue Filiale`, `deren neuer Chef`. Der Relativsatz steht möglichst direkt nach dem Bezugswort, mit Komma davor und danach, das konjugierte Verb steht am Ende.",
+        "Ohne Bezugsnomen stehen `wer` für Personen und `was` für Sachen: `Wer Fragen hat, (der) kann sich melden.` Haben die Pronomen in beiden Sätzen verschiedene Kasus, braucht der Hauptsatz ein eigenes Pronomen: `Wen das Thema interessiert, den laden wir ein.` `was` steht außerdem nach `alles`, `etwas`, `nichts`, `vieles`, `das`, nach einem nominalisierten Superlativ (`das Beste, was …`) und wenn sich der Relativsatz auf einen ganzen Satz bezieht (`…, was mich freut`). Braucht das Verb eine Präposition, wird daraus `wo(r)` + Präposition: `alles, woran ich mich erinnere`, `…, worüber sich alle freuen`. Bei Orten ist `wo` eine Alternative zu `in dem`: `die Stadt, wo ich wohne`. Bei Städte- und Ländernamen ohne Artikel steht nur `wo`: `Berlin, wo ich studiere`.",
+        "Typische Prüfungsfallen: Erstens die Präposition am Ende wie im Englischen (`die Kollegin, der ich mit arbeite`); im Deutschen steht sie vorn. Zweitens `die` oder `den` statt `denen` im Dativ Plural. Drittens das Genus bei `dessen` und `deren`: Es richtet sich nach dem Besitzer, nicht nach dem Besitz. Also `die Firma, deren Chef …`, weil `Firma` feminin ist, nicht `dessen Chef`. Viertens `das` und `was`: Nach einem konkreten Nomen steht `das` (`das Buch, das ich lese`), nach `alles`, `etwas`, `nichts` steht `was` (`alles, was ich weiß`). Fünftens `wo(r)` statt `da(r)`: `…, worüber sich alle freuen`, nicht `darüber`."
       ],
-      "pitfall": "Mit verlangt Dativ, das Bezugswort Kollegin ist feminin.",
+      "table": [
+        ["Kasus", "Maskulin", "Feminin", "Neutrum", "Plural"],
+        ["Nominativ", "der", "die", "das", "die"],
+        ["Akkusativ", "den", "die", "das", "die"],
+        ["Dativ", "dem", "der", "dem", "denen"],
+        ["Genitiv", "dessen", "deren", "dessen", "deren"]
+      ],
+      "pitfall": "Die Präposition steht im Deutschen am Anfang des Relativsatzes, direkt vor dem Relativpronomen, nicht am Ende.",
       "recall": [
-        "Was bestimmt den Kasus nach einer Präposition im Relativsatz?",
-        "`die Präposition`"
+        "Ergänze: `Die Kunden, ___ wir helfen, sind zufrieden.`",
+        "`denen`: Dativ Plural, weil `helfen` den Dativ verlangt."
       ],
-      "linkTitles": [
-        "Inhaltsübersicht · telc"
-      ]
+      "linkTitles": ["Inhaltsübersicht · telc"]
     },
     "ar": {
       "title": "جمل الوصل مع حرف الجر والمضاف إليه وبدون اسم مرجعي",
-      "lead": "استعمل حرف الجر أو dessen وderen للإحالة إلى اسم، أو ابدأ بـ wer أو was من دون اسم مرجعي.",
+      "lead": "تصف جملة الوصل اسمًا. إذا وُجد حرف جر جاء قبل ضمير الوصل، وتدل `dessen` و`deren` على الملكية، وإذا لم يوجد اسم مرجعي بدأت الجملة بـ `wer` أو `was`.",
+      "translation": "الزميلة التي أعمل معها موجودة في المكتب اليوم.",
       "steps": [
-        {
-          "text": "أحِل إلى اسم مع حرف جر",
-          "why": "تتطلب mit الداتيف، والاسم Kollegin مؤنث."
-        },
-        {
-          "text": "عبّر عن علاقة ملكية لاسم مذكّر",
-          "why": "تحيل dessen إلى Bewerber وتسبق Unterlagen."
-        },
-        {
-          "text": "أشِر إلى شخص بصورة عامة",
-          "why": "تفتتح wer جملة وصل حرّة من دون اسم مرجعي."
-        }
+        { "text": "أحِل إلى اسم مع حرف جر", "why": "يقع حرف الجر `mit` قبل ضمير الوصل ويحدد حالته: `Dativ`. أما الجنس والعدد فمن الاسم المرجعي `Kollegin`: مؤنث مفرد، أي `der`." },
+        { "text": "عبّر عن الملكية", "why": "تدل `dessen` على الملكية وتتبع المالك `Bewerber` المذكّر، ويليها الاسم بلا أداة تعريف: `dessen Unterlagen`." },
+        { "text": "استعمل Dativ الجمع", "why": "يتطلب `helfen` حالة `Dativ`، وضمير الوصل في `Dativ` الجمع هو `denen` لا `den` ولا `die`." },
+        { "text": "أشِر إلى شخص بصورة عامة", "why": "تفتتح `wer` جملة وصل بلا اسم مرجعي وتعني كل من لديه أسئلة. وتحتل جملة `wer` الموقع الأول ثم يأتي الفعل `kann`." },
+        { "text": "أحِل إلى جملة كاملة", "why": "إذا عادت جملة الوصل على الجملة كلها استُعملت `was` أو `wo(r)` مع حرف الجر: `sich freuen über` تصبح `worüber`." }
       ],
       "explain": [
-        "تدل was هنا على شيء غير محدّد دون اسم مرجعي."
+        "يتبع ضمير الوصل الاسمَ المرجعي في الجنس والعدد، ويأخذ حالته الإعرابية من وظيفته داخل جملة الوصل أو من حرف الجر الذي يسبقه. وصيغه تشبه أداة التعريف في الغالب، ولا يختلف منها إلا `denen` في `Dativ` الجمع، و`dessen` للمذكر والمحايد و`deren` للمؤنث والجمع في `Genitiv`. ويقع حرف الجر دائمًا في أول جملة الوصل قبل الضمير: `mit der` و`für den` و`von denen`. ومع `Genitiv` يأتي الاسم بلا أداة تعريف، وإذا جاءت بينهما صفة أخذت النهاية القوية: `dessen neue Filiale` و`deren neuer Chef`. وتأتي جملة الوصل قدر الإمكان بعد الاسم المرجعي مباشرة، بين فاصلتين، وفعلها المصرّف في آخرها.",
+        "إذا لم يوجد اسم مرجعي استُعملت `wer` للأشخاص و`was` للأشياء: `Wer Fragen hat, (der) kann sich melden.` وإذا اختلفت الحالة الإعرابية بين الجملتين احتاجت الجملة الرئيسية إلى ضمير خاص بها: `Wen das Thema interessiert, den laden wir ein.` وتأتي `was` أيضًا بعد `alles` و`etwas` و`nichts` و`vieles` و`das`، وبعد صيغة التفضيل المستعملة اسمًا (`das Beste, was …`)، وعندما تعود جملة الوصل على جملة كاملة (`…, was mich freut`). وإذا احتاج الفعل إلى حرف جر صارت `wo(r)` مع حرف الجر: `alles, woran ich mich erinnere` و`…, worüber sich alle freuen`. ومع الأماكن يمكن استعمال `wo` بدل `in dem`: `die Stadt, wo ich wohne`، أما مع أسماء المدن والدول التي بلا أداة تعريف فلا يُستعمل إلا `wo`: `Berlin, wo ich studiere`.",
+        "أخطاء شائعة في الامتحان: أولًا وضع حرف الجر في آخر الجملة كما في الإنجليزية (`die Kollegin, der ich mit arbeite`)، وهو في الألمانية يأتي في أولها. ثانيًا استعمال `die` أو `den` بدل `denen` في `Dativ` الجمع. ثالثًا جنس `dessen` و`deren`: يتبع المالكَ لا المملوك، فنقول `die Firma, deren Chef …` لأن `Firma` مؤنث، لا `dessen Chef`. رابعًا الخلط بين `das` و`was`: بعد اسم محدد تأتي `das` (`das Buch, das ich lese`)، وبعد `alles` و`etwas` و`nichts` تأتي `was` (`alles, was ich weiß`). خامسًا استعمال `da(r)` بدل `wo(r)`: نقول `…, worüber sich alle freuen` لا `darüber`."
       ],
-      "pitfall": "تتطلب mit الداتيف، والاسم Kollegin مؤنث.",
+      "table": [
+        ["الحالة", "مذكّر", "مؤنث", "محايد", "جمع"],
+        ["Nominativ", "der", "die", "das", "die"],
+        ["Akkusativ", "den", "die", "das", "die"],
+        ["Dativ", "dem", "der", "dem", "denen"],
+        ["Genitiv", "dessen", "deren", "dessen", "deren"]
+      ],
+      "pitfall": "يقع حرف الجر في الألمانية في أول جملة الوصل قبل ضمير الوصل مباشرة، لا في آخرها.",
       "recall": [
-        "ما الذي يحدّد الحالة بعد حرف الجر في جملة الوصل؟",
-        "`die Präposition`"
+        "أكمل: `Die Kunden, ___ wir helfen, sind zufrieden.`",
+        "`denen`: `Dativ` الجمع لأن `helfen` يتطلب `Dativ`."
       ],
-      "linkTitles": [
-        "الفهرس · telc"
-      ],
-      "translation": "الزميلة التي أعمل معها موجودة في المكتب اليوم."
+      "linkTitles": ["الفهرس · telc"]
     }
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Die Kollegin, {{1}}, ist heute im Büro.",
-      "blanks": [
-        [
-          "mit der ich arbeite"
-        ]
-      ],
-      "id": "b2-relativsaetze-1",
-      "difficulty": 1,
+      "id": "b2-relativsaetze-1", "type": "cloze", "difficulty": 1,
+      "text": "Der Kollege, mit {{1}} ich das Projekt plane, ist krank.",
+      "blanks": [["dem"]],
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Ein Nomen mit Präposition wieder aufnehmen.",
-          "explain": "Mit verlangt Dativ, das Bezugswort Kollegin ist feminin.",
-          "hints": [
-            "Ein Nomen mit Präposition wieder aufnehmen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. أحِل إلى اسم مع حرف جر.",
-          "explain": "تتطلب mit الداتيف، والاسم Kollegin مؤنث.",
-          "hints": [
-            "أحِل إلى اسم مع حرف جر"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Relativpronomen.", "explain": "`mit` verlangt den Dativ, `Kollege` ist maskulin: `mit dem`.", "hints": ["Welchen Kasus verlangt `mit`?", "Das Bezugswort ist maskulin."] },
+        "ar": { "prompt": "أكمل بضمير الوصل.", "explain": "يتطلب `mit` حالة `Dativ`، و`Kollege` مذكّر: `mit dem`.", "hints": ["ما الحالة بعد `mit`؟", "الاسم المرجعي مذكّر."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Der Bewerber, {{1}}, ruft an.",
-      "blanks": [
-        [
-          "dessen Unterlagen fehlen"
-        ]
-      ],
-      "id": "b2-relativsaetze-2",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Zugehörigkeit zum Maskulinum ausdrücken.",
-          "explain": "Dessen bezieht sich auf Bewerber und steht vor Unterlagen.",
-          "hints": [
-            "Zugehörigkeit zum Maskulinum ausdrücken"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. عبّر عن علاقة ملكية لاسم مذكّر.",
-          "explain": "تحيل dessen إلى Bewerber وتسبق Unterlagen.",
-          "hints": [
-            "عبّر عن علاقة ملكية لاسم مذكّر"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "{{1}}, kann sich melden.",
-      "blanks": [
-        [
-          "Wer Fragen hat"
-        ]
-      ],
-      "id": "b2-relativsaetze-3",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Eine Person allgemein meinen.",
-          "explain": "Wer leitet einen freien Relativsatz ohne Bezugsnomen ein.",
-          "hints": [
-            "Eine Person allgemein meinen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. أشِر إلى شخص بصورة عامة.",
-          "explain": "تفتتح wer جملة وصل حرّة من دون اسم مرجعي.",
-          "hints": [
-            "أشِر إلى شخص بصورة عامة"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Ich notiere, {{1}}.",
-      "blanks": [
-        [
-          "was noch fehlt"
-        ]
-      ],
-      "id": "b2-relativsaetze-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Eine Sache allgemein meinen.",
-          "explain": "Was bezeichnet hier eine unbestimmte Sache ohne Bezugsnomen.",
-          "hints": [
-            "Eine Sache allgemein meinen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. أشِر إلى شيء غير محدّد.",
-          "explain": "تدل was هنا على شيء غير محدّد دون اسم مرجعي.",
-          "hints": [
-            "أشِر إلى شيء غير محدّد"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
+      "id": "b2-relativsaetze-2", "type": "cloze", "difficulty": 1,
       "text": "Das Projekt, für {{1}} ich verantwortlich bin, startet morgen.",
-      "blanks": [
-        [
-          "das"
-        ]
-      ],
-      "id": "b2-relativsaetze-5",
-      "difficulty": 2,
+      "blanks": [["das"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Für verlangt Akkusativ, Projekt ist neutrum.",
-          "hints": [
-            "Neutrum nach für"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تتطلب für الأكوزاتيف، وProjekt محايد.",
-          "hints": [
-            "محايد بعد für"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Relativpronomen.", "explain": "`für` verlangt den Akkusativ, `Projekt` ist neutrum: `für das`.", "hints": ["Welchen Kasus verlangt `für`?", "Das Bezugswort ist neutrum."] },
+        "ar": { "prompt": "أكمل بضمير الوصل.", "explain": "يتطلب `für` حالة `Akkusativ`، و`Projekt` محايد: `für das`.", "hints": ["ما الحالة بعد `für`؟", "الاسم المرجعي محايد."] }
       }
     },
     {
-      "type": "cloze",
+      "id": "b2-relativsaetze-3", "type": "cloze", "difficulty": 1,
+      "text": "{{1}} Fragen hat, kann sich gern melden.",
+      "blanks": [["Wer"]],
+      "i18n": {
+        "de": { "prompt": "Ergänze das Relativpronomen ohne Bezugsnomen.", "explain": "`Wer` meint jede beliebige Person, die Fragen hat. Ein Bezugsnomen gibt es nicht.", "hints": ["Gemeint ist eine beliebige Person.", "Das Wort kennst du auch als Fragewort."] },
+        "ar": { "prompt": "أكمل بضمير الوصل الذي لا يحتاج إلى اسم مرجعي.", "explain": "تعني `Wer` أي شخص لديه أسئلة، ولا يوجد اسم مرجعي.", "hints": ["المقصود أي شخص كان.", "تعرف هذه الكلمة أيضًا أداةَ استفهام."] }
+      }
+    },
+    {
+      "id": "b2-relativsaetze-4", "type": "mcq", "difficulty": 1,
+      "options": ["was", "das", "wer"],
+      "answer": 0,
+      "i18n": {
+        "de": { "prompt": "Was passt? `Ich habe alles notiert, ___ noch fehlt.`", "explain": "Nach `alles` steht `was`. `das` bezieht sich auf ein konkretes Nomen, `wer` auf Personen.", "hints": ["Das Bezugswort ist `alles`, kein Nomen."] },
+        "ar": { "prompt": "ما الكلمة المناسبة؟ `Ich habe alles notiert, ___ noch fehlt.`", "explain": "بعد `alles` تأتي `was`. أما `das` فتعود على اسم محدد، و`wer` على الأشخاص.", "hints": ["الكلمة المرجعية `alles` وليست اسمًا."] }
+      }
+    },
+    {
+      "id": "b2-relativsaetze-5", "type": "cloze", "difficulty": 2,
       "text": "Die Technikerin, {{1}} Schicht um sechs beginnt, fährt mit dem Rad.",
-      "blanks": [
-        [
-          "deren"
-        ]
-      ],
-      "id": "b2-relativsaetze-6",
-      "difficulty": 2,
+      "blanks": [["deren"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Deren verweist auf das feminine Bezugswort Technikerin.",
-          "hints": [
-            "Zugehörigkeit zu einer Person"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تحيل deren إلى الاسم المؤنث Technikerin.",
-          "hints": [
-            "علاقة ملكية بشخص"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Relativpronomen im Genitiv.", "explain": "`deren` zeigt Besitz und richtet sich nach der Besitzerin `Technikerin` (feminin). Danach folgt `Schicht` ohne Artikel.", "hints": ["Wessen Schicht? Die Schicht der Technikerin.", "Der Besitzer ist feminin."] },
+        "ar": { "prompt": "أكمل بضمير الوصل في حالة `Genitiv`.", "explain": "تدل `deren` على الملكية وتتبع المالكة `Technikerin` المؤنثة، ثم يأتي `Schicht` بلا أداة تعريف.", "hints": ["نوبة مَن؟ نوبة الفنيّة.", "المالك مؤنث."] }
       }
     },
     {
-      "type": "mcq",
+      "id": "b2-relativsaetze-6", "type": "cloze", "difficulty": 2,
+      "text": "Die Aufgaben, mit {{1}} wir uns befassen, sind anspruchsvoll.",
+      "blanks": [["denen"]],
+      "i18n": {
+        "de": { "prompt": "Ergänze das Relativpronomen.", "explain": "`mit` verlangt den Dativ, `Aufgaben` ist Plural. Der Dativ Plural des Relativpronomens heißt `denen`.", "hints": ["Das Bezugswort steht im Plural.", "Die Form ist länger als der Artikel."] },
+        "ar": { "prompt": "أكمل بضمير الوصل.", "explain": "يتطلب `mit` حالة `Dativ`، و`Aufgaben` جمع، وضمير الوصل في `Dativ` الجمع هو `denen`.", "hints": ["الاسم المرجعي جمع.", "الصيغة أطول من أداة التعريف."] }
+      }
+    },
+    {
+      "id": "b2-relativsaetze-7", "type": "mcq", "difficulty": 2,
+      "options": ["deren", "dessen", "der"],
+      "answer": 0,
+      "i18n": {
+        "de": { "prompt": "Was passt? `Die Firma, ___ Chef neu ist, sucht Personal.`", "explain": "Besitz zeigt der Genitiv. Er richtet sich nach dem Besitzer `Firma` (feminin), also `deren`, auch wenn `Chef` maskulin ist.", "hints": ["Wer ist der Besitzer: die Firma oder der Chef?"] },
+        "ar": { "prompt": "ما الكلمة المناسبة؟ `Die Firma, ___ Chef neu ist, sucht Personal.`", "explain": "تدل حالة `Genitiv` على الملكية وتتبع المالك `Firma` المؤنث، فنقول `deren` وإن كان `Chef` مذكّرًا.", "hints": ["من المالك: الشركة أم المدير؟"] }
+      }
+    },
+    {
+      "id": "b2-relativsaetze-8", "type": "order", "difficulty": 2,
+      "items": ["Das", "ist", "die Stadt,", "in", "der", "ich", "aufgewachsen", "bin."],
+      "i18n": {
+        "de": { "prompt": "Ordne den Satz.", "explain": "Die Präposition `in` steht vor dem Relativpronomen `der`, das Verb `bin` am Ende des Relativsatzes.", "hints": ["Beginne mit `Das ist`.", "Die Präposition kommt vor das Relativpronomen."] },
+        "ar": { "prompt": "رتّب الجملة.", "explain": "يأتي حرف الجر `in` قبل ضمير الوصل `der`، والفعل `bin` في آخر جملة الوصل.", "hints": ["ابدأ بـ `Das ist`.", "حرف الجر يسبق ضمير الوصل."] }
+      }
+    },
+    {
+      "id": "b2-relativsaetze-9", "type": "mcq", "difficulty": 3,
       "options": [
-        "Wer Interesse hat, soll sich melden.",
-        "Der Interesse hat, soll sich melden.",
-        "Dessen Interesse hat, soll sich melden."
+        "Er hat die Prüfung bestanden, worüber sich alle freuen.",
+        "Er hat die Prüfung bestanden, über den sich alle freuen.",
+        "Er hat die Prüfung bestanden, darüber sich alle freuen."
       ],
       "answer": 0,
-      "id": "b2-relativsaetze-7",
-      "difficulty": 2,
       "i18n": {
-        "de": {
-          "prompt": "Welcher Satz ersetzt Bei Interesse bitte melden durch einen freien Relativsatz?",
-          "explain": "Wer kann einen freien Relativsatz ohne Nomen einleiten.",
-          "hints": [
-            "Das Bezugsnomen fehlt."
-          ]
-        },
-        "ar": {
-          "prompt": "أيّ جملة تعبّر عن طلب التواصل عند الاهتمام بجملة وصل حرّة؟",
-          "explain": "يمكن أن تفتتح wer جملة وصل حرّة دون اسم.",
-          "hints": [
-            "لا يوجد اسم مرجعي."
-          ]
-        }
+        "de": { "prompt": "Der Relativsatz soll sich auf den ganzen ersten Satz beziehen. Welcher Satz ist richtig?", "explain": "Bezieht sich der Relativsatz auf einen ganzen Satz, steht `wo(r)` + Präposition: `worüber`. `über den` bräuchte ein maskulines Bezugsnomen, und `darüber` leitet keinen Relativsatz ein.", "hints": ["Es gibt kein Nomen, auf das sich ein Pronomen beziehen kann."] },
+        "ar": { "prompt": "المطلوب أن تعود جملة الوصل على الجملة الأولى كلها. أيّ جملة صحيحة؟", "explain": "إذا عادت جملة الوصل على جملة كاملة استُعملت `wo(r)` مع حرف الجر: `worüber`. أما `über den` فتحتاج إلى اسم مرجعي مذكّر، و`darüber` لا تفتتح جملة وصل.", "hints": ["لا يوجد اسم يعود عليه الضمير."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Die Aufgaben, mit {{1}} wir uns befassen, sind anspruchsvoll.",
-      "blanks": [
-        [
-          "denen"
-        ]
-      ],
-      "id": "b2-relativsaetze-8",
-      "difficulty": 3,
-      "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Mit regiert den Dativ, im Plural lautet das Relativpronomen denen.",
-          "hints": [
-            "Dativ Plural"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تتطلب mit الداتيف، وضمير الوصل في الجمع denen.",
-          "hints": [
-            "داتيف الجمع"
-          ]
-        }
-      }
-    },
-    {
-      "type": "text",
+      "id": "b2-relativsaetze-10", "type": "text", "difficulty": 3,
+      "context": "Der Betrieb sucht Personal. Seine neue Filiale öffnet bald.",
       "answer": "Der Betrieb, dessen neue Filiale bald öffnet, sucht Personal.",
-      "id": "b2-relativsaetze-9",
-      "difficulty": 3,
       "i18n": {
-        "de": {
-          "prompt": "Verbinde die Sätze mit dessen: Der Betrieb sucht Personal. Seine neue Filiale öffnet bald.",
-          "explain": "Dessen verweist auf Betrieb, öffnet steht am Ende des Relativsatzes.",
-          "hints": [
-            "Zugehörigkeit, dann Verb am Ende."
-          ]
-        },
-        "ar": {
-          "prompt": "ادمج الجملتين باستعمال dessen.",
-          "explain": "تحيل dessen إلى Betrieb ويأتي öffnet في آخر الجملة التابعة.",
-          "hints": [
-            "الملكيّة ثم الفعل في النهاية."
-          ]
-        }
+        "de": { "prompt": "Verbinde die Sätze mit `dessen`. Beginne mit `Der Betrieb`.", "explain": "`dessen` ersetzt `seine` und bezieht sich auf `Betrieb`. Das Adjektiv behält die starke Endung `neue`. Der Relativsatz steht direkt nach dem Bezugswort, `öffnet` an seinem Ende.", "hints": ["Der Relativsatz steht mitten im Hauptsatz.", "Das konjugierte Verb steht am Ende des Relativsatzes."] },
+        "ar": { "prompt": "اربط الجملتين بـ `dessen` وابدأ بـ `Der Betrieb`.", "explain": "تحلّ `dessen` محلّ `seine` وتعود على `Betrieb`، وتبقى الصفة بالنهاية القوية `neue`. وتأتي جملة الوصل بعد الاسم المرجعي مباشرة، و`öffnet` في آخرها.", "hints": ["تقع جملة الوصل في وسط الجملة الرئيسية.", "الفعل المصرّف في آخر جملة الوصل."] }
+      }
+    },
+    {
+      "id": "b2-relativsaetze-11", "type": "text", "difficulty": 3,
+      "context": "Das ist die Kollegin. Mit ihr habe ich das Projekt geplant.",
+      "answer": "Das ist die Kollegin, mit der ich das Projekt geplant habe.",
+      "i18n": {
+        "de": { "prompt": "Verbinde die Sätze mit einem Relativsatz mit Präposition. Beginne mit `Das ist die Kollegin`.", "explain": "Aus `mit ihr` wird `mit der`: Die Präposition steht vorn, das Pronomen ist Dativ feminin. Im Relativsatz steht `habe` am Ende.", "hints": ["Die Präposition kommt mit in den Relativsatz.", "Das Hilfsverb steht ganz am Ende."] },
+        "ar": { "prompt": "اربط الجملتين بجملة وصل مع حرف جر، وابدأ بـ `Das ist die Kollegin`.", "explain": "تصبح `mit ihr` هي `mit der`: حرف الجر في البداية والضمير في `Dativ` المؤنث، ويأتي `habe` في آخر جملة الوصل.", "hints": ["ينتقل حرف الجر إلى جملة الوصل.", "الفعل المساعد في آخر الجملة."] }
+      }
+    },
+    {
+      "id": "b2-relativsaetze-12", "type": "text", "difficulty": 3,
+      "context": "Das Thema interessiert jemanden. Diese Person laden wir zum Treffen ein.",
+      "answer": "Wen das Thema interessiert, den laden wir zum Treffen ein.",
+      "i18n": {
+        "de": { "prompt": "Verbinde die Sätze mit `wen … den`. Beginne mit `Wen`.", "explain": "`interessieren` verlangt hier den Akkusativ: `wen`. Auch `einladen` verlangt den Akkusativ: `den`. Nach dem wen-Satz steht `den` auf Position 1, dann das Verb `laden`.", "hints": ["Beide Verben verlangen den Akkusativ.", "Nach dem Komma folgt zuerst das Pronomen, dann das Verb."] },
+        "ar": { "prompt": "اربط الجملتين بـ `wen … den` وابدأ بـ `Wen`.", "explain": "يتطلب `interessieren` هنا حالة `Akkusativ`: `wen`، ويتطلب `einladen` كذلك `Akkusativ`: `den`. وبعد جملة `wen` تأتي `den` في الموقع الأول ثم الفعل `laden`.", "hints": ["الفعلان يتطلبان `Akkusativ`.", "بعد الفاصلة يأتي الضمير أولًا ثم الفعل."] }
       }
     }
   ]

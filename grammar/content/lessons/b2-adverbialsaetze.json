@@ -68,7 +68,8 @@
   "stepExamples": [
     "Weil der Raum zu klein ist, treffen wir uns draußen.",
     "Wir erklären die Regeln, damit alle mitreden können.",
-    "Der Saal war voll, sodass wir draußen warten mussten."
+    "Der Saal war voll, sodass wir draußen warten mussten.",
+    "Obwohl es regnete, kamen viele Leute."
   ],
   "pitfallPair": "Weil der Raum ist zu klein, treffen wir uns draußen. → Weil der Raum zu klein ist, treffen wir uns draußen.",
   "links": [
@@ -77,28 +78,33 @@
   "i18n": {
     "de": {
       "title": "Adverbiale Nebensätze",
-      "lead": "Begründe, formuliere Ziele oder Folgen und unterscheide Bedingungen sowie Einräumungen.",
+      "lead": "Adverbiale Nebensätze sagen, warum, wozu, mit welcher Folge, trotz welchen Umstands, unter welcher Bedingung oder wann etwas geschieht. Die Konjunktion bestimmt die Bedeutung, das Verb steht am Ende.",
       "steps": [
         {
-          "text": "Einen Grund erklären",
-          "why": "Weil gibt den Grund an, das finite Verb steht am Ende des Nebensatzes."
+          "text": "Einen Grund nennen",
+          "why": "`weil` nennt den Grund, das finite Verb `ist` steht am Ende des Nebensatzes. Der Nebensatz steht vorn, darum folgt nach dem Komma sofort das Verb `treffen`."
         },
         {
-          "text": "Ein Ziel erklären",
-          "why": "Damit nennt den Zweck und erlaubt ein vom Hauptsatz verschiedenes Subjekt."
+          "text": "Ein Ziel nennen",
+          "why": "`damit` nennt den Zweck. Anders als bei `um … zu` darf der Nebensatz ein eigenes Subjekt haben: Wir erklären, alle reden mit."
         },
         {
           "text": "Eine Folge nennen",
-          "why": "Sodass leitet die eingetretene Folge ein."
+          "why": "`sodass` leitet eine Folge ein, die tatsächlich eingetreten ist. Der Satz mit `sodass` steht immer nach dem Hauptsatz."
+        },
+        {
+          "text": "Einen Gegengrund nennen",
+          "why": "`obwohl` nennt einen Umstand, der das Ergebnis eigentlich verhindern müsste, es aber nicht tut. Man erwartet bei Regen wenige Leute, trotzdem kamen viele."
         }
       ],
       "explain": [
-        "Obwohl räumt einen Umstand ein, der das erwartete Ergebnis nicht verhindert."
+        "Ein adverbialer Nebensatz beginnt mit einer Konjunktion, das finite Verb steht am Ende: `weil der Raum zu klein ist`. Steht der Nebensatz vorn, besetzt er Position 1, und der Hauptsatz beginnt mit dem finiten Verb: `Weil der Raum zu klein ist, treffen wir uns draußen.` Die wichtigsten Gruppen: Grund (`weil`, `da`), Zweck (`damit`), Folge (`sodass`, `so … dass`), Gegengrund (`obwohl`, `obgleich`), Bedingung (`wenn`, `falls`, `sofern`) und Zeit (`als`, `nachdem`, `seitdem`, `während`).",
+        "`damit` und `um … zu` nennen beide einen Zweck: Bei gleichem Subjekt klingt `um … zu` eleganter, bei verschiedenen Subjekten geht nur `damit`. `damit` nennt ein Ziel, `sodass` eine tatsächliche Folge. `da` nennt oft einen bekannten Grund und steht gern vorn, `weil` beantwortet direkt die Frage Warum?. Verwechsle die Konjunktionen nicht mit Adverbien gleicher Bedeutung: `deshalb`, `trotzdem` und `deswegen` stehen im Hauptsatz, das Verb folgt auf Position 2: `Es regnete, trotzdem kamen viele Leute.`"
       ],
-      "pitfall": "Weil gibt den Grund an, das finite Verb steht am Ende des Nebensatzes.",
+      "pitfall": "Im Nebensatz mit `weil` steht das finite Verb am Ende, nicht auf Position 2.",
       "recall": [
         "Welche Konjunktion leitet eine Folge ein?",
-        "`sodass`"
+        "`sodass`: Der Saal war voll, sodass wir draußen warten mussten."
       ],
       "linkTitles": [
         "Inhaltsübersicht · telc"
@@ -106,28 +112,33 @@
     },
     "ar": {
       "title": "الجمل التابعة الظرفية",
-      "lead": "عبّر عن الأسباب والأهداف والنتائج وميّز الشروط من التنازلات.",
+      "lead": "تبيّن الجمل التابعة الظرفية لماذا يحدث الشيء، ولأي غرض، وبأي نتيجة، ورغم أي ظرف، وبأي شرط، ومتى. أداة الربط تحدد المعنى، والفعل يأتي في الآخر.",
       "steps": [
         {
-          "text": "اشرح سببًا",
-          "why": "تذكر weil السبب ويأتي الفعل المصرف في نهاية الجملة التابعة."
+          "text": "اذكر سببًا",
+          "why": "تذكر `weil` السبب، ويأتي الفعل المصرّف `ist` في آخر الجملة التابعة. ولأن الجملة التابعة في البداية يأتي بعد الفاصلة مباشرة الفعل `treffen`."
         },
         {
-          "text": "اشرح هدفًا",
-          "why": "تذكر damit الغرض وتسمح بفاعل يختلف عن فاعل الجملة الرئيسية."
+          "text": "اذكر هدفًا",
+          "why": "تذكر `damit` الغرض. وخلافًا لـ `um … zu` يجوز أن يكون للجملة التابعة فاعل مختلف: نحن نشرح، والجميع يشاركون."
         },
         {
-          "text": "اذكر نتيجةً",
-          "why": "تفتتح sodass جملة النتيجة التي وقعت."
+          "text": "اذكر نتيجة",
+          "why": "تفتتح `sodass` نتيجة وقعت فعلًا. وتأتي جملة `sodass` دائمًا بعد الجملة الرئيسية."
+        },
+        {
+          "text": "اذكر سببًا مضادًا",
+          "why": "تذكر `obwohl` ظرفًا كان ينبغي أن يمنع النتيجة لكنه لم يمنعها. نتوقع حضورًا قليلًا مع المطر، ومع ذلك جاء كثيرون."
         }
       ],
       "explain": [
-        "تقرّ obwohl بظرف لم يمنع النتيجة المخالفة للتوقّع."
+        "تبدأ الجملة التابعة الظرفية بأداة ربط، ويأتي الفعل المصرّف في آخرها: `weil der Raum zu klein ist`. وإذا تقدّمت الجملة التابعة شغلت الموقع الأول، فتبدأ الجملة الرئيسية بالفعل المصرّف: `Weil der Raum zu klein ist, treffen wir uns draußen.` وأهم المجموعات: السبب (`weil`، `da`)، والغرض (`damit`)، والنتيجة (`sodass`، `so … dass`)، والسبب المضاد (`obwohl`، `obgleich`)، والشرط (`wenn`، `falls`، `sofern`)، والزمن (`als`، `nachdem`، `seitdem`، `während`).",
+        "تعبّر `damit` و`um … zu` كلتاهما عن الغرض: إذا كان الفاعل واحدًا فـ `um … zu` أجمل، وإذا اختلف الفاعل فلا يصح إلا `damit`. تذكر `damit` هدفًا، و`sodass` نتيجة وقعت فعلًا. وتذكر `da` غالبًا سببًا معروفًا وتأتي كثيرًا في البداية، أما `weil` فتجيب مباشرة عن سؤال «لماذا؟». ولا تخلط أدوات الربط بالظروف التي لها المعنى نفسه: `deshalb` و`trotzdem` و`deswegen` تأتي في جملة رئيسية، والفعل بعدها في الموقع الثاني: `Es regnete, trotzdem kamen viele Leute.`"
       ],
-      "pitfall": "تذكر weil السبب ويأتي الفعل المصرف في نهاية الجملة التابعة.",
+      "pitfall": "في الجملة التابعة مع `weil` يأتي الفعل المصرّف في الآخر، لا في الموقع الثاني.",
       "recall": [
-        "أيّ أداة تفتتح نتيجة؟",
-        "`sodass`"
+        "أي أداة تفتتح نتيجة؟",
+        "`sodass`: Der Saal war voll, sodass wir draußen warten mussten."
       ],
       "linkTitles": [
         "الفهرس · telc"
@@ -138,162 +149,86 @@
   "questions": [
     {
       "type": "cloze",
-      "text": "{{1}}, treffen wir uns draußen.",
+      "text": "Wir treffen uns draußen, {{1}} der Raum zu klein ist.",
       "blanks": [
         [
-          "Weil der Raum zu klein ist"
+          "weil",
+          "da"
         ]
       ],
       "id": "b2-adverbialsaetze-1",
       "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Vervollständige das Beispiel. Einen Grund erklären.",
-          "explain": "Weil gibt den Grund an, das finite Verb steht am Ende des Nebensatzes.",
+          "prompt": "Ergänze eine Konjunktion für den Grund.",
+          "explain": "Der kleine Raum ist der Grund für das Treffen draußen: `weil` (oder `da`). Das Verb `ist` steht am Ende.",
           "hints": [
-            "Einen Grund erklären"
+            "Frag: Warum treffen wir uns draußen?"
           ]
         },
         "ar": {
-          "prompt": "أكمل جملة المثال. اشرح سببًا.",
-          "explain": "تذكر weil السبب ويأتي الفعل المصرف في نهاية الجملة التابعة.",
+          "prompt": "أكمل بأداة ربط تدل على السبب.",
+          "explain": "صِغر الغرفة هو سبب اللقاء في الخارج: `weil` (أو `da`). والفعل `ist` في الآخر.",
           "hints": [
-            "اشرح سببًا"
+            "اسأل: لماذا نلتقي في الخارج؟"
           ]
         }
       }
     },
     {
       "type": "cloze",
-      "text": "Wir erklären die Regeln, {{1}}.",
+      "text": "Der Vortrag wurde aufgezeichnet, {{1}} ihn alle später ansehen können.",
       "blanks": [
         [
-          "damit alle mitreden können"
+          "damit"
         ]
       ],
       "id": "b2-adverbialsaetze-2",
       "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Vervollständige das Beispiel. Ein Ziel erklären.",
-          "explain": "Damit nennt den Zweck und erlaubt ein vom Hauptsatz verschiedenes Subjekt.",
+          "prompt": "Ergänze eine Konjunktion für das Ziel.",
+          "explain": "`damit` nennt den Zweck der Aufnahme. `um … zu` geht nicht, weil der Nebensatz ein anderes Subjekt hat: `alle`.",
           "hints": [
-            "Ein Ziel erklären"
+            "Wozu wurde der Vortrag aufgezeichnet?",
+            "Der Nebensatz hat ein eigenes Subjekt."
           ]
         },
         "ar": {
-          "prompt": "أكمل جملة المثال. اشرح هدفًا.",
-          "explain": "تذكر damit الغرض وتسمح بفاعل يختلف عن فاعل الجملة الرئيسية.",
+          "prompt": "أكمل بأداة ربط تدل على الهدف.",
+          "explain": "تذكر `damit` الغرض من التسجيل. ولا يصح `um … zu` لأن للجملة التابعة فاعلًا آخر: `alle`.",
           "hints": [
-            "اشرح هدفًا"
+            "لأي غرض سُجّلت المحاضرة؟",
+            "للجملة التابعة فاعل خاص بها."
           ]
         }
       }
     },
     {
       "type": "cloze",
-      "text": "Der Saal war voll, {{1}}.",
+      "text": "{{1}} genügend Leute kommen, findet die Debatte statt.",
       "blanks": [
         [
-          "sodass wir draußen warten mussten"
+          "Falls",
+          "Wenn",
+          "Sofern"
         ]
       ],
       "id": "b2-adverbialsaetze-3",
       "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Vervollständige das Beispiel. Eine Folge nennen.",
-          "explain": "Sodass leitet die eingetretene Folge ein.",
+          "prompt": "Ergänze eine Konjunktion für eine Bedingung.",
+          "explain": "Die Debatte findet nur unter einer Bedingung statt: `Falls` (oder `Wenn`, `Sofern`) genügend Leute kommen.",
           "hints": [
-            "Eine Folge nennen"
+            "Ist sicher, dass genügend Leute kommen?"
           ]
         },
         "ar": {
-          "prompt": "أكمل جملة المثال. اذكر نتيجةً.",
-          "explain": "تفتتح sodass جملة النتيجة التي وقعت.",
+          "prompt": "أكمل بأداة ربط تدل على الشرط.",
+          "explain": "لا يُعقد النقاش إلا بشرط: `Falls` (أو `Wenn` أو `Sofern`) جاء عدد كافٍ من الناس.",
           "hints": [
-            "اذكر نتيجةً"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "{{1}}, kamen viele Leute.",
-      "blanks": [
-        [
-          "Obwohl es regnete"
-        ]
-      ],
-      "id": "b2-adverbialsaetze-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Einen unerwarteten Gegensatz nennen.",
-          "explain": "Obwohl räumt einen Umstand ein, der das erwartete Ergebnis nicht verhindert.",
-          "hints": [
-            "Einen unerwarteten Gegensatz nennen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. اذكر مفارقة غير متوقّعة.",
-          "explain": "تقرّ obwohl بظرف لم يمنع النتيجة المخالفة للتوقّع.",
-          "hints": [
-            "اذكر مفارقة غير متوقّعة"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "{{1}} genügend Leute kommen, findet die Debatte statt. (offene Bedingung mit falls)",
-      "blanks": [
-        [
-          "Falls"
-        ]
-      ],
-      "id": "b2-adverbialsaetze-5",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Falls setzt eine offene Bedingung für die Debatte.",
-          "hints": [
-            "Der Ausgang ist noch offen."
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تضع Falls شرطًا مفتوحًا للنقاش.",
-          "hints": [
-            "النتيجة لم تُحسم بعد."
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Der Vortrag wurde aufgezeichnet, {{1}} ihn alle später ansehen können. (Ziel)",
-      "blanks": [
-        [
-          "damit"
-        ]
-      ],
-      "id": "b2-adverbialsaetze-6",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Damit nennt den beabsichtigten Zweck der Aufnahme.",
-          "hints": [
-            "Welches Ziel hat die Aktion?"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تبيّن damit الغرض المقصود من التسجيل.",
-          "hints": [
-            "ما هدف الإجراء؟"
+            "هل من المؤكد أن عددًا كافيًا سيأتي؟"
           ]
         }
       }
@@ -301,26 +236,26 @@
     {
       "type": "mcq",
       "options": [
-        "nachdem die Umfrage abgeschlossen war",
-        "weil die Umfrage wichtig war",
-        "obwohl die Umfrage aufwendig war"
+        "…, weil der Raum zu klein ist.",
+        "…, weil der Raum ist zu klein.",
+        "…, weil ist der Raum zu klein."
       ],
       "answer": 0,
-      "id": "b2-adverbialsaetze-7",
-      "difficulty": 2,
+      "id": "b2-adverbialsaetze-4",
+      "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Welche Ergänzung ist temporal?",
-          "explain": "Nachdem stellt eine zeitliche Abfolge her.",
+          "prompt": "Welcher Nebensatz ist richtig gebaut?",
+          "explain": "Nach `weil` steht das finite Verb am Ende: `weil der Raum zu klein ist`.",
           "hints": [
-            "Achte auf die zeitliche Reihenfolge."
+            "Wo steht das Verb im Nebensatz?"
           ]
         },
         "ar": {
-          "prompt": "أيّ تتمة زمنيّة؟",
-          "explain": "تحدّد nachdem تسلسلًا زمنيًا.",
+          "prompt": "أي جملة تابعة مبنية بناءً صحيحًا؟",
+          "explain": "بعد `weil` يأتي الفعل المصرّف في الآخر: `weil der Raum zu klein ist`.",
           "hints": [
-            "انتبه إلى ترتيب الأحداث."
+            "أين يقع الفعل في الجملة التابعة؟"
           ]
         }
       }
@@ -333,43 +268,214 @@
           "dass"
         ]
       ],
-      "id": "b2-adverbialsaetze-8",
-      "difficulty": 3,
+      "id": "b2-adverbialsaetze-5",
+      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "So … dass verbindet den Grad mit seiner Folge.",
+          "prompt": "Ergänze das Wort, das mit `so` die Folge ausdrückt.",
+          "explain": "`so … dass` verbindet einen hohen Grad mit seiner Folge: Die Diskussion war sehr lebhaft, die Folge war die verschobene Pause.",
           "hints": [
-            "Das so steht bereits im Hauptsatz."
+            "Im Hauptsatz steht schon `so`."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يربط so … dass الدرجة بالنتيجة.",
+          "prompt": "أكمل بالكلمة التي تعبّر مع `so` عن النتيجة.",
+          "explain": "يربط `so … dass` درجة عالية بنتيجتها: كان النقاش حيويًا جدًا، فكانت النتيجة تأجيل الاستراحة.",
           "hints": [
-            "وردت so في الجملة الرئيسية."
+            "في الجملة الرئيسية توجد `so` بالفعل."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Obwohl es stark regnete, {{1}} viele Leute zum Fest. (kommen, Präteritum)",
+      "blanks": [
+        [
+          "kamen"
+        ]
+      ],
+      "id": "b2-adverbialsaetze-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze das Verb im Hauptsatz.",
+          "explain": "Der Nebensatz mit `obwohl` besetzt Position 1. Darum folgt direkt das finite Verb `kamen`, dann das Subjekt `viele Leute`.",
+          "hints": [
+            "Was kommt nach dem Komma zuerst: Subjekt oder Verb?",
+            "Plural, Präteritum von `kommen`."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفعل في الجملة الرئيسية.",
+          "explain": "الجملة التابعة مع `obwohl` تشغل الموقع الأول، فيأتي بعدها مباشرة الفعل المصرّف `kamen` ثم الفاعل `viele Leute`.",
+          "hints": [
+            "ماذا يأتي أولًا بعد الفاصلة: الفاعل أم الفعل؟",
+            "صيغة الجمع من Präteritum للفعل `kommen`."
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "nachdem die Umfrage abgeschlossen war.",
+        "weil die Umfrage wichtig war.",
+        "obwohl die Umfrage aufwendig war."
+      ],
+      "answer": 0,
+      "id": "b2-adverbialsaetze-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Ergänzung nennt eine Zeit? `Wir werteten die Daten aus, ___`",
+          "explain": "`nachdem` ordnet zwei Handlungen zeitlich: erst die Umfrage, dann die Auswertung. `weil` nennt einen Grund, `obwohl` einen Gegengrund.",
+          "hints": [
+            "Welche Konjunktion beantwortet die Frage Wann?"
+          ]
+        },
+        "ar": {
+          "prompt": "أي تتمة تذكر زمنًا؟ `Wir werteten die Daten aus, ___`",
+          "explain": "ترتّب `nachdem` حدثين زمنيًا: الاستبيان أولًا ثم التحليل. أما `weil` فتذكر سببًا، و`obwohl` سببًا مضادًا.",
+          "hints": [
+            "أي أداة تجيب عن سؤال «متى؟»"
+          ]
+        }
+      }
+    },
+    {
+      "type": "order",
+      "items": [
+        "Da",
+        "der Zug",
+        "Verspätung",
+        "hatte,",
+        "kamen",
+        "wir",
+        "zu spät."
+      ],
+      "id": "b2-adverbialsaetze-8",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ordne den Satz. Beginne mit dem Nebensatz.",
+          "explain": "Im Nebensatz mit `da` steht `hatte` am Ende. Danach besetzt der Nebensatz Position 1, also folgt `kamen` vor dem Subjekt `wir`.",
+          "hints": [
+            "Nach dem Komma kommt zuerst das Verb."
+          ]
+        },
+        "ar": {
+          "prompt": "رتّب الجملة وابدأ بالجملة التابعة.",
+          "explain": "في الجملة التابعة مع `da` يأتي `hatte` في الآخر. ثم تشغل الجملة التابعة الموقع الأول، فيأتي `kamen` قبل الفاعل `wir`.",
+          "hints": [
+            "بعد الفاصلة يأتي الفعل أولًا."
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "sodass",
+        "damit",
+        "obwohl"
+      ],
+      "answer": 0,
+      "id": "b2-adverbialsaetze-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Was passt? `Es hatte stark geschneit, ___ die Schule ausfiel.`",
+          "explain": "Der Schulausfall ist eine Folge des Schnees, keine Absicht. Darum `sodass`. `damit` würde bedeuten, dass der Schnee den Ausfall wollte.",
+          "hints": [
+            "Ist der Ausfall ein Ziel oder eine Folge?"
+          ]
+        },
+        "ar": {
+          "prompt": "ما الأداة المناسبة؟ `Es hatte stark geschneit, ___ die Schule ausfiel.`",
+          "explain": "إلغاء الدراسة نتيجة للثلج لا قصد له، لذلك `sodass`. أما `damit` فتعني أن الثلج قصد الإلغاء.",
+          "hints": [
+            "هل الإلغاء هدف أم نتيجة؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Der Weg war kurz. {{1}} kamen viele zu spät.",
+      "blanks": [
+        [
+          "Trotzdem",
+          "Dennoch"
+        ]
+      ],
+      "id": "b2-adverbialsaetze-10",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze ein Wort für den Gegensatz. Achtung: Direkt danach steht das Verb.",
+          "explain": "Hier steht ein Hauptsatz mit dem Verb auf Position 2, also brauchst du ein Adverb: `Trotzdem` (oder `Dennoch`). `Obwohl` würde das Verb ans Ende schicken.",
+          "hints": [
+            "Nach der Lücke folgt `kamen` direkt.",
+            "Gesucht ist kein Nebensatz-Wort."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل بكلمة تدل على التضاد. انتبه: يأتي الفعل بعدها مباشرة.",
+          "explain": "هذه جملة رئيسية فعلها في الموقع الثاني، فتحتاج إلى ظرف: `Trotzdem` (أو `Dennoch`). أما `Obwohl` فترسل الفعل إلى الآخر.",
+          "hints": [
+            "بعد الفراغ يأتي `kamen` مباشرة.",
+            "المطلوب ليس أداة جملة تابعة."
           ]
         }
       }
     },
     {
       "type": "text",
+      "context": "Der Weg war kurz. Viele kamen zu spät.",
       "answer": "Obwohl der Weg kurz war, kamen viele zu spät.",
-      "id": "b2-adverbialsaetze-9",
+      "id": "b2-adverbialsaetze-11",
       "difficulty": 3,
       "i18n": {
         "de": {
-          "prompt": "Verbinde mit obwohl: Der Weg war kurz. Viele kamen zu spät.",
-          "explain": "Obwohl setzt die erwartete Wirkung des kurzen Wegs außer Kraft.",
+          "prompt": "Verbinde die Sätze mit `obwohl`. Beginne mit dem Nebensatz.",
+          "explain": "Im Nebensatz steht `war` am Ende. Danach besetzt der Nebensatz Position 1, also folgt `kamen` direkt nach dem Komma.",
           "hints": [
-            "Beginne mit dem überraschenden Umstand."
+            "Wohin kommt `war`?",
+            "Nach dem Komma steht zuerst das Verb."
           ]
         },
         "ar": {
-          "prompt": "ادمج الجملتين باستخدام obwohl.",
-          "explain": "تُظهر obwohl أن النتيجة خالفت ما نتوقّعه من قِصَر الطريق.",
+          "prompt": "اربط الجملتين بـ `obwohl` وابدأ بالجملة التابعة.",
+          "explain": "في الجملة التابعة يأتي `war` في الآخر. ثم تشغل الجملة التابعة الموقع الأول، فيأتي `kamen` مباشرة بعد الفاصلة.",
           "hints": [
-            "ابدأ بالظرف الذي يجعل النتيجة مفاجئة."
+            "أين يذهب `war`؟",
+            "بعد الفاصلة يأتي الفعل أولًا."
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "context": "Die Lehrerin spricht langsam. Alle sollen sie verstehen.",
+      "answer": "Die Lehrerin spricht langsam, damit alle sie verstehen.",
+      "id": "b2-adverbialsaetze-12",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Verbinde die Sätze mit `damit`. Der zweite Satz nennt das Ziel.",
+          "explain": "Die Subjekte sind verschieden (`die Lehrerin`, `alle`), also `damit` statt `um … zu`. `sollen` fällt weg, weil `damit` die Absicht schon ausdrückt.",
+          "hints": [
+            "Was passiert mit `sollen`?",
+            "Das Verb steht am Ende des Nebensatzes."
+          ]
+        },
+        "ar": {
+          "prompt": "اربط الجملتين بـ `damit`. الجملة الثانية تذكر الهدف.",
+          "explain": "الفاعلان مختلفان (`die Lehrerin` و`alle`)، لذلك `damit` لا `um … zu`. ويُحذف `sollen` لأن `damit` تعبّر عن القصد بنفسها.",
+          "hints": [
+            "ماذا يحدث للفعل `sollen`؟",
+            "الفعل في آخر الجملة التابعة."
           ]
         }
       }

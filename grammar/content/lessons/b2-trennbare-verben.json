@@ -6,73 +6,19 @@
   "prereqs": [],
   "emoji": "🧭",
   "german": "Trennbare und untrennbare Verben",
-  "source": {
-    "lektion": 3,
-    "kind": "toc"
-  },
-  "pattern": [
-    "Vorsilbe",
-    "Verb",
-    "Bedeutung"
-  ],
+  "source": { "lektion": 3, "kind": "toc" },
+  "pattern": ["Vorsilbe", "Verb", "Bedeutung"],
   "frames": [
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Am Montag"
-        ],
-        [
-          "hl",
-          "fangen wir mit der Ausbildung an"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Sie hat das Angebot"
-        ],
-        [
-          "hl",
-          "angenommen"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Er hat die Unterlagen"
-        ],
-        [
-          "hl",
-          "überprüft"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    }
+    { "k": "example", "parts": [["n", "Am Montag"], ["hl", "fangen wir mit der Ausbildung an"], ["n", "."]] },
+    { "k": "example", "parts": [["n", "Sie hat das Angebot"], ["hl", "angenommen"], ["n", "."]] },
+    { "k": "example", "parts": [["n", "Er hat die Unterlagen"], ["hl", "überprüft"], ["n", "."]] }
   ],
   "example": "Am Montag fangen wir mit der Ausbildung an.",
   "stepExamples": [
     "Am Montag fangen wir mit der Ausbildung an.",
     "Sie hat das Angebot angenommen.",
-    "Er hat die Unterlagen überprüft."
+    "Er hat die Unterlagen überprüft.",
+    "Wir umfahren die Baustelle."
   ],
   "pitfallPair": "Am Montag anfangen wir mit der Ausbildung. → Am Montag fangen wir mit der Ausbildung an.",
   "links": [
@@ -81,301 +27,169 @@
   "i18n": {
     "de": {
       "title": "Trennbare und untrennbare Verben",
-      "lead": "Erkenne trennbare und untrennbare Verben auch bei gleicher Vorsilbe.",
+      "lead": "Betonte Vorsilben wie `an-` oder `auf-` trennen sich vom Verb, unbetonte wie `be-`, `ver-` oder `über-` in `überprüfen` bleiben am Verb. Bei `um-`, `über-`, `unter-` und `durch-` entscheidet die Betonung über Form und Bedeutung.",
       "steps": [
-        {
-          "text": "Satzklammer im Hauptsatz",
-          "why": "Das finite fangen steht vorn, die betonte Vorsilbe an am Ende."
-        },
-        {
-          "text": "Partizip eines trennbaren Verbs",
-          "why": "Ge steht zwischen an und dem Verbstamm."
-        },
-        {
-          "text": "Partizip eines untrennbaren Verbs",
-          "why": "Das unbetonte über- bleibt am Verb, das Partizip hat kein ge-."
-        }
+        { "text": "Satzklammer im Hauptsatz", "why": "`anfangen` ist trennbar: Das konjugierte `fangen` steht auf Position 2, die betonte Vorsilbe `an` am Satzende. So entsteht die Satzklammer." },
+        { "text": "Partizip eines trennbaren Verbs", "why": "Beim trennbaren Verb steht `ge` zwischen Vorsilbe und Stamm: `an-ge-nommen`." },
+        { "text": "Partizip eines untrennbaren Verbs", "why": "In `überprüfen` ist `über-` unbetont und untrennbar. Es bleibt am Verb, und das Partizip hat kein `ge-`." },
+        { "text": "Gleiche Vorsilbe, zwei Verben", "why": "Unbetontes `um-` heißt hier „um etwas herum“ und bleibt am Verb. Betontes `UMfahren` ist dagegen trennbar und heißt „umwerfen“: `Er fährt den Poller um.`" }
       ],
       "explain": [
-        "Trennbares UMfahren heißt hier, durch einen Zusammenstoß etwas umzuwerfen."
+        "Trennbare Vorsilben sind betont, zum Beispiel `an-`, `auf-`, `aus-`, `ein-`, `mit-`, `vor-`, `zu-`, `zurück-`. Im Hauptsatz steht die Vorsilbe am Satzende (`Sie nimmt das Angebot an.`), im Nebensatz bleibt das Verb zusammen am Ende (`…, dass sie das Angebot annimmt`). Das Partizip II hat `ge` in der Mitte (`angenommen`), der Infinitiv mit `zu` hat `zu` in der Mitte (`anzunehmen`). Untrennbare Vorsilben sind unbetont: `be-`, `emp-`, `ent-`, `er-`, `ge-`, `miss-`, `ver-`, `zer-`. Sie bleiben immer am Verb, das Partizip II hat kein `ge-` (`verstanden`, `überprüft`), und `zu` steht vor dem Verb (`zu verstehen`).",
+        "Bei `durch-`, `über-`, `um-`, `unter-` und `wieder-` gibt es beides. Betont und trennbar ist die Bedeutung oft konkret und räumlich: `UMfahren` (umwerfen), `ÜBERsetzen` (ans andere Ufer fahren), `UNTERgehen` (versinken), `WIEDERholen` (zurückholen). Unbetont und untrennbar ist sie oft übertragen: `umFAHren` (um etwas herumfahren), `überSETzen` (in eine andere Sprache), `unterSCHREIben`, `wiederHOlen` (noch einmal sagen). Viele Verben gibt es nur in einer Variante, etwa `überprüfen`, `übernachten` oder `unterschreiben`, die immer untrennbar sind. Im Zweifel hilft das Wörterbuch: Es zeigt die Betonung und das Partizip (`übersetzt` oder `übergesetzt`)."
       ],
-      "pitfall": "Das finite fangen steht vorn, die betonte Vorsilbe an am Ende.",
+      "table": [
+        ["Verb", "Hauptsatz", "Partizip II", "Infinitiv mit zu"],
+        ["annehmen (trennbar)", "Sie nimmt das Angebot an.", "angenommen", "anzunehmen"],
+        ["überprüfen (untrennbar)", "Er überprüft die Unterlagen.", "überprüft", "zu überprüfen"],
+        ["UMfahren (umwerfen)", "Er fährt den Poller um.", "umgefahren", "umzufahren"],
+        ["umFAHren (herumfahren)", "Wir umfahren die Baustelle.", "umfahren", "zu umfahren"]
+      ],
+      "pitfall": "Im Hauptsatz steht nur der Verbstamm auf Position 2, die trennbare Vorsilbe wandert ans Satzende.",
       "recall": [
-        "Wie lautet das Partizip II von anfangen?",
-        "`angefangen`"
+        "Wie lautet das Partizip II von `anfangen`?",
+        "`angefangen`: `ge` steht zwischen Vorsilbe und Stamm."
       ],
-      "linkTitles": [
-        "Inhaltsübersicht · telc"
-      ]
+      "linkTitles": ["Inhaltsübersicht · telc"]
     },
     "ar": {
       "title": "الأفعال القابلة وغير القابلة للانفصال",
-      "lead": "ميّز الأفعال القابلة وغير القابلة للانفصال حتى عند تطابق البادئة.",
+      "lead": "البادئات المنبورة مثل `an-` و`auf-` تنفصل عن الفعل، أما غير المنبورة مثل `be-` و`ver-` و`über-` في `überprüfen` فتبقى ملتصقة به. ومع `um-` و`über-` و`unter-` و`durch-` يحدد النبر صيغة الفعل ومعناه.",
+      "translation": "نبدأ التدريب المهني يوم الاثنين.",
       "steps": [
-        {
-          "text": "القوس الفعلي في الرئيسية",
-          "why": "يأتي fangen مصرّفًا في الموقع الثاني وتنتقل البادئة an إلى نهاية الجملة."
-        },
-        {
-          "text": "Partizip لفعل قابل للانفصال",
-          "why": "تأتي ge بين an وجذر الفعل."
-        },
-        {
-          "text": "Partizip لفعل غير قابل للانفصال",
-          "why": "تبقى über غير المشدّدة ملتصقة بالفعل ولا تُضاف ge."
-        }
+        { "text": "القوس الفعلي في الجملة الرئيسية", "why": "الفعل `anfangen` قابل للانفصال: يقع `fangen` المصرّف في الموقع الثاني، وتنتقل البادئة المنبورة `an` إلى آخر الجملة، فيتكوّن القوس الفعلي." },
+        { "text": "Partizip لفعل قابل للانفصال", "why": "في الفعل القابل للانفصال تقع `ge` بين البادئة والجذر: `an-ge-nommen`." },
+        { "text": "Partizip لفعل غير قابل للانفصال", "why": "في `überprüfen` تكون `über-` غير منبورة وغير قابلة للانفصال، فتبقى ملتصقة بالفعل ولا تُضاف `ge-` في `Partizip II`." },
+        { "text": "بادئة واحدة وفعلان", "why": "`um-` غير المنبورة تعني هنا «حول الشيء» وتبقى ملتصقة بالفعل. أما `UMfahren` المنبورة فقابلة للانفصال وتعني «أسقط بالاصطدام»: `Er fährt den Poller um.`" }
       ],
       "explain": [
-        "يدل UMfahren القابل للانفصال على إسقاط شيء بالاصطدام به."
+        "البادئات القابلة للانفصال منبورة، مثل `an-` و`auf-` و`aus-` و`ein-` و`mit-` و`vor-` و`zu-` و`zurück-`. في الجملة الرئيسية تنتقل البادئة إلى آخر الجملة (`Sie nimmt das Angebot an.`)، وفي الجملة التابعة يبقى الفعل متصلًا في آخرها (`…, dass sie das Angebot annimmt`). وفي `Partizip II` تقع `ge` في الوسط (`angenommen`)، وفي المصدر مع `zu` تقع `zu` في الوسط (`anzunehmen`). أما البادئات غير القابلة للانفصال فغير منبورة: `be-` و`emp-` و`ent-` و`er-` و`ge-` و`miss-` و`ver-` و`zer-`، وتبقى دائمًا ملتصقة بالفعل، ولا تُضاف `ge-` في `Partizip II` (`verstanden` و`überprüft`)، وتأتي `zu` قبل الفعل (`zu verstehen`).",
+        "أما `durch-` و`über-` و`um-` و`unter-` و`wieder-` فتأتي بالوجهين. فإذا كانت منبورة وقابلة للانفصال كان المعنى غالبًا حسيًّا مكانيًّا: `UMfahren` (أسقط بالاصطدام) و`ÜBERsetzen` (عبر إلى الضفة الأخرى) و`UNTERgehen` (غرق) و`WIEDERholen` (استعاد). وإذا كانت غير منبورة وغير قابلة للانفصال كان المعنى غالبًا مجازيًّا: `umFAHren` (التفّ حول الشيء) و`überSETzen` (ترجم) و`unterSCHREIben` (وقّع) و`wiederHOlen` (كرّر). وكثير من الأفعال له صيغة واحدة فقط، مثل `überprüfen` و`übernachten` و`unterschreiben`، وكلها غير قابلة للانفصال. وعند الشك يفيد المعجم، فهو يبيّن موضع النبر وصيغة `Partizip II` (`übersetzt` أو `übergesetzt`)."
       ],
-      "pitfall": "يأتي fangen مصرّفًا في الموقع الثاني وتنتقل البادئة an إلى نهاية الجملة.",
+      "table": [
+        ["الفعل", "الجملة الرئيسية", "Partizip II", "المصدر مع zu"],
+        ["annehmen (قابل للانفصال)", "Sie nimmt das Angebot an.", "angenommen", "anzunehmen"],
+        ["überprüfen (غير قابل للانفصال)", "Er überprüft die Unterlagen.", "überprüft", "zu überprüfen"],
+        ["UMfahren (أسقط بالاصطدام)", "Er fährt den Poller um.", "umgefahren", "umzufahren"],
+        ["umFAHren (التفّ حول الشيء)", "Wir umfahren die Baustelle.", "umfahren", "zu umfahren"]
+      ],
+      "pitfall": "في الجملة الرئيسية يقع جذر الفعل وحده في الموقع الثاني، وتنتقل البادئة القابلة للانفصال إلى آخر الجملة.",
       "recall": [
-        "ما صيغة Partizip II للفعل anfangen؟",
-        "`angefangen`"
+        "ما صيغة `Partizip II` للفعل `anfangen`؟",
+        "`angefangen`: تقع `ge` بين البادئة والجذر."
       ],
-      "linkTitles": [
-        "الفهرس · telc"
-      ],
-      "translation": "نبدأ التدريب المهني يوم الاثنين."
+      "linkTitles": ["الفهرس · telc"]
     }
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Am Montag {{1}}.",
-      "blanks": [
-        [
-          "fangen wir mit der Ausbildung an"
-        ]
-      ],
-      "id": "b2-trennbare-verben-1",
-      "difficulty": 1,
+      "id": "b2-trennbare-verben-1", "type": "cloze", "difficulty": 1,
+      "text": "Der Kurs {{1}} um neun Uhr {{2}}.",
+      "blanks": [["fängt"], ["an"]],
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Satzklammer im Hauptsatz.",
-          "explain": "Das finite fangen steht vorn, die betonte Vorsilbe an am Ende.",
-          "hints": [
-            "Satzklammer im Hauptsatz"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. القوس الفعلي في الرئيسية.",
-          "explain": "يأتي fangen مصرّفًا في الموقع الثاني وتنتقل البادئة an إلى نهاية الجملة.",
-          "hints": [
-            "القوس الفعلي في الرئيسية"
-          ]
-        }
+        "de": { "prompt": "Ergänze `anfangen` im Präsens.", "explain": "Im Hauptsatz steht `fängt` auf Position 2, die Vorsilbe `an` am Satzende.", "hints": ["Das Subjekt ist `der Kurs`, also 3. Person Singular.", "Der Stamm bekommt einen Umlaut."] },
+        "ar": { "prompt": "أكمل بالفعل `anfangen` في المضارع.", "explain": "في الجملة الرئيسية يقع `fängt` في الموقع الثاني، والبادئة `an` في آخر الجملة.", "hints": ["الفاعل `der Kurs`، أي الغائب المفرد.", "يأخذ الجذر `Umlaut`."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Sie hat das Angebot {{1}}.",
-      "blanks": [
-        [
-          "angenommen"
-        ]
-      ],
-      "id": "b2-trennbare-verben-2",
-      "difficulty": 1,
+      "id": "b2-trennbare-verben-2", "type": "cloze", "difficulty": 1,
+      "text": "Hast du die Tür {{1}}?",
+      "blanks": [["zugemacht"]],
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Partizip eines trennbaren Verbs.",
-          "explain": "Ge steht zwischen an und dem Verbstamm.",
-          "hints": [
-            "Partizip eines trennbaren Verbs"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. Partizip لفعل قابل للانفصال.",
-          "explain": "تأتي ge بين an وجذر الفعل.",
-          "hints": [
-            "Partizip لفعل قابل للانفصال"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Partizip II von `zumachen`.", "explain": "`zumachen` ist trennbar, deshalb steht `ge` zwischen Vorsilbe und Stamm: `zu-ge-macht`.", "hints": ["Die Vorsilbe ist betont.", "Wo steht `ge` bei trennbaren Verben?"] },
+        "ar": { "prompt": "أكمل بصيغة `Partizip II` من `zumachen`.", "explain": "الفعل `zumachen` قابل للانفصال، لذلك تقع `ge` بين البادئة والجذر: `zu-ge-macht`.", "hints": ["البادئة منبورة.", "أين تقع `ge` في الأفعال القابلة للانفصال؟"] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Er hat die Unterlagen {{1}}.",
-      "blanks": [
-        [
-          "überprüft"
-        ]
-      ],
-      "id": "b2-trennbare-verben-3",
-      "difficulty": 1,
+      "id": "b2-trennbare-verben-3", "type": "cloze", "difficulty": 1,
+      "text": "Er hat die Rechnung noch einmal {{1}}.",
+      "blanks": [["überprüft"]],
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Partizip eines untrennbaren Verbs.",
-          "explain": "Das unbetonte über- bleibt am Verb, das Partizip hat kein ge-.",
-          "hints": [
-            "Partizip eines untrennbaren Verbs"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. Partizip لفعل غير قابل للانفصال.",
-          "explain": "تبقى über غير المشدّدة ملتصقة بالفعل ولا تُضاف ge.",
-          "hints": [
-            "Partizip لفعل غير قابل للانفصال"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Partizip II von `überprüfen`.", "explain": "`überprüfen` ist untrennbar: Die Vorsilbe bleibt am Verb, und es gibt kein `ge-`.", "hints": ["Die Betonung liegt auf `prüf`.", "Untrennbare Verben bekommen kein `ge-`."] },
+        "ar": { "prompt": "أكمل بصيغة `Partizip II` من `überprüfen`.", "explain": "الفعل `überprüfen` غير قابل للانفصال: تبقى البادئة ملتصقة به ولا تُضاف `ge-`.", "hints": ["النبر على `prüf`.", "الأفعال غير القابلة للانفصال لا تأخذ `ge-`."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Der Fahrer {{1}}.",
-      "blanks": [
-        [
-          "fährt den Poller um"
-        ]
-      ],
-      "id": "b2-trennbare-verben-4",
-      "difficulty": 2,
+      "id": "b2-trennbare-verben-4", "type": "mcq", "difficulty": 1,
+      "options": ["Ich rufe dich morgen an.", "Ich anrufe dich morgen.", "Ich rufe an dich morgen."],
+      "answer": 0,
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Trennbarkeit und Bedeutung.",
-          "explain": "Trennbares UMfahren heißt hier, durch einen Zusammenstoß etwas umzuwerfen.",
-          "hints": [
-            "Trennbarkeit und Bedeutung"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. الانفصال والمعنى.",
-          "explain": "يدل UMfahren القابل للانفصال على إسقاط شيء بالاصطدام به.",
-          "hints": [
-            "الانفصال والمعنى"
-          ]
-        }
+        "de": { "prompt": "Welcher Satz ist richtig?", "explain": "`anrufen` ist trennbar: `rufe` steht auf Position 2, `an` ganz am Satzende.", "hints": ["Wo steht die Vorsilbe im Hauptsatz?"] },
+        "ar": { "prompt": "أيّ جملة صحيحة؟", "explain": "الفعل `anrufen` قابل للانفصال: يقع `rufe` في الموقع الثاني، و`an` في آخر الجملة تمامًا.", "hints": ["أين تقع البادئة في الجملة الرئيسية؟"] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Wir {{1}} die Baustelle, indem wir die Nebenstraße nehmen.",
-      "blanks": [
-        [
-          "umfahren"
-        ]
-      ],
-      "id": "b2-trennbare-verben-5",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Untrennbares umFAHREN bedeutet, um etwas herumzufahren.",
-          "hints": [
-            "Die Baustelle bleibt unberührt."
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يعني umFAHREN غير القابل للانفصال الالتفاف حول شيء.",
-          "hints": [
-            "تجنّب ملامسة موقع البناء"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
+      "id": "b2-trennbare-verben-5", "type": "cloze", "difficulty": 2,
       "text": "Ich hoffe, dass sie die Stelle {{1}}.",
-      "blanks": [
-        [
-          "annimmt"
-        ]
-      ],
-      "id": "b2-trennbare-verben-6",
-      "difficulty": 2,
+      "blanks": [["annimmt"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Im Nebensatz bleibt die Vorsilbe am konjugierten Verb.",
-          "hints": [
-            "Satz mit dass"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "في الجملة التابعة تبقى البادئة متصلة بالفعل المصرف.",
-          "hints": [
-            "جملة تبدأ بـ dass"
-          ]
-        }
+        "de": { "prompt": "Ergänze `annehmen` in der richtigen Form.", "explain": "Im Nebensatz steht das Verb am Ende, und die Vorsilbe bleibt dran: `annimmt`.", "hints": ["Nach `dass` steht das Verb am Ende.", "Achte auf den Vokalwechsel bei `nehmen`."] },
+        "ar": { "prompt": "أكمل بالفعل `annehmen` في الصيغة الصحيحة.", "explain": "في الجملة التابعة يأتي الفعل في الآخر وتبقى البادئة متصلة به: `annimmt`.", "hints": ["بعد `dass` يأتي الفعل في الآخر.", "انتبه إلى تغيّر حرف العلة في `nehmen`."] }
       }
     },
     {
-      "type": "mcq",
+      "id": "b2-trennbare-verben-6", "type": "cloze", "difficulty": 2,
+      "text": "Wir {{1}} die Baustelle, indem wir die Nebenstraße nehmen.",
+      "blanks": [["umfahren"]],
+      "i18n": {
+        "de": { "prompt": "Ergänze `umfahren` im Sinn von „um etwas herumfahren“.", "explain": "In dieser Bedeutung ist `um-` unbetont und untrennbar: `Wir umfahren die Baustelle.`", "hints": ["Die Baustelle bleibt unberührt.", "Unbetonte Vorsilben bleiben am Verb."] },
+        "ar": { "prompt": "أكمل بالفعل `umfahren` بمعنى «الالتفاف حول الشيء».", "explain": "بهذا المعنى تكون `um-` غير منبورة وغير قابلة للانفصال: `Wir umfahren die Baustelle.`", "hints": ["لا يُمسّ موقع البناء.", "البادئات غير المنبورة تبقى ملتصقة بالفعل."] }
+      }
+    },
+    {
+      "id": "b2-trennbare-verben-7", "type": "mcq", "difficulty": 2,
+      "options": ["zu unterschreiben", "unterschreiben zu", "unterzuschreiben"],
+      "answer": 0,
+      "i18n": {
+        "de": { "prompt": "Was passt? `Sie hat vergessen, den Vertrag ___.`", "explain": "`unterschreiben` ist untrennbar (Partizip `unterschrieben`), deshalb steht `zu` vor dem Verb: `zu unterschreiben`.", "hints": ["Denke an das Partizip `unterschrieben`."] },
+        "ar": { "prompt": "ما الصيغة المناسبة؟ `Sie hat vergessen, den Vertrag ___.`", "explain": "الفعل `unterschreiben` غير قابل للانفصال (`Partizip II`: `unterschrieben`)، لذلك تأتي `zu` قبله: `zu unterschreiben`.", "hints": ["تذكّر صيغة `unterschrieben`."] }
+      }
+    },
+    {
+      "id": "b2-trennbare-verben-8", "type": "order", "difficulty": 2,
+      "items": ["Morgen", "kommt", "meine Schwester", "mit dem Zug", "an."],
+      "i18n": {
+        "de": { "prompt": "Ordne den Satz.", "explain": "`Morgen` besetzt Position 1, dann folgen das konjugierte `kommt`, das Subjekt und die Angabe. Die Vorsilbe `an` schließt den Satz.", "hints": ["Beginne mit `Morgen`.", "Die Vorsilbe steht ganz am Ende."] },
+        "ar": { "prompt": "رتّب الجملة.", "explain": "تحتل `Morgen` الموقع الأول، ثم يأتي الفعل المصرّف `kommt` فالفاعل فالظرف، وتُختم الجملة بالبادئة `an`.", "hints": ["ابدأ بـ `Morgen`.", "البادئة في آخر الجملة تمامًا."] }
+      }
+    },
+    {
+      "id": "b2-trennbare-verben-9", "type": "cloze", "difficulty": 3,
+      "text": "Ich nehme mir vor, morgen früh {{1}}.",
+      "blanks": [["aufzustehen"]],
+      "i18n": {
+        "de": { "prompt": "Ergänze `aufstehen` als Infinitiv mit `zu`.", "explain": "Beim trennbaren `aufstehen` steht `zu` zwischen Vorsilbe und Stamm: `aufzustehen`.", "hints": ["Die Vorsilbe ist betont.", "Das Wort wird zusammengeschrieben."] },
+        "ar": { "prompt": "أكمل بالفعل `aufstehen` مصدرًا مع `zu`.", "explain": "في الفعل القابل للانفصال `aufstehen` تقع `zu` بين البادئة والجذر: `aufzustehen`.", "hints": ["البادئة منبورة.", "تُكتب الكلمة متصلة."] }
+      }
+    },
+    {
+      "id": "b2-trennbare-verben-10", "type": "mcq", "difficulty": 3,
       "options": [
-        "zu unterschreiben",
-        "unterschreiben zu",
-        "unterzuschreiben"
+        "Sie setzt mit der Fähre ans andere Ufer über.",
+        "Sie übersetzt mit der Fähre ans andere Ufer.",
+        "Sie hat mit der Fähre ans andere Ufer übersetzt."
       ],
       "answer": 0,
-      "id": "b2-trennbare-verben-7",
-      "difficulty": 2,
       "i18n": {
-        "de": {
-          "prompt": "Welcher Infinitiv passt zu Sie hat vergessen, den Vertrag …?",
-          "explain": "Unterschreiben ist in dieser Bedeutung untrennbar, deshalb steht zu davor.",
-          "hints": [
-            "Denke an das Partizip unterschrieben."
-          ]
-        },
-        "ar": {
-          "prompt": "أيّ مصدر يلائم جملة نسيان توقيع العقد؟",
-          "explain": "الفعل unterschreiben بهذا المعنى غير قابل للانفصال فتسبقه zu.",
-          "hints": [
-            "تذكّر صيغة unterschrieben."
-          ]
-        }
+        "de": { "prompt": "Welcher Satz bedeutet: Sie fährt mit der Fähre auf die andere Seite des Flusses?", "explain": "In dieser Bedeutung ist `ÜBERsetzen` betont und trennbar: `setzt … über`, im Perfekt `ist übergesetzt`. Das untrennbare `übersetzen` heißt „in eine andere Sprache übertragen“.", "hints": ["Die Bedeutung ist räumlich.", "Räumliche Bedeutungen gehören oft zur trennbaren Variante."] },
+        "ar": { "prompt": "أيّ جملة تعني: تعبر بالعبّارة إلى الضفة الأخرى من النهر؟", "explain": "بهذا المعنى يكون `ÜBERsetzen` منبورًا وقابلًا للانفصال: `setzt … über`، وفي `Perfekt`: `ist übergesetzt`. أما `übersetzen` غير القابل للانفصال فمعناه «ترجم».", "hints": ["المعنى مكاني.", "المعاني المكانية تتبع غالبًا الصيغة القابلة للانفصال."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Ich nehme mir vor, morgen früh {{1}}.",
-      "blanks": [
-        [
-          "aufzustehen"
-        ]
-      ],
-      "id": "b2-trennbare-verben-8",
-      "difficulty": 3,
-      "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Beim trennbaren aufstehen steht zu zwischen auf und stehen.",
-          "hints": [
-            "Infinitiv mit zu von aufstehen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "في الفعل المنفصل aufstehen تقع zu بين البادئة والفعل.",
-          "hints": [
-            "مصدر aufstehen مع zu"
-          ]
-        }
-      }
-    },
-    {
-      "type": "text",
+      "id": "b2-trennbare-verben-11", "type": "text", "difficulty": 3,
       "answer": "Die Fahrerin umfährt das Hindernis. Die Fahrerin fährt den Poller um.",
-      "id": "b2-trennbare-verben-9",
-      "difficulty": 3,
       "i18n": {
-        "de": {
-          "prompt": "Bilde zwei Sätze mit umfahren: einmal im Sinn von ausweichen, einmal im Sinn von zu Fall bringen.",
-          "explain": "Die Betonung ändert Bedeutung und Stellung der Vorsilbe.",
-          "hints": [
-            "Achte auf die Position von um."
-          ]
-        },
-        "ar": {
-          "prompt": "اكتب جملتين باستعمال umfahren: تجنّب شيء ثم إسقاطه.",
-          "explain": "يغيّر موضع النبر المعنى وموضع البادئة.",
-          "hints": [
-            "انتبه إلى موضع um."
-          ]
-        }
+        "de": { "prompt": "Bilde zwei Sätze im Präsens mit `umfahren`. Satz 1: `Die Fahrerin` + `das Hindernis` (ausweichen). Satz 2: `Die Fahrerin` + `den Poller` (umwerfen).", "explain": "„Ausweichen“ ist das untrennbare `umFAHren`: `umfährt`. „Umwerfen“ ist das trennbare `UMfahren`: `fährt … um`.", "hints": ["Welche Bedeutung ist konkret und räumlich?", "Nur eine Variante trennt die Vorsilbe ab."] },
+        "ar": { "prompt": "اكتب جملتين في المضارع بالفعل `umfahren`. الجملة 1: `Die Fahrerin` + `das Hindernis` (تفادي العائق). الجملة 2: `Die Fahrerin` + `den Poller` (إسقاط الحاجز).", "explain": "التفادي هو `umFAHren` غير القابل للانفصال: `umfährt`. والإسقاط هو `UMfahren` القابل للانفصال: `fährt … um`.", "hints": ["أيّ المعنيين حسّي مكاني؟", "صيغة واحدة فقط تفصل البادئة."] }
+      }
+    },
+    {
+      "id": "b2-trennbare-verben-12", "type": "text", "difficulty": 3,
+      "context": "Die Firma stellt zwei Mitarbeiter ein und überprüft ihre Zeugnisse.",
+      "answer": "Die Firma hat zwei Mitarbeiter eingestellt und ihre Zeugnisse überprüft.",
+      "i18n": {
+        "de": { "prompt": "Setze den Satz ins Perfekt.", "explain": "`einstellen` ist trennbar: `eingestellt`. `überprüfen` ist untrennbar: `überprüft` ohne `ge-`. Ein `hat` reicht für beide Verben.", "hints": ["Beide Verben bilden das Perfekt mit `haben`.", "Nur eines der Partizipien bekommt `ge`."] },
+        "ar": { "prompt": "حوّل الجملة إلى `Perfekt`.", "explain": "الفعل `einstellen` قابل للانفصال: `eingestellt`، و`überprüfen` غير قابل للانفصال: `überprüft` بلا `ge-`. ويكفي `hat` واحد للفعلين.", "hints": ["الفعلان يُصاغان في `Perfekt` مع `haben`.", "واحد فقط من اسمي المفعول يأخذ `ge`."] }
       }
     }
   ]

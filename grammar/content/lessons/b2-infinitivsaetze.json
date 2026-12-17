@@ -72,7 +72,8 @@
   "stepExamples": [
     "Der Verein plant, neue Mitglieder aufzunehmen.",
     "Wir bitten die Gäste, leise zu sprechen.",
-    "Wir ändern den Ablauf, um allen die Teilnahme zu ermöglichen."
+    "Wir ändern den Ablauf, um allen die Teilnahme zu ermöglichen.",
+    "Er behauptet, den Fehler nicht bemerkt zu haben."
   ],
   "pitfallPair": "Der Verein plant, neue Mitglieder zu auf nehmen. → Der Verein plant, neue Mitglieder aufzunehmen.",
   "links": [
@@ -81,28 +82,33 @@
   "i18n": {
     "de": {
       "title": "Infinitivsätze mit zu",
-      "lead": "Verwende Infinitivsätze als Ergänzung und unterscheide sie von dass-Sätzen und finalen um-zu-Konstruktionen.",
+      "lead": "Mit `zu` + Infinitiv verkürzt du einen Nebensatz, wenn klar ist, wer handelt. Unterscheide Infinitivgruppen von dass-Sätzen und von `um … zu`, `ohne … zu` und `statt … zu`.",
       "steps": [
         {
-          "text": "Trennbarer Infinitiv",
-          "why": "Zu steht zwischen auf und nehmen."
+          "text": "zu bei trennbaren Verben",
+          "why": "Bei trennbaren Verben steht `zu` zwischen Vorsilbe und Stamm, alles in einem Wort: `aufzunehmen`. Die Infinitivgruppe ergänzt das Verb `planen`."
         },
         {
-          "text": "Handelnde aus der Ergänzung erschließen",
-          "why": "Die Gäste sind diejenigen, die leise sprechen sollen."
+          "text": "Wer handelt? Aus dem Hauptsatz erschließen",
+          "why": "Die Infinitivgruppe hat kein eigenes Subjekt. Nach `bitten` handelt das Objekt des Hauptsatzes: Die Gäste sollen leise sprechen."
         },
         {
-          "text": "Zweck ausdrücken",
-          "why": "Um … zu nennt den Zweck. Hier handelt dieselbe Gruppe in beiden Satzteilen."
+          "text": "Zweck mit um … zu",
+          "why": "`um … zu` nennt den Zweck. Das gedachte Subjekt ist dasselbe wie im Hauptsatz: Wir ändern, und wir ermöglichen."
+        },
+        {
+          "text": "Vorzeitigkeit: Infinitiv Perfekt",
+          "why": "`bemerkt zu haben` zeigt, dass das Bemerken vor dem Behaupten lag. Partizip II, dann `zu` und das Hilfsverb `haben` oder `sein` am Ende."
         }
       ],
       "explain": [
-        "Die Infinitivgruppe erläutert Wunsch. Das Komma ist hier erforderlich."
+        "Eine Infinitivgruppe endet mit `zu` + Infinitiv: `leise zu sprechen`. Bei trennbaren Verben steht `zu` zwischen Vorsilbe und Stamm (`aufzunehmen`, `mitzubestimmen`), bei untrennbaren Verben davor (`zu berücksichtigen`). Mit Modalverb steht `zu` vor dem Modalverb: `arbeiten zu können`. Liegt die Handlung vor dem Hauptsatz, nimmst du den Infinitiv Perfekt: `bemerkt zu haben`, `gekommen zu sein`. Infinitivgruppen ergänzen Verben (`planen`, `versuchen`, `bitten`), Nomen (`der Wunsch`, `die Möglichkeit`) und Adjektive (`bereit`, `froh`).",
+        "Die Infinitivgruppe hat kein eigenes Subjekt. Sie geht nur, wenn die handelnde Person schon im Hauptsatz steht: meist als Subjekt (`Ich verspreche, pünktlich zu sein`), nach `bitten`, `raten` oder `erlauben` als Objekt. Handelt eine andere Person, brauchst du einen dass-Satz: `Wir erwarten, dass Leon pünktlich kommt`. `um … zu` nennt einen Zweck, `ohne … zu` etwas, das nicht geschieht, `(an)statt … zu` eine Alternative. Nach `um`, `ohne`, `statt`, nach einem Nomen und nach einem Verweiswort wie `darauf` ist das Komma Pflicht; sonst ist es freiwillig, aber üblich."
       ],
-      "pitfall": "Zu steht zwischen auf und nehmen.",
+      "pitfall": "Bei trennbaren Verben steht `zu` zwischen Vorsilbe und Stamm, und alles wird zusammengeschrieben: `aufzunehmen`, nicht `zu auf nehmen`.",
       "recall": [
-        "Wohin kommt zu bei aufnehmen?",
-        "`zwischen Vorsilbe und Verbstamm`"
+        "Wohin kommt `zu` bei `aufnehmen`?",
+        "`aufzunehmen`: zwischen Vorsilbe und Verbstamm, in einem Wort."
       ],
       "linkTitles": [
         "Inhaltsübersicht · telc"
@@ -110,28 +116,33 @@
     },
     "ar": {
       "title": "الجمل المصدرية مع zu",
-      "lead": "استعمل الجمل المصدرية متمّمًا وميّزها من جمل dass ومن تركيب الغرض um … zu.",
+      "lead": "بـ `zu` مع المصدر تختصر جملة تابعة حين يكون واضحًا من يقوم بالفعل. ميّز المجموعات المصدرية من جمل `dass` ومن `um … zu` و`ohne … zu` و`statt … zu`.",
       "steps": [
         {
-          "text": "مصدر قابل للانفصال",
-          "why": "تقع zu بين auf وnehmen."
+          "text": "zu مع الأفعال القابلة للانفصال",
+          "why": "مع الفعل القابل للانفصال تقع `zu` بين البادئة وجذع الفعل وتُكتب الكلمة متصلة: `aufzunehmen`. وتكمل المجموعة المصدرية الفعل `planen`."
         },
         {
-          "text": "استنتج الفاعل من المتمّم",
-          "why": "الضيوف هم من ينبغي أن يتكلموا بهدوء."
+          "text": "من يقوم بالفعل؟ استنتجه من الجملة الرئيسية",
+          "why": "ليس للمجموعة المصدرية فاعل خاص بها. بعد `bitten` يكون المفعول به في الجملة الرئيسية هو من يقوم بالفعل: الضيوف هم من ينبغي أن يتكلموا بهدوء."
         },
         {
-          "text": "عبّر عن الغرض",
-          "why": "يحدّد um … zu الغرض، وتقوم المجموعة نفسها بالعملين هنا."
+          "text": "الغرض مع um … zu",
+          "why": "يعبّر `um … zu` عن الغرض. والفاعل المفهوم هو فاعل الجملة الرئيسية نفسه: نحن نغيّر ونحن نُتيح."
+        },
+        {
+          "text": "الأسبقية: المصدر التام",
+          "why": "تدل `bemerkt zu haben` على أن الملاحظة سبقت الادّعاء. يأتي Partizip II ثم `zu` ثم الفعل المساعد `haben` أو `sein` في الآخر."
         }
       ],
       "explain": [
-        "تشرح المجموعة المصدرية Wunsch، والفاصلة لازمة هنا."
+        "تنتهي المجموعة المصدرية بـ `zu` والمصدر: `leise zu sprechen`. مع الأفعال القابلة للانفصال تقع `zu` بين البادئة والجذع (`aufzunehmen`، `mitzubestimmen`)، ومع الأفعال غير القابلة للانفصال تأتي قبلها (`zu berücksichtigen`). ومع الفعل الناقص تأتي `zu` قبل الفعل الناقص: `arbeiten zu können`. وإذا كان الحدث سابقًا للجملة الرئيسية استعملت المصدر التام: `bemerkt zu haben`، `gekommen zu sein`. وتكمل المجموعات المصدرية الأفعال (`planen`، `versuchen`، `bitten`) والأسماء (`der Wunsch`، `die Möglichkeit`) والصفات (`bereit`، `froh`).",
+        "ليس للمجموعة المصدرية فاعل خاص بها، ولذلك لا تصح إلا إذا كان القائم بالفعل مذكورًا في الجملة الرئيسية: غالبًا بوصفه فاعلًا (`Ich verspreche, pünktlich zu sein`)، وبعد `bitten` و`raten` و`erlauben` بوصفه مفعولًا به. فإذا كان القائم بالفعل شخصًا آخر احتجت إلى جملة `dass`: `Wir erwarten, dass Leon pünktlich kommt`. يعبّر `um … zu` عن الغرض، و`ohne … zu` عن أمر لا يحدث، و`(an)statt … zu` عن بديل. والفاصلة واجبة بعد `um` و`ohne` و`statt`، وبعد الاسم، وبعد كلمة إحالة مثل `darauf`، وفي غير ذلك هي اختيارية لكنها شائعة."
       ],
-      "pitfall": "تقع zu بين auf وnehmen.",
+      "pitfall": "مع الأفعال القابلة للانفصال تقع `zu` بين البادئة والجذع وتُكتب الكلمة كلها متصلة: `aufzunehmen` لا `zu auf nehmen`.",
       "recall": [
-        "أين تأتي zu مع فعل قابل للانفصال؟",
-        "`zwischen Vorsilbe und Verbstamm`"
+        "أين تأتي `zu` مع الفعل `aufnehmen`؟",
+        "`aufzunehmen`: بين البادئة وجذع الفعل في كلمة واحدة."
       ],
       "linkTitles": [
         "الفهرس · telc"
@@ -142,108 +153,29 @@
   "questions": [
     {
       "type": "cloze",
-      "text": "Der Verein plant, neue Mitglieder {{1}}.",
+      "text": "Vergiss nicht, die Fenster {{1}}! (zumachen)",
       "blanks": [
         [
-          "aufzunehmen"
+          "zuzumachen"
         ]
       ],
       "id": "b2-infinitivsaetze-1",
       "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Vervollständige das Beispiel. Trennbarer Infinitiv.",
-          "explain": "Zu steht zwischen auf und nehmen.",
+          "prompt": "Ergänze den Infinitiv mit `zu` von `zumachen`.",
+          "explain": "`zumachen` ist trennbar. `zu` steht zwischen Vorsilbe und Stamm: `zuzumachen`, in einem Wort.",
           "hints": [
-            "Trennbarer Infinitiv"
+            "Ist `zumachen` trennbar oder untrennbar?",
+            "Die Vorsilbe heißt hier selbst `zu`."
           ]
         },
         "ar": {
-          "prompt": "أكمل جملة المثال. مصدر قابل للانفصال.",
-          "explain": "تقع zu بين auf وnehmen.",
+          "prompt": "أكمل بمصدر `zumachen` مع `zu`.",
+          "explain": "الفعل `zumachen` قابل للانفصال، فتقع `zu` بين البادئة والجذع: `zuzumachen` في كلمة واحدة.",
           "hints": [
-            "مصدر قابل للانفصال"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Wir bitten die Gäste, {{1}}.",
-      "blanks": [
-        [
-          "leise zu sprechen"
-        ]
-      ],
-      "id": "b2-infinitivsaetze-2",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Handelnde aus der Ergänzung erschließen.",
-          "explain": "Die Gäste sind diejenigen, die leise sprechen sollen.",
-          "hints": [
-            "Handelnde aus der Ergänzung erschließen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. استنتج الفاعل من المتمّم.",
-          "explain": "الضيوف هم من ينبغي أن يتكلموا بهدوء.",
-          "hints": [
-            "استنتج الفاعل من المتمّم"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Wir ändern den Ablauf, {{1}}.",
-      "blanks": [
-        [
-          "um allen die Teilnahme zu ermöglichen"
-        ]
-      ],
-      "id": "b2-infinitivsaetze-3",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Zweck ausdrücken.",
-          "explain": "Um … zu nennt den Zweck. Hier handelt dieselbe Gruppe in beiden Satzteilen.",
-          "hints": [
-            "Zweck ausdrücken"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. عبّر عن الغرض.",
-          "explain": "يحدّد um … zu الغرض، وتقوم المجموعة نفسها بالعملين هنا.",
-          "hints": [
-            "عبّر عن الغرض"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Sie hat den Wunsch, {{1}}.",
-      "blanks": [
-        [
-          "häufiger mitzubestimmen"
-        ]
-      ],
-      "id": "b2-infinitivsaetze-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Infinitivgruppe nach einem Nomen.",
-          "explain": "Die Infinitivgruppe erläutert Wunsch. Das Komma ist hier erforderlich.",
-          "hints": [
-            "Infinitivgruppe nach einem Nomen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. مجموعة مصدرية بعد اسم.",
-          "explain": "تشرح المجموعة المصدرية Wunsch، والفاصلة لازمة هنا.",
-          "hints": [
-            "مجموعة مصدرية بعد اسم"
+            "هل `zumachen` قابل للانفصال أم لا؟",
+            "البادئة هنا نفسها `zu`."
           ]
         }
       }
@@ -256,21 +188,21 @@
           "zu berücksichtigen"
         ]
       ],
-      "id": "b2-infinitivsaetze-5",
-      "difficulty": 2,
+      "id": "b2-infinitivsaetze-2",
+      "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Bei berücksichtigen steht zu vor dem untrennbaren Verb.",
+          "prompt": "Ergänze den Infinitiv mit `zu` von `berücksichtigen`.",
+          "explain": "`berücksichtigen` ist untrennbar (`be-`). Deshalb steht `zu` als eigenes Wort davor: `zu berücksichtigen`.",
           "hints": [
-            "Untrennbares Verb"
+            "Die Vorsilbe `be-` ist untrennbar."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "في berücksichtigen تسبق zu الفعل غير القابل للانفصال.",
+          "prompt": "أكمل بمصدر `berücksichtigen` مع `zu`.",
+          "explain": "الفعل `berücksichtigen` غير قابل للانفصال (`be-`)، لذلك تأتي `zu` قبله كلمة مستقلة: `zu berücksichtigen`.",
           "hints": [
-            "فعل غير قابل للانفصال"
+            "البادئة `be-` لا تنفصل."
           ]
         }
       }
@@ -283,21 +215,23 @@
           "um"
         ]
       ],
-      "id": "b2-infinitivsaetze-6",
-      "difficulty": 2,
+      "id": "b2-infinitivsaetze-3",
+      "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Um … zu nennt den Zweck der Busfahrt.",
+          "prompt": "Ergänze das Wort, das den Zweck einleitet.",
+          "explain": "`um … zu` nennt den Zweck: Wir nehmen den Bus, damit wir pünktlich ankommen. Beide Teile haben dasselbe Subjekt `wir`.",
           "hints": [
-            "Eine Absicht erklären"
+            "Wozu nehmen wir den Bus?",
+            "Am Ende steht schon `anzukommen`."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يحدّد um … zu هدف الرحلة بالحافلة.",
+          "prompt": "أكمل بالكلمة التي تفتتح الغرض.",
+          "explain": "يعبّر `um … zu` عن الغرض: نركب الحافلة لكي نصل في الموعد. والفاعل في الجزأين واحد: `wir`.",
           "hints": [
-            "اشرح الغرض"
+            "لأي غرض نركب الحافلة؟",
+            "في آخر الجملة `anzukommen` موجودة بالفعل."
           ]
         }
       }
@@ -305,75 +239,247 @@
     {
       "type": "mcq",
       "options": [
-        "Wir erwarten, dass Leon mit abstimmt.",
-        "Wir erwarten, mit abzustimmen.",
-        "Leon erwartet, dass wir mit abstimmen."
+        "einzukaufen",
+        "zu einkaufen",
+        "einkaufen zu"
       ],
       "answer": 0,
-      "id": "b2-infinitivsaetze-7",
-      "difficulty": 2,
+      "id": "b2-infinitivsaetze-4",
+      "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Welcher Satz kündigt an, dass Leon mit abstimmen soll?",
-          "explain": "Nur der dass-Satz der richtigen Option nennt Leon als den Abstimmenden.",
+          "prompt": "Was passt? `Sie hat keine Lust, heute ___.`",
+          "explain": "`einkaufen` ist trennbar, also steht `zu` zwischen `ein` und `kaufen`: `einzukaufen`.",
           "hints": [
-            "Wer führt die Handlung im Nebensatz aus?"
+            "Wo steht `zu` bei trennbaren Verben?"
           ]
         },
         "ar": {
-          "prompt": "أيّ جملة تنقل أن ليون سيشارك في التصويت؟",
-          "explain": "تسمّي جملة dass في الخيار الصحيح ليون بوصفه المشارك في التصويت.",
+          "prompt": "ما الصيغة المناسبة؟ `Sie hat keine Lust, heute ___.`",
+          "explain": "الفعل `einkaufen` قابل للانفصال، فتقع `zu` بين `ein` و`kaufen`: `einzukaufen`.",
           "hints": [
-            "من يقوم بالعمل في الجملة التابعة؟"
+            "أين تقع `zu` مع الأفعال القابلة للانفصال؟"
           ]
         }
       }
     },
     {
       "type": "cloze",
-      "text": "Sie brach auf, ohne sich {{1}}. (verabschieden)",
+      "text": "Sie verließ den Raum, ohne sich {{1}}. (verabschieden)",
       "blanks": [
         [
           "zu verabschieden"
         ]
       ],
-      "id": "b2-infinitivsaetze-8",
-      "difficulty": 3,
+      "id": "b2-infinitivsaetze-5",
+      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Ohne … zu leitet die Infinitivgruppe ein und erfordert ein Komma.",
+          "prompt": "Ergänze die Infinitivgruppe mit `ohne … zu`.",
+          "explain": "`ohne … zu` sagt, dass etwas nicht geschieht: Sie hat sich nicht verabschiedet. `verabschieden` ist untrennbar, also `zu verabschieden`.",
           "hints": [
-            "Das Verb ist untrennbar."
+            "Die Vorsilbe `ver-` ist untrennbar."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يبدأ ohne … zu المجموعة المصدرية ويستلزم فاصلة.",
+          "prompt": "أكمل المجموعة المصدرية مع `ohne … zu`.",
+          "explain": "يدل `ohne … zu` على أمر لم يحدث: لم تودّع أحدًا. والفعل `verabschieden` غير قابل للانفصال، فتقول `zu verabschieden`.",
           "hints": [
-            "الفعل غير قابل للانفصال."
+            "البادئة `ver-` لا تنفصل."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie hat den Wunsch, im Verein häufiger {{1}}. (mitbestimmen)",
+      "blanks": [
+        [
+          "mitzubestimmen"
+        ]
+      ],
+      "id": "b2-infinitivsaetze-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Infinitivgruppe nach dem Nomen `Wunsch`.",
+          "explain": "Die Infinitivgruppe erklärt das Nomen `Wunsch`. `mitbestimmen` ist trennbar: `mitzubestimmen`. Nach einem Nomen ist das Komma Pflicht.",
+          "hints": [
+            "Welcher Teil von `mitbestimmen` ist die Vorsilbe?"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل المجموعة المصدرية بعد الاسم `Wunsch`.",
+          "explain": "تشرح المجموعة المصدرية الاسم `Wunsch`. والفعل `mitbestimmen` قابل للانفصال: `mitzubestimmen`. وبعد الاسم تكون الفاصلة واجبة.",
+          "hints": [
+            "ما البادئة في `mitbestimmen`؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Wir erwarten, dass Leon pünktlich kommt.",
+        "Wir erwarten, pünktlich zu kommen.",
+        "Wir erwarten Leon, pünktlich zu kommen."
+      ],
+      "answer": 0,
+      "id": "b2-infinitivsaetze-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Leon soll pünktlich kommen, und wir erwarten das. Welcher Satz sagt das richtig?",
+          "explain": "Wer pünktlich kommen soll, ist Leon, nicht das Subjekt `wir`. Bei `erwarten` geht dann keine Infinitivgruppe; du brauchst einen dass-Satz mit eigenem Subjekt.",
+          "hints": [
+            "Wer ist das Subjekt von `erwarten`, und wer soll kommen?"
+          ]
+        },
+        "ar": {
+          "prompt": "ينبغي أن يأتي ليون في الموعد، ونحن نتوقع ذلك. أي جملة تعبّر عن هذا تعبيرًا صحيحًا؟",
+          "explain": "من سيأتي في الموعد هو ليون لا الفاعل `wir`. لذلك لا تصح المجموعة المصدرية بعد `erwarten` هنا، وتحتاج إلى جملة `dass` لها فاعلها الخاص.",
+          "hints": [
+            "من فاعل `erwarten`؟ ومن الذي سيأتي؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "order",
+      "items": [
+        "Er",
+        "ist",
+        "froh,",
+        "die Prüfung",
+        "bestanden",
+        "zu haben."
+      ],
+      "id": "b2-infinitivsaetze-8",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ordne den Satz. Beginne mit `Er`.",
+          "explain": "Nach dem Hauptsatz `Er ist froh` folgt die Infinitivgruppe. Im Infinitiv Perfekt steht das Partizip vor `zu haben`.",
+          "hints": [
+            "Was steht ganz am Ende: das Partizip oder `zu haben`?"
+          ]
+        },
+        "ar": {
+          "prompt": "رتّب الجملة وابدأ بـ `Er`.",
+          "explain": "بعد الجملة الرئيسية `Er ist froh` تأتي المجموعة المصدرية. وفي المصدر التام يأتي Partizip قبل `zu haben`.",
+          "hints": [
+            "ما الذي يأتي في آخر الجملة: Partizip أم `zu haben`؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "Sie bedauert, gestern so spät {{1}}. (kommen)",
+      "blanks": [
+        [
+          "gekommen zu sein"
+        ]
+      ],
+      "id": "b2-infinitivsaetze-9",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze den Infinitiv Perfekt von `kommen`. Das Kommen liegt vor dem Bedauern.",
+          "explain": "Für eine frühere Handlung steht der Infinitiv Perfekt. `kommen` bildet das Perfekt mit `sein`: `gekommen zu sein`.",
+          "hints": [
+            "Mit welchem Hilfsverb bildet `kommen` das Perfekt?",
+            "Reihenfolge: Partizip II, `zu`, Hilfsverb."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل بالمصدر التام من `kommen`. المجيء سابق للأسف.",
+          "explain": "للحدث السابق يُستعمل المصدر التام. والفعل `kommen` يصاغ ماضيه التام مع `sein`: `gekommen zu sein`.",
+          "hints": [
+            "مع أي فعل مساعد يأتي `kommen` في Perfekt؟",
+            "الترتيب: Partizip II ثم `zu` ثم الفعل المساعد."
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "answer": 0,
+      "id": "b2-infinitivsaetze-10",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "`Ich verspreche dir, pünktlich zu sein.` Wer soll pünktlich sein?",
+          "options": [
+            "ich, der Sprecher",
+            "du, die angesprochene Person",
+            "wir beide"
+          ],
+          "explain": "Bei `versprechen` ist das Subjekt des Hauptsatzes auch das gedachte Subjekt der Infinitivgruppe. Anders bei `bitten`: Dort handelt das Objekt.",
+          "hints": [
+            "Wer gibt das Versprechen, und wer muss es halten?"
+          ]
+        },
+        "ar": {
+          "prompt": "`Ich verspreche dir, pünktlich zu sein.` من الذي ينبغي أن يكون في الموعد؟",
+          "options": [
+            "أنا، أي المتكلم",
+            "أنت، أي المخاطَب",
+            "كلانا"
+          ],
+          "explain": "مع `versprechen` يكون فاعل الجملة الرئيسية هو نفسه الفاعل المفهوم للمجموعة المصدرية. أما مع `bitten` فالمفعول به هو من يقوم بالفعل.",
+          "hints": [
+            "من يقطع الوعد، ومن عليه أن يفي به؟"
           ]
         }
       }
     },
     {
       "type": "text",
+      "context": "Die Gruppe hofft, dass sie viele Menschen erreicht.",
       "answer": "Die Gruppe hofft, viele Menschen zu erreichen.",
-      "id": "b2-infinitivsaetze-9",
+      "id": "b2-infinitivsaetze-11",
       "difficulty": 3,
       "i18n": {
         "de": {
-          "prompt": "Kürze mit einem Infinitivsatz: Die Gruppe hofft, dass sie viele Menschen erreicht.",
-          "explain": "Die Gruppe ist in beiden Teilsätzen das gedachte Subjekt.",
+          "prompt": "Kürze den dass-Satz zu einer Infinitivgruppe.",
+          "explain": "Die Gruppe ist in beiden Teilsätzen das Subjekt. Darum kann der dass-Satz zur Infinitivgruppe werden: `viele Menschen zu erreichen`.",
           "hints": [
-            "Verwende erreichen mit zu."
+            "Lass `dass sie` weg.",
+            "`zu` steht direkt vor dem Infinitiv am Ende."
           ]
         },
         "ar": {
-          "prompt": "اختصر بجملة مصدرية.",
-          "explain": "المجموعة هي الفاعل المفهوم في الجزأين.",
+          "prompt": "اختصر جملة `dass` إلى مجموعة مصدرية.",
+          "explain": "المجموعة هي الفاعل في الجزأين، لذلك يمكن تحويل جملة `dass` إلى مجموعة مصدرية: `viele Menschen zu erreichen`.",
           "hints": [
-            "استعمل erreichen مع zu."
+            "احذف `dass sie`.",
+            "تأتي `zu` مباشرة قبل المصدر في الآخر."
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "context": "Ich lerne jeden Abend. Ich will die Prüfung bestehen.",
+      "answer": "Ich lerne jeden Abend, um die Prüfung zu bestehen.",
+      "id": "b2-infinitivsaetze-12",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Verbinde die Sätze mit `um … zu`. Der zweite Satz nennt den Zweck.",
+          "explain": "Beide Sätze haben das Subjekt `ich`, also geht `um … zu`. `wollen` fällt weg, denn `um … zu` drückt die Absicht schon aus.",
+          "hints": [
+            "Was passiert mit `will`?",
+            "`bestehen` ist untrennbar."
+          ]
+        },
+        "ar": {
+          "prompt": "اربط الجملتين بـ `um … zu`. الجملة الثانية تذكر الغرض.",
+          "explain": "الفاعل في الجملتين `ich`، لذلك يصح `um … zu`. ويُحذف `wollen` لأن `um … zu` يعبّر عن القصد بنفسه.",
+          "hints": [
+            "ماذا يحدث للفعل `will`؟",
+            "الفعل `bestehen` غير قابل للانفصال."
           ]
         }
       }

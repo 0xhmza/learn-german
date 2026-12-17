@@ -6,74 +6,19 @@
   "prereqs": [],
   "emoji": "🎳",
   "german": "Zweiteilige Konnektoren",
-  "source": {
-    "lektion": 1,
-    "kind": "toc"
-  },
-  "pattern": [
-    "erste Hälfte",
-    "Satzteil",
-    "zweite Hälfte",
-    "paralleler Satzteil"
-  ],
+  "source": { "lektion": 1, "kind": "toc" },
+  "pattern": ["erste Hälfte", "Satzteil", "zweite Hälfte", "paralleler Satzteil"],
   "frames": [
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Wir können"
-        ],
-        [
-          "hl",
-          "entweder wandern oder schwimmen"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Der Kurs ist"
-        ],
-        [
-          "hl",
-          "sowohl günstig als auch flexibel"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Die Halle ist"
-        ],
-        [
-          "hl",
-          "zwar klein, aber gut ausgestattet"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    }
+    { "k": "example", "parts": [["n", "Wir können"], ["hl", "entweder wandern oder schwimmen"], ["n", "."]] },
+    { "k": "example", "parts": [["n", "Der Kurs ist"], ["hl", "sowohl günstig als auch flexibel"], ["n", "."]] },
+    { "k": "example", "parts": [["n", "Die Halle ist"], ["hl", "zwar klein, aber gut ausgestattet"], ["n", "."]] }
   ],
   "example": "Wir können entweder wandern oder schwimmen.",
   "stepExamples": [
     "Wir können entweder wandern oder schwimmen.",
     "Der Kurs ist sowohl günstig als auch flexibel.",
-    "Die Halle ist zwar klein, aber gut ausgestattet."
+    "Die Halle ist zwar klein, aber gut ausgestattet.",
+    "Je früher wir buchen, desto günstiger wird die Reise."
   ],
   "pitfallPair": "Wir können entweder wandern sondern schwimmen. → Wir können entweder wandern oder schwimmen.",
   "links": [
@@ -82,301 +27,186 @@
   "i18n": {
     "de": {
       "title": "Zweiteilige Konnektoren",
-      "lead": "Gib Alternativen, Ergänzungen und Gegensätze mit Konnektorpaaren wieder.",
+      "lead": "Zweiteilige Konnektoren verbinden zwei gleichrangige Teile: als Alternative, Ergänzung, doppelte Verneinung, Einschränkung oder Proportion. Beide Teile gehören fest zusammen.",
       "steps": [
-        {
-          "text": "Zwei Möglichkeiten anbieten",
-          "why": "Entweder … oder verbindet hier zwei Infinitive."
-        },
-        {
-          "text": "Zwei Vorteile nennen",
-          "why": "Sowohl … als auch verbindet zwei gleichrangige Adjektive."
-        },
-        {
-          "text": "Eine Einschränkung formulieren",
-          "why": "Zwar räumt einen Punkt ein, aber führt den Gegengrund an."
-        }
+        { "text": "Zwei Möglichkeiten anbieten", "why": "`entweder … oder` nennt zwei Alternativen, von denen nur eine gilt. Hier verbindet das Paar zwei Infinitive." },
+        { "text": "Zwei Vorteile nennen", "why": "`sowohl … als auch` sagt: Beides trifft zu. Das Paar verbindet zwei gleichrangige Adjektive." },
+        { "text": "Einen Nachteil einräumen", "why": "`zwar` räumt einen Nachteil ein, `aber` bringt das stärkere Gegenargument." },
+        { "text": "Zwei Entwicklungen verknüpfen", "why": "`je` + Komparativ leitet einen Nebensatz mit dem Verb am Ende ein. `desto` + Komparativ steht auf Position 1, danach folgt sofort das Verb `wird`." }
       ],
       "explain": [
-        "Weder … noch verneint beide Merkmale bereits allein."
+        "Zweiteilige Konnektoren verbinden zwei gleichrangige Teile: Wörter, Wortgruppen oder ganze Sätze. Die wichtigsten Paare sind `entweder … oder` (Alternative), `sowohl … als auch` und `nicht nur … sondern auch` (Ergänzung), `weder … noch` (doppelte Verneinung), `zwar … aber` (Einschränkung) und `je … desto` oder `je … umso` (Proportion). Verbinden sie ganze Sätze, stehen `oder`, `aber` und `sondern` auf Position 0. `entweder` kann auf Position 0 oder 1 stehen (`Entweder wir fahren heute, oder …` / `Entweder fahren wir heute, oder …`), `zwar` verhält sich wie ein Adverb (`Die Halle ist zwar klein, …` / `Zwar ist die Halle klein, …`). Bei `je … desto` ist der je-Satz ein Nebensatz mit dem Verb am Ende; im desto-Teil folgt das Verb direkt auf den Komparativ: `Je länger wir warten, desto voller wird es.`",
+        "Die Paare haben feste Partner und lassen sich nicht mischen: Zu `entweder` gehört `oder`, zu `nicht nur` gehört `sondern auch`, zu `weder` gehört `noch`. `weder … noch` verneint schon selbst, ein zusätzliches `nicht` oder `kein` ist falsch: `Ich habe weder Zeit noch Lust.` `nicht nur … sondern auch` betont den zweiten Teil stärker als `sowohl … als auch`. Verbindet `sowohl … als auch` zwei Subjekte, steht das Verb meist im Plural: `Sowohl Anna als auch Ben kommen.` `zwar … aber` verbindet zwei Hauptsätze und sagt dasselbe wie ein Nebensatz mit `obwohl`: `Obwohl die Halle klein ist, ist sie gut ausgestattet.` `umso` bedeutet dasselbe wie `desto`."
       ],
-      "pitfall": "Entweder … oder verbindet hier zwei Infinitive.",
+      "table": [
+        ["Paar", "Bedeutung", "Beispiel"],
+        ["entweder … oder", "nur eins von beiden", "entweder heute oder morgen"],
+        ["sowohl … als auch", "beides", "sowohl günstig als auch flexibel"],
+        ["nicht nur … sondern auch", "beides, das Zweite betont", "nicht nur Kurse, sondern auch Turniere"],
+        ["weder … noch", "keins von beiden", "weder Zeit noch Lust"],
+        ["zwar … aber", "Einschränkung", "zwar klein, aber hell"],
+        ["je … desto / umso", "Proportion", "je früher, desto günstiger"]
+      ],
+      "pitfall": "Die beiden Teile gehören fest zusammen: Zu `entweder` gehört `oder`, nicht `sondern`. `sondern` folgt nur auf eine Verneinung wie `nicht nur`.",
       "recall": [
-        "Welches Paar drückt eine Alternative aus?",
-        "`entweder … oder`"
+        "Ergänze für „keins von beiden“: `Der Kurs ist ___ teuer ___ zu lang.`",
+        "`weder … noch`: Der Kurs ist weder teuer noch zu lang."
       ],
-      "linkTitles": [
-        "Inhaltsübersicht · telc"
-      ]
+      "linkTitles": ["Inhaltsübersicht · telc"]
     },
     "ar": {
       "title": "أدوات الربط المزدوجة",
-      "lead": "عبّر عن الخيارات والإضافات والتضاد بأدوات ربط مزدوجة.",
+      "lead": "تربط أدوات الربط المزدوجة بين جزأين متساويين للتعبير عن التخيير أو الإضافة أو نفي الأمرين أو الاستدراك أو التناسب. وجزءا كل أداة متلازمان لا يُستبدل أحدهما.",
+      "translation": "يمكننا إما التنزّه سيرًا أو السباحة.",
       "steps": [
-        {
-          "text": "اقترح خيارين",
-          "why": "يربط الزوج هنا مصدرين ويطرح خيارين."
-        },
-        {
-          "text": "اذكر ميزتين",
-          "why": "يربط الزوج صفتين متساويتين في الوظيفة."
-        },
-        {
-          "text": "اذكر تحفظًا ثم نقطة مقابلة",
-          "why": "تقرّ zwar بالنقطة الأولى، وتقدّم aber النقطة المقابلة."
-        }
+        { "text": "اقترح خيارين", "why": "يطرح `entweder … oder` بديلين يصحّ أحدهما فقط، وهو هنا يربط بين مصدرين." },
+        { "text": "اذكر ميزتين", "why": "يعني `sowohl … als auch` أن الأمرين صحيحان معًا، وهو هنا يربط بين صفتين متساويتين." },
+        { "text": "اعترف بعيب ثم استدرك", "why": "تعترف `zwar` بعيب، ثم تأتي `aber` بالحجة المقابلة الأقوى." },
+        { "text": "اربط بين تطوّرين", "why": "تفتتح `je` مع صيغة التفضيل جملة تابعة فعلها في آخرها، ثم تحتل `desto` مع صيغة التفضيل الموقع الأول ويليها الفعل `wird` مباشرة." }
       ],
       "explain": [
-        "ينفي هذا الزوج الصفتين دون نفي إضافي."
+        "تربط أدوات الربط المزدوجة بين جزأين متساويين في الوظيفة: كلمتين أو مجموعتين أو جملتين كاملتين. أهمها `entweder … oder` للتخيير، و`sowohl … als auch` و`nicht nur … sondern auch` للإضافة، و`weder … noch` لنفي الأمرين معًا، و`zwar … aber` للاستدراك، و`je … desto` أو `je … umso` للتناسب. وإذا ربطت جملتين كاملتين فإن `oder` و`aber` و`sondern` تقع في الموقع صفر، أما `entweder` فتقع في الموقع صفر أو الأول (`Entweder wir fahren heute, oder …` أو `Entweder fahren wir heute, oder …`)، وتتصرف `zwar` تصرّف الظرف (`Die Halle ist zwar klein, …` أو `Zwar ist die Halle klein, …`). وفي `je … desto` تكون جملة `je` تابعة فعلها في آخرها، وفي جزء `desto` يأتي الفعل مباشرة بعد صيغة التفضيل: `Je länger wir warten, desto voller wird es.`",
+        "لكل أداة شريك ثابت لا يُستبدل: مع `entweder` تأتي `oder`، ومع `nicht nur` تأتي `sondern auch`، ومع `weder` تأتي `noch`. و`weder … noch` منفية بذاتها، فإضافة `nicht` أو `kein` خطأ: `Ich habe weder Zeit noch Lust.` ويُبرز `nicht nur … sondern auch` الجزء الثاني أكثر من `sowohl … als auch`. وإذا ربط `sowohl … als auch` بين فاعلين جاء الفعل غالبًا بصيغة الجمع: `Sowohl Anna als auch Ben kommen.` أما `zwar … aber` فتربط جملتين رئيسيتين، ومعناها معنى الجملة التابعة بـ `obwohl`: `Obwohl die Halle klein ist, ist sie gut ausgestattet.` و`umso` بمعنى `desto` تمامًا."
       ],
-      "pitfall": "يربط الزوج هنا مصدرين ويطرح خيارين.",
+      "table": [
+        ["الزوج", "المعنى", "مثال"],
+        ["entweder … oder", "أحد الأمرين فقط", "entweder heute oder morgen"],
+        ["sowohl … als auch", "الأمران معًا", "sowohl günstig als auch flexibel"],
+        ["nicht nur … sondern auch", "الأمران مع إبراز الثاني", "nicht nur Kurse, sondern auch Turniere"],
+        ["weder … noch", "لا هذا ولا ذاك", "weder Zeit noch Lust"],
+        ["zwar … aber", "اعتراف ثم استدراك", "zwar klein, aber hell"],
+        ["je … desto / umso", "تناسب: كلّما … ازداد", "je früher, desto günstiger"]
+      ],
+      "pitfall": "جزءا الأداة متلازمان: مع `entweder` تأتي `oder` لا `sondern`. ولا تأتي `sondern` إلا بعد نفي مثل `nicht nur`.",
       "recall": [
-        "أيّ زوج يعبّر عن خيارين؟",
-        "`entweder … oder`"
+        "أكمل بمعنى «لا هذا ولا ذاك»: `Der Kurs ist ___ teuer ___ zu lang.`",
+        "`weder … noch`: الدورة ليست غالية ولا طويلة جدًا."
       ],
-      "linkTitles": [
-        "الفهرس · telc"
-      ],
-      "translation": "يمكننا إما التنزّه سيرًا أو السباحة."
+      "linkTitles": ["الفهرس · telc"]
     }
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Wir können {{1}}.",
-      "blanks": [
-        [
-          "entweder wandern oder schwimmen"
-        ]
-      ],
-      "id": "b2-konnektoren-1",
-      "difficulty": 1,
+      "id": "b2-konnektoren-1", "type": "cloze", "difficulty": 1,
+      "text": "Am Samstag haben wir nur für eine Sache Zeit: Wir gehen {{1}} ins Kino {{2}} ins Theater.",
+      "blanks": [["entweder"], ["oder"]],
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Zwei Möglichkeiten anbieten.",
-          "explain": "Entweder … oder verbindet hier zwei Infinitive.",
-          "hints": [
-            "Zwei Möglichkeiten anbieten"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. اقترح خيارين.",
-          "explain": "يربط الزوج هنا مصدرين ويطرح خيارين.",
-          "hints": [
-            "اقترح خيارين"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Konnektorpaar: Nur eine der beiden Möglichkeiten ist machbar.", "explain": "`entweder … oder` nennt zwei Alternativen, von denen nur eine gilt: entweder Kino oder Theater.", "hints": ["Es geht um eine Wahl zwischen zwei Dingen.", "Das erste Wort steht vor der ersten Möglichkeit, das zweite vor der zweiten."] },
+        "ar": { "prompt": "أكمل بأداة الربط المزدوجة: يمكن القيام بأمر واحد فقط من الأمرين.", "explain": "يطرح `entweder … oder` بديلين يصحّ أحدهما فقط: إما السينما وإما المسرح.", "hints": ["المطلوب اختيار بين أمرين.", "الكلمة الأولى تسبق الخيار الأول، والثانية تسبق الخيار الثاني."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Der Kurs ist {{1}}.",
-      "blanks": [
-        [
-          "sowohl günstig als auch flexibel"
-        ]
-      ],
-      "id": "b2-konnektoren-2",
-      "difficulty": 1,
+      "id": "b2-konnektoren-2", "type": "cloze", "difficulty": 1,
+      "text": "Die neue Wohnung ist {{1}} hell {{2}} auch ruhig.",
+      "blanks": [["sowohl"], ["als"]],
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Zwei Vorteile nennen.",
-          "explain": "Sowohl … als auch verbindet zwei gleichrangige Adjektive.",
-          "hints": [
-            "Zwei Vorteile nennen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. اذكر ميزتين.",
-          "explain": "يربط الزوج صفتين متساويتين في الوظيفة.",
-          "hints": [
-            "اذكر ميزتين"
-          ]
-        }
+        "de": { "prompt": "Ergänze je ein Wort: Beide Eigenschaften treffen gleichrangig zu.", "explain": "`sowohl … als auch` verbindet zwei gleichrangige Eigenschaften: hell und ruhig.", "hints": ["Pro Lücke genau ein Wort.", "Das zweite Wort steht direkt vor `auch`."] },
+        "ar": { "prompt": "أكمل بكلمة واحدة في كل فراغ: الصفتان صحيحتان معًا وبالدرجة نفسها.", "explain": "يربط `sowohl … als auch` بين صفتين متساويتين: مضيئة وهادئة.", "hints": ["كلمة واحدة فقط في كل فراغ.", "الكلمة الثانية تأتي مباشرة قبل `auch`."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Die Halle ist {{1}}.",
-      "blanks": [
-        [
-          "zwar klein, aber gut ausgestattet"
-        ]
-      ],
-      "id": "b2-konnektoren-3",
-      "difficulty": 1,
+      "id": "b2-konnektoren-3", "type": "cloze", "difficulty": 1,
+      "text": "Die Wohnung ist {{1}} klein, {{2}} sie liegt sehr zentral.",
+      "blanks": [["zwar"], ["aber"]],
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Eine Einschränkung formulieren.",
-          "explain": "Zwar räumt einen Punkt ein, aber führt den Gegengrund an.",
-          "hints": [
-            "Eine Einschränkung formulieren"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. اذكر تحفظًا ثم نقطة مقابلة.",
-          "explain": "تقرّ zwar بالنقطة الأولى، وتقدّم aber النقطة المقابلة.",
-          "hints": [
-            "اذكر تحفظًا ثم نقطة مقابلة"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Paar: Erst wird ein Nachteil eingeräumt, dann folgt ein Vorteil.", "explain": "`zwar` räumt den Nachteil ein (klein), `aber` nennt das Gegenargument (zentral).", "hints": ["Das erste Wort steht im Mittelfeld wie ein Adverb.", "Das zweite Wort steht auf Position 0 vor einem Hauptsatz."] },
+        "ar": { "prompt": "أكمل بالأداة المزدوجة: يُعترف أولًا بعيب ثم تُذكر ميزة.", "explain": "تعترف `zwar` بالعيب (صغيرة)، وتذكر `aber` الحجة المقابلة (مركزية).", "hints": ["الكلمة الأولى تقع وسط الجملة كالظرف.", "الكلمة الثانية في الموقع صفر قبل جملة رئيسية."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Der Eintritt ist {{1}}.",
-      "blanks": [
-        [
-          "weder teuer noch umständlich zu buchen"
-        ]
+      "id": "b2-konnektoren-4", "type": "mcq", "difficulty": 1,
+      "options": [
+        "Sowohl das Training als auch das Turnier finden statt.",
+        "Weder das Training noch das Turnier findet statt.",
+        "Entweder das Training oder das Turnier findet statt."
       ],
-      "id": "b2-konnektoren-4",
-      "difficulty": 2,
+      "answer": 1,
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Beide Punkte verneinen.",
-          "explain": "Weder … noch verneint beide Merkmale bereits allein.",
-          "hints": [
-            "Beide Punkte verneinen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. انفِ النقطتين.",
-          "explain": "ينفي هذا الزوج الصفتين دون نفي إضافي.",
-          "hints": [
-            "انفِ النقطتين"
-          ]
-        }
+        "de": { "prompt": "Welche Aussage bedeutet, dass beide Termine ausfallen?", "explain": "`weder … noch` verneint beide Termine. `sowohl … als auch` bedeutet, dass beide stattfinden, `entweder … oder`, dass einer stattfindet.", "hints": ["Gesucht ist eine doppelte Verneinung."] },
+        "ar": { "prompt": "أيّ جملة تعني أن الموعدين كليهما أُلغيا؟", "explain": "ينفي `weder … noch` الموعدين معًا. أما `sowohl … als auch` فيعني أن الاثنين سيُقامان، و`entweder … oder` أن أحدهما سيُقام.", "hints": ["المطلوب نفي الأمرين معًا."] }
       }
     },
     {
-      "type": "cloze",
+      "id": "b2-konnektoren-5", "type": "cloze", "difficulty": 2,
       "text": "Der Verein bietet nicht nur Kurse an, {{1}} organisiert auch Turniere.",
-      "blanks": [
-        [
-          "sondern"
-        ]
-      ],
-      "id": "b2-konnektoren-5",
-      "difficulty": 2,
+      "blanks": [["sondern"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Nach nicht nur folgt hier sondern … auch.",
-          "hints": [
-            "Ergänzung eines zweiten Angebots"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يقابل nicht nur التركيب sondern … auch.",
-          "hints": [
-            "إضافة عرض ثانٍ"
-          ]
-        }
+        "de": { "prompt": "Ergänze das fehlende Wort des Konnektorpaars.", "explain": "Zu `nicht nur` gehört `sondern auch`. `sondern` steht auf Position 0, danach folgt das Verb `organisiert`.", "hints": ["Der erste Teil enthält eine Verneinung.", "Nach dem Komma kommt ein zweites Angebot dazu."] },
+        "ar": { "prompt": "أكمل الكلمة الناقصة من أداة الربط المزدوجة.", "explain": "مع `nicht nur` يأتي `sondern auch`. وتقع `sondern` في الموقع صفر ثم يأتي الفعل `organisiert`.", "hints": ["الجزء الأول فيه نفي.", "بعد الفاصلة يُضاف عرض ثانٍ."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "{{1}} häufiger wir üben, desto leichter fällt uns die Bewegung.",
-      "blanks": [
-        [
-          "Je"
-        ]
-      ],
-      "id": "b2-konnektoren-6",
-      "difficulty": 2,
+      "id": "b2-konnektoren-6", "type": "cloze", "difficulty": 2,
+      "text": "{{1}} häufiger wir üben, {{2}} leichter fällt uns die Bewegung.",
+      "blanks": [["Je"], ["desto", "umso"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Je leitet den Vergleich mit dem Verb am Ende ein.",
-          "hints": [
-            "Zwei Größen verändern sich gemeinsam"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تفتتح Je جملة المقارنة التابعة ويأتي الفعل في آخرها.",
-          "hints": [
-            "يتغيّر عاملان معًا"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Paar: Zwei Dinge verändern sich gemeinsam.", "explain": "`je` leitet den Nebensatz mit dem Verb am Ende ein (`üben`). Im zweiten Teil steht `desto` oder `umso` mit Komparativ, danach direkt das Verb `fällt`.", "hints": ["Beide Lücken stehen vor einem Komparativ.", "Der erste Satz ist ein Nebensatz."] },
+        "ar": { "prompt": "أكمل الزوج: أمران يتغيّران معًا.", "explain": "تفتتح `je` الجملة التابعة وفعلها `üben` في آخرها، وفي الجزء الثاني تأتي `desto` أو `umso` مع صيغة التفضيل ثم الفعل `fällt` مباشرة.", "hints": ["كل فراغ يسبق صيغة تفضيل.", "الجملة الأولى جملة تابعة."] }
       }
     },
     {
-      "type": "mcq",
+      "id": "b2-konnektoren-7", "type": "mcq", "difficulty": 2,
       "options": [
         "Der Raum ist nicht nur hell, sondern auch ruhig.",
         "Der Raum ist nicht nur hell, oder auch ruhig.",
         "Der Raum ist nicht nur hell, noch auch ruhig."
       ],
       "answer": 0,
-      "id": "b2-konnektoren-7",
-      "difficulty": 2,
       "i18n": {
-        "de": {
-          "prompt": "Welche Fortsetzung ergänzt einen zweiten Vorteil?",
-          "explain": "Nicht nur … sondern auch zählt zwei Vorteile auf.",
-          "hints": [
-            "Der erste Vorteil bleibt gültig."
-          ]
-        },
-        "ar": {
-          "prompt": "أيّ تتمة تضيف ميزة ثانية؟",
-          "explain": "يعدّد الزوج ميزتين.",
-          "hints": [
-            "تبقى الميزة الأولى قائمة."
-          ]
-        }
+        "de": { "prompt": "Welcher Satz nennt richtig einen zweiten Vorteil?", "explain": "Zu `nicht nur` gehört `sondern auch`. `oder` gehört zu `entweder`, `noch` zu `weder`.", "hints": ["Nach einer Verneinung folgt ein bestimmtes Wort."] },
+        "ar": { "prompt": "أيّ جملة تضيف ميزة ثانية بشكل صحيح؟", "explain": "مع `nicht nur` يأتي `sondern auch`. أما `oder` فشريكها `entweder`، و`noch` شريكها `weder`.", "hints": ["بعد النفي تأتي كلمة محددة."] }
       }
     },
     {
-      "type": "mcq",
+      "id": "b2-konnektoren-8", "type": "order", "difficulty": 2,
+      "items": ["Je", "mehr", "du", "liest,", "desto", "größer", "wird", "dein Wortschatz."],
+      "i18n": {
+        "de": { "prompt": "Ordne den Satz.", "explain": "Im je-Satz steht das Verb `liest` am Ende. Im desto-Teil folgt das Verb `wird` direkt auf `desto größer`, dann das Subjekt.", "hints": ["Beginne mit `Je mehr`.", "Nach `desto` + Komparativ kommt sofort das Verb."] },
+        "ar": { "prompt": "رتّب الجملة.", "explain": "في جملة `je` يأتي الفعل `liest` في الآخر، وفي جزء `desto` يأتي الفعل `wird` مباشرة بعد `desto größer` ثم الفاعل.", "hints": ["ابدأ بـ `Je mehr`.", "بعد `desto` وصيغة التفضيل يأتي الفعل فورًا."] }
+      }
+    },
+    {
+      "id": "b2-konnektoren-9", "type": "mcq", "difficulty": 3,
       "options": [
-        "Sowohl das Training als auch das Turnier findet statt.",
-        "Weder das Training noch das Turnier findet statt.",
-        "Entweder das Training oder das Turnier findet statt."
+        "desto sicherer fühle ich mich.",
+        "desto sicherer ich fühle mich.",
+        "desto ich fühle mich sicherer."
       ],
-      "answer": 1,
-      "id": "b2-konnektoren-8",
-      "difficulty": 3,
+      "answer": 0,
       "i18n": {
-        "de": {
-          "prompt": "Welche Aussage drückt aus, dass beide Termine ausfallen?",
-          "explain": "Weder … noch verneint beide Termine.",
-          "hints": [
-            "Beide Termine sollen verneint werden."
-          ]
-        },
-        "ar": {
-          "prompt": "أيّ قول يعني أن الموعدين أُلغيا؟",
-          "explain": "ينفي الزوج وقوع الموعدين.",
-          "hints": [
-            "انفِ الموعدين."
-          ]
-        }
+        "de": { "prompt": "Welche Fortsetzung ist richtig? `Je öfter ich Deutsch spreche, …`", "explain": "`desto` + Komparativ besetzt Position 1, danach steht das Verb `fühle`, dann das Subjekt `ich`.", "hints": ["Der desto-Teil ist ein Hauptsatz mit dem Verb auf Position 2.", "Der Komparativ bleibt direkt bei `desto`."] },
+        "ar": { "prompt": "أيّ تتمة صحيحة؟ `Je öfter ich Deutsch spreche, …`", "explain": "تحتل `desto` مع صيغة التفضيل الموقع الأول، ثم يأتي الفعل `fühle` ثم الفاعل `ich`.", "hints": ["جزء `desto` جملة رئيسية فعلها في الموقع الثاني.", "تبقى صيغة التفضيل ملاصقة لـ `desto`."] }
       }
     },
     {
-      "type": "text",
-      "answer": "Die Halle ist zwar teuer, aber zentral gelegen.",
-      "id": "b2-konnektoren-9",
-      "difficulty": 3,
+      "id": "b2-konnektoren-10", "type": "mcq", "difficulty": 3,
+      "options": [
+        "Ich habe weder Zeit noch Lust.",
+        "Ich habe weder keine Zeit noch keine Lust.",
+        "Ich habe nicht weder Zeit noch Lust."
+      ],
+      "answer": 0,
       "i18n": {
-        "de": {
-          "prompt": "Verbinde die Vor- und Nachteile: Die Halle kostet viel. Sie liegt zentral.",
-          "explain": "Zwar nennt den Nachteil und aber den Vorteil.",
-          "hints": [
-            "Räume den Nachteil zuerst ein."
-          ]
-        },
-        "ar": {
-          "prompt": "اربط الميزة والعيب: القاعة غالية وموقعها مركزي.",
-          "explain": "تذكر zwar العيب، وتذكر aber الميزة.",
-          "hints": [
-            "اقبل بالعيب أولًا."
-          ]
-        }
+        "de": { "prompt": "Welcher Satz ist korrekt?", "explain": "`weder … noch` verneint schon selbst. Ein zusätzliches `kein` oder `nicht` macht den Satz falsch.", "hints": ["Wie viele Verneinungen braucht der Satz?"] },
+        "ar": { "prompt": "أيّ جملة صحيحة؟", "explain": "`weder … noch` منفية بذاتها، وإضافة `kein` أو `nicht` تجعل الجملة خاطئة.", "hints": ["كم أداة نفي تحتاج الجملة؟"] }
+      }
+    },
+    {
+      "id": "b2-konnektoren-11", "type": "text", "difficulty": 3,
+      "context": "Die Halle kostet viel. Sie liegt zentral.",
+      "answer": "Die Halle kostet zwar viel, aber sie liegt zentral.",
+      "i18n": {
+        "de": { "prompt": "Verbinde die zwei Sätze mit `zwar … aber`. Beginne mit `Die Halle kostet`.", "explain": "`zwar` steht nach dem Verb im ersten Hauptsatz und räumt den Nachteil ein. `aber` leitet den zweiten Hauptsatz mit dem Vorteil ein.", "hints": ["Der Nachteil kommt zuerst.", "`aber` steht auf Position 0, danach Subjekt und Verb."] },
+        "ar": { "prompt": "اربط الجملتين بـ `zwar … aber` وابدأ بـ `Die Halle kostet`.", "explain": "تأتي `zwar` بعد الفعل في الجملة الرئيسية الأولى وتعترف بالعيب، ثم تفتتح `aber` الجملة الثانية التي تذكر الميزة.", "hints": ["العيب يأتي أولًا.", "تقع `aber` في الموقع صفر ثم يأتي الفاعل والفعل."] }
+      }
+    },
+    {
+      "id": "b2-konnektoren-12", "type": "text", "difficulty": 3,
+      "context": "Man trainiert regelmäßig. Man wird fitter.",
+      "answer": "Je regelmäßiger man trainiert, desto fitter wird man.",
+      "i18n": {
+        "de": { "prompt": "Verbinde die zwei Sätze mit `je … desto`. Beginne mit `Je regelmäßiger`.", "explain": "Im je-Satz steht `trainiert` am Ende. Im desto-Teil folgt `wird` direkt auf `desto fitter`, das Subjekt `man` kommt danach.", "hints": ["Der erste Teil ist ein Nebensatz.", "Im zweiten Teil steht das Verb vor dem Subjekt."] },
+        "ar": { "prompt": "اربط الجملتين بـ `je … desto` وابدأ بـ `Je regelmäßiger`.", "explain": "في جملة `je` يأتي `trainiert` في الآخر، وفي جزء `desto` يأتي `wird` مباشرة بعد `desto fitter` ثم الفاعل `man`.", "hints": ["الجزء الأول جملة تابعة.", "في الجزء الثاني يسبق الفعلُ الفاعلَ."] }
       }
     }
   ]

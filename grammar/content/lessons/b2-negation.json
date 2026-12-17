@@ -72,7 +72,8 @@
   "stepExamples": [
     "Für den Kurs braucht man keine Vorkenntnisse.",
     "Ich habe die Datei nicht heruntergeladen.",
-    "Der Kurs beginnt nicht im Mai, sondern im Juni."
+    "Der Kurs beginnt nicht im Mai, sondern im Juni.",
+    "Sie arbeitet nicht mehr in der Schulverwaltung."
   ],
   "pitfallPair": "Für den Kurs braucht man nicht Vorkenntnisse. → Für den Kurs braucht man keine Vorkenntnisse.",
   "links": [
@@ -81,25 +82,57 @@
   "i18n": {
     "de": {
       "title": "Negation und Geltungsbereich",
-      "lead": "Verneine Nomen oder gezielt einzelne Angaben und erkenne den Bedeutungsunterschied.",
+      "lead": "Nomen mit `ein` oder ohne Artikel verneinst du mit `kein`, alles andere mit `nicht`. Die Position von `nicht` entscheidet, ob der ganze Satz oder nur ein Teil verneint wird.",
       "steps": [
         {
-          "text": "Nomen ohne Artikel verneinen",
-          "why": "Keine verneint ein artikelloses Nomen im Plural."
+          "text": "Nomen ohne Artikel oder mit ein: kein",
+          "why": "`keine Vorkenntnisse` verneint ein Nomen ohne Artikel. `kein` wird wie `ein` dekliniert und hat im Plural die Endung `-e`."
         },
         {
-          "text": "Vorgang verneinen",
-          "why": "Bei dieser Verbklammer steht nicht vor dem Partizip."
+          "text": "Ganzen Satz verneinen: nicht vor dem zweiten Verbteil",
+          "why": "`nicht` verneint hier die ganze Handlung. Es steht möglichst weit hinten, aber vor dem zweiten Teil der Verbklammer: `nicht heruntergeladen`."
         },
         {
-          "text": "Zeitangabe gezielt korrigieren",
-          "why": "Nicht steht direkt vor dem kontrastierten Ausdruck im Mai."
+          "text": "Einen Teil verneinen: nicht … sondern",
+          "why": "`nicht` steht direkt vor dem Ausdruck, den es verneint: `nicht im Mai`. Mit `sondern` folgt die richtige Information."
+        },
+        {
+          "text": "Zeitliche Negation: nicht mehr und noch nicht",
+          "why": "`nicht mehr` heißt: Früher war es so, jetzt nicht. Das Gegenstück ist `noch nicht` (bis jetzt nicht). Bei Nomen sagst du `kein … mehr` und `noch kein`."
         }
       ],
       "explain": [
-        "Nicht alle bedeutet, dass mindestens eine Person den Test nicht bestanden hat."
+        "Mit `kein` verneinst du Nomen mit unbestimmtem Artikel oder ohne Artikel: `ein Termin → kein Termin`, `Zeit → keine Zeit`. `kein` hat die Endungen von `ein`, im Plural die von `die`: `keine Vorkenntnisse`, `mit keinen Problemen`. Alles andere verneinst du mit `nicht`: Verben, Adjektive, Nomen mit bestimmtem Artikel oder Possessivartikel (`nicht den Bus`, `nicht mein Problem`) und Namen. Bei der Satznegation steht `nicht` nach den Objekten und den meisten Zeitangaben, aber vor dem zweiten Verbteil, vor Präpositionalergänzungen (`nicht auf den Bus`), vor Prädikativen (`nicht krank`) und vor Richtungsangaben (`nicht nach Hause`).",
+        "Bei der Teilnegation steht `nicht` direkt vor dem Satzglied, das du verneinst, oft mit einer Korrektur durch `sondern`: `nicht ich, sondern meine Kollegin`. Die Position verändert die Bedeutung: `Nicht alle haben bestanden` heißt, dass einige bestanden haben und andere nicht. Weitere Negationswörter sind `nichts`, `niemand`, `nie`, `nirgends` und `weder … noch`. Im Standarddeutschen steht nur ein Negationswort pro Aussage: `Ich habe niemanden gesehen`, nicht `Ich habe nicht niemanden gesehen`. Achte auch auf die Paare `schon – noch nicht`, `noch – nicht mehr` und `noch kein – kein … mehr`."
       ],
-      "pitfall": "Keine verneint ein artikelloses Nomen im Plural.",
+      "table": [
+        [
+          "Was wird verneint?",
+          "Negation",
+          "Beispiel"
+        ],
+        [
+          "Nomen mit ein oder ohne Artikel",
+          "kein",
+          "Ich habe keine Zeit."
+        ],
+        [
+          "ganzer Satz",
+          "nicht vor dem zweiten Verbteil",
+          "Ich habe ihn nicht gesehen."
+        ],
+        [
+          "einzelnes Satzglied",
+          "nicht … sondern",
+          "nicht heute, sondern morgen"
+        ],
+        [
+          "Zeit",
+          "noch nicht / nicht mehr",
+          "Er ist noch nicht da."
+        ]
+      ],
+      "pitfall": "Ein Nomen ohne Artikel oder mit `ein` verneinst du nicht mit `nicht`, sondern mit `kein`: `keine Vorkenntnisse`.",
       "recall": [
         "Womit verneinst du ein Nomen mit unbestimmtem Artikel?",
         "`kein`"
@@ -110,25 +143,57 @@
     },
     "ar": {
       "title": "النفي ونطاقه",
-      "lead": "انفِ الأسماء أو أجزاء محدّدة من الجملة وميّز أثر ذلك على المعنى.",
+      "lead": "يُنفى الاسم المسبوق بـ `ein` أو الخالي من الأداة بـ `kein`، وكل ما عداه بـ `nicht`. ويحدّد موقع `nicht` هل يُنفى معنى الجملة كلها أم جزء منها فقط.",
       "steps": [
         {
-          "text": "انفِ اسمًا بلا أداة",
-          "why": "تنفي keine اسمًا جمعًا بلا أداة."
+          "text": "اسم بلا أداة أو مع ein: kein",
+          "why": "تنفي `keine Vorkenntnisse` اسمًا بلا أداة. وتُصرّف `kein` مثل `ein`، وتأخذ في الجمع النهاية `-e`."
         },
         {
-          "text": "انفِ العمل",
-          "why": "تأتي nicht قبل Partizip في هذا القوس الفعلي."
+          "text": "نفي الجملة كلها: nicht قبل الجزء الثاني من الفعل",
+          "why": "تنفي `nicht` هنا الفعل كله، وتأتي في أبعد موقع ممكن لكن قبل الجزء الثاني من القوس الفعلي: `nicht heruntergeladen`."
         },
         {
-          "text": "صحّح ظرف الزمن تحديدًا",
-          "why": "تسبق nicht التعبير im Mai مباشرةً."
+          "text": "نفي جزء من الجملة: nicht … sondern",
+          "why": "تأتي `nicht` مباشرة قبل العبارة التي تنفيها: `nicht im Mai`. ثم تأتي المعلومة الصحيحة بعد `sondern`."
+        },
+        {
+          "text": "النفي الزمني: nicht mehr و noch nicht",
+          "why": "`nicht mehr` تعني: كان الأمر كذلك سابقًا ولم يعد الآن. وعكسها `noch nicht` أي «لم … بعد». ومع الأسماء نقول `kein … mehr` و`noch kein`."
         }
       ],
       "explain": [
-        "يعني nicht alle أن شخصًا واحدًا على الأقل لم ينجح."
+        "تنفي `kein` الاسم المسبوق بأداة النكرة أو الخالي من الأداة: `ein Termin → kein Termin` و`Zeit → keine Zeit`. وتأخذ `kein` نهايات `ein`، وفي الجمع نهايات `die`: `keine Vorkenntnisse` و`mit keinen Problemen`. وكل ما عدا ذلك يُنفى بـ `nicht`: الأفعال والصفات والأسماء المعرّفة أو المسبوقة بضمير ملكية (`nicht den Bus` و`nicht mein Problem`) وأسماء الأعلام. وفي نفي الجملة تأتي `nicht` بعد المفعولات وأغلب ظروف الزمان، لكن قبل الجزء الثاني من الفعل، وقبل المتمّم بحرف جر (`nicht auf den Bus`)، وقبل الخبر (`nicht krank`)، وقبل ظرف الاتجاه (`nicht nach Hause`).",
+        "في نفي الجزء تأتي `nicht` مباشرة قبل العنصر المنفي، وغالبًا مع تصحيح بـ `sondern`: `nicht ich, sondern meine Kollegin`. ويغيّر الموقعُ المعنى: `Nicht alle haben bestanden` تعني أن بعضهم نجح وبعضهم لم ينجح. ومن أدوات النفي الأخرى `nichts` و`niemand` و`nie` و`nirgends` و`weder … noch`. وفي الألمانية الفصحى تكفي أداة نفي واحدة في الجملة: `Ich habe niemanden gesehen`، لا `Ich habe nicht niemanden gesehen`. وانتبه إلى الأزواج `schon – noch nicht` و`noch – nicht mehr` و`noch kein – kein … mehr`."
       ],
-      "pitfall": "تنفي keine اسمًا جمعًا بلا أداة.",
+      "table": [
+        [
+          "ما المنفي؟",
+          "أداة النفي",
+          "مثال"
+        ],
+        [
+          "اسم مع ein أو بلا أداة",
+          "kein",
+          "Ich habe keine Zeit."
+        ],
+        [
+          "الجملة كلها",
+          "nicht قبل الجزء الثاني من الفعل",
+          "Ich habe ihn nicht gesehen."
+        ],
+        [
+          "عنصر واحد من الجملة",
+          "nicht … sondern",
+          "nicht heute, sondern morgen"
+        ],
+        [
+          "الزمن",
+          "noch nicht / nicht mehr",
+          "Er ist noch nicht da."
+        ]
+      ],
+      "pitfall": "الاسم الخالي من الأداة أو المسبوق بـ `ein` لا يُنفى بـ `nicht` بل بـ `kein`: `keine Vorkenntnisse`.",
       "recall": [
         "بماذا تنفي اسمًا مسبوقًا بأداة تنكير؟",
         "`kein`"
@@ -141,239 +206,329 @@
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Für den Kurs braucht man {{1}}.",
-      "blanks": [
-        [
-          "keine Vorkenntnisse"
-        ]
-      ],
       "id": "b2-negation-1",
+      "type": "cloze",
       "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Nomen ohne Artikel verneinen.",
-          "explain": "Keine verneint ein artikelloses Nomen im Plural.",
-          "hints": [
-            "Nomen ohne Artikel verneinen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. انفِ اسمًا بلا أداة.",
-          "explain": "تنفي keine اسمًا جمعًا بلا أداة.",
-          "hints": [
-            "انفِ اسمًا بلا أداة"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Ich habe die Datei {{1}}.",
-      "blanks": [
-        [
-          "nicht heruntergeladen"
-        ]
-      ],
-      "id": "b2-negation-2",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Vorgang verneinen.",
-          "explain": "Bei dieser Verbklammer steht nicht vor dem Partizip.",
-          "hints": [
-            "Vorgang verneinen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. انفِ العمل.",
-          "explain": "تأتي nicht قبل Partizip في هذا القوس الفعلي.",
-          "hints": [
-            "انفِ العمل"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Der Kurs beginnt {{1}}.",
-      "blanks": [
-        [
-          "nicht im Mai, sondern im Juni"
-        ]
-      ],
-      "id": "b2-negation-3",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Zeitangabe gezielt korrigieren.",
-          "explain": "Nicht steht direkt vor dem kontrastierten Ausdruck im Mai.",
-          "hints": [
-            "Zeitangabe gezielt korrigieren"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. صحّح ظرف الزمن تحديدًا.",
-          "explain": "تسبق nicht التعبير im Mai مباشرةً.",
-          "hints": [
-            "صحّح ظرف الزمن تحديدًا"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "{{1}} Teilnehmenden haben den Test bestanden.",
-      "blanks": [
-        [
-          "Nicht alle"
-        ]
-      ],
-      "id": "b2-negation-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Aussage einschränken.",
-          "explain": "Nicht alle bedeutet, dass mindestens eine Person den Test nicht bestanden hat.",
-          "hints": [
-            "Aussage einschränken"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. قيّد القول.",
-          "explain": "يعني nicht alle أن شخصًا واحدًا على الأقل لم ينجح.",
-          "hints": [
-            "قيّد القول"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
       "text": "Wir haben {{1}} passende Lösung gefunden.",
       "blanks": [
         [
           "keine"
         ]
       ],
-      "id": "b2-negation-5",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Eine passende Lösung wird mit keine passende Lösung verneint.",
+          "prompt": "Verneine den Satz. Ergänze das passende Negationswort.",
+          "explain": "`eine passende Lösung` hat einen unbestimmten Artikel, deshalb verneinst du mit `kein`: `keine passende Lösung` (Akkusativ feminin).",
           "hints": [
-            "Feminines Nomen im Akkusativ"
+            "Vor dem Nomen stünde sonst `eine`."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تُنْفى eine passende Lösung بصيغة keine passende Lösung.",
+          "prompt": "انفِ الجملة بإكمال أداة النفي المناسبة.",
+          "explain": "`eine passende Lösung` مسبوقة بأداة النكرة، فننفيها بـ `kein`: `keine passende Lösung` (أكوزاتيف مؤنث).",
           "hints": [
-            "اسم مؤنث في الأكوزاتيف"
+            "لولا النفي لجاءت `eine` قبل الاسم."
           ]
         }
       }
     },
     {
+      "id": "b2-negation-2",
       "type": "cloze",
+      "difficulty": 1,
       "text": "Wir treffen uns {{1}} am Eingang, sondern vor der Bibliothek.",
       "blanks": [
         [
           "nicht"
         ]
       ],
-      "id": "b2-negation-6",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Nicht verneint gezielt die Ortsangabe am Eingang.",
+          "prompt": "Ergänze das Negationswort.",
+          "explain": "`nicht` verneint gezielt die Ortsangabe `am Eingang`. Mit `sondern` folgt der richtige Ort.",
           "hints": [
             "Der Treffpunkt wird korrigiert."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تنفي nicht تحديدًا ظرف المكان am Eingang.",
+          "prompt": "أكمل بأداة النفي.",
+          "explain": "تنفي `nicht` تحديدًا ظرف المكان `am Eingang`، ثم يأتي المكان الصحيح بعد `sondern`.",
           "hints": [
-            "يُصحَّح مكان اللقاء."
+            "يُصحَّح مكان اللقاء."
           ]
         }
       }
     },
     {
+      "id": "b2-negation-3",
       "type": "mcq",
+      "difficulty": 1,
       "options": [
-        "Nicht alle haben bestanden.",
-        "Niemand hat bestanden.",
-        "Alle haben bestanden."
+        "Ich habe heute keine Zeit.",
+        "Ich habe heute nicht Zeit.",
+        "Ich habe heute nicht keine Zeit."
       ],
       "answer": 0,
-      "id": "b2-negation-7",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Welche Aussage lässt offen, ob jemand bestanden hat?",
-          "explain": "Nicht alle widerlegt nur, dass alle bestanden haben.",
+          "prompt": "Welcher Satz ist richtig?",
+          "explain": "`Zeit` steht ohne Artikel, also `keine Zeit`. `nicht Zeit` ist falsch, und zwei Negationswörter verneinen im Standarddeutschen nicht doppelt.",
           "hints": [
-            "Achte darauf, ob alle oder niemand gemeint ist."
+            "Hat `Zeit` hier einen Artikel?"
           ]
         },
         "ar": {
-          "prompt": "أيّ قول يترك احتمال نجاح بعض المشاركين مفتوحًا؟",
-          "explain": "تنفي nicht alle أن الجميع نجحوا فقط.",
+          "prompt": "أيّ جملة صحيحة؟",
+          "explain": "`Zeit` بلا أداة، فنقول `keine Zeit`. أما `nicht Zeit` فخطأ، ولا تُجمع أداتا نفي في الألمانية الفصحى.",
           "hints": [
-            "انتبه إلى الفرق بين الجميع ولا أحد."
+            "هل يسبق `Zeit` هنا أداة؟"
           ]
         }
       }
     },
     {
+      "id": "b2-negation-4",
       "type": "cloze",
+      "difficulty": 1,
       "text": "Die Aufgabe ist noch {{1}} gelöst.",
       "blanks": [
         [
           "nicht"
         ]
       ],
-      "id": "b2-negation-8",
-      "difficulty": 3,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Noch nicht heißt, dass die Lösung bisher aussteht.",
+          "prompt": "Ergänze das Negationswort. Die Lösung fehlt bis jetzt.",
+          "explain": "`noch nicht` heißt, dass die Lösung bis jetzt aussteht. `nicht` steht vor dem Partizip `gelöst`.",
           "hints": [
-            "Eine Handlung steht noch aus."
+            "Was wird verneint: ein Nomen oder die Handlung?"
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يعني noch nicht أن الحل لم يتحقق حتى الآن.",
+          "prompt": "أكمل بأداة النفي. لم يُعثر على الحل حتى الآن.",
+          "explain": "`noch nicht` تعني أن الحل لم يتحقق بعد، وتأتي `nicht` قبل `Partizip` أي `gelöst`.",
           "hints": [
-            "عمل لم يتم حتى الآن"
+            "ما المنفي: اسم أم الفعل نفسه؟"
           ]
         }
       }
     },
     {
-      "type": "text",
-      "answer": "Wir lernen nicht in der Bibliothek, sondern im Café.",
-      "id": "b2-negation-9",
-      "difficulty": 3,
+      "id": "b2-negation-5",
+      "type": "cloze",
+      "difficulty": 2,
+      "text": "Früher hat er geraucht, aber jetzt raucht er {{1}}.",
+      "blanks": [
+        [
+          "nicht mehr"
+        ]
+      ],
       "i18n": {
         "de": {
-          "prompt": "Korrigiere ausdrücklich den Ort: Wir lernen in der Bibliothek. Der richtige Ort ist das Café.",
-          "explain": "Nicht steht vor der falschen Ortsangabe.",
+          "prompt": "Ergänze die Negation mit zwei Wörtern: Er hat mit dem Rauchen aufgehört.",
+          "explain": "Etwas war früher so und ist jetzt vorbei: `nicht mehr`.",
           "hints": [
-            "Verwende einen Kontrast mit sondern."
+            "Früher ja, jetzt nein."
           ]
         },
         "ar": {
-          "prompt": "صحّح المكان: ندرس في المكتبة، والصحيح هو المقهى.",
-          "explain": "تسبق nicht عبارة المكان غير الصحيحة مباشرة.",
+          "prompt": "أكمل النفي بكلمتين: لقد توقّف عن التدخين.",
+          "explain": "كان الأمر كذلك سابقًا وانتهى الآن: `nicht mehr`.",
           "hints": [
-            "استعمل تركيب مقابلة بـ sondern."
+            "سابقًا نعم، والآن لا."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-negation-6",
+      "type": "mcq",
+      "difficulty": 2,
+      "options": [
+        "Nicht alle haben bestanden.",
+        "Niemand hat bestanden.",
+        "Alle haben bestanden."
+      ],
+      "answer": 0,
+      "i18n": {
+        "de": {
+          "prompt": "Einige haben die Prüfung bestanden, andere nicht. Welcher Satz passt?",
+          "explain": "`Nicht alle` verneint nur `alle`: Es gibt Personen, die bestanden haben, und andere, die nicht bestanden haben. `Niemand` hieße: keine einzige Person.",
+          "hints": [
+            "Was genau wird verneint: der ganze Satz oder nur `alle`?"
+          ]
+        },
+        "ar": {
+          "prompt": "نجح بعضهم في الامتحان ولم ينجح آخرون. أيّ جملة تناسب؟",
+          "explain": "تنفي `Nicht alle` كلمة `alle` فقط: بعضهم نجح وبعضهم لم ينجح. أما `Niemand` فتعني: لم ينجح أحد.",
+          "hints": [
+            "ما المنفي بالضبط: الجملة كلها أم `alle` فقط؟"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-negation-7",
+      "type": "order",
+      "difficulty": 2,
+      "items": [
+        "Leider",
+        "kann",
+        "ich",
+        "heute",
+        "nicht",
+        "zum Training",
+        "kommen."
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ordne den Satz. Die ganze Aussage wird verneint.",
+          "explain": "`nicht` steht nach der Zeitangabe `heute`, aber vor der Richtungsangabe `zum Training` und vor dem Infinitiv am Ende.",
+          "hints": [
+            "Eine Richtungsangabe steht nach `nicht`."
+          ]
+        },
+        "ar": {
+          "prompt": "رتّب الجملة. المنفي هو معنى الجملة كلها.",
+          "explain": "تأتي `nicht` بعد ظرف الزمان `heute`، لكن قبل ظرف الاتجاه `zum Training` وقبل المصدر في الآخر.",
+          "hints": [
+            "ظرف الاتجاه يأتي بعد `nicht`."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-negation-8",
+      "type": "text",
+      "difficulty": 2,
+      "answer": "Wir brauchen keinen neuen Drucker.",
+      "i18n": {
+        "de": {
+          "prompt": "Verneine den Satz mit `kein`: `Wir brauchen einen neuen Drucker.`",
+          "explain": "`einen neuen Drucker` wird zu `keinen neuen Drucker`. `kein` übernimmt die Endung von `einen` (Akkusativ maskulin).",
+          "hints": [
+            "Die Endung von `einen` bleibt."
+          ]
+        },
+        "ar": {
+          "prompt": "انفِ الجملة بـ `kein`: `Wir brauchen einen neuen Drucker.`",
+          "explain": "تصبح `einen neuen Drucker` هكذا: `keinen neuen Drucker`، فتأخذ `kein` نهاية `einen` (أكوزاتيف مذكر).",
+          "hints": [
+            "تبقى نهاية `einen` كما هي."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-negation-9",
+      "type": "cloze",
+      "difficulty": 3,
+      "text": "Ich habe auf der Party {{1}} gekannt und {{2}} gegessen.",
+      "blanks": [
+        [
+          "niemanden",
+          "niemand"
+        ],
+        [
+          "nichts"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze `niemand` (keine Person) und `nichts` (keine Sache) in der richtigen Form.",
+          "explain": "`niemanden` ist der Akkusativ von `niemand` (Objekt von `kennen`). `nichts` verändert sich nicht. Ein zusätzliches `nicht` wäre falsch.",
+          "hints": [
+            "Die erste Lücke ist ein Akkusativobjekt.",
+            "Nur ein Negationswort pro Aussage."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل بـ `niemand` (لا أحد) و`nichts` (لا شيء) بالصيغة الصحيحة.",
+          "explain": "`niemanden` هي صيغة الأكوزاتيف من `niemand` (مفعول به للفعل `kennen`)، أما `nichts` فلا تتغيّر. وإضافة `nicht` معها خطأ.",
+          "hints": [
+            "الفراغ الأول مفعول به في الأكوزاتيف.",
+            "أداة نفي واحدة تكفي."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-negation-10",
+      "type": "mcq",
+      "difficulty": 3,
+      "options": [
+        "Er hat mir das Buch nicht zurückgegeben.",
+        "Er hat mir nicht das Buch zurückgegeben.",
+        "Er hat nicht mir das Buch zurückgegeben."
+      ],
+      "answer": 0,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz verneint die ganze Handlung, ohne einen Kontrast mit `sondern`?",
+          "explain": "Bei der Satznegation steht `nicht` nach den Objekten und vor dem Partizip. `nicht das Buch` und `nicht mir` verneinen nur ein Satzglied und verlangen eine Fortsetzung mit `sondern`.",
+          "hints": [
+            "Wo steht `nicht` bei der Satznegation im Verhältnis zu den Objekten?"
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة تنفي الفعل كله، دون مقابلة بـ `sondern`؟",
+          "explain": "في نفي الجملة تأتي `nicht` بعد المفعولات وقبل `Partizip`. أما `nicht das Buch` و`nicht mir` فتنفيان عنصرًا واحدًا وتتطلبان تكملة بـ `sondern`.",
+          "hints": [
+            "أين تأتي `nicht` في نفي الجملة بالنسبة إلى المفعولات؟"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-negation-11",
+      "type": "text",
+      "difficulty": 3,
+      "answer": "Wir lernen nicht in der Bibliothek, sondern im Café.",
+      "i18n": {
+        "de": {
+          "prompt": "Korrigiere den Ort mit `nicht … sondern`: `Wir lernen in der Bibliothek.` Der richtige Ort ist das Café.",
+          "explain": "`nicht` steht direkt vor der falschen Ortsangabe `in der Bibliothek`, nach `sondern` folgt der richtige Ort `im Café`.",
+          "hints": [
+            "Verneine nur die Ortsangabe."
+          ]
+        },
+        "ar": {
+          "prompt": "صحّح المكان بـ `nicht … sondern`: `Wir lernen in der Bibliothek.` والمكان الصحيح هو المقهى.",
+          "explain": "تسبق `nicht` مباشرة عبارة المكان الخاطئة `in der Bibliothek`، ثم يأتي المكان الصحيح `im Café` بعد `sondern`.",
+          "hints": [
+            "انفِ عبارة المكان وحدها."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-negation-12",
+      "type": "cloze",
+      "difficulty": 3,
+      "text": "Tut mir leid, ich habe {{1}} Geld {{2}}. Ich habe alles ausgegeben.",
+      "blanks": [
+        [
+          "kein"
+        ],
+        [
+          "mehr"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Negation: Vorher hatte ich Geld, jetzt nicht.",
+          "explain": "Bei Nomen heißt `nicht mehr` so: `kein … mehr`. `kein` steht vor `Geld`, `mehr` danach.",
+          "hints": [
+            "`Geld` ist ein Nomen ohne Artikel.",
+            "Die zweite Lücke drückt aus: nicht wie früher."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل النفي: كان معي مال من قبل، والآن لا.",
+          "explain": "مع الأسماء يصبح `nicht mehr` هكذا: `kein … mehr`. تأتي `kein` قبل `Geld` و`mehr` بعده.",
+          "hints": [
+            "`Geld` اسم بلا أداة.",
+            "الفراغ الثاني يعني: لم يعد كما كان."
           ]
         }
       }

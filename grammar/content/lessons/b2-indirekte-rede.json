@@ -72,232 +72,276 @@
   "stepExamples": [
     "Die Autorin sagt, die Figur sei erfunden.",
     "Der Zeuge erklärt, er habe nichts gesehen.",
-    "Die Sprecher sagen, sie hätten keine Unterlagen."
+    "Die Sprecher sagen, sie hätten keine Unterlagen.",
+    "Die Ministerin kündigt an, sie werde den Plan prüfen.",
+    "Er fragt, wann der Kurs beginne.",
+    "Die Ärztin sagt, er solle mehr schlafen."
   ],
-  "pitfallPair": "Die Autorin sagt, die Figur seien erfunden. → Die Autorin sagt, die Figur sei erfunden.",
+  "pitfallPair": "Die Sprecher sagen, sie haben keine Unterlagen. → Die Sprecher sagen, sie hätten keine Unterlagen.",
   "links": [
     "https://shop.telc.net/media/catalog/product/file/4/0/4009-bac-2501a_bib_1.pdf"
   ],
   "i18n": {
     "de": {
       "title": "Konjunktiv I in der indirekten Rede",
-      "lead": "Berichte Aussagen mit klarer Quellenzuordnung und nutze bei Formgleichheit eine Ersatzform.",
+      "lead": "Gib Aussagen, Fragen und Aufforderungen anderer mit dem Konjunktiv I wieder. So zeigst du, dass die Information von einer Quelle stammt. Wo der Konjunktiv I wie der Indikativ aussieht, nimmst du den Konjunktiv II.",
       "steps": [
         {
           "text": "Aussage einer Quelle zuordnen",
-          "why": "Sei ist die Konjunktiv-I-Form in der dritten Person Singular von sein."
+          "why": "`sei` ist der Konjunktiv I von `sein` in der 3. Person Singular. Er zeigt: Das sagt die Autorin, nicht der Berichtende."
         },
         {
           "text": "Vergangenheit wiedergeben",
-          "why": "Habe plus Partizip II gibt das frühere Sehen in indirekter Rede wieder."
+          "why": "Für jede Vergangenheit gibt es nur eine Form: `habe` oder `sei` + Partizip II. Aus „Ich sah nichts“ und „Ich habe nichts gesehen“ wird gleichermaßen `er habe nichts gesehen`."
         },
         {
-          "text": "Ersatzform bei haben im Plural",
-          "why": "Haben wäre gleich wie im Indikativ. Hätten macht die indirekte Rede sichtbar."
+          "text": "Ersatzform mit Konjunktiv II",
+          "why": "Der Konjunktiv I `sie haben` sieht aus wie der Indikativ. Darum nimmt man den Konjunktiv II `hätten`, damit die indirekte Rede erkennbar bleibt."
+        },
+        {
+          "text": "Zukunft wiedergeben",
+          "why": "Aus „Ich werde … prüfen“ wird `sie werde … prüfen`: Konjunktiv I von `werden` + Infinitiv."
+        },
+        {
+          "text": "Fragen wiedergeben",
+          "why": "W-Fragen behalten das Fragewort (`wann`), Ja/Nein-Fragen bekommen `ob`. Es entsteht ein Nebensatz, das Verb `beginne` steht am Ende."
+        },
+        {
+          "text": "Aufforderungen wiedergeben",
+          "why": "Ein Imperativ („Schlafen Sie mehr!“) wird mit `sollen` wiedergegeben: `er solle`. Eine höfliche Bitte gibt man mit `mögen` wieder: `er möge`."
         }
       ],
       "explain": [
-        "Abreisen bildet die Vergangenheit mit sein, im Konjunktiv I Plural seien."
+        "Der Konjunktiv I wird vom Infinitivstamm gebildet und hat die Endungen `-e, -est, -e, -en, -et, -en`: `er komme`, `sie habe`, `er wisse`, `sie könne`. Am wichtigsten ist die 3. Person Singular, denn dort unterscheidet er sich klar vom Indikativ (`er hat` → `er habe`). `sein` ist unregelmäßig: `ich sei`, `du sei(e)st`, `er sei`, `wir seien`, `ihr seiet`, `sie seien`. Für die Vergangenheit gibt es nur eine Form: `habe` oder `sei` + Partizip II, egal ob die direkte Rede im Präteritum, Perfekt oder Plusquamperfekt stand. Die Zukunft bildest du mit `werde` + Infinitiv, das Passiv mit `werde` + Partizip II.",
+        "Die indirekte Rede gibt wieder, was jemand gesagt hat, ohne dass der Berichtende die Aussage bestätigt. Sie ist typisch für Nachrichten, Berichte, Protokolle und wissenschaftliche Texte. Pronomen, Orts- und Zeitangaben passt du an die neue Situation an: „Ich komme morgen“ wird später zu `Er sagte, er komme am nächsten Tag`. Mit `dass` steht das Verb am Ende (`Er sagt, dass er krank sei`), ohne `dass` auf Position 2 (`Er sagt, er sei krank`). Im Gespräch benutzt man oft den Indikativ oder `würde`; in geschriebenen Texten und in Prüfungen erwartet man den Konjunktiv I.",
+        "Typische Prüfungsfallen: Erstens die Ersatzform. Sieht der Konjunktiv I aus wie der Indikativ (`sie haben`, `wir kommen`, `ich habe`), nimmst du den Konjunktiv II (`sie hätten`, `sie kämen`) oder `würde` + Infinitiv (`sie würden arbeiten`). Ist der Konjunktiv I eindeutig, bleibt er: `er habe`, nicht `er hätte`. Zweitens die Vergangenheit: Aus „Ich ging nach Hause“ wird `er sei nach Hause gegangen`, nicht `er ginge`, denn `ginge` ist Gegenwart. Drittens Fragen und Aufforderungen: Ja/Nein-Fragen leitest du mit `ob` ein, W-Fragen mit dem Fragewort, das Verb steht am Ende (`Sie fragt, ob der Zug pünktlich sei`). Imperative gibst du mit `sollen` wieder (`Er sagt, ich solle warten`), höfliche Bitten mit `mögen` (`Sie bittet, man möge leise sein`)."
       ],
-      "pitfall": "Sei ist die Konjunktiv-I-Form in der dritten Person Singular von sein.",
+      "pitfall": "Sieht der Konjunktiv I aus wie der Indikativ (`sie haben`), ist die Rede nicht als indirekt erkennbar. Nimm dann den Konjunktiv II: `sie hätten`.",
       "recall": [
-        "Wie lautet Konjunktiv I von sie ist?",
-        "`sie sei`"
+        "Wie lautet der Konjunktiv I von `sie ist` und von `sie sind`?",
+        "`sie sei` und `sie seien`"
       ],
       "linkTitles": [
         "Inhaltsübersicht · telc"
+      ],
+      "table": [
+        [
+          "Direkte Rede",
+          "Indirekte Rede",
+          "Regel"
+        ],
+        [
+          "„Ich bin krank.“",
+          "er sei krank",
+          "Konjunktiv I von sein"
+        ],
+        [
+          "„Ich habe Zeit.“",
+          "er habe Zeit",
+          "Konjunktiv I, 3. Person Singular eindeutig"
+        ],
+        [
+          "„Wir haben Zeit.“",
+          "sie hätten Zeit",
+          "Konjunktiv I = Indikativ → Konjunktiv II"
+        ],
+        [
+          "„Wir arbeiten viel.“",
+          "sie würden viel arbeiten",
+          "Konjunktiv II = Präteritum → würde + Infinitiv"
+        ],
+        [
+          "„Ich ging nach Hause.“",
+          "er sei nach Hause gegangen",
+          "Vergangenheit: sei / habe + Partizip II"
+        ],
+        [
+          "„Ich werde helfen.“",
+          "er werde helfen",
+          "Zukunft: werde + Infinitiv"
+        ],
+        [
+          "„Kommt Lea mit?“",
+          "er fragt, ob Lea mitkomme",
+          "Ja/Nein-Frage: ob, Verb am Ende"
+        ],
+        [
+          "„Warte hier!“",
+          "er sagt, ich solle hier warten",
+          "Imperativ → sollen"
+        ]
       ]
     },
     "ar": {
       "title": "صيغة Konjunktiv I في الكلام غير المباشر",
-      "lead": "انقل الأقوال مع تحديد مصدرها واستعمل صيغة بديلة إذا تطابقت الصيغ.",
+      "lead": "انقل أقوال الآخرين وأسئلتهم وطلباتهم بصيغة Konjunktiv I، فتبيّن بذلك أن المعلومة صادرة عن مصدر ما. وحيث تشبه صيغة Konjunktiv I صيغة الخبر تستعمل Konjunktiv II.",
       "steps": [
         {
           "text": "انسب القول إلى مصدره",
-          "why": "sei صيغة Konjunktiv I للمفرد الغائب من sein."
+          "why": "`sei` صيغة Konjunktiv I من `sein` للمفرد الغائب، وتبيّن أن هذا قول الكاتبة لا قول الناقل."
         },
         {
-          "text": "انقل قولًا عن الماضي",
-          "why": "تنقل habe مع Partizip II حدث الرؤية السابق في كلام غير مباشر."
+          "text": "نقل قول عن الماضي",
+          "why": "للماضي بكل أزمنته صيغة واحدة: `habe` أو `sei` مع Partizip II. فالجملتان „Ich sah nichts“ و„Ich habe nichts gesehen“ تصيران كلتاهما `er habe nichts gesehen`."
         },
         {
-          "text": "صيغة بديلة لـ haben في الجمع",
-          "why": "تطابق haben صيغة الخبر، وتوضح hätten أن الكلام منقول."
+          "text": "الصيغة البديلة من Konjunktiv II",
+          "why": "صيغة Konjunktiv I `sie haben` تشبه صيغة الخبر، لذلك نستعمل Konjunktiv II `hätten` حتى يبقى الكلام المنقول واضحًا."
+        },
+        {
+          "text": "نقل قول عن المستقبل",
+          "why": "تصير „Ich werde … prüfen“ إلى `sie werde … prüfen`: صيغة Konjunktiv I من `werden` مع المصدر."
+        },
+        {
+          "text": "نقل الأسئلة",
+          "why": "تحتفظ أسئلة W بأداة الاستفهام (`wann`)، وتأخذ أسئلة نعم/لا الأداة `ob`. فتنشأ جملة تابعة يأتي فعلها `beginne` في الآخر."
+        },
+        {
+          "text": "نقل الأوامر والطلبات",
+          "why": "يُنقل فعل الأمر („Schlafen Sie mehr!“) بالفعل `sollen`: `er solle`. أما الطلب المهذّب فيُنقل بالفعل `mögen`: `er möge`."
         }
       ],
       "explain": [
-        "يأخذ abreisen الفعل sein، وصيغة Konjunktiv I للجمع seien."
+        "تُصاغ Konjunktiv I من جذع المصدر مع النهايات `-e, -est, -e, -en, -et, -en`: `er komme`، `sie habe`، `er wisse`، `sie könne`. وأهم ضمير فيها المفرد الغائب، لأنها تختلف فيه بوضوح عن صيغة الخبر (`er hat` → `er habe`). والفعل `sein` شاذ: `ich sei`، `du sei(e)st`، `er sei`، `wir seien`، `ihr seiet`، `sie seien`. وللماضي صيغة واحدة فقط: `habe` أو `sei` مع Partizip II، سواء كان الكلام المباشر في Präteritum أو Perfekt أو Plusquamperfekt. والمستقبل يُصاغ بـ `werde` مع المصدر، والمبني للمجهول بـ `werde` مع Partizip II.",
+        "ينقل الكلام غير المباشر ما قاله شخص ما دون أن يؤكده الناقل، وهو شائع في الأخبار والتقارير والمحاضر والنصوص العلمية. وتعدّل الضمائر وظروف المكان والزمان بحسب الموقف الجديد: „Ich komme morgen“ تصير لاحقًا `Er sagte, er komme am nächsten Tag`. ومع `dass` يأتي الفعل في الآخر (`Er sagt, dass er krank sei`)، وبدونها في الموقع الثاني (`Er sagt, er sei krank`). وفي الحديث اليومي يُستعمل غالبًا الخبر أو `würde`، أما في النصوص المكتوبة وفي الامتحانات فالمتوقع Konjunktiv I.",
+        "أشهر الفخاخ في الامتحانات: أولًا الصيغة البديلة. إذا شابهت Konjunktiv I صيغة الخبر (`sie haben`، `wir kommen`، `ich habe`) استعملت Konjunktiv II (`sie hätten`، `sie kämen`) أو `würde` مع المصدر (`sie würden arbeiten`). وإذا كانت Konjunktiv I واضحة بقيت: `er habe` لا `er hätte`. ثانيًا الماضي: „Ich ging nach Hause“ تصير `er sei nach Hause gegangen` لا `er ginge`، لأن `ginge` للحاضر. ثالثًا الأسئلة والطلبات: أسئلة نعم/لا تبدأ بـ `ob`، وأسئلة W بأداة الاستفهام، والفعل في الآخر (`Sie fragt, ob der Zug pünktlich sei`). وفعل الأمر يُنقل بـ `sollen` (`Er sagt, ich solle warten`)، والطلب المهذّب بـ `mögen` (`Sie bittet, man möge leise sein`)."
       ],
-      "pitfall": "sei صيغة Konjunktiv I للمفرد الغائب من sein.",
+      "pitfall": "إذا شابهت صيغة Konjunktiv I صيغة الخبر (`sie haben`) لم يعد الكلام المنقول واضحًا، فاستعمل Konjunktiv II: `sie hätten`.",
       "recall": [
-        "ما صيغة Konjunktiv I للجملة sie ist؟",
-        "`sie sei`"
+        "ما صيغة Konjunktiv I للجملة `sie ist` وللجملة `sie sind`؟",
+        "`sie sei` و`sie seien`"
       ],
       "linkTitles": [
         "الفهرس · telc"
       ],
-      "translation": "تقول الكاتبة إن الشخصية خيالية."
+      "translation": "تقول الكاتبة إن الشخصية خيالية.",
+      "table": [
+        [
+          "الكلام المباشر",
+          "الكلام غير المباشر",
+          "القاعدة"
+        ],
+        [
+          "„Ich bin krank.“",
+          "er sei krank",
+          "Konjunktiv I من sein"
+        ],
+        [
+          "„Ich habe Zeit.“",
+          "er habe Zeit",
+          "Konjunktiv I واضحة في المفرد الغائب"
+        ],
+        [
+          "„Wir haben Zeit.“",
+          "sie hätten Zeit",
+          "Konjunktiv I = الخبر ← Konjunktiv II"
+        ],
+        [
+          "„Wir arbeiten viel.“",
+          "sie würden viel arbeiten",
+          "Konjunktiv II = Präteritum ← würde مع المصدر"
+        ],
+        [
+          "„Ich ging nach Hause.“",
+          "er sei nach Hause gegangen",
+          "الماضي: sei / habe مع Partizip II"
+        ],
+        [
+          "„Ich werde helfen.“",
+          "er werde helfen",
+          "المستقبل: werde مع المصدر"
+        ],
+        [
+          "„Kommt Lea mit?“",
+          "er fragt, ob Lea mitkomme",
+          "سؤال نعم/لا: ob والفعل في الآخر"
+        ],
+        [
+          "„Warte hier!“",
+          "er sagt, ich solle hier warten",
+          "فعل الأمر ← sollen"
+        ]
+      ]
     }
   },
   "questions": [
     {
       "type": "cloze",
-      "text": "Die Autorin sagt, {{1}}.",
+      "text": "Der Reporter schreibt, das Gebäude {{1}} seit Jahren leer. (sein)",
       "blanks": [
         [
-          "die Figur sei erfunden"
+          "sei"
         ]
       ],
       "id": "b2-indirekte-rede-1",
       "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Vervollständige das Beispiel. Aussage einer Quelle zuordnen.",
-          "explain": "Sei ist die Konjunktiv-I-Form in der dritten Person Singular von sein.",
+          "prompt": "Ergänze `sein` im Konjunktiv I.",
+          "explain": "`das Gebäude` ist 3. Person Singular. Der Konjunktiv I von `sein` lautet hier `sei`.",
           "hints": [
-            "Aussage einer Quelle zuordnen"
+            "Indikativ wäre `ist`."
           ]
         },
         "ar": {
-          "prompt": "أكمل جملة المثال. انسب القول إلى مصدره.",
-          "explain": "sei صيغة Konjunktiv I للمفرد الغائب من sein.",
+          "prompt": "أكمل `sein` بصيغة Konjunktiv I.",
+          "explain": "`das Gebäude` مفرد غائب، وصيغة Konjunktiv I من `sein` هنا `sei`.",
           "hints": [
-            "انسب القول إلى مصدره"
+            "صيغة الخبر هي `ist`."
           ]
         }
       }
     },
     {
       "type": "cloze",
-      "text": "Der Zeuge erklärt, er {{1}}.",
+      "text": "Der Autor schreibt, er {{1}} oft an seine Kindheit gedacht. (haben)",
       "blanks": [
         [
-          "habe nichts gesehen"
+          "habe"
         ]
       ],
       "id": "b2-indirekte-rede-2",
       "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Vervollständige das Beispiel. Vergangenheit wiedergeben.",
-          "explain": "Habe plus Partizip II gibt das frühere Sehen in indirekter Rede wieder.",
+          "prompt": "Ergänze `haben` im Konjunktiv I.",
+          "explain": "Vergangenheit in indirekter Rede: `habe` + Partizip II. In der 3. Person Singular ist `habe` eindeutig, also keine Ersatzform.",
           "hints": [
-            "Vergangenheit wiedergeben"
+            "Indikativ wäre `hat`."
           ]
         },
         "ar": {
-          "prompt": "أكمل جملة المثال. انقل قولًا عن الماضي.",
-          "explain": "تنقل habe مع Partizip II حدث الرؤية السابق في كلام غير مباشر.",
+          "prompt": "أكمل `haben` بصيغة Konjunktiv I.",
+          "explain": "الماضي في الكلام غير المباشر: `habe` مع Partizip II. وفي المفرد الغائب تكون `habe` واضحة، فلا حاجة إلى صيغة بديلة.",
           "hints": [
-            "انقل قولًا عن الماضي"
+            "صيغة الخبر هي `hat`."
           ]
         }
       }
     },
     {
       "type": "cloze",
-      "text": "Die Sprecher sagen, sie {{1}}.",
+      "text": "Die Rezeption meldet, die Gäste {{1}} schon abgereist. (sein)",
       "blanks": [
         [
-          "hätten keine Unterlagen"
+          "seien"
         ]
       ],
       "id": "b2-indirekte-rede-3",
       "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Vervollständige das Beispiel. Ersatzform bei haben im Plural.",
-          "explain": "Haben wäre gleich wie im Indikativ. Hätten macht die indirekte Rede sichtbar.",
+          "prompt": "Ergänze `sein` im Konjunktiv I Plural.",
+          "explain": "`abreisen` bildet die Vergangenheit mit `sein`. Im Plural lautet der Konjunktiv I `seien`.",
           "hints": [
-            "Ersatzform bei haben im Plural"
+            "Das Subjekt `die Gäste` steht im Plural."
           ]
         },
         "ar": {
-          "prompt": "أكمل جملة المثال. صيغة بديلة لـ haben في الجمع.",
-          "explain": "تطابق haben صيغة الخبر، وتوضح hätten أن الكلام منقول.",
+          "prompt": "أكمل `sein` بصيغة Konjunktiv I للجمع.",
+          "explain": "يُصاغ ماضي `abreisen` مع `sein`، وصيغة Konjunktiv I للجمع `seien`.",
           "hints": [
-            "صيغة بديلة لـ haben في الجمع"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Sie meldet, die Gäste {{1}}.",
-      "blanks": [
-        [
-          "seien abgereist"
-        ]
-      ],
-      "id": "b2-indirekte-rede-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Vergangenheit mit sein.",
-          "explain": "Abreisen bildet die Vergangenheit mit sein, im Konjunktiv I Plural seien.",
-          "hints": [
-            "Vergangenheit mit sein"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. الماضي مع sein.",
-          "explain": "يأخذ abreisen الفعل sein، وصيغة Konjunktiv I للجمع seien.",
-          "hints": [
-            "الماضي مع sein"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Der Reporter schreibt, das Gebäude {{1}} leer. (sein)",
-      "blanks": [
-        [
-          "sei"
-        ]
-      ],
-      "id": "b2-indirekte-rede-5",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Sei ist Konjunktiv I Singular.",
-          "hints": [
-            "Dritte Person Singular von sein"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "sei صيغة Konjunktiv I في المفرد.",
-          "hints": [
-            "المفرد الغائب من sein"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Der Autor schreibt, er {{1}} daran erinnert. (haben, Konjunktiv I)",
-      "blanks": [
-        [
-          "habe"
-        ]
-      ],
-      "id": "b2-indirekte-rede-6",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Habe markiert die indirekte Rede in der dritten Person Singular.",
-          "hints": [
-            "Im Bericht steht ein Partizip II."
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تميّز habe الكلام غير المباشر في المفرد الغائب.",
-          "hints": [
-            "ورد Partizip II في الكلام المنقول."
+            "الفاعل `die Gäste` جمع."
           ]
         }
       }
@@ -305,75 +349,246 @@
     {
       "type": "mcq",
       "options": [
-        "Die Sprecherin erklärt, die Datei sei beschädigt.",
-        "Die Datei ist sicher beschädigt.",
-        "Die Datei sollte beschädigt sein."
+        "er könne",
+        "er könnte",
+        "er kann"
       ],
       "answer": 0,
-      "id": "b2-indirekte-rede-7",
-      "difficulty": 2,
+      "id": "b2-indirekte-rede-4",
+      "difficulty": 1,
       "i18n": {
         "de": {
-          "prompt": "Welche Fassung ordnet die Aussage klar der Sprecherin zu?",
-          "explain": "Quellenhinweis und Konjunktiv I markieren die Wiedergabe.",
+          "prompt": "Welche Form ist der Konjunktiv I von `er kann`?",
+          "explain": "Der Konjunktiv I kommt vom Infinitivstamm `könn-` + `-e`: `er könne`. `könnte` ist Konjunktiv II, `kann` ist Indikativ.",
           "hints": [
-            "Achte sowohl auf die Quelle als auch auf den Modus."
+            "Der Konjunktiv I hat keinen Präteritum-Stamm und kein `-t-`."
           ]
         },
         "ar": {
-          "prompt": "أيّ صيغة تنسب الخبر بوضوح إلى المتحدثة؟",
-          "explain": "يُظهر تحديد المصدر وKonjunktiv I أن القول منقول.",
+          "prompt": "ما صيغة Konjunktiv I من `er kann`؟",
+          "explain": "تُصاغ Konjunktiv I من جذع المصدر `könn-` مع `-e`: `er könne`. أما `könnte` فهي Konjunktiv II، و`kann` صيغة الخبر.",
           "hints": [
-            "انتبه إلى المصدر وإلى الصيغة معًا."
+            "ليس في Konjunktiv I جذع الماضي ولا `-t-`."
           ]
         }
       }
     },
     {
       "type": "cloze",
-      "text": "Sie behauptet, sie {{1}} die Nachricht bereits erhalten. (haben, Konjunktiv I)",
+      "text": "Die Schüler sagen, sie {{1}} keine Zeit. (haben)",
       "blanks": [
         [
-          "habe"
+          "hätten"
         ]
       ],
-      "id": "b2-indirekte-rede-8",
-      "difficulty": 3,
+      "id": "b2-indirekte-rede-5",
+      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Habe erhalten ist die Form für das frühere Erhalten.",
+          "prompt": "Ergänze `haben` in der Form, die die indirekte Rede eindeutig zeigt.",
+          "explain": "Der Konjunktiv I `sie haben` sieht aus wie der Indikativ. Darum steht die Ersatzform im Konjunktiv II: `hätten`.",
           "hints": [
-            "Bericht über ein früheres Ereignis"
+            "Vergleiche `sie haben` (Indikativ) mit dem Konjunktiv I."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تدل habe erhalten على التسلّم السابق.",
+          "prompt": "أكمل `haben` بالصيغة التي تُظهر الكلام المنقول بوضوح.",
+          "explain": "صيغة Konjunktiv I `sie haben` تشبه صيغة الخبر، لذلك تأتي الصيغة البديلة من Konjunktiv II: `hätten`.",
           "hints": [
-            "نقل قول عن حدث سابق"
+            "قارن `sie haben` (الخبر) بصيغة Konjunktiv I."
+          ]
+        }
+      }
+    },
+    {
+      "type": "cloze",
+      "text": "„Ich ging gestern früh nach Hause“, sagt Tom. → Tom sagt, er {{1}} gestern früh nach Hause {{2}}.",
+      "blanks": [
+        [
+          "sei"
+        ],
+        [
+          "gegangen"
+        ]
+      ],
+      "id": "b2-indirekte-rede-6",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Gib die Vergangenheit in indirekter Rede wieder.",
+          "explain": "Für jede Vergangenheit steht `sei` oder `habe` + Partizip II. `gehen` bildet das Perfekt mit `sein`: `er sei … gegangen`.",
+          "hints": [
+            "Präteritum wird in indirekter Rede nicht übernommen.",
+            "Mit welchem Hilfsverb bildet `gehen` das Perfekt?"
+          ]
+        },
+        "ar": {
+          "prompt": "انقل الماضي بصيغة الكلام غير المباشر.",
+          "explain": "لكل أزمنة الماضي تأتي `sei` أو `habe` مع Partizip II. والفعل `gehen` يصاغ ماضيه التام مع `sein`: `er sei … gegangen`.",
+          "hints": [
+            "لا يُنقل Präteritum كما هو في الكلام غير المباشر.",
+            "مع أي فعل مساعد يأتي `gehen` في Perfekt؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Die Kollegen sagen, sie würden am Wochenende arbeiten.",
+        "Die Kollegen sagen, sie arbeiten am Wochenende.",
+        "Die Kollegen sagen, sie arbeite am Wochenende."
+      ],
+      "answer": 0,
+      "id": "b2-indirekte-rede-7",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "„Wir arbeiten am Wochenende“, sagen die Kollegen. Welche Wiedergabe ist eindeutig indirekte Rede?",
+          "explain": "Konjunktiv I (`sie arbeiten`) und Konjunktiv II (`sie arbeiteten`) gleichen hier Indikativformen. Darum steht `würde` + Infinitiv. `sie arbeite` hat die falsche Person.",
+          "hints": [
+            "Prüfe zuerst, ob der Konjunktiv I erkennbar ist."
+          ]
+        },
+        "ar": {
+          "prompt": "„Wir arbeiten am Wochenende“، يقول الزملاء. أي نقل يُظهر بوضوح أنه كلام غير مباشر؟",
+          "explain": "صيغة Konjunktiv I (`sie arbeiten`) وصيغة Konjunktiv II (`sie arbeiteten`) تشبهان هنا صيغ الخبر، لذلك يأتي `würde` مع المصدر. أما `sie arbeite` فضميرها خاطئ.",
+          "hints": [
+            "تحقّق أولًا: هل صيغة Konjunktiv I مميّزة؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "order",
+      "items": [
+        "Die Lehrerin",
+        "fragt,",
+        "ob",
+        "alle",
+        "die Aufgabe",
+        "verstanden",
+        "hätten."
+      ],
+      "id": "b2-indirekte-rede-8",
+      "difficulty": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Ordne die indirekte Frage. Beginne mit `Die Lehrerin`.",
+          "explain": "Eine Ja/Nein-Frage wird mit `ob` eingeleitet, das finite Verb steht am Ende. `hätten` ist die Ersatzform, weil `haben` im Plural nicht erkennbar wäre.",
+          "hints": [
+            "Welches Wort leitet eine Ja/Nein-Frage ein?",
+            "Das finite Verb steht ganz am Ende."
+          ]
+        },
+        "ar": {
+          "prompt": "رتّب السؤال غير المباشر وابدأ بـ `Die Lehrerin`.",
+          "explain": "يبدأ سؤال نعم/لا بـ `ob` ويأتي الفعل المصرّف في الآخر. و`hätten` صيغة بديلة لأن `haben` في الجمع لا تتميّز.",
+          "hints": [
+            "أي كلمة تفتتح سؤال نعم/لا؟",
+            "الفعل المصرّف في الآخر تمامًا."
           ]
         }
       }
     },
     {
       "type": "text",
-      "answer": "Der Zeuge sagt, er sei gestern nach Köln gefahren.",
+      "context": "„Bleiben Sie zwei Tage im Bett!“, sagt die Ärztin zu Herrn Ott.",
+      "answer": "Die Ärztin sagt, er solle zwei Tage im Bett bleiben.",
       "id": "b2-indirekte-rede-9",
       "difficulty": 3,
       "i18n": {
         "de": {
-          "prompt": "Gib in indirekter Rede wieder: „Ich bin gestern nach Köln gefahren“, sagt der Zeuge.",
-          "explain": "Aus ich wird er und aus bin wird sei.",
+          "prompt": "Gib die Aufforderung mit `sollen` indirekt wieder. Beginne mit `Die Ärztin sagt, er …`.",
+          "explain": "Ein Imperativ wird mit `sollen` wiedergegeben. `er solle` ist Konjunktiv I und eindeutig, `bleiben` steht als Infinitiv am Ende.",
           "hints": [
-            "Behalte das Partizip gefahren."
+            "`Sie` wird zu `er`.",
+            "Konjunktiv I von `sollen` in der 3. Person Singular?"
           ]
         },
         "ar": {
-          "prompt": "انقل قول الشاهد بصيغة الكلام غير المباشر.",
-          "explain": "يتحوّل ich إلى er وbin إلى sei.",
+          "prompt": "انقل الأمر بـ `sollen` بصيغة غير مباشرة. ابدأ بـ `Die Ärztin sagt, er …`.",
+          "explain": "يُنقل فعل الأمر بالفعل `sollen`. و`er solle` صيغة Konjunktiv I واضحة، ويأتي `bleiben` مصدرًا في الآخر.",
           "hints": [
-            "أبقِ Partizip gefahren."
+            "`Sie` تصير `er`.",
+            "ما صيغة Konjunktiv I من `sollen` للمفرد الغائب؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "mcq",
+      "options": [
+        "Er sagt, er habe den Schlüssel verloren.",
+        "Er sagt, er verliere den Schlüssel.",
+        "Er sagt, er habe den Schlüssel verlieren."
+      ],
+      "answer": 0,
+      "id": "b2-indirekte-rede-10",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "„Ich hatte den Schlüssel verloren“, sagt er. Welche Wiedergabe ist richtig?",
+          "explain": "Auch das Plusquamperfekt wird zu `habe` + Partizip II: `er habe … verloren`. `verliere` ist Gegenwart, und nach `habe` braucht man das Partizip, nicht den Infinitiv.",
+          "hints": [
+            "Wie viele Vergangenheitsformen hat der Konjunktiv I?"
+          ]
+        },
+        "ar": {
+          "prompt": "„Ich hatte den Schlüssel verloren“، يقول هو. أي نقل صحيح؟",
+          "explain": "حتى Plusquamperfekt يصير `habe` مع Partizip II: `er habe … verloren`. أما `verliere` فللحاضر، وبعد `habe` نحتاج إلى Partizip لا إلى المصدر.",
+          "hints": [
+            "كم صيغة للماضي في Konjunktiv I؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "context": "„Ich bin gestern nach Köln gefahren“, sagt der Zeuge.",
+      "answer": "Der Zeuge sagt, er sei gestern nach Köln gefahren.",
+      "id": "b2-indirekte-rede-11",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Gib die Aussage ohne `dass` in indirekter Rede wieder. Beginne mit `Der Zeuge sagt,`.",
+          "explain": "Aus `ich` wird `er`, aus `bin` wird `sei`. Das Partizip `gefahren` bleibt. Ohne `dass` steht `sei` auf Position 2.",
+          "hints": [
+            "Behalte das Partizip `gefahren`.",
+            "Welches Pronomen ersetzt `ich`?"
+          ]
+        },
+        "ar": {
+          "prompt": "انقل القول بصيغة الكلام غير المباشر دون `dass`. ابدأ بـ `Der Zeuge sagt,`.",
+          "explain": "يتحوّل `ich` إلى `er`، و`bin` إلى `sei`، ويبقى Partizip `gefahren`. ودون `dass` يأتي `sei` في الموقع الثاني.",
+          "hints": [
+            "أبقِ Partizip `gefahren`.",
+            "أي ضمير يحل محل `ich`؟"
+          ]
+        }
+      }
+    },
+    {
+      "type": "text",
+      "context": "„Wo ist der Bahnhof?“, fragt der Tourist.",
+      "answer": "Der Tourist fragt, wo der Bahnhof sei.",
+      "id": "b2-indirekte-rede-12",
+      "difficulty": 3,
+      "i18n": {
+        "de": {
+          "prompt": "Gib die Frage in indirekter Rede wieder. Beginne mit `Der Tourist fragt,`.",
+          "explain": "Die W-Frage behält das Fragewort `wo`. Es entsteht ein Nebensatz, und der Konjunktiv I `sei` steht am Ende.",
+          "hints": [
+            "Brauchst du hier `ob`?",
+            "Wo steht das Verb im Nebensatz?"
+          ]
+        },
+        "ar": {
+          "prompt": "انقل السؤال بصيغة الكلام غير المباشر. ابدأ بـ `Der Tourist fragt,`.",
+          "explain": "يحتفظ سؤال W بأداة الاستفهام `wo`، فتنشأ جملة تابعة تأتي فيها صيغة Konjunktiv I `sei` في الآخر.",
+          "hints": [
+            "هل تحتاج هنا إلى `ob`؟",
+            "أين يقع الفعل في الجملة التابعة؟"
           ]
         }
       }

@@ -13,7 +13,8 @@
   "pattern": [
     "werden + Partizip II",
     "sein + Partizip II",
-    "Modalverb + Partizip II + werden"
+    "Modalverb + Partizip II + werden",
+    "sein + zu + Infinitiv"
   ],
   "frames": [
     {
@@ -70,9 +71,12 @@
   ],
   "example": "Die Unterlagen müssen geprüft werden.",
   "stepExamples": [
-    "Die Unterlagen müssen geprüft werden.",
     "Die Tür wird gerade geöffnet.",
-    "Die Tür ist schon geöffnet."
+    "Der Vertrag wurde von der Direktorin unterschrieben.",
+    "Die Bewerbungen sind gestern geprüft worden.",
+    "Die Tür ist schon geöffnet.",
+    "Die Unterlagen müssen geprüft werden.",
+    "Die Formulare sind bis Freitag abzugeben."
   ],
   "pitfallPair": "Die Unterlagen muss geprüft werden. → Die Unterlagen müssen geprüft werden.",
   "links": [
@@ -81,25 +85,86 @@
   "i18n": {
     "de": {
       "title": "Vorgangspassiv, Zustandspassiv und Modalverben",
-      "lead": "Unterscheide eine Handlung von ihrem Ergebnis und formuliere Vorgaben im Passiv.",
+      "lead": "Das Passiv stellt die Handlung in den Mittelpunkt, nicht die handelnde Person. Unterscheide den Vorgang (`werden`) vom Ergebnis (`sein`) und formuliere Pflichten mit Modalverb oder Passiversatz.",
       "steps": [
         {
-          "text": "Pflicht für mehrere Unterlagen",
-          "why": "Das Modalverb richtet sich nach dem Pluralsubjekt. Geprüft werden bleibt am Ende."
+          "text": "Vorgang im Präsens",
+          "why": "`wird … geöffnet` ist Vorgangspassiv: `werden` plus Partizip II. Wichtig ist die Handlung, nicht die Person, die sie ausführt."
         },
         {
-          "text": "Laufender Vorgang",
-          "why": "Werden plus Partizip II beschreibt den Vorgang."
+          "text": "Präteritum und handelnde Person mit von",
+          "why": "`wurde … unterschrieben` ist das Präteritum des Vorgangspassivs. Die handelnde Person steht mit `von` + Dativ: `von der Direktorin`."
         },
         {
-          "text": "Erreichter Zustand",
-          "why": "Sein plus Partizip II beschreibt das Ergebnis des Öffnens."
+          "text": "Perfekt mit worden",
+          "why": "`sind … geprüft worden`: Das Passivperfekt bildest du mit `sein`, Partizip II und `worden`. Die Form `worden` hat kein ge-."
+        },
+        {
+          "text": "Ergebnis: Zustandspassiv",
+          "why": "`ist … geöffnet` ist Zustandspassiv: `sein` plus Partizip II beschreibt den Zustand nach dem Öffnen, nicht die Handlung."
+        },
+        {
+          "text": "Pflicht im Passiv mit Modalverb",
+          "why": "`müssen` richtet sich nach dem Pluralsubjekt `die Unterlagen`. Am Ende steht der Infinitiv Passiv `geprüft werden`."
+        },
+        {
+          "text": "Passiversatz: sein + zu",
+          "why": "`sind … abzugeben` bedeutet `müssen abgegeben werden`. `sein` + zu-Infinitiv ersetzt das Passiv mit Modalverb und klingt amtlich."
         }
       ],
       "explain": [
-        "Im Perfekt des Vorgangspassivs steht worden am Ende."
+        "Das Vorgangspassiv bildest du mit `werden` und dem Partizip II: Präsens `wird geprüft`, Präteritum `wurde geprüft`, Perfekt `ist geprüft worden`, Plusquamperfekt `war geprüft worden`, Futur `wird geprüft werden`. Im Perfekt steht immer `sein`, und am Ende steht `worden` ohne ge-. Mit Modalverb steht der Infinitiv Passiv am Ende: `muss geprüft werden`, im Präteritum `musste geprüft werden`. Das Zustandspassiv bildest du mit `sein` und dem Partizip II: `ist geprüft`, `war geprüft`.",
+        "Das Vorgangspassiv stellt die Handlung in den Mittelpunkt. Es ist typisch für Berichte, Anleitungen und Texte von Behörden, in denen die handelnde Person unwichtig oder bekannt ist. Das Zustandspassiv beschreibt das Ergebnis einer abgeschlossenen Handlung: `Die Tür wird geöffnet` (jemand öffnet sie gerade) gegenüber `Die Tür ist geöffnet` (sie steht offen). Ein persönliches Passiv bilden nur Verben mit Akkusativobjekt. Bei anderen Verben entsteht ein unpersönliches Passiv ohne Subjekt: `Hier wird nicht geraucht.` `Ihm wurde geholfen.`",
+        "Typische Prüfungsfallen: Die handelnde Person steht mit `von` + Dativ (`von der Direktorin`), ein Mittel oder eine Ursache mit `durch` + Akkusativ (`durch eine Pressemitteilung`). Das Passiv-Partizip `worden` ist nicht dasselbe wie `geworden` (`Er ist Arzt geworden`). Das finite Verb richtet sich nach dem neuen Subjekt im Nominativ (`Die Unterlagen müssen …`). Oft werden Passiversatzformen verlangt: `sein` + zu-Infinitiv (`Der Antrag ist auszufüllen` = muss ausgefüllt werden), `sich lassen` + Infinitiv (`Das Problem lässt sich lösen` = kann gelöst werden) und Adjektive auf `-bar` (`Das Problem ist lösbar`)."
       ],
-      "pitfall": "Das Modalverb richtet sich nach dem Pluralsubjekt. Geprüft werden bleibt am Ende.",
+      "table": [
+        [
+          "Form",
+          "Beispiel",
+          "Bedeutung"
+        ],
+        [
+          "Präsens",
+          "wird geprüft",
+          "Vorgang läuft"
+        ],
+        [
+          "Präteritum",
+          "wurde geprüft",
+          "Vorgang in der Vergangenheit"
+        ],
+        [
+          "Perfekt",
+          "ist geprüft worden",
+          "Vorgang abgeschlossen"
+        ],
+        [
+          "mit Modalverb",
+          "muss geprüft werden",
+          "Pflicht im Passiv"
+        ],
+        [
+          "Zustandspassiv",
+          "ist geprüft",
+          "Ergebnis, Zustand"
+        ],
+        [
+          "sein + zu",
+          "ist zu prüfen",
+          "= muss geprüft werden"
+        ],
+        [
+          "sich lassen",
+          "lässt sich prüfen",
+          "= kann geprüft werden"
+        ],
+        [
+          "-bar",
+          "ist prüfbar",
+          "= kann geprüft werden"
+        ]
+      ],
+      "pitfall": "Das Modalverb richtet sich nach dem neuen Subjekt im Nominativ. `Die Unterlagen` ist Plural, also `müssen`. `geprüft werden` bleibt unverändert am Ende.",
       "recall": [
         "Woran erkennst du das Zustandspassiv?",
         "`sein + Partizip II`"
@@ -110,25 +175,86 @@
     },
     "ar": {
       "title": "المبني للمجهول للعملية والحالة ومع الأفعال الناقصة",
-      "lead": "ميّز العمل عن نتيجته وصُغ التعليمات بالمبني للمجهول.",
+      "lead": "يضع المبني للمجهول العملَ في المركز لا من يقوم به. ميّز العملية (`werden`) من النتيجة (`sein`)، وعبّر عن الواجبات بفعل ناقص أو ببديل المجهول.",
       "steps": [
         {
-          "text": "واجب يتعلق بعدة مستندات",
-          "why": "يتوافق الفعل الناقص مع الفاعل الجمع وتأتي geprüft werden في النهاية."
+          "text": "العملية في المضارع",
+          "why": "`wird … geöffnet` مبني للمجهول يصف العملية: `werden` مع `Partizip II`. المهمّ هو الفعل نفسه لا من يقوم به."
         },
         {
-          "text": "عملية جارية",
-          "why": "يصف werden مع Partizip II العملية."
+          "text": "الماضي البسيط والفاعل مع von",
+          "why": "`wurde … unterschrieben` هي صيغة `Präteritum` للمجهول الدال على العملية. ويُذكر الشخص الذي قام بالفعل بـ `von` مع الداتيف: `von der Direktorin`."
         },
         {
-          "text": "الحالة الناتجة",
-          "why": "يصف sein مع Partizip II نتيجة الفتح."
+          "text": "Perfekt مع worden",
+          "why": "`sind … geprüft worden`: يُبنى `Perfekt` المجهول بـ `sein` و`Partizip II` ثم `worden`، و`worden` بلا ge-."
+        },
+        {
+          "text": "النتيجة: المجهول الدال على الحالة",
+          "why": "`ist … geöffnet` تركيب `sein` مع `Partizip II`، ويصف الحالة بعد الفتح لا عملية الفتح."
+        },
+        {
+          "text": "الواجب بالمجهول مع فعل ناقص",
+          "why": "يتوافق `müssen` مع الفاعل الجمع `die Unterlagen`، ويأتي مصدر المجهول `geprüft werden` في آخر الجملة."
+        },
+        {
+          "text": "بديل المجهول: sein + zu",
+          "why": "`sind … abzugeben` تعني `müssen abgegeben werden`. يحلّ `sein` مع المصدر المسبوق بـ `zu` محلّ المجهول مع الفعل الناقص، وله طابع رسمي."
         }
       ],
       "explain": [
-        "تأتي worden في نهاية صيغة Perfekt للمبني للمجهول."
+        "يُبنى المجهول الدال على العملية بـ `werden` مع `Partizip II`: في المضارع `wird geprüft`، وفي `Präteritum` `wurde geprüft`، وفي `Perfekt` `ist geprüft worden`، وفي `Plusquamperfekt` `war geprüft worden`، وفي المستقبل `wird geprüft werden`. في `Perfekt` نستعمل دائمًا `sein`، وتأتي `worden` بلا ge- في آخر الجملة. ومع الفعل الناقص يأتي مصدر المجهول في النهاية: `muss geprüft werden`، وفي الماضي `musste geprüft werden`. أما المجهول الدال على الحالة فيُبنى بـ `sein` مع `Partizip II`: `ist geprüft` و`war geprüft`.",
+        "يضع المجهول الدال على العملية الفعلَ نفسه في المركز، وهو شائع في التقارير والتعليمات ونصوص الدوائر الرسمية حين يكون الفاعل غير مهم أو معروفًا. أما المجهول الدال على الحالة فيصف نتيجة عمل انتهى: `Die Tür wird geöffnet` (أحدهم يفتحه الآن) مقابل `Die Tür ist geöffnet` (الباب مفتوح). ولا يُبنى المجهول الشخصي إلا من أفعال لها مفعول به في الأكوزاتيف، أما غيرها فيُبنى منها مجهول غير شخصي بلا فاعل: `Hier wird nicht geraucht.` و`Ihm wurde geholfen.`",
+        "فخاخ شائعة في الامتحان: يُذكر الشخص الذي قام بالفعل بـ `von` مع الداتيف (`von der Direktorin`)، أما الوسيلة أو السبب فبـ `durch` مع الأكوزاتيف (`durch eine Pressemitteilung`). ولا تخلط `worden` بالفعل `geworden` بمعنى «صار» (`Er ist Arzt geworden`). ويتوافق الفعل المصرّف مع الفاعل الجديد في حالة الرفع (`Die Unterlagen müssen …`). وكثيرًا ما تُطلب بدائل المجهول: `sein` مع `zu` والمصدر (`Der Antrag ist auszufüllen` أي يجب ملؤه)، و`sich lassen` مع المصدر (`Das Problem lässt sich lösen` أي يمكن حلّها)، والصفات المنتهية بـ `-bar` (`Das Problem ist lösbar`)."
       ],
-      "pitfall": "يتوافق الفعل الناقص مع الفاعل الجمع وتأتي geprüft werden في النهاية.",
+      "table": [
+        [
+          "الصيغة",
+          "مثال",
+          "المعنى"
+        ],
+        [
+          "المضارع",
+          "wird geprüft",
+          "العملية جارية"
+        ],
+        [
+          "الماضي البسيط (Präteritum)",
+          "wurde geprüft",
+          "عملية في الماضي"
+        ],
+        [
+          "الماضي التام (Perfekt)",
+          "ist geprüft worden",
+          "عملية انتهت"
+        ],
+        [
+          "مع فعل ناقص",
+          "muss geprüft werden",
+          "واجب بصيغة المجهول"
+        ],
+        [
+          "مجهول الحالة",
+          "ist geprüft",
+          "النتيجة، الحالة"
+        ],
+        [
+          "sein + zu",
+          "ist zu prüfen",
+          "يجب أن يُفحص"
+        ],
+        [
+          "sich lassen",
+          "lässt sich prüfen",
+          "يمكن أن يُفحص"
+        ],
+        [
+          "-bar",
+          "ist prüfbar",
+          "يمكن أن يُفحص"
+        ]
+      ],
+      "pitfall": "يتوافق الفعل الناقص مع الفاعل الجديد في حالة الرفع. `Die Unterlagen` جمع، فنقول `müssen`، ويبقى `geprüft werden` كما هو في آخر الجملة.",
       "recall": [
         "بماذا تعرف المبني للمجهول الدال على الحالة؟",
         "`sein + Partizip II`"
@@ -141,188 +267,80 @@
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Die Unterlagen {{1}}.",
-      "blanks": [
-        [
-          "müssen geprüft werden"
-        ]
-      ],
       "id": "b2-passiv-1",
+      "type": "cloze",
       "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Pflicht für mehrere Unterlagen.",
-          "explain": "Das Modalverb richtet sich nach dem Pluralsubjekt. Geprüft werden bleibt am Ende.",
-          "hints": [
-            "Pflicht für mehrere Unterlagen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. واجب يتعلق بعدة مستندات.",
-          "explain": "يتوافق الفعل الناقص مع الفاعل الجمع وتأتي geprüft werden في النهاية.",
-          "hints": [
-            "واجب يتعلق بعدة مستندات"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Die Tür {{1}}.",
-      "blanks": [
-        [
-          "wird gerade geöffnet"
-        ]
-      ],
-      "id": "b2-passiv-2",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Laufender Vorgang.",
-          "explain": "Werden plus Partizip II beschreibt den Vorgang.",
-          "hints": [
-            "Laufender Vorgang"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. عملية جارية.",
-          "explain": "يصف werden مع Partizip II العملية.",
-          "hints": [
-            "عملية جارية"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Die Tür {{1}}.",
-      "blanks": [
-        [
-          "ist schon geöffnet"
-        ]
-      ],
-      "id": "b2-passiv-3",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Erreichter Zustand.",
-          "explain": "Sein plus Partizip II beschreibt das Ergebnis des Öffnens.",
-          "hints": [
-            "Erreichter Zustand"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. الحالة الناتجة.",
-          "explain": "يصف sein مع Partizip II نتيجة الفتح.",
-          "hints": [
-            "الحالة الناتجة"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Die Bewerbungen {{1}}.",
-      "blanks": [
-        [
-          "sind gestern geprüft worden"
-        ]
-      ],
-      "id": "b2-passiv-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Perfekt des Vorgangspassivs.",
-          "explain": "Im Perfekt des Vorgangspassivs steht worden am Ende.",
-          "hints": [
-            "Perfekt des Vorgangspassivs"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. الماضي المركّب للمبني للمجهول.",
-          "explain": "تأتي worden في نهاية صيغة Perfekt للمبني للمجهول.",
-          "hints": [
-            "الماضي المركّب للمبني للمجهول"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
       "text": "Die Bescheinigung {{1}} morgen ausgestellt. (werden)",
       "blanks": [
         [
           "wird"
         ]
       ],
-      "id": "b2-passiv-5",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Wird bildet mit ausgestellt das Präsens des Passivs.",
+          "prompt": "Ergänze `werden` in der richtigen Form. Es geht um einen Vorgang.",
+          "explain": "`wird` bildet mit `ausgestellt` das Vorgangspassiv im Präsens. Das Subjekt `die Bescheinigung` steht im Singular. Das Präsens kann sich mit `morgen` auf die Zukunft beziehen.",
           "hints": [
-            "Vorgang in der dritten Person Singular"
+            "Das Subjekt steht in der 3. Person Singular."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تشكّل wird مع ausgestellt المضارع المبني للمجهول.",
+          "prompt": "أكمل بالصيغة الصحيحة من `werden`. المقصود عملية.",
+          "explain": "تشكّل `wird` مع `ausgestellt` المجهول الدال على العملية في المضارع، والفاعل `die Bescheinigung` مفرد. ويمكن أن يدل المضارع مع `morgen` على المستقبل.",
           "hints": [
-            "عملية والفاعل مفرد غائب"
+            "الفاعل مفرد غائب."
           ]
         }
       }
     },
     {
+      "id": "b2-passiv-2",
       "type": "cloze",
-      "text": "Alle Anfragen sind beantwortet {{1}}. (Vorgang)",
+      "difficulty": 1,
+      "text": "Alle Anfragen sind gestern beantwortet {{1}}.",
       "blanks": [
         [
           "worden"
         ]
       ],
-      "id": "b2-passiv-6",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Im Passivperfekt steht worden, ohne ge-.",
+          "prompt": "Ergänze das fehlende Wort im Perfekt des Vorgangspassivs.",
+          "explain": "Das Passivperfekt endet mit `worden`: `sind beantwortet worden`. Die Form hat kein ge-.",
           "hints": [
-            "Perfekt des Vorgangspassivs"
+            "Das Wort steht am Satzende und hat kein ge-."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تأتي worden بدون ge- في الماضي المركب للمبني للمجهول.",
+          "prompt": "أكمل الكلمة الناقصة في صيغة `Perfekt` للمجهول الدال على العملية.",
+          "explain": "ينتهي `Perfekt` المجهول بـ `worden`: `sind beantwortet worden`، وهذه الصيغة بلا ge-.",
           "hints": [
-            "Perfekt للمبني للمجهول الدال على العملية"
+            "الكلمة في آخر الجملة وليس فيها ge-."
           ]
         }
       }
     },
     {
+      "id": "b2-passiv-3",
       "type": "mcq",
+      "difficulty": 1,
       "options": [
         "Der Aufzug ist repariert.",
         "Der Aufzug wird repariert.",
         "Der Aufzug muss repariert werden."
       ],
       "answer": 0,
-      "id": "b2-passiv-7",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Welche Form bezeichnet den Zustand nach der Reparatur?",
-          "explain": "Ist repariert beschreibt das Ergebnis, wird repariert den Vorgang.",
+          "prompt": "Welcher Satz beschreibt den Zustand nach der Reparatur?",
+          "explain": "`ist repariert` ist Zustandspassiv und beschreibt das Ergebnis. `wird repariert` beschreibt den Vorgang, `muss repariert werden` eine Pflicht.",
           "hints": [
             "Denke an das fertige Ergebnis."
           ]
         },
         "ar": {
-          "prompt": "أيّ صيغة تصف الحالة بعد الإصلاح؟",
-          "explain": "تصف ist repariert النتيجة، وتصف wird repariert العمل.",
+          "prompt": "أيّ جملة تصف الحالة بعد الإصلاح؟",
+          "explain": "`ist repariert` مجهول يدل على الحالة ويصف النتيجة. أما `wird repariert` فتصف العملية، و`muss repariert werden` تصف واجبًا.",
           "hints": [
             "فكّر في النتيجة المكتملة."
           ]
@@ -330,50 +348,245 @@
       }
     },
     {
+      "id": "b2-passiv-4",
+      "type": "mcq",
+      "difficulty": 1,
+      "options": [
+        "von",
+        "durch",
+        "mit"
+      ],
+      "answer": 0,
+      "i18n": {
+        "de": {
+          "prompt": "Was passt? `Die Entscheidung wurde ___ dem Vorstand getroffen.`",
+          "explain": "Die handelnden Personen stehen im Passiv mit `von` + Dativ: `von dem Vorstand` (kurz: `vom Vorstand`). `durch` verlangt den Akkusativ und nennt ein Mittel. `mit dem Vorstand` hieße: zusammen mit ihm.",
+          "hints": [
+            "Wer hat entschieden? Personen.",
+            "Welcher Kasus folgt?"
+          ]
+        },
+        "ar": {
+          "prompt": "ما المناسب؟ `Die Entscheidung wurde ___ dem Vorstand getroffen.`",
+          "explain": "يُذكر من قام بالفعل في المجهول بـ `von` مع الداتيف: `von dem Vorstand` (أو مختصرًا `vom Vorstand`). أما `durch` فتطلب الأكوزاتيف وتدل على وسيلة، و`mit dem Vorstand` تعني «مع مجلس الإدارة».",
+          "hints": [
+            "من اتخذ القرار؟ أشخاص.",
+            "ما الحالة الإعرابية بعد الفراغ؟"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiv-5",
       "type": "cloze",
+      "difficulty": 2,
+      "text": "Die Neuigkeit wurde {{1}} eine Pressemitteilung bekannt gegeben.",
+      "blanks": [
+        [
+          "durch"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die passende Präposition. Achte auf den Kasus danach.",
+          "explain": "`eine Pressemitteilung` ist ein Mittel, keine handelnde Person, und steht im Akkusativ. Deshalb passt `durch`. Nach `von` stünde der Dativ.",
+          "hints": [
+            "Ist die Pressemitteilung eine Person oder ein Mittel?",
+            "Welcher Kasus folgt?"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل بحرف الجر المناسب، وانتبه إلى الحالة الإعرابية بعده.",
+          "explain": "`eine Pressemitteilung` وسيلة لا شخص، وهي في الأكوزاتيف، لذلك يناسب `durch`. أما بعد `von` فيأتي الداتيف.",
+          "hints": [
+            "هل البيان الصحفي شخص أم وسيلة؟",
+            "ما الحالة الإعرابية بعد الفراغ؟"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiv-6",
+      "type": "order",
+      "difficulty": 2,
+      "items": [
+        "Ich weiß,",
+        "dass",
+        "die Bewerbungen",
+        "schon",
+        "geprüft",
+        "worden",
+        "sind."
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ordne den Satz: Passivperfekt im Nebensatz.",
+          "explain": "Im dass-Satz steht das finite Verb `sind` ganz am Ende, davor `geprüft worden`.",
+          "hints": [
+            "Welches Verb ist konjugiert? Es steht im Nebensatz zuletzt."
+          ]
+        },
+        "ar": {
+          "prompt": "رتّب الجملة: `Perfekt` المجهول في جملة تابعة.",
+          "explain": "في جملة `dass` يأتي الفعل المصرّف `sind` في الآخر تمامًا، وقبله `geprüft worden`.",
+          "hints": [
+            "ما الفعل المصرّف؟ يأتي أخيرًا في الجملة التابعة."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiv-7",
+      "type": "mcq",
+      "difficulty": 2,
+      "options": [
+        "Das Paket ist gestern abgeholt worden.",
+        "Das Paket ist gestern abgeholt geworden.",
+        "Das Paket hat gestern abgeholt worden.",
+        "Das Paket wird gestern abgeholt worden."
+      ],
+      "answer": 0,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz ist im Perfekt Passiv richtig?",
+          "explain": "Das Passivperfekt hat immer `sein` und `worden`: `ist … abgeholt worden`. `geworden` gehört zum Vollverb `werden`, `hat` und `wird` sind hier falsche Hilfsverben.",
+          "hints": [
+            "Welches Hilfsverb hat `werden` im Perfekt?",
+            "Achte auf ge- in der letzten Form."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة صحيحة في `Perfekt` المجهول؟",
+          "explain": "يأتي `Perfekt` المجهول دائمًا بـ `sein` و`worden`: `ist … abgeholt worden`. أما `geworden` فللفعل `werden` بمعنى «صار»، و`hat` و`wird` فعلان مساعدان خاطئان هنا.",
+          "hints": [
+            "ما الفعل المساعد لـ `werden` في `Perfekt`؟",
+            "انتبه إلى ge- في الصيغة الأخيرة."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiv-8",
+      "type": "cloze",
+      "difficulty": 2,
+      "text": "Der Antrag ist bis Ende Mai {{1}}. (einreichen)",
+      "blanks": [
+        [
+          "einzureichen"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze `einreichen` als Passiversatz mit `sein` + zu-Infinitiv. Bedeutung: Der Antrag muss bis Ende Mai eingereicht werden.",
+          "explain": "`ist einzureichen` = muss eingereicht werden. Bei trennbaren Verben steht `zu` zwischen Präfix und Verb: `einzureichen`.",
+          "hints": [
+            "`einreichen` ist trennbar. Wo steht `zu`?"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل بالفعل `einreichen` في صيغة بديل المجهول `sein` + `zu` والمصدر. المعنى: يجب تقديم الطلب حتى نهاية مايو.",
+          "explain": "`ist einzureichen` تعني `muss eingereicht werden`. وفي الأفعال المنفصلة تأتي `zu` بين البادئة والفعل: `einzureichen`.",
+          "hints": [
+            "`einreichen` فعل منفصل. أين تأتي `zu`؟"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiv-9",
+      "type": "cloze",
+      "difficulty": 3,
       "text": "Die Schulleitung erklärt, dass die Frist eingehalten werden {{1}}. (müssen)",
       "blanks": [
         [
           "muss"
         ]
       ],
-      "id": "b2-passiv-8",
-      "difficulty": 3,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Das finite Modalverb steht im Nebensatz am Ende und folgt auf werden.",
+          "prompt": "Ergänze `müssen` in der richtigen Form.",
+          "explain": "Im Nebensatz steht das finite Modalverb ganz am Ende, nach `eingehalten werden`. Es richtet sich nach `die Frist` (Singular): `muss`.",
           "hints": [
-            "Singular und Verbendstellung"
+            "Was ist das Subjekt im dass-Satz?"
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يأتي الفعل الناقص المصرف في آخر الجملة التابعة بعد werden.",
+          "prompt": "أكمل بالصيغة الصحيحة من `müssen`.",
+          "explain": "في الجملة التابعة يأتي الفعل الناقص المصرّف في الآخر بعد `eingehalten werden`، ويتوافق مع `die Frist` المفرد: `muss`.",
           "hints": [
-            "المفرد والفعل في النهاية"
+            "ما الفاعل في جملة `dass`؟"
           ]
         }
       }
     },
     {
+      "id": "b2-passiv-10",
       "type": "text",
-      "answer": "Das Formular muss bis Montag verschickt werden.",
-      "id": "b2-passiv-9",
       "difficulty": 3,
+      "answer": "Das Formular muss bis Montag verschickt werden.",
       "i18n": {
         "de": {
-          "prompt": "Formuliere im Passiv: Die Verwaltung muss das Formular bis Montag verschicken.",
-          "explain": "Das Formular wird Subjekt, verschickt werden schließt den Satz ab.",
+          "prompt": "Forme ins Passiv um. Beginne mit `Das Formular` und lass die Verwaltung weg: `Die Verwaltung muss das Formular bis Montag verschicken.`",
+          "explain": "Das Akkusativobjekt `das Formular` wird Subjekt. `muss` bleibt Singular, am Ende steht der Infinitiv Passiv `verschickt werden`.",
           "hints": [
-            "Das Formular steht im Nominativ."
+            "Am Ende stehen zwei Verbformen.",
+            "Das Modalverb bleibt an Position 2."
           ]
         },
         "ar": {
-          "prompt": "حوّل إلى المبني للمجهول.",
-          "explain": "يصبح Das Formular فاعلًا وتنهي verschickt werden الجملة.",
+          "prompt": "حوّل الجملة إلى المجهول، وابدأ بـ `Das Formular` واحذف الإدارة: `Die Verwaltung muss das Formular bis Montag verschicken.`",
+          "explain": "يصبح المفعول به `das Formular` فاعلًا، ويبقى `muss` مفردًا، ويأتي مصدر المجهول `verschickt werden` في الآخر.",
           "hints": [
-            "ضع Das Formular في الرفع."
+            "في آخر الجملة صيغتان فعليتان.",
+            "يبقى الفعل الناقص في الموقع الثاني."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiv-11",
+      "type": "text",
+      "difficulty": 3,
+      "answer": "Die Heizung ist vom Hausmeister repariert worden.",
+      "i18n": {
+        "de": {
+          "prompt": "Forme ins Passiv um und behalte das Perfekt. Beginne mit `Die Heizung` und nenne den Hausmeister mit `von`: `Der Hausmeister hat die Heizung repariert.`",
+          "explain": "Aus `hat … repariert` wird im Passiv `ist … repariert worden`. Die handelnde Person steht mit `von` + Dativ: `vom Hausmeister`.",
+          "hints": [
+            "Das Passivperfekt hat das Hilfsverb `sein`.",
+            "`von dem` kannst du zusammenziehen."
+          ]
+        },
+        "ar": {
+          "prompt": "حوّل الجملة إلى المجهول مع الإبقاء على `Perfekt`. ابدأ بـ `Die Heizung` واذكر البوّاب بـ `von`: `Der Hausmeister hat die Heizung repariert.`",
+          "explain": "تصبح `hat … repariert` في المجهول `ist … repariert worden`، ويُذكر الفاعل بـ `von` مع الداتيف: `vom Hausmeister`.",
+          "hints": [
+            "فعل `Perfekt` المجهول المساعد هو `sein`.",
+            "يمكن دمج `von dem`."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiv-12",
+      "type": "text",
+      "difficulty": 3,
+      "answer": "Das Problem lässt sich leicht lösen.",
+      "i18n": {
+        "de": {
+          "prompt": "Ersetze das Passiv mit Modalverb durch `sich lassen` + Infinitiv: `Das Problem kann leicht gelöst werden.`",
+          "explain": "`kann gelöst werden` = `lässt sich lösen`. `lassen` wird konjugiert (`lässt`), `sich` folgt direkt danach, der Infinitiv `lösen` steht am Ende.",
+          "hints": [
+            "Am Ende steht der Infinitiv, kein Partizip.",
+            "Achte auf den Umlaut in der 3. Person."
+          ]
+        },
+        "ar": {
+          "prompt": "استبدل المجهول مع الفعل الناقص بـ `sich lassen` والمصدر: `Das Problem kann leicht gelöst werden.`",
+          "explain": "`kann gelöst werden` تعادل `lässt sich lösen`. يُصرّف `lassen` إلى `lässt`، وتليه `sich` مباشرة، ويأتي المصدر `lösen` في الآخر.",
+          "hints": [
+            "في الآخر مصدر لا `Partizip`.",
+            "انتبه إلى الـ Umlaut مع الغائب."
           ]
         }
       }

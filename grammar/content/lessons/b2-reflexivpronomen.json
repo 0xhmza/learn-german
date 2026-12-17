@@ -72,7 +72,8 @@
   "stepExamples": [
     "Ich setze mich für bessere Busverbindungen ein.",
     "Du machst dir Sorgen um die Nachbarschaft.",
-    "Sie wäscht sich die Hände."
+    "Sie wäscht sich die Hände.",
+    "Für den Kurs haben sich viele Leute angemeldet."
   ],
   "pitfallPair": "Ich setze mir für bessere Busverbindungen ein. → Ich setze mich für bessere Busverbindungen ein.",
   "links": [
@@ -81,25 +82,67 @@
   "i18n": {
     "de": {
       "title": "Reflexivpronomen im Akkusativ und Dativ",
-      "lead": "Wähle mich oder mir sowie dich oder dir nach der Konstruktion des Verbs.",
+      "lead": "Das Reflexivpronomen bezieht sich auf das Subjekt. Ob `mich` oder `mir`, `dich` oder `dir` steht, hängt davon ab, ob das Verb noch ein Akkusativobjekt hat.",
       "steps": [
         {
           "text": "Reflexiver Akkusativ",
-          "why": "Sich einsetzen für verwendet den reflexiven Akkusativ."
+          "why": "`sich einsetzen für` hat kein weiteres Akkusativobjekt. Deshalb steht das Reflexivpronomen im Akkusativ: `mich`."
         },
         {
-          "text": "Reflexiver Dativ mit Akkusativobjekt",
-          "why": "Sorgen ist das Akkusativobjekt, dir steht im Dativ."
+          "text": "Reflexiver Dativ neben einem Akkusativobjekt",
+          "why": "In `sich Sorgen machen` ist `Sorgen` das Akkusativobjekt. Das Reflexivpronomen steht deshalb im Dativ: `dir`."
         },
         {
-          "text": "Kasus bei gleicher Form erkennen",
-          "why": "Bei die Hände als Objekt steht sich im Dativ. In der dritten Person sehen beide Formen gleich aus."
+          "text": "Dritte Person: immer sich",
+          "why": "In der 3. Person und bei `Sie` heißt das Reflexivpronomen im Akkusativ und im Dativ `sich`. Bei Körperteilen steht der Dativ statt eines Possessivartikels: `sich die Hände waschen`."
+        },
+        {
+          "text": "Position: sich vor dem Nomen-Subjekt",
+          "why": "Steht das Subjekt als Nomen hinter dem Verb, kommt `sich` meist davor: `haben sich viele Leute angemeldet`. Ist das Subjekt ein Pronomen, steht es vor `sich`: `haben sie sich angemeldet`."
         }
       ],
       "explain": [
-        "Bei sich etwas vorstellen steht das Reflexivpronomen im Dativ."
+        "Nur in der 1. und 2. Person Singular gibt es verschiedene Formen: Akkusativ `mich`, `dich`, Dativ `mir`, `dir`. Sonst gilt für beide Kasus `uns`, `euch`, `sich`. Die Regel: Hat das Verb kein anderes Akkusativobjekt, steht das Reflexivpronomen im Akkusativ (`Ich freue mich`, `Ich erinnere mich an dich`). Gibt es schon ein Akkusativobjekt, steht es im Dativ (`Ich wasche mir die Hände`, `Ich merke mir die Adresse`). Viele Verben wechseln deshalb: `Ich ziehe mich an`, aber `Ich ziehe mir eine Jacke an`.",
+        "Manche Verben sind immer reflexiv (`sich beeilen`, `sich erholen`, `sich bedanken`, `sich kümmern um`), andere können reflexiv oder nicht reflexiv sein (`Ich wasche das Auto` – `Ich wasche mich`). Feste Verbindungen mit Dativ sind zum Beispiel `sich etwas vorstellen`, `sich etwas merken`, `sich etwas leisten`, `sich etwas vornehmen` und `sich etwas ansehen`. Im Plural können `uns`, `euch`, `sich` auch „einander“ bedeuten: `Wir treffen uns morgen`. Zur Position: Das Reflexivpronomen steht nach dem finiten Verb und nach einem Pronomen-Subjekt, aber meist vor einem Nomen-Subjekt: `Darüber freut sich meine Mutter`."
       ],
-      "pitfall": "Sich einsetzen für verwendet den reflexiven Akkusativ.",
+      "table": [
+        [
+          "Person",
+          "Akkusativ",
+          "Dativ"
+        ],
+        [
+          "ich",
+          "mich",
+          "mir"
+        ],
+        [
+          "du",
+          "dich",
+          "dir"
+        ],
+        [
+          "er / sie / es",
+          "sich",
+          "sich"
+        ],
+        [
+          "wir",
+          "uns",
+          "uns"
+        ],
+        [
+          "ihr",
+          "euch",
+          "euch"
+        ],
+        [
+          "sie / Sie",
+          "sich",
+          "sich"
+        ]
+      ],
+      "pitfall": "`sich einsetzen für` hat kein weiteres Akkusativobjekt. Deshalb steht das Reflexivpronomen im Akkusativ: `mich`, nicht `mir`.",
       "recall": [
         "Welche Form hat das Dativ-Reflexivpronomen zu du?",
         "`dir`"
@@ -110,25 +153,67 @@
     },
     "ar": {
       "title": "الضمائر الانعكاسية في الأكوزاتيف والداتيف",
-      "lead": "اختر mich أو mir وكذلك dich أو dir حسب تركيب الفعل.",
+      "lead": "يعود الضمير الانعكاسي على الفاعل. واختيار `mich` أو `mir`، و`dich` أو `dir` يتوقف على وجود مفعول به آخر في الأكوزاتيف مع الفعل.",
       "steps": [
         {
           "text": "أكوزاتيف انعكاسي",
-          "why": "يأخذ sich einsetzen für ضميرًا انعكاسيًا في الأكوزاتيف."
+          "why": "ليس مع `sich einsetzen für` مفعول به آخر في الأكوزاتيف، لذلك يأتي الضمير الانعكاسي في الأكوزاتيف: `mich`."
         },
         {
-          "text": "داتيف انعكاسي مع مفعول به",
-          "why": "Sorgen مفعول به وdir في الداتيف."
+          "text": "داتيف انعكاسي مع مفعول به في الأكوزاتيف",
+          "why": "في `sich Sorgen machen` تكون `Sorgen` هي المفعول به في الأكوزاتيف، لذلك يأتي الضمير الانعكاسي في الداتيف: `dir`."
         },
         {
-          "text": "اعرف الحالة رغم تطابق الصيغة",
-          "why": "مع die Hände مفعولًا به تأتي sich في الداتيف، وتتطابق الصيغتان في الغائب."
+          "text": "الغائب: دائمًا sich",
+          "why": "مع الغائب ومع `Sie` يكون الضمير الانعكاسي `sich` في الأكوزاتيف والداتيف معًا. ومع أعضاء الجسم يأتي الداتيف بدل ضمير الملكية: `sich die Hände waschen`."
+        },
+        {
+          "text": "الموقع: sich قبل الفاعل الاسم",
+          "why": "إذا جاء الفاعل اسمًا بعد الفعل فإن `sich` تسبقه غالبًا: `haben sich viele Leute angemeldet`. أما إذا كان الفاعل ضميرًا فيأتي قبل `sich`: `haben sie sich angemeldet`."
         }
       ],
       "explain": [
-        "في sich etwas vorstellen يأتي الضمير الانعكاسي في الداتيف."
+        "لا تختلف الصيغ إلا مع المتكلّم المفرد والمخاطب المفرد: في الأكوزاتيف `mich` و`dich`، وفي الداتيف `mir` و`dir`. أما في غيرهما فالصيغة واحدة في الحالتين: `uns` و`euch` و`sich`. والقاعدة: إذا لم يكن مع الفعل مفعول به آخر في الأكوزاتيف جاء الضمير الانعكاسي في الأكوزاتيف (`Ich freue mich` و`Ich erinnere mich an dich`)، وإذا كان معه مفعول به في الأكوزاتيف جاء الضمير في الداتيف (`Ich wasche mir die Hände` و`Ich merke mir die Adresse`). ولهذا تتبدّل الصيغة مع أفعال كثيرة: `Ich ziehe mich an` لكن `Ich ziehe mir eine Jacke an`.",
+        "بعض الأفعال انعكاسية دائمًا (`sich beeilen` و`sich erholen` و`sich bedanken` و`sich kümmern um`)، وبعضها قد يكون انعكاسيًا أو غير انعكاسي (`Ich wasche das Auto` مقابل `Ich wasche mich`). ومن التراكيب الثابتة مع الداتيف: `sich etwas vorstellen` و`sich etwas merken` و`sich etwas leisten` و`sich etwas vornehmen` و`sich etwas ansehen`. وفي الجمع قد تعني `uns` و`euch` و`sich` «بعضنا بعضًا»: `Wir treffen uns morgen`. أما الموقع: فيأتي الضمير الانعكاسي بعد الفعل المصرّف وبعد الفاعل إذا كان ضميرًا، لكنه يسبق غالبًا الفاعل إذا كان اسمًا: `Darüber freut sich meine Mutter`."
       ],
-      "pitfall": "يأخذ sich einsetzen für ضميرًا انعكاسيًا في الأكوزاتيف.",
+      "table": [
+        [
+          "الضمير",
+          "الأكوزاتيف",
+          "الداتيف"
+        ],
+        [
+          "ich",
+          "mich",
+          "mir"
+        ],
+        [
+          "du",
+          "dich",
+          "dir"
+        ],
+        [
+          "er / sie / es",
+          "sich",
+          "sich"
+        ],
+        [
+          "wir",
+          "uns",
+          "uns"
+        ],
+        [
+          "ihr",
+          "euch",
+          "euch"
+        ],
+        [
+          "sie / Sie",
+          "sich",
+          "sich"
+        ]
+      ],
+      "pitfall": "ليس مع `sich einsetzen für` مفعول به آخر في الأكوزاتيف، لذلك يأتي الضمير الانعكاسي في الأكوزاتيف: `mich` لا `mir`.",
       "recall": [
         "ما ضمير المخاطب المفرد الانعكاسي في الداتيف؟",
         "`dir`"
@@ -141,239 +226,322 @@
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Ich setze {{1}}.",
-      "blanks": [
-        [
-          "mich für bessere Busverbindungen ein"
-        ]
-      ],
       "id": "b2-reflexivpronomen-1",
+      "type": "cloze",
       "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Reflexiver Akkusativ.",
-          "explain": "Sich einsetzen für verwendet den reflexiven Akkusativ.",
-          "hints": [
-            "Reflexiver Akkusativ"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. أكوزاتيف انعكاسي.",
-          "explain": "يأخذ sich einsetzen für ضميرًا انعكاسيًا في الأكوزاتيف.",
-          "hints": [
-            "أكوزاتيف انعكاسي"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Du machst {{1}}.",
-      "blanks": [
-        [
-          "dir Sorgen um die Nachbarschaft"
-        ]
-      ],
-      "id": "b2-reflexivpronomen-2",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Reflexiver Dativ mit Akkusativobjekt.",
-          "explain": "Sorgen ist das Akkusativobjekt, dir steht im Dativ.",
-          "hints": [
-            "Reflexiver Dativ mit Akkusativobjekt"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. داتيف انعكاسي مع مفعول به.",
-          "explain": "Sorgen مفعول به وdir في الداتيف.",
-          "hints": [
-            "داتيف انعكاسي مع مفعول به"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Sie wäscht {{1}}.",
-      "blanks": [
-        [
-          "sich die Hände"
-        ]
-      ],
-      "id": "b2-reflexivpronomen-3",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Kasus bei gleicher Form erkennen.",
-          "explain": "Bei die Hände als Objekt steht sich im Dativ. In der dritten Person sehen beide Formen gleich aus.",
-          "hints": [
-            "Kasus bei gleicher Form erkennen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. اعرف الحالة رغم تطابق الصيغة.",
-          "explain": "مع die Hände مفعولًا به تأتي sich في الداتيف، وتتطابق الصيغتان في الغائب.",
-          "hints": [
-            "اعرف الحالة رغم تطابق الصيغة"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Ich stelle {{1}}.",
-      "blanks": [
-        [
-          "mir eine gerechtere Verteilung vor"
-        ]
-      ],
-      "id": "b2-reflexivpronomen-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Eine Vorstellung formulieren.",
-          "explain": "Bei sich etwas vorstellen steht das Reflexivpronomen im Dativ.",
-          "hints": [
-            "Eine Vorstellung formulieren"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. عبّر عن تصوّر.",
-          "explain": "في sich etwas vorstellen يأتي الضمير الانعكاسي في الداتيف.",
-          "hints": [
-            "عبّر عن تصوّر"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
       "text": "Du interessierst {{1}} für die Abstimmung.",
       "blanks": [
         [
           "dich"
         ]
       ],
-      "id": "b2-reflexivpronomen-5",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Sich interessieren steht mit dem Reflexivpronomen im Akkusativ.",
+          "prompt": "Ergänze das Reflexivpronomen.",
+          "explain": "`sich interessieren für` hat kein weiteres Akkusativobjekt. Das Reflexivpronomen zu `du` steht im Akkusativ: `dich`.",
           "hints": [
-            "Reflexiver Akkusativ zu du"
+            "Gibt es noch ein Akkusativobjekt?"
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يأخذ sich interessieren ضميرًا انعكاسيًا في الأكوزاتيف.",
+          "prompt": "أكمل بالضمير الانعكاسي.",
+          "explain": "ليس مع `sich interessieren für` مفعول به آخر في الأكوزاتيف، فيأتي ضمير `du` الانعكاسي في الأكوزاتيف: `dich`.",
           "hints": [
-            "أكوزاتيف انعكاسي مع du"
+            "هل يوجد مفعول به آخر في الأكوزاتيف؟"
           ]
         }
       }
     },
     {
+      "id": "b2-reflexivpronomen-2",
       "type": "cloze",
+      "difficulty": 1,
       "text": "Ich habe {{1}} die wichtigsten Regeln notiert.",
       "blanks": [
         [
           "mir"
         ]
       ],
-      "id": "b2-reflexivpronomen-6",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Die Regeln ist das Akkusativobjekt, mir benennt die Person, für die ich sie notiere.",
+          "prompt": "Ergänze das Reflexivpronomen.",
+          "explain": "`die wichtigsten Regeln` ist das Akkusativobjekt. Das Reflexivpronomen steht deshalb im Dativ: `mir`.",
           "hints": [
-            "Reflexiver Dativ zu ich"
+            "Was ist hier das Akkusativobjekt?"
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "Die Regeln مفعول به، وتشير mir إلى الشخص الذي أدونها له.",
+          "prompt": "أكمل بالضمير الانعكاسي.",
+          "explain": "`die wichtigsten Regeln` هي المفعول به في الأكوزاتيف، لذلك يأتي الضمير الانعكاسي في الداتيف: `mir`.",
           "hints": [
-            "داتيف انعكاسي مع ich"
+            "ما المفعول به في الأكوزاتيف هنا؟"
           ]
         }
       }
     },
     {
+      "id": "b2-reflexivpronomen-3",
       "type": "mcq",
+      "difficulty": 1,
       "options": [
         "mir",
         "mich",
-        "mich selbst"
+        "sich"
       ],
       "answer": 0,
-      "id": "b2-reflexivpronomen-7",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Welche Form passt zu Ich wasche … die Hände?",
-          "explain": "Die Hände ist bereits das Akkusativobjekt, so steht das Reflexivpronomen im Dativ.",
+          "prompt": "Was passt? `Ich wasche ___ die Hände.`",
+          "explain": "`die Hände` ist schon das Akkusativobjekt, also steht das Reflexivpronomen im Dativ: `mir`. `sich` passt nicht zu `ich`.",
           "hints": [
-            "Bestimme den Kasus von die Hände."
+            "Bestimme den Kasus von `die Hände`."
           ]
         },
         "ar": {
-          "prompt": "أيّ صيغة مناسبة في جملة غسل اليدين؟",
-          "explain": "Die Hände مفعول به بالفعل، لذا يأتي الضمير الانعكاسي في الداتيف.",
+          "prompt": "ما المناسب؟ `Ich wasche ___ die Hände.`",
+          "explain": "`die Hände` هي المفعول به في الأكوزاتيف، فيأتي الضمير الانعكاسي في الداتيف: `mir`. أما `sich` فلا تناسب `ich`.",
           "hints": [
-            "حدّد حالة die Hände."
+            "حدّد حالة `die Hände`."
           ]
         }
       }
     },
     {
+      "id": "b2-reflexivpronomen-4",
       "type": "cloze",
-      "text": "Zieh {{1}} bitte eine Jacke an.",
+      "difficulty": 1,
+      "text": "Habt ihr {{1}} im Urlaub gut erholt?",
+      "blanks": [
+        [
+          "euch"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze das Reflexivpronomen zu `ihr`.",
+          "explain": "Zu `ihr` heißt das Reflexivpronomen im Akkusativ und im Dativ `euch`. `sich erholen` ist immer reflexiv.",
+          "hints": [
+            "Bei `ihr` gibt es nur eine Form."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل بالضمير الانعكاسي لـ `ihr`.",
+          "explain": "الضمير الانعكاسي لـ `ihr` هو `euch` في الأكوزاتيف والداتيف معًا، والفعل `sich erholen` انعكاسي دائمًا.",
+          "hints": [
+            "مع `ihr` توجد صيغة واحدة فقط."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-reflexivpronomen-5",
+      "type": "cloze",
+      "difficulty": 2,
+      "text": "Es ist kalt draußen. Zieh {{1}} bitte eine Jacke an.",
       "blanks": [
         [
           "dir"
         ]
       ],
-      "id": "b2-reflexivpronomen-8",
-      "difficulty": 3,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Eine Jacke ist das Akkusativobjekt. Dir steht im Dativ.",
+          "prompt": "Ergänze das Reflexivpronomen zu `du`.",
+          "explain": "`eine Jacke` ist das Akkusativobjekt, deshalb steht das Reflexivpronomen im Dativ: `dir`. Ohne Objekt hieße es `Zieh dich an`.",
           "hints": [
-            "Form von du mit weiterem Akkusativobjekt"
+            "Was ziehst du an? Das ist das Akkusativobjekt."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تمثّل eine Jacke المفعول به وتأتي dir في الداتيف.",
+          "prompt": "أكمل بالضمير الانعكاسي لـ `du`.",
+          "explain": "`eine Jacke` هي المفعول به في الأكوزاتيف، لذلك يأتي الضمير الانعكاسي في الداتيف: `dir`. ولولا المفعول لقلنا `Zieh dich an`.",
           "hints": [
-            "صيغة du مع مفعول به آخر"
+            "ماذا تلبس؟ هذا هو المفعول به في الأكوزاتيف."
           ]
         }
       }
     },
     {
-      "type": "text",
-      "answer": "Ich nehme mir vor, bei der nächsten Sitzung eine Frage zu stellen.",
-      "id": "b2-reflexivpronomen-9",
-      "difficulty": 3,
+      "id": "b2-reflexivpronomen-6",
+      "type": "mcq",
+      "difficulty": 2,
+      "options": [
+        "Ich kann mir das gut vorstellen.",
+        "Ich kann mich das gut vorstellen.",
+        "Ich kann das mich gut vorstellen."
+      ],
+      "answer": 0,
       "i18n": {
         "de": {
-          "prompt": "Schreibe einen Satz mit sich etwas vornehmen in der ersten Person Singular.",
-          "explain": "Bei sich etwas vornehmen steht mir im Dativ.",
+          "prompt": "Welcher Satz ist richtig?",
+          "explain": "`sich etwas vorstellen` hat ein Akkusativobjekt (`das`), also steht das Reflexivpronomen im Dativ: `mir`. Das Pronomen steht direkt nach dem Subjekt `ich` und dem Verb.",
           "hints": [
-            "Setze das Reflexivpronomen nach dem finiten Verb."
+            "`das` ist das Akkusativobjekt."
           ]
         },
         "ar": {
-          "prompt": "اكتب جملة باستخدام sich etwas vornehmen مع المتكلّم المفرد.",
-          "explain": "تأتي mir في الداتيف في تعبير sich etwas vornehmen.",
+          "prompt": "أيّ جملة صحيحة؟",
+          "explain": "مع `sich etwas vorstellen` مفعول به في الأكوزاتيف (`das`)، فيأتي الضمير الانعكاسي في الداتيف: `mir`، مباشرة بعد الفعل والفاعل `ich`.",
           "hints": [
-            "ضع الضمير الانعكاسي بعد الفعل المصرف."
+            "`das` هي المفعول به في الأكوزاتيف."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-reflexivpronomen-7",
+      "type": "order",
+      "difficulty": 2,
+      "items": [
+        "Gestern",
+        "hat",
+        "er",
+        "sich",
+        "bei mir",
+        "entschuldigt."
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ordne den Satz.",
+          "explain": "Nach `Gestern` folgt das finite Verb `hat`. Das Pronomen-Subjekt `er` steht vor `sich`, das Partizip am Ende.",
+          "hints": [
+            "Ein Pronomen-Subjekt steht vor dem Reflexivpronomen."
+          ]
+        },
+        "ar": {
+          "prompt": "رتّب الجملة.",
+          "explain": "بعد `Gestern` يأتي الفعل المصرّف `hat`، ثم الفاعل الضمير `er` قبل `sich`، و`Partizip` في الآخر.",
+          "hints": [
+            "الفاعل الضمير يسبق الضمير الانعكاسي."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-reflexivpronomen-8",
+      "type": "text",
+      "difficulty": 2,
+      "answer": "Du kümmerst dich um deine Mutter.",
+      "i18n": {
+        "de": {
+          "prompt": "Schreibe den Satz mit `du` als Subjekt: `Er kümmert sich um seine Mutter.`",
+          "explain": "Zu `du` gehören die Verbform `kümmerst`, das Reflexivpronomen im Akkusativ `dich` und der Possessivartikel `deine`.",
+          "hints": [
+            "Ändere drei Wörter außer dem Subjekt."
+          ]
+        },
+        "ar": {
+          "prompt": "اكتب الجملة مع `du` فاعلًا: `Er kümmert sich um seine Mutter.`",
+          "explain": "يناسب `du` صيغة الفعل `kümmerst` والضمير الانعكاسي في الأكوزاتيف `dich` وضمير الملكية `deine`.",
+          "hints": [
+            "غيّر ثلاث كلمات غير الفاعل."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-reflexivpronomen-9",
+      "type": "cloze",
+      "difficulty": 3,
+      "text": "Ein neues Auto kann ich {{1}} im Moment nicht leisten.",
+      "blanks": [
+        [
+          "mir"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze das Reflexivpronomen.",
+          "explain": "`sich etwas leisten` hat ein Akkusativobjekt, hier `ein neues Auto` auf Position 1. Deshalb steht das Reflexivpronomen im Dativ: `mir`.",
+          "hints": [
+            "Das Akkusativobjekt steht am Satzanfang."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل بالضمير الانعكاسي.",
+          "explain": "مع `sich etwas leisten` مفعول به في الأكوزاتيف، وهو هنا `ein neues Auto` في أول الجملة، لذلك يأتي الضمير الانعكاسي في الداتيف: `mir`.",
+          "hints": [
+            "المفعول به في الأكوزاتيف في أول الجملة."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-reflexivpronomen-10",
+      "type": "cloze",
+      "difficulty": 3,
+      "text": "Ich ziehe {{1}} schnell an und setze {{2}} noch eine Mütze auf.",
+      "blanks": [
+        [
+          "mich"
+        ],
+        [
+          "mir"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze zweimal das Reflexivpronomen zu `ich`.",
+          "explain": "Bei `sich anziehen` ohne Objekt steht der Akkusativ: `mich`. Bei `sich eine Mütze aufsetzen` ist `eine Mütze` das Akkusativobjekt, also Dativ: `mir`.",
+          "hints": [
+            "Prüfe für jeden Satzteil: Gibt es ein Akkusativobjekt?"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل مرتين بالضمير الانعكاسي لـ `ich`.",
+          "explain": "مع `sich anziehen` بلا مفعول به يأتي الأكوزاتيف: `mich`. ومع `sich eine Mütze aufsetzen` تكون `eine Mütze` هي المفعول به في الأكوزاتيف، فيأتي الداتيف: `mir`.",
+          "hints": [
+            "تحقّق في كل جزء: هل يوجد مفعول به في الأكوزاتيف؟"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-reflexivpronomen-11",
+      "type": "mcq",
+      "difficulty": 3,
+      "options": [
+        "Er kauft sich ein neues Fahrrad.",
+        "Er freut sich auf den Urlaub.",
+        "Er beeilt sich."
+      ],
+      "answer": 0,
+      "i18n": {
+        "de": {
+          "prompt": "In welchem Satz steht `sich` im Dativ?",
+          "explain": "Nur im ersten Satz gibt es ein weiteres Akkusativobjekt (`ein neues Fahrrad`), also ist `sich` Dativ. Mit `ich` hieße es `Ich kaufe mir …`, aber `Ich freue mich …` und `Ich beeile mich`.",
+          "hints": [
+            "Setze `ich` ein und prüfe: `mich` oder `mir`?"
+          ]
+        },
+        "ar": {
+          "prompt": "في أيّ جملة تكون `sich` في الداتيف؟",
+          "explain": "في الجملة الأولى وحدها مفعول به آخر في الأكوزاتيف (`ein neues Fahrrad`)، فتكون `sich` في الداتيف. ومع `ich` نقول `Ich kaufe mir …`، لكن `Ich freue mich …` و`Ich beeile mich`.",
+          "hints": [
+            "ضع `ich` مكان `er` وتحقّق: `mich` أم `mir`؟"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-reflexivpronomen-12",
+      "type": "text",
+      "difficulty": 3,
+      "answer": "Ich nehme mir vor, mehr Sport zu machen.",
+      "i18n": {
+        "de": {
+          "prompt": "Bilde einen Satz im Präsens mit `ich`, `sich vornehmen` und dem zu-Infinitiv `mehr Sport zu machen`.",
+          "explain": "`sich etwas vornehmen` steht mit dem Dativ: `Ich nehme mir vor`. Der Vorsatz folgt als Infinitivsatz nach einem Komma.",
+          "hints": [
+            "`vornehmen` ist trennbar.",
+            "Der Vorsatz ersetzt das Akkusativobjekt."
+          ]
+        },
+        "ar": {
+          "prompt": "كوّن جملة في المضارع مع `ich` و`sich vornehmen` والمصدر المسبوق بـ zu: `mehr Sport zu machen`.",
+          "explain": "يأتي `sich etwas vornehmen` مع الداتيف: `Ich nehme mir vor`، ثم تأتي النية جملةً مصدرية بعد فاصلة.",
+          "hints": [
+            "`vornehmen` فعل منفصل.",
+            "تحلّ النية محلّ المفعول به في الأكوزاتيف."
           ]
         }
       }

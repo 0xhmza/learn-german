@@ -12,7 +12,7 @@
   },
   "pattern": [
     "Satztyp",
-    "Modalpartikel",
+    "Modalpartikel im Mittelfeld",
     "Gesprächswirkung"
   ],
   "frames": [
@@ -72,7 +72,10 @@
   "stepExamples": [
     "Kannst du mal bitte das Fenster schließen?",
     "Wir haben ja morgen die Teamsitzung.",
-    "Was ist denn passiert?"
+    "Was ist denn passiert?",
+    "Komm doch mit zur Besprechung.",
+    "Dann nehmen wir eben den nächsten Bus.",
+    "Das ist aber eine schöne Wohnung!"
   ],
   "pitfallPair": "Kannst mal du bitte das Fenster schließen? → Kannst du mal bitte das Fenster schließen?",
   "links": [
@@ -81,25 +84,107 @@
   "i18n": {
     "de": {
       "title": "Modalpartikeln im Gespräch",
-      "lead": "Erkenne, wie Modalpartikeln Bitten abschwächen, an Bekanntes erinnern oder Interesse zeigen.",
+      "lead": "Modalpartikeln wie `ja`, `doch`, `denn` und `mal` zeigen die Haltung der sprechenden Person: Sie machen Bitten freundlicher, erinnern an Bekanntes, zeigen Interesse oder Staunen.",
       "steps": [
         {
-          "text": "Eine Bitte lockerer formulieren",
-          "why": "Unbetontes mal macht die Bitte gesprächssprachlich und kann sie abschwächen."
+          "text": "Eine Bitte lockerer formulieren: mal",
+          "why": "Unbetontes `mal` macht Bitten und Aufforderungen beiläufig und freundlicher. Es steht im Mittelfeld, nach dem Pronomen `du`."
         },
         {
-          "text": "An Bekanntes erinnern",
-          "why": "Unbetontes ja stellt die Information als bekannt dar."
+          "text": "An Bekanntes erinnern: ja",
+          "why": "Unbetontes `ja` im Aussagesatz zeigt: Das weißt du schon. Es stellt die Information als gemeinsames Wissen dar."
         },
         {
-          "text": "Interesse in einer Frage zeigen",
-          "why": "Denn bindet die Frage an die Situation und kann Anteilnahme zeigen."
+          "text": "Interesse in einer Frage: denn",
+          "why": "`denn` steht als Partikel nur in Fragen. Es macht die Frage persönlicher und zeigt Interesse oder leichte Überraschung."
+        },
+        {
+          "text": "Ermuntern: doch",
+          "why": "`doch` macht eine Aufforderung zu einem freundlichen Vorschlag. Mit scharfem Ton kann es aber auch ungeduldig klingen."
+        },
+        {
+          "text": "Sich abfinden: eben / halt",
+          "why": "`eben` (umgangssprachlich `halt`) zeigt: Das ist nicht zu ändern, wir akzeptieren es. Der Bus ist weg, also nehmen wir den nächsten."
+        },
+        {
+          "text": "Staunen im Ausruf: aber / ja",
+          "why": "Im Ausrufesatz drücken unbetontes `aber` und `ja` Überraschung aus: Die Wohnung ist schöner, als ich erwartet habe."
         }
       ],
       "explain": [
-        "Doch kann einen Vorschlag ermunternd machen. Der Ton entscheidet über die Wirkung."
+        "Modalpartikeln sind kleine, unbetonte Wörter wie `ja`, `doch`, `denn`, `mal`, `eben`, `halt`, `aber`, `wohl` und `schon`. Sie verändern nicht den Inhalt des Satzes, sondern zeigen die Haltung der sprechenden Person. Sie stehen im Mittelfeld, also nach dem finiten Verb, meist nach Pronomen und vor neuen Informationen: `Kannst du mir mal helfen?` Sie stehen nie auf Position 1 und man kann nicht nach ihnen fragen. Mehrere Partikeln haben eine feste Reihenfolge: `doch mal`, `denn eigentlich`, `ja wohl`.",
+        "Jede Partikel passt nur zu bestimmten Satztypen. In Aussagesätzen: `ja` (bekannt), `doch` (Erinnerung oder Widerspruch: `Das habe ich dir doch gesagt`), `eben/halt` (nicht zu ändern), `wohl` (Vermutung), `schon` (Beruhigung: `Das klappt schon`). In Fragen: `denn` (Interesse) und `eigentlich` (neues Thema, beiläufig). In Aufforderungen: `mal` (beiläufig), `doch` (ermunternd), `ruhig` (Erlaubnis: `Frag ruhig`). In Ausrufen: `aber` und `ja` (Staunen). Modalpartikeln gehören vor allem zur gesprochenen Sprache und zu lockeren E-Mails. In formellen Texten verwendet man sie sparsam.",
+        "Typische Fallen: Dieselben Wörter haben auch andere Funktionen. Betontes `doch` widerspricht einer verneinten Frage (`Kommst du nicht mit? – Doch!`), `denn` ist auch Konjunktion (`…, denn ich bin müde`), `aber` verbindet Gegensätze, `ja` ist eine Antwort. Als Modalpartikeln sind sie unbetont und stehen im Mittelfeld. `denn` passt nicht in Aussagesätze und `ja` nicht in echte Fragen. Die Partikel steht nach Pronomen: `Kannst du mir mal helfen?`, nicht `Kannst mal du …`. Im Zweifel gilt: lieber keine Partikel als eine falsche, denn eine unpassende Partikel kann unhöflich oder vorwurfsvoll klingen."
       ],
-      "pitfall": "Unbetontes mal macht die Bitte gesprächssprachlich und kann sie abschwächen.",
+      "table": [
+        [
+          "Partikel",
+          "Satztyp",
+          "Wirkung",
+          "Beispiel"
+        ],
+        [
+          "ja",
+          "Aussage",
+          "bekannt, gemeinsames Wissen",
+          "Wir haben ja morgen frei."
+        ],
+        [
+          "doch",
+          "Aussage",
+          "Erinnerung, Widerspruch",
+          "Das weißt du doch."
+        ],
+        [
+          "doch",
+          "Aufforderung",
+          "ermunternd",
+          "Komm doch mit!"
+        ],
+        [
+          "mal",
+          "Aufforderung, Bitte",
+          "beiläufig, freundlich",
+          "Schau mal!"
+        ],
+        [
+          "denn",
+          "Frage",
+          "Interesse, Nachfrage",
+          "Was ist denn los?"
+        ],
+        [
+          "eigentlich",
+          "Frage",
+          "neues Thema, beiläufig",
+          "Wie spät ist es eigentlich?"
+        ],
+        [
+          "eben / halt",
+          "Aussage",
+          "nicht zu ändern",
+          "Dann warten wir eben."
+        ],
+        [
+          "wohl",
+          "Aussage",
+          "Vermutung",
+          "Er ist wohl krank."
+        ],
+        [
+          "schon",
+          "Aussage",
+          "beruhigend",
+          "Das klappt schon."
+        ],
+        [
+          "aber / ja",
+          "Ausruf",
+          "Staunen",
+          "Das ist aber schön!"
+        ]
+      ],
+      "pitfall": "Die Modalpartikel steht im Mittelfeld nach dem Subjektpronomen, nicht direkt nach dem Verb: `Kannst du mal …`.",
       "recall": [
         "Welche Partikel kann bekanntes Wissen signalisieren?",
         "`ja`"
@@ -110,25 +195,107 @@
     },
     "ar": {
       "title": "أدوات الموقف في الحوار",
-      "lead": "لاحظ كيف تلطّف هذه الأدوات الطلب أو تذكّر بمعلومة أو تعبّر عن الاهتمام.",
+      "lead": "تُظهر أدوات الموقف مثل `ja` و`doch` و`denn` و`mal` موقف المتكلّم: فهي تلطّف الطلب، أو تذكّر بمعلومة معروفة، أو تعبّر عن الاهتمام أو الدهشة.",
       "steps": [
         {
-          "text": "لطّف الطلب بأسلوب محادثة",
-          "why": "تجعل mal غير المنبورة الطلب أكثر ألفة وقد تخفّف حدّته."
+          "text": "لطّف الطلب: mal",
+          "why": "تجعل `mal` غير المنبورة الطلب والأمر عفويين وألطف. وتقع في وسط الجملة بعد الضمير `du`."
         },
         {
-          "text": "ذكّر بمعلومة معروفة",
-          "why": "تقدّم ja غير المنبورة المعلومة على أنها معروفة."
+          "text": "ذكّر بمعلومة معروفة: ja",
+          "why": "تعني `ja` غير المنبورة في الجملة الخبرية: أنت تعرف هذا. فهي تقدّم المعلومة على أنها معرفة مشتركة."
         },
         {
-          "text": "أظهر الاهتمام في سؤال",
-          "why": "تربط denn السؤال بالموقف وقد تظهر الاهتمام."
+          "text": "الاهتمام في السؤال: denn",
+          "why": "لا تأتي `denn` بوصفها أداة موقف إلا في الأسئلة، فتجعل السؤال أكثر شخصية وتُظهر الاهتمام أو شيئًا من الدهشة."
+        },
+        {
+          "text": "التشجيع: doch",
+          "why": "تحوّل `doch` الأمر إلى اقتراح ودود. لكنها مع نبرة حادة قد توحي بنفاد الصبر."
+        },
+        {
+          "text": "التسليم بالأمر: eben / halt",
+          "why": "تعني `eben` (وفي العامية `halt`): لا يمكن تغيير هذا، فنقبله. فاتت الحافلة، فلنأخذ التالية."
+        },
+        {
+          "text": "الدهشة في التعجّب: aber / ja",
+          "why": "في جملة التعجّب تعبّر `aber` و`ja` غير المنبورتين عن المفاجأة: الشقة أجمل مما توقّعت."
         }
       ],
       "explain": [
-        "قد تجعل doch الاقتراح مشجّعًا، ويتوقف الأثر على النبرة."
+        "أدوات الموقف كلمات صغيرة غير منبورة مثل `ja` و`doch` و`denn` و`mal` و`eben` و`halt` و`aber` و`wohl` و`schon`. لا تغيّر مضمون الجملة، بل تُظهر موقف المتكلّم. وتقع في وسط الجملة، أي بعد الفعل المصرّف، وغالبًا بعد الضمائر وقبل المعلومة الجديدة: `Kannst du mir mal helfen?` ولا تأتي أبدًا في الموقع الأول، ولا يُسأل عنها. وإذا اجتمعت أداتان فلهما ترتيب ثابت: `doch mal` و`denn eigentlich` و`ja wohl`.",
+        "لكل أداة أنواع جمل تناسبها. في الجملة الخبرية: `ja` (معلومة معروفة)، و`doch` (تذكير أو اعتراض: `Das habe ich dir doch gesagt`)، و`eben/halt` (أمر لا يتغيّر)، و`wohl` (تخمين)، و`schon` (طمأنة: `Das klappt schon`). وفي السؤال: `denn` (اهتمام) و`eigentlich` (موضوع جديد بشكل عابر). وفي الأمر: `mal` (عفوية)، و`doch` (تشجيع)، و`ruhig` (إذن: `Frag ruhig`). وفي التعجّب: `aber` و`ja` (دهشة). تنتمي هذه الأدوات أساسًا إلى اللغة المحكية والرسائل غير الرسمية، وتُستعمل بقلّة في النصوص الرسمية.",
+        "فخاخ شائعة: للكلمات نفسها وظائف أخرى. فـ `doch` المنبورة ترد على سؤال منفي بالإثبات (`Kommst du nicht mit? – Doch!`)، و`denn` أداة ربط أيضًا (`…, denn ich bin müde`)، و`aber` تربط بين متقابلين، و`ja` جواب بمعنى «نعم». أما بوصفها أدوات موقف فهي غير منبورة وتقع في وسط الجملة. ولا تأتي `denn` في جملة خبرية، ولا `ja` في سؤال حقيقي. وتأتي الأداة بعد الضمائر: `Kannst du mir mal helfen?` لا `Kannst mal du …`. وعند الشك: الأفضل ألا تستعمل أداة على أن تستعمل أداة خاطئة، لأن الأداة غير المناسبة قد تبدو غير مهذبة أو لائمة."
       ],
-      "pitfall": "تجعل mal غير المنبورة الطلب أكثر ألفة وقد تخفّف حدّته.",
+      "table": [
+        [
+          "الأداة",
+          "نوع الجملة",
+          "الأثر",
+          "مثال"
+        ],
+        [
+          "ja",
+          "خبرية",
+          "معلومة معروفة ومشتركة",
+          "Wir haben ja morgen frei."
+        ],
+        [
+          "doch",
+          "خبرية",
+          "تذكير، اعتراض",
+          "Das weißt du doch."
+        ],
+        [
+          "doch",
+          "أمر",
+          "تشجيع",
+          "Komm doch mit!"
+        ],
+        [
+          "mal",
+          "أمر، طلب",
+          "عفوية، لطف",
+          "Schau mal!"
+        ],
+        [
+          "denn",
+          "سؤال",
+          "اهتمام، استيضاح",
+          "Was ist denn los?"
+        ],
+        [
+          "eigentlich",
+          "سؤال",
+          "موضوع جديد بشكل عابر",
+          "Wie spät ist es eigentlich?"
+        ],
+        [
+          "eben / halt",
+          "خبرية",
+          "أمر لا يتغيّر",
+          "Dann warten wir eben."
+        ],
+        [
+          "wohl",
+          "خبرية",
+          "تخمين",
+          "Er ist wohl krank."
+        ],
+        [
+          "schon",
+          "خبرية",
+          "طمأنة",
+          "Das klappt schon."
+        ],
+        [
+          "aber / ja",
+          "تعجّب",
+          "دهشة",
+          "Das ist aber schön!"
+        ]
+      ],
+      "pitfall": "تقع أداة الموقف في وسط الجملة بعد ضمير الفاعل، لا بعد الفعل مباشرة: `Kannst du mal …`.",
       "recall": [
         "أيّ أداة قد تشير إلى معلومة مشتركة؟",
         "`ja`"
@@ -141,239 +308,322 @@
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Kannst du {{1}} bitte das Fenster schließen?",
-      "blanks": [
-        [
-          "mal"
-        ]
-      ],
       "id": "b2-modalpartikeln-1",
+      "type": "cloze",
       "difficulty": 1,
+      "text": "Du siehst müde aus. Was ist {{1}} heute los?",
+      "blanks": [
+        [
+          "denn"
+        ]
+      ],
       "i18n": {
         "de": {
-          "prompt": "Vervollständige das Beispiel. Eine Bitte lockerer formulieren.",
-          "explain": "Unbetontes mal macht die Bitte gesprächssprachlich und kann sie abschwächen.",
+          "prompt": "Ergänze die Partikel für eine interessierte Nachfrage.",
+          "explain": "Unbetontes `denn` ist typisch für Fragen, mit denen man Interesse an der Situation zeigt.",
           "hints": [
-            "Eine Bitte lockerer formulieren"
+            "Die Partikel passt nur in Fragen."
           ]
         },
         "ar": {
-          "prompt": "أكمل جملة المثال. لطّف الطلب بأسلوب محادثة.",
-          "explain": "تجعل mal غير المنبورة الطلب أكثر ألفة وقد تخفّف حدّته.",
+          "prompt": "أكمل بأداة الموقف التي تُظهر الاهتمام في السؤال.",
+          "explain": "تشيع `denn` غير المنبورة في الأسئلة التي تُظهر الاهتمام بالموقف.",
           "hints": [
-            "لطّف الطلب بأسلوب محادثة"
+            "هذه الأداة لا تأتي إلا في الأسئلة."
           ]
         }
       }
     },
     {
-      "type": "cloze",
-      "text": "Wir haben {{1}} morgen die Teamsitzung.",
-      "blanks": [
-        [
-          "ja"
-        ]
-      ],
       "id": "b2-modalpartikeln-2",
+      "type": "cloze",
       "difficulty": 1,
+      "text": "Sein Auto steht nicht vor der Tür. Er ist {{1}} schon nach Hause gefahren.",
+      "blanks": [
+        [
+          "wohl"
+        ]
+      ],
       "i18n": {
         "de": {
-          "prompt": "Vervollständige das Beispiel. An Bekanntes erinnern.",
-          "explain": "Unbetontes ja stellt die Information als bekannt dar.",
+          "prompt": "Ergänze die Modalpartikel, die eine Vermutung ausdrückt.",
+          "explain": "`wohl` macht aus der Aussage eine Vermutung: Ich bin nicht sicher, aber ich glaube es.",
           "hints": [
-            "An Bekanntes erinnern"
+            "Die sprechende Person ist nicht ganz sicher."
           ]
         },
         "ar": {
-          "prompt": "أكمل جملة المثال. ذكّر بمعلومة معروفة.",
-          "explain": "تقدّم ja غير المنبورة المعلومة على أنها معروفة.",
+          "prompt": "أكمل بأداة الموقف التي تعبّر عن التخمين.",
+          "explain": "تحوّل `wohl` الجملة إلى تخمين: لست متأكدًا لكنني أظن ذلك.",
           "hints": [
-            "ذكّر بمعلومة معروفة"
+            "المتكلّم غير متأكد تمامًا."
           ]
         }
       }
     },
     {
-      "type": "cloze",
-      "text": "Was ist {{1}} passiert?",
-      "blanks": [
-        [
-          "denn"
-        ]
-      ],
       "id": "b2-modalpartikeln-3",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Interesse in einer Frage zeigen.",
-          "explain": "Denn bindet die Frage an die Situation und kann Anteilnahme zeigen.",
-          "hints": [
-            "Interesse in einer Frage zeigen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. أظهر الاهتمام في سؤال.",
-          "explain": "تربط denn السؤال بالموقف وقد تظهر الاهتمام.",
-          "hints": [
-            "أظهر الاهتمام في سؤال"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Komm {{1}} mit zur Besprechung.",
-      "blanks": [
-        [
-          "doch"
-        ]
-      ],
-      "id": "b2-modalpartikeln-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Eine Einladung verstärken.",
-          "explain": "Doch kann einen Vorschlag ermunternd machen. Der Ton entscheidet über die Wirkung.",
-          "hints": [
-            "Eine Einladung verstärken"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. شجّع بدعوة.",
-          "explain": "قد تجعل doch الاقتراح مشجّعًا، ويتوقف الأثر على النبرة.",
-          "hints": [
-            "شجّع بدعوة"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Was ist {{1}} heute los? (interessierter Nachfrageton)",
-      "blanks": [
-        [
-          "denn"
-        ]
-      ],
-      "id": "b2-modalpartikeln-5",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Unbetontes denn ist typisch in Nachfragen.",
-          "hints": [
-            "Eine situative W-Frage"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تشيع denn غير المنبورة في أسئلة الاستيضاح.",
-          "hints": [
-            "سؤال مرتبط بالموقف"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Kannst du {{1}} kurz rüberschauen? (lockere Bitte)",
-      "blanks": [
-        [
-          "mal"
-        ]
-      ],
-      "id": "b2-modalpartikeln-6",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Mal passt hier zu einer beiläufigen Bitte.",
-          "hints": [
-            "Die Bitte soll locker klingen."
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تلائم mal هنا الطلب العابر.",
-          "hints": [
-            "اجعل الطلب وديًا خفيفًا."
-          ]
-        }
-      }
-    },
-    {
       "type": "mcq",
+      "difficulty": 1,
       "options": [
         "Wir haben ja um drei einen Termin.",
-        "Wir haben etwa um drei einen Termin.",
-        "Wir haben höchstens um drei einen Termin."
+        "Wir haben denn um drei einen Termin.",
+        "Wir haben mal um drei einen Termin."
       ],
       "answer": 0,
-      "id": "b2-modalpartikeln-7",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Welche Variante erinnert freundlich an einen bekannten Termin?",
-          "explain": "Ja präsentiert den Termin als bekannt, etwa und höchstens verändern die Zeitangabe.",
+          "prompt": "Welcher Satz erinnert freundlich an einen Termin, den beide kennen?",
+          "explain": "`ja` stellt den Termin als bekannt dar. `denn` steht nur in Fragen, `mal` vor allem in Aufforderungen.",
           "hints": [
-            "Achte auf die Haltung zum Vorwissen."
+            "Es ist ein Aussagesatz mit bekannter Information."
           ]
         },
         "ar": {
-          "prompt": "أيّ جملة تذكّر بموعد معروف؟",
-          "explain": "تقدّم ja الموعد بوصفه معروفًا، أما etwa وhöchstens فتغيّران معنى الوقت.",
+          "prompt": "أيّ جملة تذكّر بلطف بموعد يعرفه الطرفان؟",
+          "explain": "تقدّم `ja` الموعد على أنه معروف. أما `denn` فلا تأتي إلا في الأسئلة، و`mal` تأتي غالبًا في الأمر والطلب.",
           "hints": [
-            "انتبه إلى افتراض المعرفة السابقة."
+            "الجملة خبرية ومعلومتها معروفة."
           ]
         }
       }
     },
     {
-      "type": "mcq",
-      "options": [
-        "Es entsteht automatisch ein Vorwurf.",
-        "Die Aufforderung kann weniger förmlich klingen.",
-        "Die Zeitdauer wird genau festgelegt."
+      "id": "b2-modalpartikeln-4",
+      "type": "cloze",
+      "difficulty": 1,
+      "text": "Du bist so allein. Komm {{1}} heute Abend vorbei!",
+      "blanks": [
+        [
+          "doch",
+          "doch mal"
+        ]
       ],
-      "answer": 1,
-      "id": "b2-modalpartikeln-8",
-      "difficulty": 3,
       "i18n": {
         "de": {
-          "prompt": "Wie kann mal in Hör mal kurz zu wirken?",
-          "explain": "Hier ist mal eine Gesprächspartikel, genaue Dauer und Ton ergeben sich aus dem Kontext.",
+          "prompt": "Ergänze die Partikel, die den Vorschlag ermunternd macht.",
+          "explain": "`doch` in der Aufforderung macht einen freundlichen, ermunternden Vorschlag: Komm, das ist eine gute Idee!",
           "hints": [
-            "Prüfe die Wirkung im Gespräch."
+            "Du willst die Person überzeugen, ohne Druck."
           ]
         },
         "ar": {
-          "prompt": "ما أثر mal في Hör mal kurz zu؟",
-          "explain": "mal هنا أداة محادثة ويحدّد السياق المدّة والنبرة.",
+          "prompt": "أكمل بالأداة التي تجعل الاقتراح مشجّعًا.",
+          "explain": "تجعل `doch` في الأمر اقتراحًا ودودًا مشجّعًا: تعال، إنها فكرة جيدة!",
           "hints": [
-            "انظر إلى الأثر في الحوار."
+            "تريد إقناع الشخص دون ضغط."
           ]
         }
       }
     },
     {
-      "type": "text",
-      "answer": "Was ist denn passiert?",
-      "id": "b2-modalpartikeln-9",
-      "difficulty": 3,
+      "id": "b2-modalpartikeln-5",
+      "type": "cloze",
+      "difficulty": 2,
+      "text": "Ich hätte gern mehr Urlaub, aber das ist {{1}} so.",
+      "blanks": [
+        [
+          "eben",
+          "halt"
+        ]
+      ],
       "i18n": {
         "de": {
-          "prompt": "Formuliere eine freundliche Rückfrage zum Anlass: Du wirkst besorgt.",
-          "explain": "Denn kann Interesse signalisieren, wenn der Ton freundlich ist.",
+          "prompt": "Ergänze eine Partikel: Man kann es nicht ändern und akzeptiert es.",
+          "explain": "`eben` oder umgangssprachlich `halt` zeigt, dass man sich mit etwas abfindet: Das ist nicht zu ändern.",
           "hints": [
-            "Nutze eine W-Frage und denn."
+            "Es gibt zwei richtige Partikeln, eine davon ist umgangssprachlich."
           ]
         },
         "ar": {
-          "prompt": "اكتب سؤالًا ودودًا للاستيضاح عندما يبدو الشخص قلقًا.",
-          "explain": "قد تعكس denn الاهتمام حين تكون النبرة ودودة.",
+          "prompt": "أكمل بأداة تعني: لا يمكن تغيير الأمر فنقبله.",
+          "explain": "تُظهر `eben` أو `halt` العامية التسليم بالأمر: لا يمكن تغييره.",
           "hints": [
-            "استعمل أداة استفهام مع denn."
+            "هناك أداتان صحيحتان، إحداهما عامية."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-modalpartikeln-6",
+      "type": "mcq",
+      "difficulty": 2,
+      "options": [
+        "Die Aufforderung klingt beiläufiger und freundlicher.",
+        "`mal` bedeutet hier „einmal“ und nennt, wie oft man zuhören soll.",
+        "Die Aufforderung wird zu einem Vorwurf."
+      ],
+      "answer": 0,
+      "i18n": {
+        "de": {
+          "prompt": "Wie wirkt `mal` in `Hör mal kurz zu!`?",
+          "explain": "Als Modalpartikel zählt `mal` nichts. Es macht die Aufforderung beiläufig und weniger direkt.",
+          "hints": [
+            "Hier ist `mal` keine Zahlangabe."
+          ]
+        },
+        "ar": {
+          "prompt": "ما أثر `mal` في `Hör mal kurz zu!`؟",
+          "explain": "لا تدل `mal` بوصفها أداة موقف على العدد، بل تجعل الأمر عفويًا وأقل مباشرة.",
+          "hints": [
+            "`mal` هنا لا تدل على عدد المرات."
+          ],
+          "options": [
+            "يبدو الأمر أكثر عفوية ولطفًا.",
+            "تعني `mal` هنا «مرة واحدة» وتحدّد عدد مرات الاستماع.",
+            "يتحوّل الأمر إلى لوم."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-modalpartikeln-7",
+      "type": "order",
+      "difficulty": 2,
+      "items": [
+        "Das",
+        "habe",
+        "ich",
+        "dir",
+        "doch",
+        "schon",
+        "gesagt."
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ordne den Satz: Du erinnerst jemanden etwas ungeduldig an etwas.",
+          "explain": "Die Pronomen `ich` und `dir` stehen vor der Partikel `doch`. `doch` steht vor `schon`, das Partizip am Ende.",
+          "hints": [
+            "Pronomen kommen vor der Partikel."
+          ]
+        },
+        "ar": {
+          "prompt": "رتّب الجملة: تذكّر شخصًا بشيء بشيء من نفاد الصبر.",
+          "explain": "يأتي الضميران `ich` و`dir` قبل الأداة `doch`، وتأتي `doch` قبل `schon`، و`Partizip` في الآخر.",
+          "hints": [
+            "الضمائر تسبق أداة الموقف."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-modalpartikeln-8",
+      "type": "text",
+      "difficulty": 2,
+      "answer": "Kannst du mir mal helfen?",
+      "i18n": {
+        "de": {
+          "prompt": "Mach die Bitte mit `mal` lockerer: `Kannst du mir helfen?`",
+          "explain": "`mal` steht im Mittelfeld nach den Pronomen `du` und `mir` und vor dem Infinitiv am Ende.",
+          "hints": [
+            "Pronomen kommen vor der Partikel."
+          ]
+        },
+        "ar": {
+          "prompt": "اجعل الطلب أكثر عفوية بإضافة `mal`: `Kannst du mir helfen?`",
+          "explain": "تقع `mal` في وسط الجملة بعد الضميرين `du` و`mir` وقبل المصدر في الآخر.",
+          "hints": [
+            "الضمائر تسبق أداة الموقف."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-modalpartikeln-9",
+      "type": "mcq",
+      "difficulty": 3,
+      "options": [
+        "Du weißt doch, dass ich keine Zeit habe.",
+        "Kommst du nicht mit? – Doch!",
+        "Er ist müde, doch er arbeitet weiter."
+      ],
+      "answer": 0,
+      "i18n": {
+        "de": {
+          "prompt": "In welchem Satz ist `doch` eine Modalpartikel?",
+          "explain": "Im ersten Satz steht `doch` unbetont im Mittelfeld und erinnert an Bekanntes. Im zweiten ist es eine betonte Antwort auf eine verneinte Frage, im dritten eine Konjunktion wie `aber`.",
+          "hints": [
+            "Eine Modalpartikel steht im Mittelfeld und ist unbetont."
+          ]
+        },
+        "ar": {
+          "prompt": "في أيّ جملة تكون `doch` أداة موقف؟",
+          "explain": "في الجملة الأولى تقع `doch` غير منبورة في وسط الجملة وتذكّر بأمر معروف. وفي الثانية هي جواب منبور على سؤال منفي، وفي الثالثة أداة ربط بمعنى `aber`.",
+          "hints": [
+            "أداة الموقف غير منبورة وتقع في وسط الجملة."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-modalpartikeln-10",
+      "type": "cloze",
+      "difficulty": 3,
+      "text": "Mach dir keine Sorgen, du schaffst das {{1}}.",
+      "blanks": [
+        [
+          "schon"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Partikel, die beruhigt: Es wird gut gehen.",
+          "explain": "Unbetontes `schon` in einer Aussage beruhigt: Ich bin zuversichtlich, dass es klappt.",
+          "hints": [
+            "Die Partikel hat hier nichts mit Zeit zu tun."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل بالأداة التي تطمئن: سيكون كل شيء على ما يرام.",
+          "explain": "تطمئن `schon` غير المنبورة في الجملة الخبرية: أنا واثق من أن الأمر سينجح.",
+          "hints": [
+            "الأداة هنا لا علاقة لها بالزمن."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-modalpartikeln-11",
+      "type": "text",
+      "difficulty": 3,
+      "answer": "Du kennst ja den Weg zum Büro.",
+      "i18n": {
+        "de": {
+          "prompt": "Füge `ja` ein, um an Bekanntes zu erinnern: `Du kennst den Weg zum Büro.`",
+          "explain": "`ja` steht im Mittelfeld nach dem Verb und dem Pronomen `du`: `Du kennst ja den Weg zum Büro.`",
+          "hints": [
+            "Die Partikel steht nach dem finiten Verb, nicht auf Position 1."
+          ]
+        },
+        "ar": {
+          "prompt": "أضف `ja` لتذكّر بمعلومة معروفة: `Du kennst den Weg zum Büro.`",
+          "explain": "تقع `ja` في وسط الجملة بعد الفعل والضمير `du`: `Du kennst ja den Weg zum Büro.`",
+          "hints": [
+            "تأتي الأداة بعد الفعل المصرّف لا في الموقع الأول."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-modalpartikeln-12",
+      "type": "text",
+      "difficulty": 3,
+      "answer": "Besuch mich doch mal am Wochenende!",
+      "i18n": {
+        "de": {
+          "prompt": "Lade einen Freund freundlich ein, dich am Wochenende zu besuchen. Benutze den Imperativ von `besuchen` (du-Form), `mich` und die Partikeln `doch` und `mal`.",
+          "explain": "Im Imperativ steht das Verb vorn, danach das Pronomen `mich`, dann die Partikeln in der festen Reihenfolge `doch mal`.",
+          "hints": [
+            "Das Pronomen steht vor den Partikeln.",
+            "Welche Partikel kommt zuerst?"
+          ]
+        },
+        "ar": {
+          "prompt": "ادعُ صديقًا بلطف لزيارتك في عطلة نهاية الأسبوع. استعمل صيغة الأمر من `besuchen` للمخاطب `du`، والضمير `mich`، والأداتين `doch` و`mal`.",
+          "explain": "في الأمر يأتي الفعل أولًا، ثم الضمير `mich`، ثم الأداتان بترتيبهما الثابت `doch mal`.",
+          "hints": [
+            "الضمير يسبق الأداتين.",
+            "أيّ الأداتين تأتي أولًا؟"
           ]
         }
       }

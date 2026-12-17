@@ -6,73 +6,19 @@
   "prereqs": [],
   "emoji": "💼",
   "german": "Verben, Nomen und Adjektive mit Präpositionen",
-  "source": {
-    "lektion": 2,
-    "kind": "toc"
-  },
-  "pattern": [
-    "Ausdruck",
-    "feste Präposition",
-    "Kasus"
-  ],
+  "source": { "lektion": 2, "kind": "toc" },
+  "pattern": ["Ausdruck", "feste Präposition", "Kasus"],
   "frames": [
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Ich interessiere mich"
-        ],
-        [
-          "hl",
-          "für flexible Arbeitszeiten"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Der Bedarf"
-        ],
-        [
-          "hl",
-          "an qualifizierten Fachkräften"
-        ],
-        [
-          "n",
-          "steigt."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Die Firma ist"
-        ],
-        [
-          "hl",
-          "auf externe Hilfe"
-        ],
-        [
-          "n",
-          "angewiesen."
-        ]
-      ]
-    }
+    { "k": "example", "parts": [["n", "Ich interessiere mich"], ["hl", "für flexible Arbeitszeiten"], ["n", "."]] },
+    { "k": "example", "parts": [["n", "Der Bedarf"], ["hl", "an qualifizierten Fachkräften"], ["n", "steigt."]] },
+    { "k": "example", "parts": [["n", "Die Firma ist"], ["hl", "auf externe Hilfe"], ["n", "angewiesen."]] }
   ],
   "example": "Ich interessiere mich für flexible Arbeitszeiten.",
   "stepExamples": [
     "Ich interessiere mich für flexible Arbeitszeiten.",
     "Der Bedarf an qualifizierten Fachkräften steigt.",
-    "Die Firma ist auf externe Hilfe angewiesen."
+    "Die Firma ist auf externe Hilfe angewiesen.",
+    "Ich freue mich darauf, dass wir uns bald sehen."
   ],
   "pitfallPair": "Ich interessiere mich an flexible Arbeitszeiten. → Ich interessiere mich für flexible Arbeitszeiten.",
   "links": [
@@ -81,301 +27,176 @@
   "i18n": {
     "de": {
       "title": "Verben, Nomen und Adjektive mit Präpositionen",
-      "lead": "Lerne feste Verbindungen mit ihrer Präposition und dem passenden Kasus.",
+      "lead": "Viele Verben, Nomen und Adjektive haben eine feste Präposition mit festem Kasus. Lerne sie als Einheit und frage mit `wo(r)-` nach Sachen, mit Präposition + `wen` oder `wem` nach Personen.",
       "steps": [
-        {
-          "text": "Interesse ausdrücken",
-          "why": "Sich interessieren verlangt für mit Akkusativ."
-        },
-        {
-          "text": "Einen Bedarf benennen",
-          "why": "Bedarf steht mit an und dem Dativ."
-        },
-        {
-          "text": "Abhängigkeit ausdrücken",
-          "why": "Angewiesen sein verbindet sich mit auf und Akkusativ."
-        }
+        { "text": "Interesse ausdrücken", "why": "`sich interessieren für` verlangt den Akkusativ: `für flexible Arbeitszeiten`." },
+        { "text": "Einen Bedarf benennen", "why": "Das Nomen `Bedarf` steht mit `an` + Dativ: `an qualifizierten Fachkräften`." },
+        { "text": "Abhängigkeit ausdrücken", "why": "Das Adjektiv `angewiesen` verbindet sich mit `auf` + Akkusativ. Die Präpositionalgruppe steht meist vor `angewiesen`." },
+        { "text": "Auf einen ganzen Satz verweisen", "why": "`darauf` nimmt die Präposition von `sich freuen auf` auf und kündigt den dass-Satz an." }
       ],
       "explain": [
-        "Teilnehmen verlangt an mit Dativ."
+        "Viele Verben, Nomen und Adjektive haben eine feste Präposition mit festem Kasus. Lerne sie immer als Einheit: `sich interessieren für` + Akkusativ, `teilnehmen an` + Dativ, `angewiesen sein auf` + Akkusativ, `zufrieden sein mit` + Dativ. Bei Wechselpräpositionen hilft die Frage „wo oder wohin?“ hier nicht. Als Faustregel gilt: `auf` und `über` stehen meist mit Akkusativ (`warten auf`, `sprechen über`), `vor` meist mit Dativ (`Angst haben vor`), bei `an` gibt es beides (`teilnehmen an` + Dativ, `denken an` + Akkusativ). Nomen übernehmen oft die Präposition des Verbs (`teilnehmen an → die Teilnahme an`, `sich bewerben um → die Bewerbung um`), aber nicht immer: `sich interessieren für`, aber `das Interesse an`.",
+        "Fragst du nach einer Sache, nimmst du `wo(r)` + Präposition: `Worauf wartest du?` Bei Personen stehen Präposition und Fragewort: `Auf wen wartest du?` Ebenso bei der Antwort: Eine Sache ersetzt `da(r)` + Präposition (`Ich warte darauf.`), eine Person Präposition + Pronomen (`Ich warte auf ihn.`). Vor einem Vokal kommt ein `r` dazu: `woran`, `darüber`. `da(r)` + Präposition kündigt auch einen dass-Satz oder einen Infinitiv mit `zu` an: `Ich freue mich darauf, dass wir uns bald sehen.` Achte auf Bedeutungsunterschiede: `sich freuen auf` blickt in die Zukunft, `sich freuen über` auf etwas, das schon da ist. In Beruf und Schriftsprache sind Nomen mit Präposition besonders häufig: `der Bedarf an`, `die Rücksicht auf`, `die Eignung für`."
       ],
-      "pitfall": "Sich interessieren verlangt für mit Akkusativ.",
+      "table": [
+        ["Präposition + Kasus", "Verben", "Nomen und Adjektive"],
+        ["an + Dativ", "teilnehmen an, zweifeln an", "der Bedarf an, interessiert an"],
+        ["an + Akkusativ", "denken an, sich gewöhnen an", "die Erinnerung an"],
+        ["auf + Akkusativ", "warten auf, sich freuen auf", "angewiesen auf, die Rücksicht auf"],
+        ["für + Akkusativ", "sich interessieren für, sich entscheiden für", "die Eignung für, verantwortlich für"],
+        ["mit + Dativ", "sich beschäftigen mit, rechnen mit", "zufrieden mit, einverstanden mit"]
+      ],
+      "pitfall": "Die Präposition lässt sich nicht aus dem Englischen oder Arabischen ableiten: Es heißt `sich interessieren für`, nicht `an`.",
       "recall": [
-        "Welchen Kasus regiert für in sich interessieren für?",
-        "`Akkusativ`"
+        "Welchen Kasus verlangt `für` in `sich interessieren für`?",
+        "`Akkusativ`: Ich interessiere mich für flexible Arbeitszeiten."
       ],
-      "linkTitles": [
-        "Inhaltsübersicht · telc"
-      ]
+      "linkTitles": ["Inhaltsübersicht · telc"]
     },
     "ar": {
       "title": "حروف الجر الملازمة للأفعال والأسماء والصفات",
-      "lead": "تعلّم كل تعبير مع حرف الجر وحالته الإعرابية.",
+      "lead": "لكثير من الأفعال والأسماء والصفات حرف جر ثابت بحالة إعرابية ثابتة. احفظها كوحدة واحدة، واسأل عن الأشياء بـ `wo(r)-` وعن الأشخاص بحرف الجر مع `wen` أو `wem`.",
+      "translation": "أهتمّ بأوقات العمل المرنة.",
       "steps": [
-        {
-          "text": "عبّر عن الاهتمام",
-          "why": "يتطلب sich interessieren حرف für مع المفعول به."
-        },
-        {
-          "text": "اذكر الحاجة",
-          "why": "يأتي Bedarf مع an وحالة الداتيف."
-        },
-        {
-          "text": "عبّر عن الاعتماد",
-          "why": "يتصل angewiesen sein بحرف auf وحالة الأكوزاتيف."
-        }
+        { "text": "عبّر عن الاهتمام", "why": "يتطلب `sich interessieren für` حالة `Akkusativ`: `für flexible Arbeitszeiten`." },
+        { "text": "اذكر الحاجة", "why": "يأتي الاسم `Bedarf` مع `an` وحالة `Dativ`: `an qualifizierten Fachkräften`." },
+        { "text": "عبّر عن الاعتماد", "why": "ترتبط الصفة `angewiesen` بـ `auf` مع `Akkusativ`، وتسبقها مجموعة الجر عادةً." },
+        { "text": "أحِل إلى جملة كاملة", "why": "تحمل `darauf` حرف الجر من `sich freuen auf` وتمهّد لجملة `dass` التي تليها." }
       ],
       "explain": [
-        "يتطلب teilnehmen حرف an مع الداتيف."
+        "لكثير من الأفعال والأسماء والصفات حرف جر ثابت بحالة إعرابية ثابتة، فاحفظها دائمًا كوحدة واحدة: `sich interessieren für` مع `Akkusativ`، و`teilnehmen an` مع `Dativ`، و`angewiesen sein auf` مع `Akkusativ`، و`zufrieden sein mit` مع `Dativ`. ولا يفيد هنا سؤال «أين أو إلى أين؟» مع حروف الجر المزدوجة. والقاعدة التقريبية: `auf` و`über` تأتيان غالبًا مع `Akkusativ` (`warten auf` و`sprechen über`)، و`vor` غالبًا مع `Dativ` (`Angst haben vor`)، أما `an` فتأتي مع الحالتين (`teilnehmen an` مع `Dativ` و`denken an` مع `Akkusativ`). وكثيرًا ما يأخذ الاسم حرف الجر نفسه الذي يأخذه الفعل (`teilnehmen an → die Teilnahme an` و`sich bewerben um → die Bewerbung um`)، لكن ليس دائمًا: `sich interessieren für` في مقابل `das Interesse an`.",
+        "إذا سألت عن شيء استعملت `wo(r)` مع حرف الجر: `Worauf wartest du?`، وإذا سألت عن شخص استعملت حرف الجر مع أداة الاستفهام: `Auf wen wartest du?`. وكذلك في الجواب: يحلّ `da(r)` مع حرف الجر محلّ الشيء (`Ich warte darauf.`)، ويحلّ حرف الجر مع الضمير محلّ الشخص (`Ich warte auf ihn.`). ويُضاف `r` قبل الحرف الصائت: `woran` و`darüber`. ويمهّد `da(r)` مع حرف الجر أيضًا لجملة `dass` أو لمصدر مع `zu`: `Ich freue mich darauf, dass wir uns bald sehen.` وانتبه إلى فروق المعنى: `sich freuen auf` تتطلع إلى المستقبل، و`sich freuen über` تتعلق بشيء حاصل. وفي لغة العمل واللغة المكتوبة تكثر الأسماء مع حروف الجر: `der Bedarf an` و`die Rücksicht auf` و`die Eignung für`."
       ],
-      "pitfall": "يتطلب sich interessieren حرف für مع المفعول به.",
+      "table": [
+        ["حرف الجر والحالة", "أفعال", "أسماء وصفات"],
+        ["an + Dativ", "teilnehmen an, zweifeln an", "der Bedarf an, interessiert an"],
+        ["an + Akkusativ", "denken an, sich gewöhnen an", "die Erinnerung an"],
+        ["auf + Akkusativ", "warten auf, sich freuen auf", "angewiesen auf, die Rücksicht auf"],
+        ["für + Akkusativ", "sich interessieren für, sich entscheiden für", "die Eignung für, verantwortlich für"],
+        ["mit + Dativ", "sich beschäftigen mit, rechnen mit", "zufrieden mit, einverstanden mit"]
+      ],
+      "pitfall": "لا يمكن استنتاج حرف الجر من الإنجليزية أو العربية: نقول `sich interessieren für` لا `an`.",
       "recall": [
-        "ما الحالة بعد für في sich interessieren für؟",
-        "`Akkusativ`"
+        "ما الحالة بعد `für` في `sich interessieren für`؟",
+        "`Akkusativ`: `Ich interessiere mich für flexible Arbeitszeiten.`"
       ],
-      "linkTitles": [
-        "الفهرس · telc"
-      ],
-      "translation": "أهتمّ بأوقات العمل المرنة."
+      "linkTitles": ["الفهرس · telc"]
     }
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Ich interessiere mich {{1}}.",
-      "blanks": [
-        [
-          "für flexible Arbeitszeiten"
-        ]
-      ],
-      "id": "b2-praepositionen-1",
-      "difficulty": 1,
+      "id": "b2-praepositionen-1", "type": "cloze", "difficulty": 1,
+      "text": "Interessierst du dich {{1}} Fotografie?",
+      "blanks": [["für"]],
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Interesse ausdrücken.",
-          "explain": "Sich interessieren verlangt für mit Akkusativ.",
-          "hints": [
-            "Interesse ausdrücken"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. عبّر عن الاهتمام.",
-          "explain": "يتطلب sich interessieren حرف für مع المفعول به.",
-          "hints": [
-            "عبّر عن الاهتمام"
-          ]
-        }
+        "de": { "prompt": "Ergänze die feste Präposition.", "explain": "`sich interessieren für` + Akkusativ: `für Fotografie`.", "hints": ["Die Präposition verlangt hier den Akkusativ.", "Es ist dieselbe Präposition wie in `sich entscheiden …`."] },
+        "ar": { "prompt": "أكمل بحرف الجر الملازم.", "explain": "`sich interessieren für` مع `Akkusativ`: `für Fotografie`.", "hints": ["حرف الجر هنا يتطلب `Akkusativ`.", "هو حرف الجر نفسه في `sich entscheiden …`."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Der Bedarf {{1}} steigt.",
-      "blanks": [
-        [
-          "an qualifizierten Fachkräften"
-        ]
-      ],
-      "id": "b2-praepositionen-2",
-      "difficulty": 1,
+      "id": "b2-praepositionen-2", "type": "cloze", "difficulty": 1,
+      "text": "Viele Kolleginnen nehmen {{1}} der Fortbildung teil.",
+      "blanks": [["an"]],
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Einen Bedarf benennen.",
-          "explain": "Bedarf steht mit an und dem Dativ.",
-          "hints": [
-            "Einen Bedarf benennen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. اذكر الحاجة.",
-          "explain": "يأتي Bedarf مع an وحالة الداتيف.",
-          "hints": [
-            "اذكر الحاجة"
-          ]
-        }
+        "de": { "prompt": "Ergänze die feste Präposition.", "explain": "`teilnehmen an` + Dativ: `an der Fortbildung`.", "hints": ["Der Artikel `der` zeigt hier den Dativ feminin.", "Das Verb hat ein trennbares Präfix am Satzende."] },
+        "ar": { "prompt": "أكمل بحرف الجر الملازم.", "explain": "`teilnehmen an` مع `Dativ`: `an der Fortbildung`.", "hints": ["أداة التعريف `der` تدل هنا على `Dativ` المؤنث.", "للفعل بادئة منفصلة في آخر الجملة."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Die Firma ist {{1}} angewiesen.",
-      "blanks": [
-        [
-          "auf externe Hilfe"
-        ]
-      ],
-      "id": "b2-praepositionen-3",
-      "difficulty": 1,
+      "id": "b2-praepositionen-3", "type": "mcq", "difficulty": 1,
+      "options": ["auf", "für", "an"],
+      "answer": 0,
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Abhängigkeit ausdrücken.",
-          "explain": "Angewiesen sein verbindet sich mit auf und Akkusativ.",
-          "hints": [
-            "Abhängigkeit ausdrücken"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. عبّر عن الاعتماد.",
-          "explain": "يتصل angewiesen sein بحرف auf وحالة الأكوزاتيف.",
-          "hints": [
-            "عبّر عن الاعتماد"
-          ]
-        }
+        "de": { "prompt": "Was passt? `Wir warten ___ eine Antwort der Firma.`", "explain": "`warten auf` + Akkusativ. `für` ist ein typischer Fehler nach dem englischen „wait for“.", "hints": ["Dieselbe Präposition steht bei `sich freuen …` für etwas in der Zukunft."] },
+        "ar": { "prompt": "ما الحرف المناسب؟ `Wir warten ___ eine Antwort der Firma.`", "explain": "`warten auf` مع `Akkusativ`. واستعمال `für` خطأ شائع بتأثير الإنجليزية «wait for».", "hints": ["حرف الجر نفسه يأتي مع `sich freuen …` لشيء في المستقبل."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Das Team nimmt {{1}} teil.",
-      "blanks": [
-        [
-          "an einer Fortbildung"
-        ]
-      ],
-      "id": "b2-praepositionen-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Teilnahme ausdrücken.",
-          "explain": "Teilnehmen verlangt an mit Dativ.",
-          "hints": [
-            "Teilnahme ausdrücken"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. عبّر عن المشاركة.",
-          "explain": "يتطلب teilnehmen حرف an مع الداتيف.",
-          "hints": [
-            "عبّر عن المشاركة"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
+      "id": "b2-praepositionen-4", "type": "cloze", "difficulty": 1,
       "text": "Wir müssen uns {{1}} den neuen Dienstplan gewöhnen.",
-      "blanks": [
-        [
-          "an"
-        ]
-      ],
-      "id": "b2-praepositionen-5",
-      "difficulty": 2,
+      "blanks": [["an"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Sich gewöhnen an verlangt Akkusativ.",
-          "hints": [
-            "Feste Verbindung mit gewöhnen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يأتي sich gewöhnen an مع الأكوزاتيف.",
-          "hints": [
-            "التعبير الملازم مع gewöhnen"
-          ]
-        }
+        "de": { "prompt": "Ergänze die feste Präposition.", "explain": "`sich gewöhnen an` + Akkusativ: `an den neuen Dienstplan`.", "hints": ["`den` zeigt den Akkusativ.", "Es ist eine Wechselpräposition."] },
+        "ar": { "prompt": "أكمل بحرف الجر الملازم.", "explain": "`sich gewöhnen an` مع `Akkusativ`: `an den neuen Dienstplan`.", "hints": ["`den` تدل على `Akkusativ`.", "هو من حروف الجر المزدوجة."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Die Rücksicht {{1}} die Kolleginnen ist wichtig.",
-      "blanks": [
-        [
-          "auf"
-        ]
-      ],
-      "id": "b2-praepositionen-6",
-      "difficulty": 2,
+      "id": "b2-praepositionen-5", "type": "cloze", "difficulty": 2,
+      "text": "Die Rücksicht {{1}} die Kolleginnen im Großraumbüro ist wichtig.",
+      "blanks": [["auf"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Rücksicht auf steht mit Akkusativ.",
-          "hints": [
-            "Nomen aus Rücksicht nehmen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يأتي Rücksicht auf مع الأكوزاتيف.",
-          "hints": [
-            "الاسم في تعبير Rücksicht nehmen"
-          ]
-        }
+        "de": { "prompt": "Ergänze die Präposition nach dem Nomen.", "explain": "Das Nomen `Rücksicht` steht mit `auf` + Akkusativ, wie in `Rücksicht nehmen auf`.", "hints": ["Denke an die Wendung `Rücksicht nehmen …`.", "Nach der Präposition steht der Akkusativ."] },
+        "ar": { "prompt": "أكمل بحرف الجر بعد الاسم.", "explain": "يأتي الاسم `Rücksicht` مع `auf` و`Akkusativ` كما في `Rücksicht nehmen auf`.", "hints": ["تذكّر التعبير `Rücksicht nehmen …`.", "بعد حرف الجر تأتي حالة `Akkusativ`."] }
       }
     },
     {
-      "type": "mcq",
+      "id": "b2-praepositionen-6", "type": "mcq", "difficulty": 2,
       "options": [
         "Die Beschäftigten sind mit dem Ergebnis zufrieden.",
         "Die Beschäftigten sind mit das Ergebnis zufrieden.",
         "Die Beschäftigten sind auf das Ergebnis zufrieden."
       ],
       "answer": 0,
-      "id": "b2-praepositionen-7",
-      "difficulty": 2,
       "i18n": {
-        "de": {
-          "prompt": "Welcher Satz verwendet den richtigen Kasus?",
-          "explain": "Zufrieden mit verlangt Dativ, daher mit dem Ergebnis.",
-          "hints": [
-            "Achte auf Präposition und Artikel."
-          ]
-        },
-        "ar": {
-          "prompt": "أيّ جملة تستخدم الحالة الصحيحة؟",
-          "explain": "يأتي zufrieden mit مع الداتيف، لذا نقول mit dem Ergebnis.",
-          "hints": [
-            "انتبه إلى حرف الجر وأداة التعريف."
-          ]
-        }
+        "de": { "prompt": "Welcher Satz ist richtig?", "explain": "`zufrieden mit` verlangt den Dativ: `mit dem Ergebnis`. `mit das` hat den falschen Kasus, `auf` ist die falsche Präposition.", "hints": ["Achte auf Präposition und Artikel."] },
+        "ar": { "prompt": "أيّ جملة صحيحة؟", "explain": "يتطلب `zufrieden mit` حالة `Dativ`: `mit dem Ergebnis`. في `mit das` الحالة خاطئة، و`auf` حرف جر خاطئ.", "hints": ["انتبه إلى حرف الجر وأداة التعريف."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Sie beurteilt die Eignung {{1}} die Stelle.",
-      "blanks": [
-        [
-          "für"
-        ]
+      "id": "b2-praepositionen-7", "type": "cloze", "difficulty": 2,
+      "text": "Die Firma ist auf {{1}} Zuschuss der Stadt angewiesen.",
+      "blanks": [["den"]],
+      "i18n": {
+        "de": { "prompt": "Ergänze den Artikel.", "explain": "`angewiesen auf` verlangt den Akkusativ. `Zuschuss` ist maskulin, also `den Zuschuss`.", "hints": ["Welchen Kasus verlangt `auf` in dieser Verbindung?", "`Zuschuss` ist maskulin."] },
+        "ar": { "prompt": "أكمل بأداة التعريف.", "explain": "يتطلب `angewiesen auf` حالة `Akkusativ`، و`Zuschuss` مذكّر، فنقول `den Zuschuss`.", "hints": ["ما الحالة بعد `auf` في هذا التعبير؟", "`Zuschuss` اسم مذكّر."] }
+      }
+    },
+    {
+      "id": "b2-praepositionen-8", "type": "cloze", "difficulty": 2,
+      "text": "Ich freue mich schon {{1}}, dass wir bald Urlaub haben.",
+      "blanks": [["darauf"]],
+      "i18n": {
+        "de": { "prompt": "Ergänze das Pronominaladverb.", "explain": "Der Urlaub liegt in der Zukunft: `sich freuen auf`. Vor einem dass-Satz steht `da(r)` + Präposition, also `darauf`.", "hints": ["Der dass-Satz liegt in der Zukunft.", "Vor einem Vokal wird ein `r` eingefügt."] },
+        "ar": { "prompt": "أكمل بالظرف الضميري `Pronominaladverb`.", "explain": "الإجازة في المستقبل، فنقول `sich freuen auf`. وقبل جملة `dass` يأتي `da(r)` مع حرف الجر، أي `darauf`.", "hints": ["جملة `dass` تتحدث عن المستقبل.", "يُضاف `r` قبل الحرف الصائت."] }
+      }
+    },
+    {
+      "id": "b2-praepositionen-9", "type": "mcq", "difficulty": 3,
+      "options": [
+        "Auf wen hast du so lange gewartet?",
+        "Worauf hast du so lange gewartet?",
+        "Wofür hast du so lange gewartet?"
       ],
-      "id": "b2-praepositionen-8",
-      "difficulty": 3,
+      "answer": 0,
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Eignung für bezeichnet den Zweck oder die Position und steht mit Akkusativ.",
-          "hints": [
-            "Ergänzung zu Eignung"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تفيد Eignung für الصلاحية لمنصب أو هدف وتأتي مع الأكوزاتيف.",
-          "hints": [
-            "متمّم الاسم Eignung"
-          ]
-        }
+        "de": { "prompt": "Die Antwort lautet: `Auf meinen Bruder.` Welche Frage passt?", "explain": "Nach Personen fragt man mit Präposition + `wen`: `Auf wen …?` `Worauf` fragt nach einer Sache, `für` ist die falsche Präposition.", "hints": ["Ist die Antwort eine Person oder eine Sache?"] },
+        "ar": { "prompt": "الجواب هو: `Auf meinen Bruder.` أيّ سؤال يناسبه؟", "explain": "نسأل عن الأشخاص بحرف الجر مع `wen`: `Auf wen …?`. أما `Worauf` فللسؤال عن شيء، و`für` حرف جر خاطئ.", "hints": ["هل الجواب شخص أم شيء؟"] }
       }
     },
     {
-      "type": "text",
-      "answer": "Die Teilnahme vieler Kolleginnen an dem Seminar ist geplant.",
-      "id": "b2-praepositionen-9",
-      "difficulty": 3,
+      "id": "b2-praepositionen-10", "type": "order", "difficulty": 3,
+      "items": ["Ich", "habe", "mich", "darüber", "geärgert,", "dass", "der Zug", "ausgefallen", "ist."],
       "i18n": {
-        "de": {
-          "prompt": "Formuliere mit dem Nomen Teilnahme: Viele Kolleginnen nehmen an dem Seminar teil.",
-          "explain": "Auch beim Nomen Teilnahme bleibt an mit Dativ.",
-          "hints": [
-            "Behalte die feste Präposition."
-          ]
-        },
-        "ar": {
-          "prompt": "أعد الصياغة باستعمال الاسم Teilnahme.",
-          "explain": "يبقى an مع الداتيف عند استعمال الاسم Teilnahme.",
-          "hints": [
-            "أبقِ حرف الجر الملازم."
-          ]
-        }
+        "de": { "prompt": "Ordne den Satz.", "explain": "`sich ärgern über`: `darüber` steht im Hauptsatz vor dem Partizip und kündigt den dass-Satz an. Im dass-Satz steht `ist` am Ende.", "hints": ["Beginne mit `Ich habe mich`.", "Das Pronominaladverb steht vor dem Partizip."] },
+        "ar": { "prompt": "رتّب الجملة.", "explain": "`sich ärgern über`: تقع `darüber` في الجملة الرئيسية قبل اسم المفعول وتمهّد لجملة `dass`، وفي جملة `dass` يأتي `ist` في الآخر.", "hints": ["ابدأ بـ `Ich habe mich`.", "يأتي الظرف الضميري قبل اسم المفعول."] }
+      }
+    },
+    {
+      "id": "b2-praepositionen-11", "type": "text", "difficulty": 3,
+      "context": "Viele Kolleginnen nehmen am Seminar teil.",
+      "answer": "Die Teilnahme vieler Kolleginnen am Seminar ist erfreulich.",
+      "i18n": {
+        "de": { "prompt": "Bilde einen Satz mit dem Nomen `Teilnahme`. Beginne mit `Die Teilnahme vieler Kolleginnen` und ende mit `ist erfreulich`.", "explain": "Das Nomen `Teilnahme` behält die Präposition des Verbs: `an` + Dativ, also `am Seminar`. Das Subjekt des Verbs steht im Genitiv: `vieler Kolleginnen`.", "hints": ["Behalte die Präposition des Verbs.", "`an dem` lässt sich zusammenziehen."] },
+        "ar": { "prompt": "كوّن جملة بالاسم `Teilnahme`، وابدأ بـ `Die Teilnahme vieler Kolleginnen` واختم بـ `ist erfreulich`.", "explain": "يحتفظ الاسم `Teilnahme` بحرف جر الفعل: `an` مع `Dativ`، أي `am Seminar`. ويتحول فاعل الفعل إلى `Genitiv`: `vieler Kolleginnen`.", "hints": ["احتفظ بحرف جر الفعل.", "يمكن دمج `an dem`."] }
+      }
+    },
+    {
+      "id": "b2-praepositionen-12", "type": "text", "difficulty": 3,
+      "context": "Ich habe lange auf eine Antwort gewartet.",
+      "answer": "Ich habe lange darauf gewartet.",
+      "i18n": {
+        "de": { "prompt": "Ersetze `auf eine Antwort` durch ein Pronominaladverb.", "explain": "Eine Sache nach einer Präposition ersetzt man durch `da(r)` + Präposition. Vor dem Vokal von `auf` kommt ein `r` dazu: `darauf`.", "hints": ["Die Antwort ist eine Sache, keine Person.", "Vor einem Vokal wird ein `r` eingefügt."] },
+        "ar": { "prompt": "ضع ظرفًا ضميريًا `Pronominaladverb` بدل `auf eine Antwort`.", "explain": "يحلّ `da(r)` مع حرف الجر محلّ الشيء بعد حرف الجر، ويُضاف `r` قبل الحرف الصائت في `auf`: `darauf`.", "hints": ["الجواب شيء لا شخص.", "يُضاف `r` قبل الحرف الصائت."] }
       }
     }
   ]

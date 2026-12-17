@@ -12,7 +12,7 @@
   },
   "pattern": [
     "Modalverb",
-    "Infinitiv",
+    "Infinitiv (Perfekt)",
     "Grad der Sicherheit"
   ],
   "frames": [
@@ -70,8 +70,11 @@
   ],
   "example": "Der Chef soll gestern den Bericht unterschrieben haben.",
   "stepExamples": [
-    "Der Chef soll gestern den Bericht unterschrieben haben.",
     "Die Tür ist offen. Jemand muss schon hier sein.",
+    "Im Kurs dürften noch Plätze frei sein.",
+    "Der Zug könnte noch am Bahnsteig stehen.",
+    "Er kann nicht im Büro sein. Sein Auto ist weg.",
+    "Der Chef soll gestern den Bericht unterschrieben haben.",
     "Der Techniker will den Fehler behoben haben."
   ],
   "pitfallPair": "Der Chef soll gestern den Bericht unterschrieben hat. → Der Chef soll gestern den Bericht unterschrieben haben.",
@@ -81,25 +84,83 @@
   "i18n": {
     "de": {
       "title": "Subjektive Bedeutung der Modalverben",
-      "lead": "Unterscheide Vermutung, Fremdaussage und Selbstaussage von Pflicht oder Fähigkeit.",
+      "lead": "Modalverben können auch ausdrücken, wie sicher eine Vermutung ist (`muss`, `dürfte`, `könnte`) oder dass eine Aussage von anderen (`soll`) oder von der Person selbst (`will`) stammt.",
       "steps": [
         {
-          "text": "Ein Gerücht wiedergeben",
-          "why": "Subjektives sollen verweist auf andere Quellen, unterschrieben haben auf die Vergangenheit."
+          "text": "Fast sicher: muss",
+          "why": "Subjektives `müssen` drückt keine Pflicht aus, sondern eine fast sichere Folgerung aus einem Hinweis: Die Tür ist offen, also ist jemand da."
         },
         {
-          "text": "Aus einem Hinweis folgern",
-          "why": "Subjektives müssen drückt hier einen starken Schluss aus."
+          "text": "Wahrscheinlich: dürfte",
+          "why": "`dürfte` (Konjunktiv II von `dürfen`) heißt: wahrscheinlich, aber nicht sicher. In dieser Bedeutung steht es nur im Konjunktiv II."
         },
         {
-          "text": "Eine Selbstaussage distanziert wiedergeben",
-          "why": "Will gibt hier die Behauptung des Technikers über sich selbst wieder."
+          "text": "Möglich: kann / könnte",
+          "why": "`könnte` nennt eine Möglichkeit unter mehreren, die sprechende Person ist unsicher. `kann` klingt etwas sicherer als `könnte`."
+        },
+        {
+          "text": "Ausgeschlossen: kann nicht",
+          "why": "`kann nicht` schließt etwas aus: Die sprechende Person ist sicher, dass es nicht so ist. `muss nicht` hieße dagegen nur: nicht nötig."
+        },
+        {
+          "text": "Fremde Aussage: soll",
+          "why": "Subjektives `sollen` gibt wieder, was andere sagen: Man sagt, dass … Mit dem Infinitiv Perfekt `unterschrieben haben` bezieht sich die Aussage auf die Vergangenheit."
+        },
+        {
+          "text": "Eigene Behauptung: will",
+          "why": "Subjektives `wollen` gibt wieder, was eine Person über sich selbst behauptet, oft mit Zweifel: Er sagt, dass er den Fehler behoben hat, aber ich bin nicht sicher."
         }
       ],
       "explain": [
-        "Dürfte drückt eine relativ plausible Vermutung aus."
+        "Subjektive Modalverben haben dieselbe Struktur wie objektive: Modalverb auf Position 2, Infinitiv am Ende. Für die Gegenwart steht der einfache Infinitiv (`Er muss krank sein`), für die Vergangenheit der Infinitiv Perfekt, also Partizip II + `haben` oder `sein`: `Er muss krank gewesen sein`, `Sie dürfte den Zug verpasst haben`, `Er soll nach Kanada gegangen sein`. Das Modalverb selbst steht meist im Präsens, denn die Vermutung oder die Behauptung gilt jetzt. `dürfte` und `könnte` stehen im Konjunktiv II.",
+        "Nach dem Grad der Sicherheit: `muss` (fast sicher) – `dürfte` (wahrscheinlich) – `kann` (möglich) – `könnte` (vielleicht) – `kann nicht` (ausgeschlossen). Dieselbe Bedeutung haben Adverbien wie `bestimmt`, `wahrscheinlich`, `vielleicht` und `sicher nicht`. Für fremde Aussagen gibt es `sollen` (andere sagen es: `Er soll reich sein` = Man sagt, er ist reich) und `wollen` (die Person sagt es selbst: `Er will reich sein` = Er behauptet, er ist reich). Diese Formen sind typisch für Nachrichten, Berichte und Gespräche, in denen man Distanz zu einer Information zeigen will.",
+        "Typische Fallen: Der Kontext entscheidet, ob ein Modalverb objektiv oder subjektiv ist. `Er muss heute arbeiten` ist eine Pflicht, `Er muss krank sein` eine Folgerung. Der Infinitiv Perfekt ist ein deutliches Signal für die subjektive Bedeutung: `Er soll das Geld gestohlen haben` ist ein Gerücht, keine Pflicht. Achte auf das richtige Hilfsverb im Infinitiv Perfekt (`gegangen sein`, nicht `gegangen haben`) und auf die Verneinung: Als Vermutung ist das Gegenteil von `muss` nicht `muss nicht`, sondern `kann nicht`. Und `will` + Infinitiv Perfekt ist kein Wunsch, sondern eine Behauptung: `Sie will ihn gesehen haben` = Sie behauptet, ihn gesehen zu haben."
       ],
-      "pitfall": "Subjektives sollen verweist auf andere Quellen, unterschrieben haben auf die Vergangenheit.",
+      "table": [
+        [
+          "Modalverb",
+          "Sicherheit oder Quelle",
+          "Bedeutung",
+          "Beispiel"
+        ],
+        [
+          "muss",
+          "fast sicher",
+          "Ich bin sicher, dass …",
+          "Er muss zu Hause sein."
+        ],
+        [
+          "dürfte",
+          "wahrscheinlich",
+          "Wahrscheinlich …",
+          "Er dürfte zu Hause sein."
+        ],
+        [
+          "kann / könnte",
+          "möglich",
+          "Vielleicht …",
+          "Er könnte zu Hause sein."
+        ],
+        [
+          "kann nicht",
+          "ausgeschlossen",
+          "Es ist unmöglich, dass …",
+          "Er kann nicht zu Hause sein."
+        ],
+        [
+          "soll",
+          "Quelle: andere",
+          "Man sagt, dass …",
+          "Er soll zu Hause gewesen sein."
+        ],
+        [
+          "will",
+          "Quelle: die Person selbst",
+          "Er behauptet, dass …",
+          "Er will zu Hause gewesen sein."
+        ]
+      ],
+      "pitfall": "Nach dem Modalverb steht am Ende ein Infinitiv. Für die Vergangenheit ist das der Infinitiv Perfekt `unterschrieben haben`, keine konjugierte Form wie `hat`.",
       "recall": [
         "Welches Modalverb leitet typischerweise eine unbestätigte Fremdaussage ein?",
         "`sollen`"
@@ -110,25 +171,83 @@
     },
     "ar": {
       "title": "الأفعال الناقصة للتخمين ونقل الادعاءات",
-      "lead": "ميّز التخمين والخبر المنقول والادعاء الشخصي من الواجب أو القدرة.",
+      "lead": "تستطيع الأفعال الناقصة أن تعبّر عن درجة اليقين في التخمين (`muss` و`dürfte` و`könnte`)، أو أن تبيّن أن الخبر صادر عن آخرين (`soll`) أو عن الشخص نفسه (`will`).",
       "steps": [
         {
-          "text": "انقل خبرًا متداولًا",
-          "why": "يشير sollen بهذا المعنى إلى مصادر أخرى، وunterschrieben haben إلى الماضي."
+          "text": "شبه يقين: muss",
+          "why": "لا يدل `müssen` بالمعنى الذاتي على واجب، بل على استنتاج شبه مؤكد من قرينة: الباب مفتوح، إذن هناك أحد."
         },
         {
-          "text": "استنتج من قرينة",
-          "why": "يعبّر müssen هنا عن استنتاج قوي."
+          "text": "مرجّح: dürfte",
+          "why": "`dürfte` (صيغة `Konjunktiv II` من `dürfen`) تعني: على الأرجح، لكن دون يقين. وبهذا المعنى لا تأتي إلا في `Konjunktiv II`."
         },
         {
-          "text": "انقل ادعاء الشخص عن نفسه",
-          "why": "تنقل will قول الفني عن نفسه."
+          "text": "ممكن: kann / könnte",
+          "why": "تذكر `könnte` احتمالًا بين احتمالات عدة، والمتكلّم غير متأكد. و`kann` أقرب إلى اليقين قليلًا من `könnte`."
+        },
+        {
+          "text": "مستبعد: kann nicht",
+          "why": "تنفي `kann nicht` الاحتمال: المتكلّم متأكد أن الأمر ليس كذلك. أما `muss nicht` فتعني فقط: ليس ضروريًا."
+        },
+        {
+          "text": "خبر عن الآخرين: soll",
+          "why": "ينقل `sollen` بالمعنى الذاتي ما يقوله الآخرون: يُقال إن … ومع المصدر الماضي `unterschrieben haben` يتعلق الخبر بالماضي."
+        },
+        {
+          "text": "ادعاء الشخص عن نفسه: will",
+          "why": "ينقل `wollen` بالمعنى الذاتي ما يدّعيه الشخص عن نفسه، وغالبًا مع شك: يقول إنه أصلح العطل، لكنني لست متأكدًا."
         }
       ],
       "explain": [
-        "تفيد dürfte تخمينًا يُرجّح صحته."
+        "للأفعال الناقصة بالمعنى الذاتي البنية نفسها التي لها بالمعنى الموضوعي: الفعل الناقص في الموقع الثاني والمصدر في الآخر. للحاضر نستعمل المصدر البسيط (`Er muss krank sein`)، وللماضي المصدر الماضي (`Infinitiv Perfekt`) أي `Partizip II` مع `haben` أو `sein`: `Er muss krank gewesen sein` و`Sie dürfte den Zug verpasst haben` و`Er soll nach Kanada gegangen sein`. ويبقى الفعل الناقص نفسه غالبًا في المضارع، لأن التخمين أو الادعاء يحدث الآن. أما `dürfte` و`könnte` ففي `Konjunktiv II`.",
+        "بحسب درجة اليقين: `muss` (شبه مؤكد) ثم `dürfte` (مرجّح) ثم `kann` (ممكن) ثم `könnte` (ربما) ثم `kann nicht` (مستبعد). ويمكن التعبير عن المعنى نفسه بظروف مثل `bestimmt` و`wahrscheinlich` و`vielleicht` و`sicher nicht`. ولنقل أقوال الآخرين هناك `sollen` (يقوله آخرون: `Er soll reich sein` أي يُقال إنه غني) و`wollen` (يقوله الشخص عن نفسه: `Er will reich sein` أي يدّعي أنه غني). تشيع هذه الصيغ في الأخبار والتقارير وفي الأحاديث التي يريد فيها المتكلّم أن يُظهر تحفّظه من المعلومة.",
+        "فخاخ شائعة: السياق هو الذي يحدّد هل الفعل الناقص موضوعي أم ذاتي. فـ `Er muss heute arbeiten` واجب، و`Er muss krank sein` استنتاج. والمصدر الماضي علامة واضحة على المعنى الذاتي: `Er soll das Geld gestohlen haben` إشاعة لا واجب. وانتبه إلى الفعل المساعد الصحيح في المصدر الماضي (`gegangen sein` لا `gegangen haben`)، وإلى النفي: عكس `muss` في التخمين ليس `muss nicht` بل `kann nicht`. و`will` مع المصدر الماضي ليست رغبة بل ادعاء: `Sie will ihn gesehen haben` أي تدّعي أنها رأته."
       ],
-      "pitfall": "يشير sollen بهذا المعنى إلى مصادر أخرى، وunterschrieben haben إلى الماضي.",
+      "table": [
+        [
+          "الفعل الناقص",
+          "درجة اليقين أو المصدر",
+          "المعنى",
+          "مثال"
+        ],
+        [
+          "muss",
+          "شبه مؤكد",
+          "أنا متأكد أن …",
+          "Er muss zu Hause sein."
+        ],
+        [
+          "dürfte",
+          "مرجّح",
+          "على الأرجح …",
+          "Er dürfte zu Hause sein."
+        ],
+        [
+          "kann / könnte",
+          "ممكن",
+          "ربما …",
+          "Er könnte zu Hause sein."
+        ],
+        [
+          "kann nicht",
+          "مستبعد",
+          "من المستحيل أن …",
+          "Er kann nicht zu Hause sein."
+        ],
+        [
+          "soll",
+          "المصدر: آخرون",
+          "يُقال إن …",
+          "Er soll zu Hause gewesen sein."
+        ],
+        [
+          "will",
+          "المصدر: الشخص نفسه",
+          "يدّعي أن …",
+          "Er will zu Hause gewesen sein."
+        ]
+      ],
+      "pitfall": "بعد الفعل الناقص يأتي مصدر في آخر الجملة. وللماضي نستعمل المصدر الماضي `unterschrieben haben`، لا فعلًا مصرّفًا مثل `hat`.",
       "recall": [
         "أيّ فعل ناقص يستعمل عادةً لنقل خبر غير مؤكّد؟",
         "`sollen`"
@@ -141,239 +260,324 @@
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Der Chef {{1}}.",
-      "blanks": [
-        [
-          "soll gestern den Bericht unterschrieben haben"
-        ]
-      ],
       "id": "b2-modale-vermutungen-1",
+      "type": "cloze",
       "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Ein Gerücht wiedergeben.",
-          "explain": "Subjektives sollen verweist auf andere Quellen, unterschrieben haben auf die Vergangenheit.",
-          "hints": [
-            "Ein Gerücht wiedergeben"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. انقل خبرًا متداولًا.",
-          "explain": "يشير sollen بهذا المعنى إلى مصادر أخرى، وunterschrieben haben إلى الماضي.",
-          "hints": [
-            "انقل خبرًا متداولًا"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Die Tür ist offen. Jemand {{1}}.",
-      "blanks": [
-        [
-          "muss schon hier sein"
-        ]
-      ],
-      "id": "b2-modale-vermutungen-2",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Aus einem Hinweis folgern.",
-          "explain": "Subjektives müssen drückt hier einen starken Schluss aus.",
-          "hints": [
-            "Aus einem Hinweis folgern"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. استنتج من قرينة.",
-          "explain": "يعبّر müssen هنا عن استنتاج قوي.",
-          "hints": [
-            "استنتج من قرينة"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Der Techniker {{1}}.",
-      "blanks": [
-        [
-          "will den Fehler behoben haben"
-        ]
-      ],
-      "id": "b2-modale-vermutungen-3",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Eine Selbstaussage distanziert wiedergeben.",
-          "explain": "Will gibt hier die Behauptung des Technikers über sich selbst wieder.",
-          "hints": [
-            "Eine Selbstaussage distanziert wiedergeben"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. انقل ادعاء الشخص عن نفسه.",
-          "explain": "تنقل will قول الفني عن نفسه.",
-          "hints": [
-            "انقل ادعاء الشخص عن نفسه"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Der Kurs {{1}}.",
-      "blanks": [
-        [
-          "dürfte noch Plätze frei haben"
-        ]
-      ],
-      "id": "b2-modale-vermutungen-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Vorsichtig vermuten.",
-          "explain": "Dürfte drückt eine relativ plausible Vermutung aus.",
-          "hints": [
-            "Vorsichtig vermuten"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. خمّن بتحفّظ.",
-          "explain": "تفيد dürfte تخمينًا يُرجّح صحته.",
-          "hints": [
-            "خمّن بتحفّظ"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Die Einträge sind doppelt. Das {{1}} ein Versehen sein. (starker Schluss mit müssen)",
+      "text": "Die Einträge sind doppelt. Das {{1}} ein Versehen sein.",
       "blanks": [
         [
           "muss"
         ]
       ],
-      "id": "b2-modale-vermutungen-5",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Muss kennzeichnet hier eine Folgerung, keine Pflicht.",
+          "prompt": "Ergänze das Modalverb für eine fast sichere Folgerung.",
+          "explain": "`muss` drückt hier keine Pflicht aus, sondern einen starken Schluss aus einem Hinweis: Die doppelten Einträge zeigen, dass es ein Versehen ist.",
           "hints": [
             "Ein Hinweis erlaubt einen starken Schluss."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تدل muss هنا على استنتاج، لا على واجب.",
+          "prompt": "أكمل بالفعل الناقص الذي يعبّر عن استنتاج شبه مؤكد.",
+          "explain": "لا تدل `muss` هنا على واجب، بل على استنتاج قوي من قرينة: تكرار الإدخالات يدل على أنه خطأ غير مقصود.",
           "hints": [
-            "تتيح القرينة استنتاجًا قويًا."
+            "القرينة تتيح استنتاجًا قويًا."
           ]
         }
       }
     },
     {
+      "id": "b2-modale-vermutungen-2",
       "type": "cloze",
-      "text": "Laut den Nachbarn {{1}} der Laden bald schließen. (Fremdaussage)",
+      "difficulty": 1,
+      "text": "Laut den Nachbarn {{1}} der Laden bald schließen.",
       "blanks": [
         [
           "soll"
         ]
       ],
-      "id": "b2-modale-vermutungen-6",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Sollen kann eine Aussage aus zweiter Hand markieren.",
+          "prompt": "Ergänze das Modalverb: Die Information stammt von anderen Leuten.",
+          "explain": "Subjektives `sollen` gibt wieder, was andere sagen: Die Nachbarn sagen, dass der Laden bald schließt.",
           "hints": [
-            "Die Information stammt von anderen."
+            "Wer sagt das? Nicht der Laden selbst."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يمكن أن يدل sollen على خبر منقول.",
+          "prompt": "أكمل بالفعل الناقص: المعلومة صادرة عن أشخاص آخرين.",
+          "explain": "ينقل `sollen` بالمعنى الذاتي ما يقوله الآخرون: يقول الجيران إن المتجر سيُغلق قريبًا.",
           "hints": [
-            "المعلومة من آخرين."
+            "من يقول ذلك؟ ليس المتجر نفسه."
           ]
         }
       }
     },
     {
+      "id": "b2-modale-vermutungen-3",
       "type": "mcq",
+      "difficulty": 1,
+      "options": [
+        "muss",
+        "dürfte",
+        "könnte"
+      ],
+      "answer": 0,
+      "i18n": {
+        "de": {
+          "prompt": "`Er hustet die ganze Zeit und hat Fieber. Er ___ krank sein.` Welches Modalverb drückt die größte Sicherheit aus?",
+          "explain": "`muss` steht für eine fast sichere Folgerung. `dürfte` heißt wahrscheinlich, `könnte` nur möglich.",
+          "hints": [
+            "Denke an die Skala von sicher bis möglich."
+          ]
+        },
+        "ar": {
+          "prompt": "`Er hustet die ganze Zeit und hat Fieber. Er ___ krank sein.` أيّ فعل ناقص يعبّر عن أعلى درجة من اليقين؟",
+          "explain": "تدل `muss` على استنتاج شبه مؤكد، و`dürfte` على الترجيح، و`könnte` على مجرد الإمكان.",
+          "hints": [
+            "فكّر في السلّم من المؤكد إلى الممكن."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-modale-vermutungen-4",
+      "type": "cloze",
+      "difficulty": 1,
+      "text": "Er geht nicht ans Telefon. Er {{1}} noch im Meeting sein.",
+      "blanks": [
+        [
+          "könnte"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze `können` im Konjunktiv II für eine vorsichtige Vermutung.",
+          "explain": "`könnte` nennt eine Möglichkeit: Vielleicht ist er noch im Meeting, es gibt aber auch andere Erklärungen.",
+          "hints": [
+            "Konjunktiv II mit Umlaut"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل بالفعل `können` في `Konjunktiv II` للتعبير عن تخمين متحفّظ.",
+          "explain": "تذكر `könnte` احتمالًا: ربما ما زال في الاجتماع، لكن هناك تفسيرات أخرى ممكنة.",
+          "hints": [
+            "`Konjunktiv II` مع Umlaut"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-modale-vermutungen-5",
+      "type": "mcq",
+      "difficulty": 2,
       "options": [
         "Sie behauptet, dass sie die Datei verschickt hat.",
-        "Sie plant, die Datei später zu verschicken.",
+        "Sie möchte die Datei später verschicken.",
         "Sie hat die Pflicht, die Datei zu verschicken."
       ],
       "answer": 0,
-      "id": "b2-modale-vermutungen-7",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Was bedeutet Sie will die Datei verschickt haben hier?",
-          "explain": "Will mit Infinitiv Perfekt markiert hier ihre eigene Behauptung über Vergangenes.",
+          "prompt": "Was bedeutet `Sie will die Datei verschickt haben`?",
+          "explain": "`will` mit Infinitiv Perfekt ist kein Wunsch, sondern eine Behauptung der Person über sich selbst und über etwas Vergangenes.",
           "hints": [
-            "Die Handlung liegt in der Vergangenheit."
+            "Achte auf den Infinitiv Perfekt `verschickt haben`."
           ]
         },
         "ar": {
-          "prompt": "ما معنى Sie will die Datei verschickt haben هنا؟",
-          "explain": "تفيد will مع المصدر الماضي ادعاءها الشخصي عن الماضي.",
+          "prompt": "ما معنى `Sie will die Datei verschickt haben`؟",
+          "explain": "`will` مع المصدر الماضي ليست رغبة، بل ادعاء الشخص عن نفسه في أمر مضى.",
           "hints": [
-            "العمل في الماضي."
+            "انتبه إلى المصدر الماضي `verschickt haben`."
+          ],
+          "options": [
+            "تدّعي أنها أرسلت الملف.",
+            "تريد أن ترسل الملف لاحقًا.",
+            "يجب عليها أن ترسل الملف."
           ]
         }
       }
     },
     {
+      "id": "b2-modale-vermutungen-6",
       "type": "cloze",
+      "difficulty": 2,
       "text": "Sein Licht ist aus. Er dürfte schon gegangen {{1}}.",
       "blanks": [
         [
           "sein"
         ]
       ],
-      "id": "b2-modale-vermutungen-8",
-      "difficulty": 3,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Gehen bildet den Infinitiv Perfekt mit sein.",
+          "prompt": "Ergänze das Hilfsverb im Infinitiv Perfekt.",
+          "explain": "`gehen` bildet das Perfekt mit `sein`, deshalb heißt der Infinitiv Perfekt `gegangen sein`.",
           "hints": [
-            "Hilfsverb von gehen"
+            "Wie heißt das Perfekt von `gehen`?"
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يأخذ gehen الفعل sein في المصدر الماضي.",
+          "prompt": "أكمل بالفعل المساعد في المصدر الماضي.",
+          "explain": "يأخذ `gehen` الفعل `sein` في `Perfekt`، لذلك يكون المصدر الماضي `gegangen sein`.",
           "hints": [
-            "الفعل المساعد لـ gehen"
+            "كيف تقول `Perfekt` من `gehen`؟"
           ]
         }
       }
     },
     {
-      "type": "text",
-      "answer": "Mia könnte den Termin gestern verwechselt haben.",
-      "id": "b2-modale-vermutungen-9",
-      "difficulty": 3,
+      "id": "b2-modale-vermutungen-7",
+      "type": "order",
+      "difficulty": 2,
+      "items": [
+        "Ich habe gehört,",
+        "dass",
+        "die Firma",
+        "viel Geld",
+        "verloren",
+        "haben",
+        "soll."
+      ],
       "i18n": {
         "de": {
-          "prompt": "Formuliere eine vorsichtige Vermutung über gestern: Vielleicht hat Mia den Termin verwechselt.",
-          "explain": "Könnte markiert eine Möglichkeit, verwechselt haben den Zeitbezug.",
+          "prompt": "Ordne den Satz: ein Gerücht im Nebensatz.",
+          "explain": "Im dass-Satz steht das finite Modalverb `soll` am Ende, davor der Infinitiv Perfekt `verloren haben`.",
           "hints": [
-            "Nutze könnte und den Infinitiv Perfekt."
+            "Das konjugierte Verb steht im Nebensatz zuletzt."
           ]
         },
         "ar": {
-          "prompt": "صُغ تخمينًا متحفظًا عن الأمس.",
-          "explain": "تفيد könnte الإمكان، ويحدد verwechselt haben الزمن.",
+          "prompt": "رتّب الجملة: إشاعة في جملة تابعة.",
+          "explain": "في جملة `dass` يأتي الفعل الناقص المصرّف `soll` في الآخر، وقبله المصدر الماضي `verloren haben`.",
           "hints": [
-            "استعمل könnte والمصدر الماضي."
+            "الفعل المصرّف يأتي أخيرًا في الجملة التابعة."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-modale-vermutungen-8",
+      "type": "cloze",
+      "difficulty": 2,
+      "text": "Das {{1}} nicht stimmen! Ich habe ihn gestern noch gesehen.",
+      "blanks": [
+        [
+          "kann"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze das Modalverb: Die sprechende Person hält die Aussage für ausgeschlossen.",
+          "explain": "`kann nicht` schließt etwas aus: Ich bin sicher, dass es nicht stimmt. `muss nicht` würde nur heißen, dass es nicht nötig ist.",
+          "hints": [
+            "Das Gegenteil von `muss` ist hier nicht `muss nicht`."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل بالفعل الناقص: المتكلّم يستبعد صحة الخبر تمامًا.",
+          "explain": "تنفي `kann nicht` الاحتمال: أنا متأكد أن هذا غير صحيح. أما `muss nicht` فتعني فقط أنه ليس ضروريًا.",
+          "hints": [
+            "عكس `muss` هنا ليس `muss nicht`."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-modale-vermutungen-9",
+      "type": "mcq",
+      "difficulty": 3,
+      "options": [
+        "Der Minister soll von dem Plan gewusst haben.",
+        "Du sollst um acht Uhr im Büro sein.",
+        "Wir müssen den Bericht bis Freitag schreiben."
+      ],
+      "answer": 0,
+      "i18n": {
+        "de": {
+          "prompt": "In welchem Satz hat das Modalverb eine subjektive Bedeutung?",
+          "explain": "`soll … gewusst haben` gibt ein Gerücht über die Vergangenheit wieder. In den anderen Sätzen drücken `sollen` und `müssen` einen Auftrag oder eine Pflicht aus.",
+          "hints": [
+            "Achte auf den Infinitiv Perfekt."
+          ]
+        },
+        "ar": {
+          "prompt": "في أيّ جملة يحمل الفعل الناقص معنى ذاتيًا؟",
+          "explain": "تنقل `soll … gewusst haben` إشاعة عن الماضي. أما في الجملتين الأخريين فيعبّر `sollen` و`müssen` عن تكليف أو واجب.",
+          "hints": [
+            "انتبه إلى المصدر الماضي."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-modale-vermutungen-10",
+      "type": "text",
+      "difficulty": 3,
+      "answer": "Mia könnte den Termin verwechselt haben.",
+      "i18n": {
+        "de": {
+          "prompt": "Formuliere die Vermutung mit `könnte` und dem Infinitiv Perfekt: `Vielleicht hat Mia den Termin verwechselt.`",
+          "explain": "`könnte` drückt die Möglichkeit aus, `verwechselt haben` bezieht sie auf die Vergangenheit. `vielleicht` fällt weg.",
+          "hints": [
+            "Das Modalverb steht auf Position 2.",
+            "Am Ende: Partizip II + Hilfsverb im Infinitiv."
+          ]
+        },
+        "ar": {
+          "prompt": "صُغ التخمين بـ `könnte` والمصدر الماضي: `Vielleicht hat Mia den Termin verwechselt.`",
+          "explain": "تعبّر `könnte` عن الإمكان، ويربطه `verwechselt haben` بالماضي، وتُحذف `vielleicht`.",
+          "hints": [
+            "الفعل الناقص في الموقع الثاني.",
+            "في الآخر: `Partizip II` ثم الفعل المساعد في صيغة المصدر."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-modale-vermutungen-11",
+      "type": "text",
+      "difficulty": 3,
+      "answer": "Der Schauspieler soll früher in Wien gelebt haben.",
+      "i18n": {
+        "de": {
+          "prompt": "Forme mit `sollen` um: `Man sagt, dass der Schauspieler früher in Wien gelebt hat.`",
+          "explain": "`soll` zeigt, dass die Information von anderen kommt. Für die Vergangenheit steht am Ende der Infinitiv Perfekt `gelebt haben`.",
+          "hints": [
+            "Beginne mit `Der Schauspieler`.",
+            "Das Modalverb bleibt im Präsens."
+          ]
+        },
+        "ar": {
+          "prompt": "أعد الصياغة بـ `sollen`: `Man sagt, dass der Schauspieler früher in Wien gelebt hat.`",
+          "explain": "تبيّن `soll` أن المعلومة صادرة عن آخرين، وللماضي يأتي في الآخر المصدر الماضي `gelebt haben`.",
+          "hints": [
+            "ابدأ بـ `Der Schauspieler`.",
+            "يبقى الفعل الناقص في المضارع."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-modale-vermutungen-12",
+      "type": "text",
+      "difficulty": 3,
+      "answer": "Er will das Paket gestern abgeschickt haben.",
+      "i18n": {
+        "de": {
+          "prompt": "Forme mit `wollen` um: `Er behauptet, dass er das Paket gestern abgeschickt hat.`",
+          "explain": "`will` gibt die Behauptung der Person über sich selbst wieder. `abgeschickt haben` ist der Infinitiv Perfekt für die Vergangenheit.",
+          "hints": [
+            "Das Subjekt der Behauptung und der Handlung ist dieselbe Person.",
+            "Am Ende stehen zwei Verbformen."
+          ]
+        },
+        "ar": {
+          "prompt": "أعد الصياغة بـ `wollen`: `Er behauptet, dass er das Paket gestern abgeschickt hat.`",
+          "explain": "تنقل `will` ادعاء الشخص عن نفسه، و`abgeschickt haben` هو المصدر الماضي للدلالة على الماضي.",
+          "hints": [
+            "صاحب الادعاء وصاحب الفعل شخص واحد.",
+            "في الآخر صيغتان فعليتان."
           ]
         }
       }

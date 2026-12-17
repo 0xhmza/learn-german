@@ -6,376 +6,194 @@
   "prereqs": [],
   "emoji": "🚆",
   "german": "Futur I und Futur II",
-  "source": {
-    "lektion": 4,
-    "kind": "toc"
-  },
-  "pattern": [
-    "werden",
-    "Infinitiv",
-    "Partizip II + haben oder sein"
-  ],
+  "source": { "lektion": 4, "kind": "toc" },
+  "pattern": ["werden", "Infinitiv", "Partizip II + haben oder sein"],
   "frames": [
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Bis Freitag"
-        ],
-        [
-          "hl",
-          "wird sie die Strecke zurückgelegt haben"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Auf dieser Strecke"
-        ],
-        [
-          "hl",
-          "werden die Busse nächstes Jahr häufiger fahren"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Der Bus"
-        ],
-        [
-          "hl",
-          "wird wohl schon abgefahren sein"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    }
+    { "k": "example", "parts": [["n", "Bis Freitag"], ["hl", "wird sie die Strecke zurückgelegt haben"], ["n", "."]] },
+    { "k": "example", "parts": [["n", "Auf dieser Strecke"], ["hl", "werden die Busse nächstes Jahr häufiger fahren"], ["n", "."]] },
+    { "k": "example", "parts": [["n", "Der Bus"], ["hl", "wird wohl schon abgefahren sein"], ["n", "."]] }
   ],
   "example": "Bis Freitag wird sie die Strecke zurückgelegt haben.",
   "stepExamples": [
-    "Bis Freitag wird sie die Strecke zurückgelegt haben.",
     "Auf dieser Strecke werden die Busse nächstes Jahr häufiger fahren.",
-    "Der Bus wird wohl schon abgefahren sein."
+    "Keine Sorge, ich werde dir morgen beim Umzug helfen.",
+    "Die Reisenden werden jetzt wohl am Hafen sein.",
+    "Bis Freitag wird sie die Strecke zurückgelegt haben.",
+    "Der Bus wird wohl schon abgefahren sein.",
+    "Ich hoffe, dass wir bis zum Abend alles erledigt haben werden."
   ],
   "pitfallPair": "Bis Freitag wird sie die Strecke zurückgelegt hat. → Bis Freitag wird sie die Strecke zurückgelegt haben.",
-  "links": [
-    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
-  ],
+  "links": ["https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"],
   "i18n": {
     "de": {
       "title": "Futur I und Futur II",
-      "lead": "Unterscheide Prognosen, abgeschlossene Vorgänge in der Zukunft und Vermutungen über die Vergangenheit.",
+      "lead": "Futur I drückt Prognosen, Versprechen und Vermutungen über die Gegenwart aus. Futur II zeigt, dass etwas bis zu einem Zeitpunkt in der Zukunft abgeschlossen ist, oder drückt eine Vermutung über Vergangenes aus.",
       "steps": [
-        {
-          "text": "Abschluss bis zu einem Termin",
-          "why": "Das Futur II kombiniert werden mit Partizip II und Infinitiv haben oder sein."
-        },
-        {
-          "text": "Prognose",
-          "why": "Im Futur I steht nach werden der Infinitiv des Vollverbs."
-        },
-        {
-          "text": "Vermutung über Vergangenes",
-          "why": "Wohl und schon machen die Vermutung über eine frühere Abfahrt deutlich."
-        }
+        { "text": "Prognose mit Futur I", "why": "Das konjugierte `werden` steht auf Position 2, der Infinitiv `fahren` am Satzende. Futur I sagt hier voraus, was nächstes Jahr passieren wird." },
+        { "text": "Versprechen oder feste Absicht", "why": "`ich werde … helfen` klingt verbindlicher als das Präsens `ich helfe dir morgen`. Futur I betont hier ein Versprechen, nicht nur einen Plan." },
+        { "text": "Vermutung über die Gegenwart", "why": "Mit `jetzt` und `wohl` bezieht sich Futur I nicht auf die Zukunft: `werden … sein` drückt aus, was der Sprecher gerade vermutet." },
+        { "text": "Abschluss bis zu einem Zeitpunkt", "why": "Futur II verbindet `werden` mit dem Partizip II `zurückgelegt` und dem Infinitiv `haben`. `Bis Freitag` nennt den Termin, an dem die Handlung abgeschlossen ist." },
+        { "text": "Vermutung über Vergangenes", "why": "`wird … abgefahren sein` ist Futur II mit `sein`, weil `abfahren` das Perfekt mit `sein` bildet. `wohl` und `schon` zeigen: Der Sprecher vermutet, dass die Abfahrt bereits passiert ist." },
+        { "text": "Futur II im Nebensatz", "why": "Im dass-Satz steht das konjugierte `werden` ganz am Ende, nach `erledigt haben`. Die Reihenfolge lautet: Partizip II, Infinitiv, `werden`." }
       ],
       "explain": [
-        "Mit jetzt und dem Infinitiv sein bezieht sich Futur I auf die Gegenwart."
+        "Futur I bildest du mit dem konjugierten `werden` und dem Infinitiv am Satzende: `Sie wird kommen.` Futur II besteht aus `werden` und dem Infinitiv Perfekt, also Partizip II + `haben` oder `sein`: `Sie wird angekommen sein.` Ob `haben` oder `sein` steht, entscheidet das Verb wie im Perfekt: Bewegung und Zustandsänderung meist mit `sein` (`abgefahren sein`, `eingeschlafen sein`), die meisten anderen Verben mit `haben` (`renoviert haben`). Im Nebensatz rückt `werden` ans Ende: `…, dass sie angekommen sein wird.`",
+        "Futur I nennt Prognosen (`Die Preise werden steigen`), Versprechen und Absichten (`Ich werde dich anrufen`) und – mit `wohl`, `sicher` oder `wahrscheinlich` – Vermutungen über die Gegenwart (`Er wird jetzt im Büro sein`). Futur II beschreibt eine Handlung, die zu einem Zeitpunkt in der Zukunft abgeschlossen ist, oft mit `bis`, oder eine Vermutung über die Vergangenheit (`Sie wird den Zug verpasst haben` = Sie hat ihn wahrscheinlich verpasst). Im Alltag ersetzt man beide oft: Präsens + Zeitangabe statt Futur I (`Morgen fahren wir los`), Perfekt + Zeitangabe statt Futur II (`Bis Freitag hat sie es geschafft`).",
+        "Typische Prüfungsfallen: Nur `werden` wird konjugiert, `wird … zurückgelegt hat` ist falsch. Verwechsle Futur II nicht mit dem Passiv: `Die Brücke wird gebaut` ist Passiv Präsens, `Die Firma wird die Brücke gebaut haben` ist Futur II Aktiv, `Die Brücke wird gebaut werden` ist Passiv Futur I. Und achte auf die Zeitangabe: Mit `gestern` oder `schon` drückt Futur II keine Zukunft aus, sondern eine Vermutung über Vergangenes."
       ],
-      "pitfall": "Das Futur II kombiniert werden mit Partizip II und Infinitiv haben oder sein.",
+      "table": [
+        ["Form", "Bildung", "Beispiel", "Funktion"],
+        ["Futur I", "werden + Infinitiv", "Die Busse werden häufiger fahren.", "Prognose, Versprechen"],
+        ["Futur I + wohl", "werden + Infinitiv", "Sie werden jetzt wohl am Hafen sein.", "Vermutung über die Gegenwart"],
+        ["Futur II", "werden + Partizip II + haben/sein", "Bis Freitag wird sie es geschafft haben.", "Abschluss bis zu einem Zeitpunkt"],
+        ["Futur II + wohl", "werden + Partizip II + haben/sein", "Der Bus wird wohl schon abgefahren sein.", "Vermutung über Vergangenes"],
+        ["Passiv Präsens (kein Futur!)", "werden + Partizip II", "Die Brücke wird gebaut.", "Vorgang jetzt, Täter unwichtig"]
+      ],
+      "pitfall": "Nur `werden` wird konjugiert. Am Ende stehen das Partizip II und der Infinitiv `haben` oder `sein`, nie eine konjugierte Form wie `hat`.",
       "recall": [
-        "Welche Form zeigt einen bis zu einem Termin abgeschlossenen Vorgang?",
-        "`Futur II`"
+        "Wie sagst du mit Futur II, dass der Bus vermutlich schon weg ist?",
+        "`Der Bus wird wohl schon abgefahren sein.` `abfahren` bildet das Perfekt mit `sein`."
       ],
-      "linkTitles": [
-        "Inhaltsübersicht · telc"
-      ]
+      "linkTitles": ["Inhaltsübersicht · telc"]
     },
     "ar": {
       "title": "المستقبل البسيط والمكتمل",
-      "lead": "ميّز بين التوقّع وحدث سيكتمل مستقبلًا وتخمين بشأن الماضي.",
+      "lead": "تعبّر صيغة Futur I عن التوقعات والوعود والتخمين بشأن الحاضر. أما Futur II فتبيّن أن أمرًا سيكون قد اكتمل قبل نقطة زمنية في المستقبل، أو تعبّر عن تخمين بشأن الماضي.",
+      "translation": "بحلول الجمعة ستكون قد قطعت المسافة.",
       "steps": [
-        {
-          "text": "اكتمال العمل قبل موعد",
-          "why": "يجمع Futur II بين werden وPartizip II ومصدر haben أو sein."
-        },
-        {
-          "text": "توقّع",
-          "why": "يأتي بعد werden في Futur I مصدر الفعل الرئيسي."
-        },
-        {
-          "text": "تخمين بشأن الماضي",
-          "why": "توضح wohl وschon التخمين بشأن مغادرة سابقة."
-        }
+        { "text": "التوقّع بصيغة Futur I", "why": "يأتي `werden` المصرَّف في الموقع الثاني، والمصدر `fahren` في آخر الجملة. وتعبّر Futur I هنا عمّا يُتوقَّع حدوثه في العام المقبل." },
+        { "text": "الوعد أو النية الأكيدة", "why": "عبارة `ich werde … helfen` أقوى التزامًا من المضارع `ich helfe dir morgen`؛ فـ Futur I هنا تؤكّد وعدًا لا مجرد خطة." },
+        { "text": "التخمين بشأن الحاضر", "why": "مع `jetzt` و`wohl` لا تشير Futur I إلى المستقبل، بل يعبّر `werden … sein` عمّا يظنّه المتكلم الآن." },
+        { "text": "الاكتمال قبل موعد محدد", "why": "تجمع Futur II بين `werden` واسم المفعول `zurückgelegt` والمصدر `haben`. وتحدّد `Bis Freitag` الموعد الذي يكون الفعل قد اكتمل عنده." },
+        { "text": "التخمين بشأن الماضي", "why": "`wird … abgefahren sein` صيغة Futur II مع `sein`، لأن `abfahren` يُصرَّف في Perfekt مع `sein`. وتبيّن `wohl` و`schon` أن المتكلم يرجّح أن المغادرة حدثت فعلًا." },
+        { "text": "Futur II في الجملة التابعة", "why": "في جملة `dass` يأتي `werden` المصرَّف في النهاية تمامًا بعد `erledigt haben`، فيكون الترتيب: اسم المفعول ثم المصدر ثم `werden`." }
       ],
       "explain": [
-        "تشير صيغة Futur I مع jetzt ومصدر sein إلى الحاضر."
+        "تُبنى صيغة Futur I من `werden` المصرَّف مع المصدر في آخر الجملة: `Sie wird kommen.` أما Futur II فتتكوّن من `werden` مع مصدر الماضي التام، أي اسم المفعول ثم `haben` أو `sein`: `Sie wird angekommen sein.` ويُختار `haben` أو `sein` كما في Perfekt: أفعال الحركة وتغيّر الحال تأخذ غالبًا `sein` (`abgefahren sein`، `eingeschlafen sein`)، ومعظم الأفعال الأخرى تأخذ `haben` (`renoviert haben`). وفي الجملة التابعة ينتقل `werden` إلى النهاية: `…, dass sie angekommen sein wird.`",
+        "تعبّر Futur I عن التوقعات (`Die Preise werden steigen`)، وعن الوعود والنوايا (`Ich werde dich anrufen`)، ومع `wohl` أو `sicher` أو `wahrscheinlich` عن التخمين بشأن الحاضر (`Er wird jetzt im Büro sein`). أما Futur II فتصف فعلًا سيكون قد اكتمل عند نقطة في المستقبل، وغالبًا مع `bis`، أو تخمينًا بشأن الماضي (`Sie wird den Zug verpasst haben`، أي: الأرجح أن القطار فاتها). وفي الحديث اليومي يُستعاض عنهما كثيرًا: المضارع مع ظرف زمان بدل Futur I (`Morgen fahren wir los`)، وPerfekt مع ظرف زمان بدل Futur II (`Bis Freitag hat sie es geschafft`).",
+        "أخطاء شائعة في الامتحان: لا يُصرَّف إلا `werden`، فعبارة `wird … zurückgelegt hat` خاطئة. ولا تخلط بين Futur II والمبني للمجهول: `Die Brücke wird gebaut` مجهول في المضارع، و`Die Firma wird die Brücke gebaut haben` صيغة Futur II للمعلوم، و`Die Brücke wird gebaut werden` مجهول في Futur I. وانتبه إلى ظرف الزمان: مع `gestern` أو `schon` لا تدل Futur II على المستقبل، بل على تخمين بشأن الماضي."
       ],
-      "pitfall": "يجمع Futur II بين werden وPartizip II ومصدر haben أو sein.",
+      "table": [
+        ["الصيغة", "البناء", "مثال", "الوظيفة"],
+        ["Futur I", "werden + Infinitiv", "Die Busse werden häufiger fahren.", "توقّع، وعد"],
+        ["Futur I + wohl", "werden + Infinitiv", "Sie werden jetzt wohl am Hafen sein.", "تخمين بشأن الحاضر"],
+        ["Futur II", "werden + Partizip II + haben/sein", "Bis Freitag wird sie es geschafft haben.", "اكتمال قبل موعد محدد"],
+        ["Futur II + wohl", "werden + Partizip II + haben/sein", "Der Bus wird wohl schon abgefahren sein.", "تخمين بشأن الماضي"],
+        ["Passiv Präsens (ليست مستقبلًا)", "werden + Partizip II", "Die Brücke wird gebaut.", "حدث يجري الآن، والفاعل غير مهم"]
+      ],
+      "pitfall": "لا يُصرَّف إلا `werden`. وفي آخر الجملة يأتي اسم المفعول ثم المصدر `haben` أو `sein`، لا صيغة مصرَّفة مثل `hat`.",
       "recall": [
-        "أيّ صيغة تدل على عمل سيكتمل قبل موعد؟",
-        "`Futur II`"
+        "كيف تقول بصيغة Futur II إن الحافلة غادرت على الأرجح؟",
+        "`Der Bus wird wohl schon abgefahren sein.` لأن `abfahren` يُصرَّف في Perfekt مع `sein`."
       ],
-      "linkTitles": [
-        "الفهرس · telc"
-      ],
-      "translation": "بحلول الجمعة ستكون قد قطعت المسافة."
+      "linkTitles": ["الفهرس · telc"]
     }
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Bis Freitag {{1}}.",
-      "blanks": [
-        [
-          "wird sie die Strecke zurückgelegt haben"
-        ]
-      ],
-      "id": "b2-futur-1",
-      "difficulty": 1,
+      "id": "b2-futur-1", "type": "cloze", "difficulty": 1,
+      "text": "Nächstes Jahr {{1}} die Busse auf dieser Strecke häufiger fahren.",
+      "blanks": [["werden"]],
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Abschluss bis zu einem Termin.",
-          "explain": "Das Futur II kombiniert werden mit Partizip II und Infinitiv haben oder sein.",
-          "hints": [
-            "Abschluss bis zu einem Termin"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. اكتمال العمل قبل موعد.",
-          "explain": "يجمع Futur II بين werden وPartizip II ومصدر haben أو sein.",
-          "hints": [
-            "اكتمال العمل قبل موعد"
-          ]
-        }
+        "de": { "prompt": "Ergänze die passende Form von `werden` für eine Prognose (Futur I).", "explain": "Das Subjekt `die Busse` steht im Plural, also `werden`. Der Infinitiv `fahren` steht am Satzende.", "hints": ["Wer ist das Subjekt: Singular oder Plural?"] },
+        "ar": { "prompt": "أكمل بالصيغة المناسبة من `werden` للتعبير عن توقّع (Futur I).", "explain": "الفاعل `die Busse` جمع، لذلك نقول `werden`، ويأتي المصدر `fahren` في آخر الجملة.", "hints": ["ما الفاعل: مفرد أم جمع؟"] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Auf dieser Strecke {{1}}.",
-      "blanks": [
-        [
-          "werden die Busse nächstes Jahr häufiger fahren"
-        ]
-      ],
-      "id": "b2-futur-2",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Prognose.",
-          "explain": "Im Futur I steht nach werden der Infinitiv des Vollverbs.",
-          "hints": [
-            "Prognose"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. توقّع.",
-          "explain": "يأتي بعد werden في Futur I مصدر الفعل الرئيسي.",
-          "hints": [
-            "توقّع"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Der Bus {{1}}.",
-      "blanks": [
-        [
-          "wird wohl schon abgefahren sein"
-        ]
-      ],
-      "id": "b2-futur-3",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Vermutung über Vergangenes.",
-          "explain": "Wohl und schon machen die Vermutung über eine frühere Abfahrt deutlich.",
-          "hints": [
-            "Vermutung über Vergangenes"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. تخمين بشأن الماضي.",
-          "explain": "توضح wohl وschon التخمين بشأن مغادرة سابقة.",
-          "hints": [
-            "تخمين بشأن الماضي"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Die Reisenden {{1}}.",
-      "blanks": [
-        [
-          "werden jetzt wohl am Hafen sein"
-        ]
-      ],
-      "id": "b2-futur-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Vermutung über Gegenwärtiges.",
-          "explain": "Mit jetzt und dem Infinitiv sein bezieht sich Futur I auf die Gegenwart.",
-          "hints": [
-            "Vermutung über Gegenwärtiges"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. تخمين عن الحاضر.",
-          "explain": "تشير صيغة Futur I مع jetzt ومصدر sein إلى الحاضر.",
-          "hints": [
-            "تخمين عن الحاضر"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
+      "id": "b2-futur-2", "type": "cloze", "difficulty": 1,
       "text": "Bis zum Sommer wird die Bahn den Bahnhof renoviert {{1}}.",
-      "blanks": [
-        [
-          "haben"
-        ]
-      ],
-      "id": "b2-futur-5",
-      "difficulty": 2,
+      "blanks": [["haben"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Renovieren bildet das Perfekt mit haben, das hier im Infinitiv steht.",
-          "hints": [
-            "Hilfsverb für renovieren"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يأخذ renovieren الفعل haben، الذي يأتي هنا في المصدر.",
-          "hints": [
-            "الفعل المساعد لـ renovieren"
-          ]
-        }
+        "de": { "prompt": "Ergänze den Infinitiv des Hilfsverbs im Futur II.", "explain": "`renovieren` bildet das Perfekt mit `haben` (`hat renoviert`). Im Futur II steht dieses Hilfsverb im Infinitiv: `renoviert haben`.", "hints": ["Wie lautet das Perfekt: `Die Bahn ___ den Bahnhof renoviert`?"] },
+        "ar": { "prompt": "أكمل بمصدر الفعل المساعد في Futur II.", "explain": "يُصرَّف `renovieren` في Perfekt مع `haben` (`hat renoviert`)، وفي Futur II يأتي هذا الفعل المساعد في صيغة المصدر: `renoviert haben`.", "hints": ["كيف تقول بصيغة Perfekt: `Die Bahn ___ den Bahnhof renoviert`؟"] }
       }
     },
     {
-      "type": "cloze",
+      "id": "b2-futur-3", "type": "cloze", "difficulty": 1,
       "text": "Bis acht Uhr werdet ihr im Hotel angekommen {{1}}.",
-      "blanks": [
-        [
-          "sein"
-        ]
-      ],
-      "id": "b2-futur-6",
-      "difficulty": 2,
+      "blanks": [["sein"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Ankommen verwendet sein als Hilfsverb.",
-          "hints": [
-            "Hilfsverb für ankommen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يأخذ ankommen الفعل المساعد sein.",
-          "hints": [
-            "الفعل المساعد لـ ankommen"
-          ]
-        }
+        "de": { "prompt": "Ergänze `haben` oder `sein` im Infinitiv.", "explain": "`ankommen` ist eine Bewegung zum Ziel und bildet das Perfekt mit `sein` (`ihr seid angekommen`). Deshalb heißt es im Futur II `angekommen sein`.", "hints": ["Denk an das Perfekt: `Ihr ___ angekommen.`"] },
+        "ar": { "prompt": "أكمل بمصدر `haben` أو `sein`.", "explain": "`ankommen` فعل حركة نحو هدف، ويُصرَّف في Perfekt مع `sein` (`ihr seid angekommen`)، لذلك نقول في Futur II: `angekommen sein`.", "hints": ["فكّر في Perfekt: `Ihr ___ angekommen.`"] }
       }
     },
     {
-      "type": "mcq",
-      "options": [
-        "Sie wird gestern wohl den Anschluss verpasst haben.",
-        "Sie wird morgen den Anschluss verpassen.",
-        "Sie wird gerade wohl am Gleis warten."
-      ],
+      "id": "b2-futur-4", "type": "mcq", "difficulty": 1,
+      "options": ["Bis Montag werden wir den Bericht geschrieben haben.", "Bis Montag werden wir den Bericht schreiben.", "Bis Montag wird der Bericht geschrieben."],
       "answer": 0,
-      "id": "b2-futur-7",
-      "difficulty": 2,
       "i18n": {
-        "de": {
-          "prompt": "Welche Aussage ist eine Vermutung über gestern?",
-          "explain": "Gestern und das Futur II markieren einen vermuteten Vorgang in der Vergangenheit.",
-          "hints": [
-            "Prüfe die Zeitangabe."
-          ]
-        },
-        "ar": {
-          "prompt": "أيّ قول تخمين بشأن الأمس؟",
-          "explain": "يحدّد gestern وFutur II أن التخمين يتعلق بالماضي.",
-          "hints": [
-            "افحص ظرف الزمن."
-          ]
-        }
+        "de": { "prompt": "Welcher Satz steht im Futur II?", "explain": "Futur II = `werden` + Partizip II + `haben`: `werden … geschrieben haben`. Satz 2 steht im Futur I, Satz 3 ist Passiv Präsens.", "hints": ["Futur II hat drei Verbteile."] },
+        "ar": { "prompt": "أيّ جملة في صيغة Futur II؟", "explain": "Futur II = `werden` + اسم المفعول + `haben`: `werden … geschrieben haben`. الجملة الثانية في Futur I، والثالثة مبنية للمجهول في المضارع.", "hints": ["في Futur II ثلاثة أجزاء فعلية."] }
       }
     },
     {
-      "type": "cloze",
+      "id": "b2-futur-5", "type": "mcq", "difficulty": 2,
+      "options": ["Sie wird gestern wohl den Anschluss verpasst haben.", "Sie wird morgen den Anschluss verpassen.", "Sie wird jetzt wohl am Gleis warten."],
+      "answer": 0,
+      "i18n": {
+        "de": { "prompt": "Welcher Satz ist eine Vermutung über gestern?", "explain": "`gestern` und Futur II (`wird … verpasst haben`) zeigen eine Vermutung über Vergangenes. Satz 2 ist eine Prognose, Satz 3 eine Vermutung über die Gegenwart.", "hints": ["Prüfe Zeitangabe und Verbform zusammen."] },
+        "ar": { "prompt": "أيّ جملة تخمين بشأن الأمس؟", "explain": "يدل `gestern` مع Futur II (`wird … verpasst haben`) على تخمين بشأن الماضي. الجملة الثانية توقّع للمستقبل، والثالثة تخمين بشأن الحاضر.", "hints": ["افحص ظرف الزمان وصيغة الفعل معًا."] }
+      }
+    },
+    {
+      "id": "b2-futur-6", "type": "cloze", "difficulty": 2,
       "text": "Ich glaube, dass sie bis Montag angekommen sein {{1}}.",
-      "blanks": [
-        [
-          "wird"
-        ]
-      ],
-      "id": "b2-futur-8",
-      "difficulty": 3,
+      "blanks": [["wird"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Das konjugierte Hilfsverb wird schließt hier den Nebensatz ab.",
-          "hints": [
-            "Futur II im dass-Satz"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يأتي الفعل المصرف wird في نهاية الجملة التابعة.",
-          "hints": [
-            "Futur II في جملة dass"
-          ]
-        }
+        "de": { "prompt": "Ergänze das fehlende Verb im dass-Satz (Futur II).", "explain": "Im Nebensatz steht das konjugierte `werden` am Ende: `angekommen sein wird`. Zum Subjekt `sie` (Singular) passt `wird`.", "hints": ["Welcher Teil des Futur II fehlt noch?", "Im Nebensatz steht das konjugierte Verb ganz hinten."] },
+        "ar": { "prompt": "أكمل الفعل الناقص في جملة `dass` (Futur II).", "explain": "في الجملة التابعة يأتي `werden` المصرَّف في النهاية: `angekommen sein wird`. والفاعل `sie` مفرد، فنقول `wird`.", "hints": ["أيّ جزء من Futur II لم يظهر بعد؟", "في الجملة التابعة يأتي الفعل المصرَّف في الآخر."] }
       }
     },
     {
-      "type": "text",
-      "answer": "Bis nächste Woche werden wir den Raum renoviert haben.",
-      "id": "b2-futur-9",
-      "difficulty": 3,
+      "id": "b2-futur-7", "type": "cloze", "difficulty": 2,
+      "text": "Es klingelt. Das {{1}} wohl der Paketbote {{2}}.",
+      "blanks": [["wird"], ["sein"]],
       "i18n": {
-        "de": {
-          "prompt": "Formuliere bis nächste Woche als Ziel für eine abgeschlossene Renovierung.",
-          "explain": "Das Futur II markiert den Abschluss vor dem genannten Zeitpunkt.",
-          "hints": [
-            "Kombiniere werden und das Partizip II."
-          ]
-        },
-        "ar": {
-          "prompt": "صُغ هدفًا لإنهاء التجديد بحلول الأسبوع القادم.",
-          "explain": "تفيد صيغة Futur II الاكتمال بحلول الموعد.",
-          "hints": [
-            "اجمع werden مع Partizip II."
-          ]
-        }
+        "de": { "prompt": "Drück mit Futur I eine Vermutung über die Gegenwart aus.", "explain": "`wird … sein` mit `wohl` bedeutet: Wahrscheinlich ist es jetzt der Paketbote. Es geht nicht um die Zukunft.", "hints": ["Du brauchst `werden` und einen Infinitiv.", "Welcher Infinitiv passt zu `Das ist der Paketbote`?"] },
+        "ar": { "prompt": "عبّر بصيغة Futur I عن تخمين بشأن الحاضر.", "explain": "`wird … sein` مع `wohl` تعني: الأرجح أن الطارق الآن هو ساعي الطرود. فالكلام ليس عن المستقبل.", "hints": ["تحتاج إلى `werden` ومصدر.", "أيّ مصدر يناسب `Das ist der Paketbote`؟"] }
+      }
+    },
+    {
+      "id": "b2-futur-8", "type": "order", "difficulty": 2,
+      "items": ["Bis Freitag", "wird", "sie", "die Strecke", "zurückgelegt", "haben."],
+      "i18n": {
+        "de": { "prompt": "Ordne den Satz im Futur II. Beginne mit `Bis Freitag`.", "explain": "Nach `Bis Freitag` folgt `wird` auf Position 2, dann das Subjekt `sie`. Partizip II und `haben` bilden das Satzende.", "hints": ["Das konjugierte Verb steht auf Position 2."] },
+        "ar": { "prompt": "رتّب الجملة في صيغة Futur II، وابدأ بـ `Bis Freitag`.", "explain": "بعد `Bis Freitag` يأتي `wird` في الموقع الثاني ثم الفاعل `sie`، وتُختم الجملة باسم المفعول ثم `haben`.", "hints": ["الفعل المصرَّف في الموقع الثاني."] }
+      }
+    },
+    {
+      "id": "b2-futur-9", "type": "mcq", "difficulty": 3,
+      "options": ["Er wird den Termin wohl vergessen haben.", "Er wird den Termin wohl vergessen.", "Er wird den Termin wohl vergessen sein."],
+      "answer": 0,
+      "i18n": {
+        "de": { "prompt": "Welcher Satz bedeutet: `Er hat den Termin wahrscheinlich vergessen`?", "explain": "Eine Vermutung über Vergangenes braucht Futur II: `wird … vergessen haben`. Satz 2 (Futur I) meint die Zukunft, Satz 3 hat das falsche Hilfsverb, denn `vergessen` bildet das Perfekt mit `haben`.", "hints": ["Die Handlung ist schon passiert.", "Wie lautet das Perfekt von `vergessen`?"] },
+        "ar": { "prompt": "أيّ جملة تعني: `Er hat den Termin wahrscheinlich vergessen`؟", "explain": "التخمين بشأن الماضي يحتاج إلى Futur II: `wird … vergessen haben`. الجملة الثانية (Futur I) تشير إلى المستقبل، والثالثة فيها فعل مساعد خاطئ، لأن `vergessen` يُصرَّف في Perfekt مع `haben`.", "hints": ["الفعل وقع بالفعل.", "ما صيغة Perfekt من `vergessen`؟"] }
+      }
+    },
+    {
+      "id": "b2-futur-10", "type": "text", "difficulty": 3,
+      "context": "Wahrscheinlich hat sie den Zug verpasst.",
+      "answer": "Sie wird den Zug wohl verpasst haben.",
+      "i18n": {
+        "de": { "prompt": "Formuliere die Vermutung im Futur II mit `wohl` statt `wahrscheinlich`. Beginne mit `Sie`.", "explain": "`hat … verpasst` wird zu `wird … verpasst haben`, `wohl` ersetzt `wahrscheinlich`. Auch `Sie wird wohl den Zug verpasst haben` ist richtig.", "hints": ["Welches Hilfsverb nimmt `verpassen` im Perfekt?"] },
+        "ar": { "prompt": "صُغ التخمين بصيغة Futur II مستعملًا `wohl` بدل `wahrscheinlich`، وابدأ بـ `Sie`.", "explain": "تتحوّل `hat … verpasst` إلى `wird … verpasst haben`، وتحلّ `wohl` محل `wahrscheinlich`. ويصح أيضًا: `Sie wird wohl den Zug verpasst haben`.", "hints": ["أيّ فعل مساعد يأخذه `verpassen` في Perfekt؟"] }
+      }
+    },
+    {
+      "id": "b2-futur-11", "type": "text", "difficulty": 3,
+      "answer": "Bis nächste Woche werden wir den Raum renoviert haben.",
+      "i18n": {
+        "de": { "prompt": "Schreib einen Satz im Futur II mit `wir`, `den Raum renovieren` und `bis nächste Woche`. Beginne mit `Bis nächste Woche`.", "explain": "`werden` wird konjugiert (`wir werden`) und steht auf Position 2. Am Ende stehen `renoviert haben`, weil `renovieren` das Perfekt mit `haben` bildet.", "hints": ["Nach der Zeitangabe kommt zuerst das konjugierte Verb."] },
+        "ar": { "prompt": "اكتب جملة بصيغة Futur II مستعملًا `wir` و`den Raum renovieren` و`bis nächste Woche`، وابدأ بـ `Bis nächste Woche`.", "explain": "يُصرَّف `werden` (`wir werden`) ويأتي في الموقع الثاني، وفي النهاية `renoviert haben` لأن `renovieren` يُصرَّف في Perfekt مع `haben`.", "hints": ["بعد ظرف الزمان يأتي الفعل المصرَّف أولًا."] }
+      }
+    },
+    {
+      "id": "b2-futur-12", "type": "text", "difficulty": 3,
+      "context": "Ich bin sicher. Bis Mitternacht sind alle Gäste gegangen.",
+      "answer": "Ich bin sicher, dass bis Mitternacht alle Gäste gegangen sein werden.",
+      "i18n": {
+        "de": { "prompt": "Verbinde die Sätze mit `dass` und setze den zweiten Satz ins Futur II.", "explain": "`gehen` bildet das Perfekt mit `sein`, also `gegangen sein`. Im dass-Satz steht `werden` am Ende und passt zu `alle Gäste` (Plural). Auch `…, dass alle Gäste bis Mitternacht gegangen sein werden` ist richtig.", "hints": ["Das Subjekt im dass-Satz steht im Plural.", "Am Ende: Partizip II, Infinitiv, konjugiertes Verb."] },
+        "ar": { "prompt": "اربط الجملتين بـ `dass` وضع الجملة الثانية في صيغة Futur II.", "explain": "يُصرَّف `gehen` في Perfekt مع `sein`، فنقول `gegangen sein`. وفي جملة `dass` يأتي `werden` في النهاية مطابقًا لـ `alle Gäste` (جمع). ويصح أيضًا: `…, dass alle Gäste bis Mitternacht gegangen sein werden`.", "hints": ["الفاعل في جملة `dass` جمع.", "في الآخر: اسم المفعول ثم المصدر ثم الفعل المصرَّف."] }
       }
     }
   ]

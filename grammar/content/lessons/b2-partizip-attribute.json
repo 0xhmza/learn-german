@@ -11,8 +11,9 @@
     "kind": "toc"
   },
   "pattern": [
-    "Partizip",
-    "Adjektivendung",
+    "Artikel",
+    "Ergänzungen",
+    "Partizip + Adjektivendung",
     "Nomen"
   ],
   "frames": [
@@ -70,9 +71,11 @@
   ],
   "example": "Die kürzlich gelieferten Waren werden geprüft.",
   "stepExamples": [
-    "Die kürzlich gelieferten Waren werden geprüft.",
     "Die steigenden Preise belasten Haushalte.",
-    "Wir prüfen einen bereits eingegangenen Antrag."
+    "Die kürzlich gelieferten Waren werden geprüft.",
+    "Wir prüfen einen bereits eingegangenen Antrag.",
+    "Die an der Grenze wartenden Fahrer melden sich.",
+    "Das ist ein schwer zu lösendes Problem."
   ],
   "pitfallPair": "Die kürzlich liefern Waren werden geprüft. → Die kürzlich gelieferten Waren werden geprüft.",
   "links": [
@@ -81,25 +84,67 @@
   "i18n": {
     "de": {
       "title": "Partizip I und II als Attribute",
-      "lead": "Kürze Relativsätze zu Partizipialattributen und unterscheide laufende und abgeschlossene Vorgänge.",
+      "lead": "Partizipien vor dem Nomen ersetzen Relativsätze und machen Texte kürzer. Partizip I beschreibt einen laufenden, Partizip II meist einen abgeschlossenen Vorgang.",
       "steps": [
         {
-          "text": "Abgeschlossener Vorgang mit transitivem Verb",
-          "why": "Geliefert bezieht sich auf Waren, die jemand geliefert hat. Nach die steht im Plural -en."
+          "text": "Partizip I: aktiv und gleichzeitig",
+          "why": "`steigend` = Infinitiv + `-d`. Es beschreibt Preise, die gerade steigen. Vor dem Nomen bekommt es eine Adjektivendung: `die steigenden Preise`."
         },
         {
-          "text": "Gleichzeitiger Vorgang",
-          "why": "Steigend beschreibt Preise, die steigen. Als Adjektiv erhält es die Endung -en."
+          "text": "Partizip II transitiver Verben: passiv und abgeschlossen",
+          "why": "`geliefert` beschreibt Waren, die geliefert worden sind. Die Waren liefern nicht selbst. Nach `die` im Plural steht `-en`."
         },
         {
-          "text": "Abgeschlossener Vorgang mit sein",
-          "why": "Eingegangen bezieht sich auf den Antrag, der bereits eingegangen ist."
+          "text": "Partizip II von Verben mit sein: aktiv und abgeschlossen",
+          "why": "`eingegangen` kommt von `eingehen` (Perfekt mit `sein`). Der Antrag ist selbst eingegangen, die Bedeutung ist aktiv. Nach `einen` steht `-en`."
+        },
+        {
+          "text": "Erweitertes Attribut: Ergänzungen vor dem Partizip",
+          "why": "Aus `die Fahrer, die an der Grenze warten` wird `die an der Grenze wartenden Fahrer`. Alle Ergänzungen stehen zwischen Artikel und Partizip."
+        },
+        {
+          "text": "zu + Partizip I: was getan werden muss oder kann",
+          "why": "`ein schwer zu lösendes Problem` = ein Problem, das nur schwer gelöst werden kann. `zu` steht direkt vor dem Partizip I."
         }
       ],
       "explain": [
-        "Die Ergänzung an der Grenze steht vor dem Partizip I."
+        "Das Partizip I bildest du aus dem Infinitiv plus `-d`: `steigen → steigend`, `warten → wartend`, `lächeln → lächelnd`. Das Partizip II kennst du aus dem Perfekt: `geliefert`, `eingegangen`, `verkauft`. Vor einem Nomen werden beide wie Adjektive dekliniert: `der steigende Preis`, `ein steigender Preis`, `mit gelieferten Waren`. Im erweiterten Attribut stehen alle Ergänzungen zwischen Artikel und Partizip: `die seit Monaten sinkenden Zahlen`. Mit `zu` + Partizip I entsteht eine Form mit modaler Bedeutung: `die zu prüfenden Unterlagen`.",
+        "Partizip I beschreibt einen Vorgang, der gleichzeitig abläuft und aktiv ist: `die wartenden Fahrer` = die Fahrer, die warten. Partizip II transitiver Verben hat passive und abgeschlossene Bedeutung: `die gelieferten Waren` = die Waren, die geliefert wurden. Partizip II von Verben mit `sein` ist aktiv und abgeschlossen: `der eingegangene Antrag` = der Antrag, der eingegangen ist. Partizipialattribute sind typisch für Zeitungen, Berichte und Fachtexte. Im Gespräch verwendet man meist einen Relativsatz.",
+        "Typische Fallen: Die Adjektivendung fehlt (`die steigend Preise`). Partizip I und II werden verwechselt: `die auswertenden Daten` hieße, dass die Daten selbst etwas auswerten. Beim Auflösen in einen Relativsatz müssen Kasus, Zeit und Passiv stimmen: `mit den gestern verschickten Paketen` = `mit den Paketen, die gestern verschickt wurden`. Das Relativpronomen ist Subjekt des Relativsatzes und steht deshalb im Nominativ, auch wenn das Nomen im Dativ steht. Und `zu` + Partizip I ist passiv mit `müssen` oder `können`: `die zu prüfenden Unterlagen` = die Unterlagen, die geprüft werden müssen."
       ],
-      "pitfall": "Geliefert bezieht sich auf Waren, die jemand geliefert hat. Nach die steht im Plural -en.",
+      "table": [
+        [
+          "Form",
+          "Beispiel",
+          "Relativsatz",
+          "Bedeutung"
+        ],
+        [
+          "Partizip I",
+          "die wartenden Fahrer",
+          "die Fahrer, die warten",
+          "aktiv, gleichzeitig"
+        ],
+        [
+          "Partizip II (transitiv)",
+          "die gelieferten Waren",
+          "die Waren, die geliefert wurden",
+          "passiv, abgeschlossen"
+        ],
+        [
+          "Partizip II (Perfekt mit sein)",
+          "der eingegangene Antrag",
+          "der Antrag, der eingegangen ist",
+          "aktiv, abgeschlossen"
+        ],
+        [
+          "zu + Partizip I",
+          "die zu prüfenden Unterlagen",
+          "die Unterlagen, die geprüft werden müssen",
+          "passiv, Pflicht oder Möglichkeit"
+        ]
+      ],
+      "pitfall": "Vor dem Nomen braucht das Verb die Form eines Partizips und eine Adjektivendung. Die Waren wurden geliefert, also Partizip II: `die gelieferten Waren`.",
       "recall": [
         "Wie lautet das Partizip I von steigen?",
         "`steigend`"
@@ -110,25 +155,67 @@
     },
     "ar": {
       "title": "اسما الفاعل والمفعول في وظيفة الصفة",
-      "lead": "اختصر جمل الوصل باستعمال Partizip، وميّز الحدث المستمر من المكتمل.",
+      "lead": "يحلّ `Partizip` قبل الاسم محلّ جملة الوصل ويختصر النص. يصف `Partizip I` حدثًا جاريًا، ويصف `Partizip II` غالبًا حدثًا مكتملًا.",
       "steps": [
         {
-          "text": "حدث مكتمل بفعل متعدٍّ",
-          "why": "تشير geliefert إلى سلع سلّمها شخص ما، وفي الجمع بعد die نضيف -en."
+          "text": "Partizip I: معلوم ومتزامن",
+          "why": "`steigend` = المصدر + `-d`، ويصف أسعارًا ترتفع الآن. وقبل الاسم يأخذ نهاية الصفة: `die steigenden Preise`."
         },
         {
-          "text": "حدث متزامن",
-          "why": "تصف steigend أسعارًا ترتفع، وتأخذ نهاية الصفة -en."
+          "text": "Partizip II من فعل متعدٍّ: مجهول ومكتمل",
+          "why": "`geliefert` تصف سلعًا سُلّمت، فالسلع لا تسلّم شيئًا بنفسها. وبعد `die` في الجمع تأتي `-en`."
         },
         {
-          "text": "حدث مكتمل مع sein",
-          "why": "تشير eingegangen إلى طلب وصل فعلًا."
+          "text": "Partizip II من فعل يأخذ sein: معلوم ومكتمل",
+          "why": "`eingegangen` من الفعل `eingehen` الذي يأخذ `sein` في `Perfekt`. الطلب نفسه هو الذي وصل، فالمعنى معلوم. وبعد `einen` تأتي `-en`."
+        },
+        {
+          "text": "الصفة الموسّعة: المتمّمات قبل Partizip",
+          "why": "تصبح `die Fahrer, die an der Grenze warten` هكذا: `die an der Grenze wartenden Fahrer`. تقع كل المتمّمات بين الأداة و`Partizip`."
+        },
+        {
+          "text": "zu + Partizip I: ما يجب أو يمكن فعله",
+          "why": "`ein schwer zu lösendes Problem` أي مشكلة يصعب حلّها. وتأتي `zu` مباشرة قبل `Partizip I`."
         }
       ],
       "explain": [
-        "يأتي المتمّم an der Grenze قبل Partizip I."
+        "يُبنى `Partizip I` من المصدر مع `-d`: `steigen → steigend` و`warten → wartend` و`lächeln → lächelnd`. أما `Partizip II` فتعرفه من `Perfekt`: `geliefert` و`eingegangen` و`verkauft`. وقبل الاسم يُصرّف كلاهما كالصفة: `der steigende Preis` و`ein steigender Preis` و`mit gelieferten Waren`. وفي الصفة الموسّعة تقع كل المتمّمات بين الأداة و`Partizip`: `die seit Monaten sinkenden Zahlen`. ومع `zu` و`Partizip I` تنشأ صيغة بمعنى الوجوب أو الإمكان: `die zu prüfenden Unterlagen`.",
+        "يصف `Partizip I` حدثًا يجري في الوقت نفسه بمعنى المعلوم: `die wartenden Fahrer` أي السائقون الذين ينتظرون. أما `Partizip II` من الأفعال المتعدية فمعناه مجهول ومكتمل: `die gelieferten Waren` أي السلع التي سُلّمت. و`Partizip II` من الأفعال التي تأخذ `sein` معلوم ومكتمل: `der eingegangene Antrag` أي الطلب الذي وصل. تشيع هذه الصفات في الصحف والتقارير والنصوص المتخصصة، أما في الكلام اليومي فتُستعمل جملة الوصل غالبًا.",
+        "فخاخ شائعة: نسيان نهاية الصفة (`die steigend Preise`). والخلط بين `Partizip I` و`Partizip II`: فـ `die auswertenden Daten` تعني أن البيانات نفسها تحلّل شيئًا. وعند فكّ الصفة إلى جملة وصل يجب ضبط الحالة والزمن والمجهول: `mit den gestern verschickten Paketen` = `mit den Paketen, die gestern verschickt wurden`. ويكون ضمير الوصل فاعلًا في جملة الوصل، فيأتي في حالة الرفع حتى لو كان الاسم في الداتيف. أما `zu` مع `Partizip I` فمعناه مجهول مع `müssen` أو `können`: `die zu prüfenden Unterlagen` أي المستندات التي يجب فحصها."
       ],
-      "pitfall": "تشير geliefert إلى سلع سلّمها شخص ما، وفي الجمع بعد die نضيف -en.",
+      "table": [
+        [
+          "الصيغة",
+          "مثال",
+          "جملة الوصل",
+          "المعنى"
+        ],
+        [
+          "Partizip I",
+          "die wartenden Fahrer",
+          "die Fahrer, die warten",
+          "معلوم، متزامن"
+        ],
+        [
+          "Partizip II (فعل متعدٍّ)",
+          "die gelieferten Waren",
+          "die Waren, die geliefert wurden",
+          "مجهول، مكتمل"
+        ],
+        [
+          "Partizip II (Perfekt مع sein)",
+          "der eingegangene Antrag",
+          "der Antrag, der eingegangen ist",
+          "معلوم، مكتمل"
+        ],
+        [
+          "zu + Partizip I",
+          "die zu prüfenden Unterlagen",
+          "die Unterlagen, die geprüft werden müssen",
+          "مجهول، وجوب أو إمكان"
+        ]
+      ],
+      "pitfall": "قبل الاسم يحتاج الفعل إلى صيغة `Partizip` وإلى نهاية الصفة. السلع سُلّمت، فنستعمل `Partizip II`: `die gelieferten Waren`.",
       "recall": [
         "ما صيغة Partizip I للفعل steigen؟",
         "`steigend`"
@@ -141,239 +228,338 @@
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Die kürzlich {{1}} Waren werden geprüft.",
-      "blanks": [
-        [
-          "gelieferten"
-        ]
-      ],
       "id": "b2-partizip-attribute-1",
+      "type": "cloze",
       "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Abgeschlossener Vorgang mit transitivem Verb.",
-          "explain": "Geliefert bezieht sich auf Waren, die jemand geliefert hat. Nach die steht im Plural -en.",
-          "hints": [
-            "Abgeschlossener Vorgang mit transitivem Verb"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. حدث مكتمل بفعل متعدٍّ.",
-          "explain": "تشير geliefert إلى سلع سلّمها شخص ما، وفي الجمع بعد die نضيف -en.",
-          "hints": [
-            "حدث مكتمل بفعل متعدٍّ"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Die {{1}} Preise belasten Haushalte.",
-      "blanks": [
-        [
-          "steigenden"
-        ]
-      ],
-      "id": "b2-partizip-attribute-2",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Gleichzeitiger Vorgang.",
-          "explain": "Steigend beschreibt Preise, die steigen. Als Adjektiv erhält es die Endung -en.",
-          "hints": [
-            "Gleichzeitiger Vorgang"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. حدث متزامن.",
-          "explain": "تصف steigend أسعارًا ترتفع، وتأخذ نهاية الصفة -en.",
-          "hints": [
-            "حدث متزامن"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Wir prüfen einen {{1}} Antrag.",
-      "blanks": [
-        [
-          "bereits eingegangenen"
-        ]
-      ],
-      "id": "b2-partizip-attribute-3",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Abgeschlossener Vorgang mit sein.",
-          "explain": "Eingegangen bezieht sich auf den Antrag, der bereits eingegangen ist.",
-          "hints": [
-            "Abgeschlossener Vorgang mit sein"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. حدث مكتمل مع sein.",
-          "explain": "تشير eingegangen إلى طلب وصل فعلًا.",
-          "hints": [
-            "حدث مكتمل مع sein"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Die {{1}} Fahrer melden sich.",
-      "blanks": [
-        [
-          "an der Grenze wartenden"
-        ]
-      ],
-      "id": "b2-partizip-attribute-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Ein Attribut erweitern.",
-          "explain": "Die Ergänzung an der Grenze steht vor dem Partizip I.",
-          "hints": [
-            "Ein Attribut erweitern"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. وسّع الصفة.",
-          "explain": "يأتي المتمّم an der Grenze قبل Partizip I.",
-          "hints": [
-            "وسّع الصفة"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
       "text": "Eine {{1}} Nachfrage erhöht den Preis. (wachsen)",
       "blanks": [
         [
           "wachsende"
         ]
       ],
-      "id": "b2-partizip-attribute-5",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Wachsend bezeichnet einen laufenden Vorgang. Zur femininen Nominativgruppe passt -e.",
+          "prompt": "Ergänze `wachsen` als Partizip I mit der richtigen Endung.",
+          "explain": "`wachsend` bezeichnet einen laufenden Vorgang: Die Nachfrage wächst. Nach `eine` im Nominativ feminin steht `-e`: `eine wachsende Nachfrage`.",
           "hints": [
-            "Ein Prozess läuft noch."
+            "Der Vorgang läuft noch.",
+            "`Nachfrage` ist feminin und steht im Nominativ."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تدل wachsend على حدث مستمر، ونضيف -e للرفع المؤنث.",
+          "prompt": "أكمل بالفعل `wachsen` في صيغة `Partizip I` مع النهاية الصحيحة.",
+          "explain": "تدل `wachsend` على حدث مستمر: الطلب يزداد. وبعد `eine` في الرفع المؤنث تأتي `-e`: `eine wachsende Nachfrage`.",
           "hints": [
-            "العملية لا تزال مستمرّة."
+            "الحدث ما زال مستمرًا.",
+            "`Nachfrage` مؤنث وفي حالة الرفع."
           ]
         }
       }
     },
     {
+      "id": "b2-partizip-attribute-2",
       "type": "cloze",
+      "difficulty": 1,
       "text": "Die gestern {{1}} Pakete kommen morgen an. (verschicken)",
       "blanks": [
         [
           "verschickten"
         ]
       ],
-      "id": "b2-partizip-attribute-6",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Verschickt bezeichnet die bereits erfolgte Handlung. Nach die im Plural steht -en.",
+          "prompt": "Ergänze `verschicken` als Partizip II mit der richtigen Endung.",
+          "explain": "Die Pakete wurden schon verschickt: abgeschlossen und passiv, also Partizip II `verschickt`. Nach `die` im Plural steht `-en`.",
           "hints": [
-            "Die Pakete wurden schon versendet."
+            "Die Pakete verschicken nichts selbst.",
+            "`verschicken` hat im Partizip II kein ge-."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يدل verschickt على العمل المنجز، وبعد die في الجمع نضيف -en.",
+          "prompt": "أكمل بالفعل `verschicken` في صيغة `Partizip II` مع النهاية الصحيحة.",
+          "explain": "الطرود أُرسلت بالفعل: حدث مكتمل بمعنى المجهول، فنستعمل `Partizip II` أي `verschickt`. وبعد `die` في الجمع تأتي `-en`.",
           "hints": [
-            "أُرسلت الطرود بالفعل."
+            "الطرود لا ترسل شيئًا بنفسها.",
+            "ليس في `Partizip II` للفعل `verschicken` المقطع ge-."
           ]
         }
       }
     },
     {
+      "id": "b2-partizip-attribute-3",
       "type": "mcq",
+      "difficulty": 1,
       "options": [
-        "den gestern ausgewerteten Daten",
-        "den gestern auswertenden Daten",
-        "den gestern auswertet Daten"
+        "schlafende",
+        "geschlafene",
+        "schlafend"
       ],
       "answer": 0,
-      "id": "b2-partizip-attribute-7",
-      "difficulty": 2,
       "i18n": {
         "de": {
-          "prompt": "Welche Kurzform entspricht den Daten, die gestern ausgewertet wurden?",
-          "explain": "Daten sind Gegenstand der abgeschlossenen Auswertung, daher passt das Partizip II.",
+          "prompt": "Was passt? `Leise, hier liegt das ___ Baby.` (Das Baby schläft gerade.)",
+          "explain": "Das Baby schläft jetzt, also Partizip I `schlafend`. Nach `das` im Nominativ neutral steht `-e`: `das schlafende Baby`.",
           "hints": [
-            "Die Daten werten nichts selbst aus."
+            "Läuft der Vorgang noch oder ist er vorbei?",
+            "Vor dem Nomen braucht das Partizip eine Endung."
           ]
         },
         "ar": {
-          "prompt": "أيّ صيغة مختصرة تعني البيانات التي حُلّلت أمس؟",
-          "explain": "البيانات هي موضوع التحليل الذي اكتمل، فتناسبها صيغة Partizip II.",
+          "prompt": "ما المناسب؟ `Leise, hier liegt das ___ Baby.` (الطفل نائم الآن.)",
+          "explain": "الطفل ينام الآن، فنستعمل `Partizip I` أي `schlafend`. وبعد `das` في الرفع المحايد تأتي `-e`: `das schlafende Baby`.",
           "hints": [
-            "البيانات لا تقوم بالتحليل."
+            "هل الحدث مستمر أم انتهى؟",
+            "قبل الاسم يحتاج `Partizip` إلى نهاية."
           ]
         }
       }
     },
     {
+      "id": "b2-partizip-attribute-4",
       "type": "cloze",
+      "difficulty": 1,
+      "text": "Bitte schicken Sie uns den {{1}} Vertrag zurück. (unterschreiben)",
+      "blanks": [
+        [
+          "unterschriebenen"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze `unterschreiben` als Partizip II mit der richtigen Endung.",
+          "explain": "Der Vertrag wird erst unterschrieben und dann zurückgeschickt: Partizip II `unterschrieben`. Nach `den` im Akkusativ maskulin steht `-en`.",
+          "hints": [
+            "Der Vertrag unterschreibt nicht selbst.",
+            "`Vertrag` ist maskulin und steht im Akkusativ."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل بالفعل `unterschreiben` في صيغة `Partizip II` مع النهاية الصحيحة.",
+          "explain": "يُوقَّع العقد أولًا ثم يُعاد، فنستعمل `Partizip II` أي `unterschrieben`. وبعد `den` في الأكوزاتيف المذكر تأتي `-en`.",
+          "hints": [
+            "العقد لا يوقّع بنفسه.",
+            "`Vertrag` مذكر وفي الأكوزاتيف."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-partizip-attribute-5",
+      "type": "mcq",
+      "difficulty": 2,
+      "options": [
+        "mit den gestern ausgewerteten Daten",
+        "mit den gestern auswertenden Daten",
+        "mit den gestern ausgewertet Daten"
+      ],
+      "answer": 0,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Kurzform bedeutet `mit den Daten, die gestern ausgewertet wurden`?",
+          "explain": "Die Daten wurden ausgewertet: passiv und abgeschlossen, also Partizip II. Im Dativ Plural braucht es die Endung `-en`: `ausgewerteten`.",
+          "hints": [
+            "Die Daten werten nichts selbst aus.",
+            "Prüfe die Endung."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ صيغة مختصرة تعني `mit den Daten, die gestern ausgewertet wurden`؟",
+          "explain": "البيانات حُلّلت: مجهول ومكتمل، فنستعمل `Partizip II`. وفي داتيف الجمع نحتاج إلى النهاية `-en`: `ausgewerteten`.",
+          "hints": [
+            "البيانات لا تحلّل شيئًا بنفسها.",
+            "تحقّق من النهاية."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-partizip-attribute-6",
+      "type": "cloze",
+      "difficulty": 2,
       "text": "Aus den seit Wochen {{1}} Lieferungen entstehen Engpässe. (ausbleiben)",
       "blanks": [
         [
           "ausbleibenden"
         ]
       ],
-      "id": "b2-partizip-attribute-8",
-      "difficulty": 3,
       "i18n": {
         "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Ausbleibend beschreibt, was seit Wochen fortdauert. Der Dativ Plural verlangt -en.",
+          "prompt": "Ergänze `ausbleiben` als Partizip mit der richtigen Endung.",
+          "explain": "Die Lieferungen bleiben seit Wochen aus: ein Vorgang, der noch andauert, also Partizip I `ausbleibend`. Nach `aus den` steht der Dativ Plural mit `-en`.",
           "hints": [
-            "Ein anhaltender Vorgang im Dativ Plural"
+            "Dauert der Vorgang noch an?",
+            "`aus` verlangt den Dativ."
           ]
         },
         "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تصف ausbleibend ما يستمر منذ أسابيع، ونهاية الداتيف الجمع -en.",
+          "prompt": "أكمل بالفعل `ausbleiben` في صيغة `Partizip` مع النهاية الصحيحة.",
+          "explain": "الشحنات متأخرة منذ أسابيع وما زالت كذلك: حدث مستمر، فنستعمل `Partizip I` أي `ausbleibend`. وبعد `aus den` يأتي داتيف الجمع بالنهاية `-en`.",
           "hints": [
-            "حدث مستمر في داتيف الجمع"
+            "هل الحدث ما زال مستمرًا؟",
+            "يطلب حرف الجر `aus` الداتيف."
           ]
         }
       }
     },
     {
-      "type": "text",
-      "answer": "Die in Europa hergestellten Produkte sind teurer.",
-      "id": "b2-partizip-attribute-9",
-      "difficulty": 3,
+      "id": "b2-partizip-attribute-7",
+      "type": "order",
+      "difficulty": 2,
+      "items": [
+        "Die",
+        "in Berlin",
+        "lebende",
+        "Autorin",
+        "hat",
+        "einen Preis",
+        "gewonnen."
+      ],
       "i18n": {
         "de": {
-          "prompt": "Kürze den Relativsatz: Die Produkte, die in Europa hergestellt werden, sind teurer.",
-          "explain": "Der Herstellungsort steht vor dem Partizip II, das sich auf Produkte bezieht.",
+          "prompt": "Ordne den Satz mit einem erweiterten Partizipialattribut.",
+          "explain": "Die Ergänzung `in Berlin` steht zwischen Artikel und Partizip: `Die in Berlin lebende Autorin`. Danach folgen `hat`, das Objekt und `gewonnen`.",
           "hints": [
-            "Stelle den ganzen Ausdruck vor Produkte."
+            "Zwischen `Die` und `Autorin` steht das ganze Attribut."
           ]
         },
         "ar": {
-          "prompt": "اختصر جملة الوصل: المنتجات التي تُصنع في أوروبا أغلى.",
-          "explain": "يأتي مكان الإنتاج قبل Partizip II الذي يصف المنتجات.",
+          "prompt": "رتّب الجملة التي فيها صفة موسّعة بـ `Partizip`.",
+          "explain": "يقع المتمّم `in Berlin` بين الأداة و`Partizip`: `Die in Berlin lebende Autorin`، ثم `hat` والمفعول به و`gewonnen`.",
           "hints": [
-            "ضع التركيب كله قبل Produkte."
+            "بين `Die` و`Autorin` تأتي الصفة كلها."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-partizip-attribute-8",
+      "type": "text",
+      "difficulty": 2,
+      "answer": "Der aus München kommende Zug hat Verspätung.",
+      "i18n": {
+        "de": {
+          "prompt": "Kürze den Relativsatz zu einem Partizipialattribut: `Der Zug, der aus München kommt, hat Verspätung.`",
+          "explain": "Der Zug kommt gerade: Partizip I `kommend`. Die Ergänzung `aus München` steht vor dem Partizip, nach `der` im Nominativ maskulin steht `-e`.",
+          "hints": [
+            "Aktiv und gleichzeitig: Welches Partizip?",
+            "Wohin kommt `aus München`?"
+          ]
+        },
+        "ar": {
+          "prompt": "اختصر جملة الوصل إلى صفة بـ `Partizip`: `Der Zug, der aus München kommt, hat Verspätung.`",
+          "explain": "القطار قادم الآن، فنستعمل `Partizip I` أي `kommend`. ويأتي المتمّم `aus München` قبل `Partizip`، وبعد `der` في الرفع المذكر تأتي `-e`.",
+          "hints": [
+            "معلوم ومتزامن: أيّ `Partizip`؟",
+            "أين تضع `aus München`؟"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-partizip-attribute-9",
+      "type": "cloze",
+      "difficulty": 3,
+      "text": "Die {{1}} Unterlagen liegen auf Ihrem Schreibtisch. (prüfen)",
+      "blanks": [
+        [
+          "zu prüfenden"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze `prüfen` als zu + Partizip I. Bedeutung: Die Unterlagen müssen noch geprüft werden.",
+          "explain": "`zu` + Partizip I drückt aus, was getan werden muss: `die zu prüfenden Unterlagen`. Nach `die` im Plural steht `-en`.",
+          "hints": [
+            "Zwei Wörter: ein kleines Wort und das Partizip I.",
+            "Denke an die Endung."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل بالفعل `prüfen` في صيغة `zu` مع `Partizip I`. المعنى: يجب فحص المستندات بعد.",
+          "explain": "تعبّر `zu` مع `Partizip I` عمّا يجب فعله: `die zu prüfenden Unterlagen`. وبعد `die` في الجمع تأتي `-en`.",
+          "hints": [
+            "كلمتان: كلمة صغيرة ثم `Partizip I`.",
+            "لا تنسَ النهاية."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-partizip-attribute-10",
+      "type": "mcq",
+      "difficulty": 3,
+      "options": [
+        "eine Gefahr, die man nicht unterschätzen darf",
+        "eine Gefahr, die gerade unterschätzt wird",
+        "eine Gefahr, die schon unterschätzt worden ist"
+      ],
+      "answer": 0,
+      "i18n": {
+        "de": {
+          "prompt": "Was bedeutet `eine nicht zu unterschätzende Gefahr`?",
+          "explain": "`zu` + Partizip I hat passive Bedeutung mit `müssen`, `können` oder `dürfen`: eine Gefahr, die nicht unterschätzt werden darf.",
+          "hints": [
+            "Achte auf das `zu` vor dem Partizip."
+          ]
+        },
+        "ar": {
+          "prompt": "ما معنى `eine nicht zu unterschätzende Gefahr`؟",
+          "explain": "تحمل `zu` مع `Partizip I` معنى المجهول مع `müssen` أو `können` أو `dürfen`: خطر لا يجوز الاستهانة به.",
+          "hints": [
+            "انتبه إلى `zu` قبل `Partizip`."
+          ],
+          "options": [
+            "خطر لا يجوز الاستهانة به",
+            "خطر يُستهان به الآن",
+            "خطر استُهين به من قبل"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-partizip-attribute-11",
+      "type": "text",
+      "difficulty": 3,
+      "answer": "Die in Europa hergestellten Produkte sind teurer.",
+      "i18n": {
+        "de": {
+          "prompt": "Kürze den Relativsatz zu einem Partizipialattribut: `Die Produkte, die in Europa hergestellt werden, sind teurer.`",
+          "explain": "Die Produkte werden hergestellt: passiv, also Partizip II `hergestellt`. `in Europa` steht davor, nach `die` im Plural steht `-en`.",
+          "hints": [
+            "Stelle den ganzen Ausdruck vor `Produkte`.",
+            "Passiv: Welches Partizip?"
+          ]
+        },
+        "ar": {
+          "prompt": "اختصر جملة الوصل إلى صفة بـ `Partizip`: `Die Produkte, die in Europa hergestellt werden, sind teurer.`",
+          "explain": "المنتجات تُصنع، فالمعنى مجهول ونستعمل `Partizip II` أي `hergestellt`. ويأتي `in Europa` قبله، وبعد `die` في الجمع تأتي `-en`.",
+          "hints": [
+            "ضع التركيب كله قبل `Produkte`.",
+            "المعنى مجهول: أيّ `Partizip`؟"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-partizip-attribute-12",
+      "type": "text",
+      "difficulty": 3,
+      "answer": "Die Bibliothek, die vor zwei Jahren eröffnet wurde, wird renoviert.",
+      "i18n": {
+        "de": {
+          "prompt": "Löse das Partizipialattribut in einen Relativsatz auf. Verwende das Passiv im Präteritum: `Die vor zwei Jahren eröffnete Bibliothek wird renoviert.`",
+          "explain": "`eröffnet` ist Partizip II eines transitiven Verbs, also passiv: `die … eröffnet wurde`. Das Relativpronomen `die` bezieht sich auf `die Bibliothek`, das Verb steht am Ende des Relativsatzes.",
+          "hints": [
+            "Wer hat etwas eröffnet? Die Bibliothek nicht.",
+            "Der Relativsatz steht direkt nach `Bibliothek`."
+          ]
+        },
+        "ar": {
+          "prompt": "فكّ الصفة إلى جملة وصل، واستعمل المجهول في `Präteritum`: `Die vor zwei Jahren eröffnete Bibliothek wird renoviert.`",
+          "explain": "`eröffnet` هي `Partizip II` من فعل متعدٍّ، فالمعنى مجهول: `die … eröffnet wurde`. يعود ضمير الوصل `die` على `die Bibliothek`، ويأتي الفعل في آخر جملة الوصل.",
+          "hints": [
+            "المكتبة لم تفتتح شيئًا بنفسها.",
+            "تأتي جملة الوصل مباشرة بعد `Bibliothek`."
           ]
         }
       }

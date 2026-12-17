@@ -6,72 +6,19 @@
   "prereqs": [],
   "emoji": "🎳",
   "german": "Konjunktiv II in Gegenwart und Vergangenheit",
-  "source": {
-    "lektion": 1,
-    "kind": "toc"
-  },
-  "pattern": [
-    "hätte",
-    "wäre",
-    "würde + Infinitiv"
-  ],
+  "source": { "lektion": 1, "kind": "toc" },
+  "pattern": ["hätte", "wäre", "würde + Infinitiv"],
   "frames": [
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Wenn ich jetzt frei wäre,"
-        ],
-        [
-          "hl",
-          "würde ich mitkommen"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Könnten Sie mir"
-        ],
-        [
-          "hl",
-          "einen anderen Termin anbieten"
-        ],
-        [
-          "n",
-          "?"
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Ohne den Stau"
-        ],
-        [
-          "hl",
-          "wären wir früher angekommen"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    }
+    { "k": "example", "parts": [["n", "Wenn ich jetzt frei wäre,"], ["hl", "würde ich mitkommen"], ["n", "."]] },
+    { "k": "example", "parts": [["n", "Könnten Sie mir"], ["hl", "einen anderen Termin anbieten"], ["n", "?"]] },
+    { "k": "example", "parts": [["n", "Ohne den Stau"], ["hl", "wären wir früher angekommen"], ["n", "."]] }
   ],
   "example": "Wenn ich jetzt frei wäre, würde ich mitkommen.",
   "stepExamples": [
     "Wenn ich jetzt frei wäre, würde ich mitkommen.",
+    "Wenn ich doch mehr Zeit hätte!",
     "Könnten Sie mir einen anderen Termin anbieten?",
+    "Wenn ich das Buch dabeigehabt hätte, hätte ich im Zug gelesen.",
     "Ohne den Stau wären wir früher angekommen."
   ],
   "pitfallPair": "Wenn ich jetzt frei wäre, ich würde mitkommen. → Wenn ich jetzt frei wäre, würde ich mitkommen.",
@@ -81,301 +28,176 @@
   "i18n": {
     "de": {
       "title": "Konjunktiv II in Gegenwart und Vergangenheit",
-      "lead": "Formuliere Wünsche, höfliche Vorschläge und irreale Situationen in zwei Zeitstufen.",
+      "lead": "Mit dem Konjunktiv II sprichst du über Irreales, Wünsche, Ratschläge und höfliche Bitten. Gegenwart: `würde` + Infinitiv oder eine eigene Form wie `wäre`, `hätte`, `könnte`. Vergangenheit: `hätte` oder `wäre` + Partizip II.",
       "steps": [
-        {
-          "text": "Irreale Gegenwart",
-          "why": "Nach dem vorangestellten wenn-Satz steht das finite Verb unmittelbar nach dem Komma."
-        },
-        {
-          "text": "Höflich bitten",
-          "why": "Könnten macht die Bitte weniger direkt, der Infinitiv schließt die Frage ab."
-        },
-        {
-          "text": "Irreale Vergangenheit mit sein",
-          "why": "Ankommen bildet hier die Vergangenheit mit wären und dem Partizip angekommen."
-        }
+        { "text": "Irreale Gegenwart", "why": "`wäre` ist die eigene Form von `sein`, für `mitkommen` steht `würde` + Infinitiv. Nach dem vorangestellten wenn-Satz folgt das konjugierte Verb direkt nach dem Komma." },
+        { "text": "Einen Wunsch äußern", "why": "Ein wenn-Satz mit `doch` oder `nur` steht allein als Wunschsatz. `hätte` ist die Form von `haben` und steht am Ende." },
+        { "text": "Höflich bitten", "why": "`Könnten` macht die Bitte weniger direkt als `Können`. Der Infinitiv `anbieten` schließt die Frage ab." },
+        { "text": "Irreale Vergangenheit mit haben", "why": "`dabeihaben` und `lesen` bilden das Perfekt mit `haben`, deshalb `dabeigehabt hätte` und `hätte … gelesen`." },
+        { "text": "Irreale Vergangenheit mit sein", "why": "`ankommen` bildet das Perfekt mit `sein`, also `wären … angekommen`. `Ohne` + Nomen ersetzt hier den wenn-Satz." }
       ],
       "explain": [
-        "Lesen verlangt haben, deshalb lautet die Form hätte gelesen."
+        "Konjunktiv II der Gegenwart: Bei den meisten Verben steht `würde` + Infinitiv (`ich würde kommen`). `sein`, `haben` und die Modalverben haben eigene Formen, die du immer benutzt: `wäre`, `hätte`, `könnte`, `müsste`, `dürfte`, `sollte`, `wollte`. Sie entstehen aus dem Präteritum, meist mit Umlaut: `war → wäre`, `hatte → hätte`, `konnte → könnte`; `sollte` und `wollte` bleiben ohne Umlaut. Einige häufige Verben haben ebenfalls eigene Formen, besonders in der Schriftsprache: `käme`, `ginge`, `wüsste`, `gäbe`, `ließe`. Der Konjunktiv II der Vergangenheit hat nur eine Form: `hätte` oder `wäre` + Partizip II. Die Wahl folgt dem Perfekt: `hat gelesen → hätte gelesen`, `ist gegangen → wäre gegangen`.",
+        "Der Konjunktiv II zeigt, dass etwas nicht real ist: irreale Bedingungen (`Wenn ich Zeit hätte, würde ich kommen`), Wünsche (`Wenn ich doch mehr Zeit hätte!`, `Ich hätte gern …`), Ratschläge (`An deiner Stelle würde ich …`, `Du solltest …`) und höfliche Bitten (`Könnten Sie …?`, `Würden Sie …?`, `Hätten Sie …?`). Der wenn-Satz kann auch ohne `wenn` stehen, dann beginnt er mit dem Verb: `Hätte ich Zeit, würde ich kommen.` Statt eines wenn-Satzes geht auch `ohne` + Nomen: `Ohne den Stau wären wir früher angekommen.` Vergleiche mit dem Indikativ: `Wenn ich Zeit habe, komme ich` heißt, dass es möglich ist; `Wenn ich Zeit hätte, würde ich kommen` heißt, dass ich keine Zeit habe.",
+        "Typische Prüfungsfallen: Erstens die Wortstellung. Nach einem vorangestellten wenn-Satz steht das konjugierte Verb direkt nach dem Komma: `…, würde ich mitkommen`, nicht `…, ich würde mitkommen`. Zweitens `wäre` und `hätte` statt der umständlichen Formen `würde sein` und `würde haben`. Drittens die Vergangenheit: `hätte … gemacht`, nicht `würde … gemacht`, und `wäre` bei Verben, die das Perfekt mit `sein` bilden (`wären gekommen`, nicht `hätten gekommen`). Viertens die Zeitstufen: Eine Bedingung in der Vergangenheit kann eine Folge in der Gegenwart haben: `Wenn sie pünktlich losgefahren wäre, wäre sie jetzt schon hier.` Mit Modalverb steht in der Vergangenheit ein doppelter Infinitiv: `Ich hätte kommen können.`"
       ],
-      "pitfall": "Nach dem vorangestellten wenn-Satz steht das finite Verb unmittelbar nach dem Komma.",
+      "table": [
+        ["Zeitstufe", "Form", "Beispiel"],
+        ["Gegenwart: würde-Form", "würde + Infinitiv", "Ich würde mitkommen."],
+        ["Gegenwart: eigene Form", "wäre, hätte, könnte, müsste, käme, wüsste", "Wenn ich Zeit hätte, …"],
+        ["Vergangenheit mit haben", "hätte + Partizip II", "Ich hätte gelesen."],
+        ["Vergangenheit mit sein", "wäre + Partizip II", "Wir wären angekommen."],
+        ["Vergangenheit mit Modalverb", "hätte + Infinitiv + Modalverb", "Ich hätte kommen können."]
+      ],
+      "pitfall": "Nach einem vorangestellten wenn-Satz steht das konjugierte Verb direkt nach dem Komma, erst dann folgt das Subjekt.",
       "recall": [
-        "Wie bildest du einen irrealen Wunsch zur Vergangenheit?",
-        "`hätte/wäre + Partizip II`"
+        "Wie bildest du den Konjunktiv II der Vergangenheit?",
+        "`hätte` oder `wäre` + Partizip II, je nach Perfekt: hätte gelesen, wäre gegangen."
       ],
-      "linkTitles": [
-        "Inhaltsübersicht · telc"
-      ]
+      "linkTitles": ["Inhaltsübersicht · telc"]
     },
     "ar": {
       "title": "الشرط والتمنّي في الحاضر والماضي",
-      "lead": "عبّر عن التمنّي والاقتراح المهذّب وما يخالف الواقع في زمنين.",
+      "lead": "بصيغة `Konjunktiv II` تتحدث عن غير الواقعي والتمنّي والنصيحة والطلب المهذّب. في الحاضر: `würde` مع المصدر أو صيغة خاصة مثل `wäre` و`hätte` و`könnte`. وفي الماضي: `hätte` أو `wäre` مع `Partizip II`.",
+      "translation": "لو كنت متفرغًا الآن لرافقتكم.",
       "steps": [
-        {
-          "text": "افترض وضعًا مخالفًا للحاضر",
-          "why": "بعد الجملة التابعة المتقدمة يأتي الفعل المصرف مباشرة بعد الفاصلة."
-        },
-        {
-          "text": "اطلب موعدًا بلباقة",
-          "why": "تلطّف Könnten الطلب، ويأتي المصدر في نهاية السؤال."
-        },
-        {
-          "text": "افترض وصولًا لم يحدث",
-          "why": "يُبنى الماضي غير الواقعي هنا باستخدام wären واسم المفعول angekommen."
-        }
+        { "text": "افترض وضعًا مخالفًا للحاضر", "why": "`wäre` صيغة خاصة من `sein`، ومع `mitkommen` نستعمل `würde` والمصدر. وبعد جملة `wenn` المتقدمة يأتي الفعل المصرّف مباشرة بعد الفاصلة." },
+        { "text": "عبّر عن أمنية", "why": "جملة `wenn` مع `doch` أو `nur` تقف وحدها جملةَ تمنٍّ. و`hätte` صيغة `haben` وتأتي في آخرها." },
+        { "text": "اطلب بلباقة", "why": "تجعل `Könnten` الطلب ألطف من `Können`، ويُختم السؤال بالمصدر `anbieten`." },
+        { "text": "افترض ماضيًا لم يحدث مع haben", "why": "يُصاغ `Perfekt` من `dabeihaben` و`lesen` مع `haben`، لذلك نقول `dabeigehabt hätte` و`hätte … gelesen`." },
+        { "text": "افترض ماضيًا لم يحدث مع sein", "why": "يُصاغ `Perfekt` من `ankommen` مع `sein`، فنقول `wären … angekommen`. وهنا يحلّ `Ohne` مع الاسم محلّ جملة `wenn`." }
       ],
       "explain": [
-        "يأخذ lesen الفعل المساعد haben، لذا تُستعمل صيغة hätte gelesen."
+        "في `Konjunktiv II` للحاضر يُستعمل مع أغلب الأفعال `würde` والمصدر (`ich würde kommen`). أما `sein` و`haben` والأفعال الناقصة فلها صيغ خاصة تُستعمل دائمًا: `wäre` و`hätte` و`könnte` و`müsste` و`dürfte` و`sollte` و`wollte`. وتُشتق هذه الصيغ من `Präteritum` مع `Umlaut` في الغالب: `war → wäre` و`hatte → hätte` و`konnte → könnte`، وتبقى `sollte` و`wollte` بلا `Umlaut`. ولبعض الأفعال الشائعة صيغ خاصة أيضًا، ولا سيما في اللغة المكتوبة: `käme` و`ginge` و`wüsste` و`gäbe` و`ließe`. أما `Konjunktiv II` للماضي فله صيغة واحدة فقط: `hätte` أو `wäre` مع `Partizip II`، ويتبع الاختيار الفعلَ المساعد في `Perfekt`: `hat gelesen → hätte gelesen` و`ist gegangen → wäre gegangen`.",
+        "يدل `Konjunktiv II` على أن الأمر غير واقعي: الشرط المخالف للواقع (`Wenn ich Zeit hätte, würde ich kommen`)، والتمنّي (`Wenn ich doch mehr Zeit hätte!` و`Ich hätte gern …`)، والنصيحة (`An deiner Stelle würde ich …` و`Du solltest …`)، والطلب المهذّب (`Könnten Sie …?` و`Würden Sie …?` و`Hätten Sie …?`). ويمكن حذف `wenn` فتبدأ جملة الشرط بالفعل: `Hätte ich Zeit, würde ich kommen.` ويمكن أيضًا وضع `ohne` مع اسم بدل جملة الشرط: `Ohne den Stau wären wir früher angekommen.` وقارن ذلك بصيغة الإخبار: `Wenn ich Zeit habe, komme ich` تعني أن الأمر ممكن، أما `Wenn ich Zeit hätte, würde ich kommen` فتعني أنه ليس لديّ وقت.",
+        "أخطاء شائعة في الامتحان: أولًا ترتيب الكلمات، فبعد جملة `wenn` المتقدمة يأتي الفعل المصرّف مباشرة بعد الفاصلة: `…, würde ich mitkommen` لا `…, ich würde mitkommen`. ثانيًا استعمل `wäre` و`hätte` بدل الصيغتين الثقيلتين `würde sein` و`würde haben`. ثالثًا في الماضي نقول `hätte … gemacht` لا `würde … gemacht`، ونستعمل `wäre` مع الأفعال التي تُصاغ في `Perfekt` مع `sein` (`wären gekommen` لا `hätten gekommen`). رابعًا قد يكون الشرط في الماضي ونتيجته في الحاضر: `Wenn sie pünktlich losgefahren wäre, wäre sie jetzt schon hier.` ومع الفعل الناقص يأتي في الماضي مصدران: `Ich hätte kommen können.`"
       ],
-      "pitfall": "بعد الجملة التابعة المتقدمة يأتي الفعل المصرف مباشرة بعد الفاصلة.",
+      "table": [
+        ["الزمن", "الصيغة", "مثال"],
+        ["الحاضر: صيغة würde", "würde + Infinitiv", "Ich würde mitkommen."],
+        ["الحاضر: صيغة خاصة", "wäre, hätte, könnte, müsste, käme, wüsste", "Wenn ich Zeit hätte, …"],
+        ["الماضي مع haben", "hätte + Partizip II", "Ich hätte gelesen."],
+        ["الماضي مع sein", "wäre + Partizip II", "Wir wären angekommen."],
+        ["الماضي مع فعل ناقص", "hätte + Infinitiv + Modalverb", "Ich hätte kommen können."]
+      ],
+      "pitfall": "بعد جملة `wenn` المتقدمة يأتي الفعل المصرّف مباشرة بعد الفاصلة، ثم يأتي الفاعل.",
       "recall": [
-        "كيف تصوغ تمنّيًا مخالفًا للماضي؟",
-        "`hätte/wäre + Partizip II`"
+        "كيف تصوغ `Konjunktiv II` في الماضي؟",
+        "`hätte` أو `wäre` مع `Partizip II` بحسب `Perfekt`: `hätte gelesen` و`wäre gegangen`."
       ],
-      "linkTitles": [
-        "الفهرس · telc"
-      ],
-      "translation": "لو كنت متفرغًا الآن لرافقتكم."
+      "linkTitles": ["الفهرس · telc"]
     }
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Wenn ich jetzt frei wäre, {{1}}.",
-      "blanks": [
-        [
-          "würde ich mitkommen"
-        ]
-      ],
-      "id": "b2-konjunktiv-ii-1",
-      "difficulty": 1,
+      "id": "b2-konjunktiv-ii-1", "type": "cloze", "difficulty": 1,
+      "text": "Wenn ich doch nur mehr Zeit {{1}}!",
+      "blanks": [["hätte"]],
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Irreale Gegenwart.",
-          "explain": "Nach dem vorangestellten wenn-Satz steht das finite Verb unmittelbar nach dem Komma.",
-          "hints": [
-            "Irreale Gegenwart"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. افترض وضعًا مخالفًا للحاضر.",
-          "explain": "بعد الجملة التابعة المتقدمة يأتي الفعل المصرف مباشرة بعد الفاصلة.",
-          "hints": [
-            "افترض وضعًا مخالفًا للحاضر"
-          ]
-        }
+        "de": { "prompt": "Ergänze `haben` im Konjunktiv II.", "explain": "Ein unerfüllter Wunsch mit `doch nur` steht im Konjunktiv II. Von `haben` lautet er `hätte`, das Verb steht am Ende.", "hints": ["Der Wunsch ist nicht real.", "Die Form entsteht aus dem Präteritum."] },
+        "ar": { "prompt": "أكمل بالفعل `haben` في صيغة `Konjunktiv II`.", "explain": "الأمنية غير المتحققة مع `doch nur` تأتي في `Konjunktiv II`، وصيغة `haben` فيه `hätte`، والفعل في آخر الجملة.", "hints": ["الأمنية غير واقعية.", "تُشتق الصيغة من `Präteritum`."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Könnten Sie mir {{1}}?",
-      "blanks": [
-        [
-          "einen anderen Termin anbieten"
-        ]
-      ],
-      "id": "b2-konjunktiv-ii-2",
-      "difficulty": 1,
+      "id": "b2-konjunktiv-ii-2", "type": "cloze", "difficulty": 1,
+      "text": "Wenn das Wetter besser {{1}}, {{2}} wir draußen essen.",
+      "blanks": [["wäre"], ["würden"]],
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Höflich bitten.",
-          "explain": "Könnten macht die Bitte weniger direkt, der Infinitiv schließt die Frage ab.",
-          "hints": [
-            "Höflich bitten"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. اطلب موعدًا بلباقة.",
-          "explain": "تلطّف Könnten الطلب، ويأتي المصدر في نهاية السؤال.",
-          "hints": [
-            "اطلب موعدًا بلباقة"
-          ]
-        }
+        "de": { "prompt": "Ergänze `sein` und `werden` im Konjunktiv II.", "explain": "Am Ende des wenn-Satzes steht `wäre`, die Form von `sein`. Im Hauptsatz folgt direkt nach dem Komma `würden` + Infinitiv `essen`.", "hints": ["Das Wetter ist nicht gut: Die Situation ist irreal.", "Das Subjekt im Hauptsatz ist `wir`."] },
+        "ar": { "prompt": "أكمل بالفعلين `sein` و`werden` في صيغة `Konjunktiv II`.", "explain": "في آخر جملة `wenn` تأتي `wäre` وهي صيغة `sein`، وفي الجملة الرئيسية تأتي `würden` مباشرة بعد الفاصلة مع المصدر `essen`.", "hints": ["الطقس ليس جيدًا، فالوضع غير واقعي.", "الفاعل في الجملة الرئيسية `wir`."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Ohne den Stau {{1}}.",
-      "blanks": [
-        [
-          "wären wir früher angekommen"
-        ]
-      ],
-      "id": "b2-konjunktiv-ii-3",
-      "difficulty": 1,
+      "id": "b2-konjunktiv-ii-3", "type": "mcq", "difficulty": 1,
+      "options": ["Könnten", "Konnten", "Können würden"],
+      "answer": 0,
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Irreale Vergangenheit mit sein.",
-          "explain": "Ankommen bildet hier die Vergangenheit mit wären und dem Partizip angekommen.",
-          "hints": [
-            "Irreale Vergangenheit mit sein"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. افترض وصولًا لم يحدث.",
-          "explain": "يُبنى الماضي غير الواقعي هنا باستخدام wären واسم المفعول angekommen.",
-          "hints": [
-            "افترض وصولًا لم يحدث"
-          ]
-        }
+        "de": { "prompt": "Welche Form macht die Bitte höflich? `___ Sie mir bitte einen anderen Termin anbieten?`", "explain": "`Könnten` ist der Konjunktiv II von `können` und klingt höflich. `Konnten` ist Präteritum ohne Umlaut, `Können würden` gibt es nicht.", "hints": ["Gesucht ist der Konjunktiv II, nicht die Vergangenheit."] },
+        "ar": { "prompt": "أيّ صيغة تجعل الطلب مهذّبًا؟ `___ Sie mir bitte einen anderen Termin anbieten?`", "explain": "`Könnten` هي `Konjunktiv II` من `können` وتبدو مهذّبة. أما `Konnten` فهي `Präteritum` بلا `Umlaut`، و`Können würden` لا وجود لها.", "hints": ["المطلوب `Konjunktiv II` لا صيغة الماضي."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Wenn ich das Buch dabeigehabt hätte, {{1}}.",
-      "blanks": [
-        [
-          "hätte ich im Zug gelesen"
-        ]
-      ],
-      "id": "b2-konjunktiv-ii-4",
-      "difficulty": 2,
+      "id": "b2-konjunktiv-ii-4", "type": "cloze", "difficulty": 1,
+      "text": "Ich an deiner Stelle {{1}} sofort zum Arzt gehen.",
+      "blanks": [["würde"]],
       "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Irreale Vergangenheit mit haben.",
-          "explain": "Lesen verlangt haben, deshalb lautet die Form hätte gelesen.",
-          "hints": [
-            "Irreale Vergangenheit mit haben"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. افترض نشاطًا لم يحدث.",
-          "explain": "يأخذ lesen الفعل المساعد haben، لذا تُستعمل صيغة hätte gelesen.",
-          "hints": [
-            "افترض نشاطًا لم يحدث"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Hilfsverb für einen Ratschlag.", "explain": "Ein Rat mit `an deiner Stelle` steht im Konjunktiv II: `würde` + Infinitiv `gehen`.", "hints": ["Das Subjekt ist `ich`.", "Am Satzende steht ein Infinitiv."] },
+        "ar": { "prompt": "أكمل بالفعل المساعد للتعبير عن نصيحة.", "explain": "النصيحة مع `an deiner Stelle` تأتي في `Konjunktiv II`: `würde` مع المصدر `gehen`.", "hints": ["الفاعل `ich`.", "في آخر الجملة مصدر."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Ich {{1}} gern etwas mehr Zeit für meine Familie.",
-      "blanks": [
-        [
-          "hätte"
-        ]
-      ],
-      "id": "b2-konjunktiv-ii-5",
-      "difficulty": 2,
+      "id": "b2-konjunktiv-ii-5", "type": "cloze", "difficulty": 2,
+      "text": "Wenn ich das Buch dabeigehabt hätte, {{1}} ich im Zug {{2}}.",
+      "blanks": [["hätte"], ["gelesen"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Hätte beschreibt den aktuellen Wunsch.",
-          "hints": [
-            "Wunsch mit haben"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تعبّر hätte عن رغبة حالية.",
-          "hints": [
-            "عبّر عن تمنٍّ بالفعل haben"
-          ]
-        }
+        "de": { "prompt": "Ergänze den Konjunktiv II der Vergangenheit von `lesen`.", "explain": "`lesen` bildet das Perfekt mit `haben` (`hat gelesen`), also `hätte … gelesen`. Das Hilfsverb steht direkt nach dem Komma, das Partizip am Ende.", "hints": ["Beide Lücken bilden zusammen eine Verbform.", "Wie lautet das Perfekt von `lesen`?"] },
+        "ar": { "prompt": "أكمل بصيغة `Konjunktiv II` للماضي من `lesen`.", "explain": "يُصاغ `Perfekt` من `lesen` مع `haben` (`hat gelesen`)، فنقول `hätte … gelesen`. يأتي الفعل المساعد مباشرة بعد الفاصلة واسم المفعول في الآخر.", "hints": ["الفراغان معًا يكوّنان صيغة فعلية واحدة.", "ما صيغة `Perfekt` من `lesen`؟"] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Wenn sie pünktlich losgefahren wäre, {{1}} sie jetzt schon hier.",
-      "blanks": [
-        [
-          "wäre"
-        ]
-      ],
-      "id": "b2-konjunktiv-ii-6",
-      "difficulty": 2,
+      "id": "b2-konjunktiv-ii-6", "type": "mcq", "difficulty": 2,
+      "options": ["wären", "hätten", "würden"],
+      "answer": 0,
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Jetzt verweist auf das Ergebnis in der Gegenwart.",
-          "hints": [
-            "Heutiges Ergebnis mit sein"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "تشير jetzt إلى نتيجة في الحاضر.",
-          "hints": [
-            "نتيجة حالية مع sein"
-          ]
-        }
+        "de": { "prompt": "Was passt? `Wenn wir den Bus nicht verpasst hätten, ___ wir pünktlich gekommen.`", "explain": "`kommen` bildet das Perfekt mit `sein` (`ist gekommen`), deshalb `wären … gekommen`. `würden … gekommen` ist keine Form.", "hints": ["Wie lautet das Perfekt von `kommen`?"] },
+        "ar": { "prompt": "ما الصيغة المناسبة؟ `Wenn wir den Bus nicht verpasst hätten, ___ wir pünktlich gekommen.`", "explain": "يُصاغ `Perfekt` من `kommen` مع `sein` (`ist gekommen`)، لذلك نقول `wären … gekommen`. أما `würden … gekommen` فليست صيغة صحيحة.", "hints": ["ما صيغة `Perfekt` من `kommen`؟"] }
       }
     },
     {
-      "type": "mcq",
+      "id": "b2-konjunktiv-ii-7", "type": "order", "difficulty": 2,
+      "items": ["Wenn", "du", "mich", "gefragt", "hättest,", "hätte", "ich", "dir", "geholfen."],
+      "i18n": {
+        "de": { "prompt": "Ordne den Satz.", "explain": "Im wenn-Satz steht `hättest` am Ende. Im Hauptsatz folgt `hätte` direkt nach dem Komma, das Partizip `geholfen` steht am Satzende.", "hints": ["Beginne mit `Wenn du`.", "Nach dem Komma kommt zuerst das Verb."] },
+        "ar": { "prompt": "رتّب الجملة.", "explain": "في جملة `wenn` يأتي `hättest` في الآخر، وفي الجملة الرئيسية يأتي `hätte` مباشرة بعد الفاصلة، واسم المفعول `geholfen` في آخر الجملة.", "hints": ["ابدأ بـ `Wenn du`.", "بعد الفاصلة يأتي الفعل أولًا."] }
+      }
+    },
+    {
+      "id": "b2-konjunktiv-ii-8", "type": "mcq", "difficulty": 2,
       "options": [
         "Ich hätte gestern früher aufbrechen sollen.",
         "Ich sollte morgen früher aufbrechen.",
         "Ich würde gerade gern aufbrechen."
       ],
       "answer": 0,
-      "id": "b2-konjunktiv-ii-7",
-      "difficulty": 2,
       "i18n": {
-        "de": {
-          "prompt": "Welche Form drückt ein Bedauern über gestern aus?",
-          "explain": "Der Konjunktiv II der Vergangenheit bezieht sich auf eine verpasste Möglichkeit.",
-          "hints": [
-            "Achte auf den Zeitbezug."
-          ]
-        },
-        "ar": {
-          "prompt": "أيّ صيغة تعبّر عن ندم على الأمس؟",
-          "explain": "يشير Konjunktiv II في الماضي إلى فرصة فاتت.",
-          "hints": [
-            "انتبه إلى الزمن."
-          ]
-        }
+        "de": { "prompt": "Welcher Satz drückt Bedauern über gestern aus?", "explain": "Nur `hätte … aufbrechen sollen` blickt auf eine verpasste Möglichkeit in der Vergangenheit zurück. Die anderen Sätze beziehen sich auf jetzt oder morgen.", "hints": ["Achte auf die Zeitangabe und auf `hätte`."] },
+        "ar": { "prompt": "أيّ جملة تعبّر عن الندم على ما حدث أمس؟", "explain": "وحدها `hätte … aufbrechen sollen` تنظر إلى فرصة فاتت في الماضي، أما الجملتان الأخريان فتتعلقان بالآن أو بالغد.", "hints": ["انتبه إلى ظرف الزمان وإلى `hätte`."] }
       }
     },
     {
-      "type": "cloze",
-      "text": "Ohne die Hilfe meiner Schwester {{1}} ich den Tisch nicht aufgebaut.",
-      "blanks": [
-        [
-          "hätte"
-        ]
-      ],
-      "id": "b2-konjunktiv-ii-8",
-      "difficulty": 3,
+      "id": "b2-konjunktiv-ii-9", "type": "cloze", "difficulty": 3,
+      "text": "Wenn sie pünktlich losgefahren wäre, {{1}} sie jetzt schon hier.",
+      "blanks": [["wäre"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Aufbauen verlangt im Perfekt haben, also hätte plus aufgebaut.",
-          "hints": [
-            "Verpasste Handlung mit aufbauen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يأخذ aufbauen الفعل haben، لذا نقول hätte … aufgebaut.",
-          "hints": [
-            "افترض عدم إنجاز عمل في الماضي"
-          ]
-        }
+        "de": { "prompt": "Ergänze `sein` im Konjunktiv II. Achte auf `jetzt`.", "explain": "Die Bedingung liegt in der Vergangenheit, die Folge in der Gegenwart. Deshalb steht im Hauptsatz der Konjunktiv II der Gegenwart: `wäre … hier`.", "hints": ["Wann gilt die Folge: gestern oder jetzt?", "Im Hauptsatz gibt es kein Partizip."] },
+        "ar": { "prompt": "أكمل بالفعل `sein` في صيغة `Konjunktiv II`، وانتبه إلى `jetzt`.", "explain": "الشرط في الماضي ونتيجته في الحاضر، لذلك تأتي الجملة الرئيسية في `Konjunktiv II` للحاضر: `wäre … hier`.", "hints": ["متى تقع النتيجة: أمس أم الآن؟", "لا يوجد اسم مفعول في الجملة الرئيسية."] }
       }
     },
     {
-      "type": "text",
+      "id": "b2-konjunktiv-ii-10", "type": "text", "difficulty": 3,
+      "context": "Wir haben die Karten nicht rechtzeitig gekauft. Deshalb sind wir nicht zum Konzert gegangen.",
       "answer": "Wenn wir die Karten rechtzeitig gekauft hätten, wären wir zum Konzert gegangen.",
-      "id": "b2-konjunktiv-ii-9",
-      "difficulty": 3,
       "i18n": {
-        "de": {
-          "prompt": "Ein Konzert war ausverkauft. Schreibe einen irrealen Satz über das rechtzeitige Kaufen der Karten.",
-          "explain": "Der Nebensatz hat gekauft hätten, der Hauptsatz wären … gegangen.",
-          "hints": [
-            "Beide Handlungen liegen in der Vergangenheit."
-          ]
-        },
-        "ar": {
-          "prompt": "نفدت التذاكر. اكتب جملة افتراضية عن شرائها في الوقت المناسب.",
-          "explain": "تأتي gekauft hätten في الجملة التابعة وwären … gegangen في الرئيسية.",
-          "hints": [
-            "العملان في الماضي."
-          ]
-        }
+        "de": { "prompt": "Schreibe einen irrealen Satz über die Vergangenheit. Beginne mit `Wenn wir die Karten rechtzeitig`.", "explain": "Beides liegt in der Vergangenheit. `kaufen` bildet das Perfekt mit `haben`: `gekauft hätten`. `gehen` bildet es mit `sein`: `wären … gegangen`. Die Verneinung fällt weg, weil der Satz das Gegenteil der Realität beschreibt.", "hints": ["Im wenn-Satz steht das Hilfsverb am Ende.", "Welches Hilfsverb braucht `gehen` im Perfekt?"] },
+        "ar": { "prompt": "اكتب جملة شرطية غير واقعية عن الماضي، وابدأ بـ `Wenn wir die Karten rechtzeitig`.", "explain": "الحدثان في الماضي. يُصاغ `Perfekt` من `kaufen` مع `haben`: `gekauft hätten`، ومن `gehen` مع `sein`: `wären … gegangen`. ويُحذف النفي لأن الجملة تصف عكس ما حدث.", "hints": ["في جملة `wenn` يأتي الفعل المساعد في الآخر.", "أيّ فعل مساعد يأخذ `gehen` في `Perfekt`؟"] }
+      }
+    },
+    {
+      "id": "b2-konjunktiv-ii-11", "type": "text", "difficulty": 3,
+      "context": "Ich habe kein Auto. Deshalb fahre ich nicht ans Meer.",
+      "answer": "Wenn ich ein Auto hätte, würde ich ans Meer fahren.",
+      "i18n": {
+        "de": { "prompt": "Schreibe einen irrealen Satz über die Gegenwart. Beginne mit `Wenn ich ein Auto`.", "explain": "Für die Gegenwart steht `hätte` im wenn-Satz und `würde` + Infinitiv im Hauptsatz, direkt nach dem Komma. Aus `kein` wird `ein`, die Verneinung fällt weg.", "hints": ["Für `haben` gibt es eine eigene Form.", "Nach dem Komma kommt zuerst das Verb."] },
+        "ar": { "prompt": "اكتب جملة شرطية غير واقعية عن الحاضر، وابدأ بـ `Wenn ich ein Auto`.", "explain": "في الحاضر تأتي `hätte` في جملة `wenn`، و`würde` مع المصدر في الجملة الرئيسية مباشرة بعد الفاصلة. وتتحول `kein` إلى `ein` ويُحذف النفي.", "hints": ["للفعل `haben` صيغة خاصة.", "بعد الفاصلة يأتي الفعل أولًا."] }
+      }
+    },
+    {
+      "id": "b2-konjunktiv-ii-12", "type": "text", "difficulty": 3,
+      "context": "Wenn du mir nicht geholfen hättest, hätte ich die Prüfung nicht bestanden.",
+      "answer": "Ohne deine Hilfe hätte ich die Prüfung nicht bestanden.",
+      "i18n": {
+        "de": { "prompt": "Ersetze den wenn-Satz durch `ohne` + Nomen. Beginne mit `Ohne deine Hilfe`.", "explain": "`Ohne deine Hilfe` ersetzt den ganzen wenn-Satz und besetzt Position 1. Danach folgt direkt `hätte`, der Rest bleibt gleich.", "hints": ["`ohne` + Nomen steht auf Position 1.", "Danach kommt das konjugierte Verb."] },
+        "ar": { "prompt": "ضع `ohne` مع اسم بدل جملة `wenn`، وابدأ بـ `Ohne deine Hilfe`.", "explain": "تحلّ `Ohne deine Hilfe` محلّ جملة `wenn` كلها وتحتل الموقع الأول، ثم يأتي `hätte` مباشرة ويبقى الباقي كما هو.", "hints": ["`ohne` مع الاسم في الموقع الأول.", "بعدها يأتي الفعل المصرّف."] }
       }
     }
   ]

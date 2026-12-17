@@ -6,376 +6,170 @@
   "prereqs": [],
   "emoji": "🚆",
   "german": "Plusquamperfekt und zeitliche Abfolge",
-  "source": {
-    "lektion": 4,
-    "kind": "toc"
-  },
-  "pattern": [
-    "hatte oder war",
-    "Partizip II",
-    "späteres Ereignis"
-  ],
+  "source": { "lektion": 4, "kind": "toc" },
+  "pattern": ["hatte oder war", "Partizip II", "späteres Ereignis"],
   "frames": [
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Als wir ankamen,"
-        ],
-        [
-          "hl",
-          "war der Zug schon abgefahren"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Nachdem sie"
-        ],
-        [
-          "hl",
-          "die Unterkunft gebucht hatte"
-        ],
-        [
-          "n",
-          ", kaufte sie die Fahrkarten."
-        ]
-      ]
-    },
-    {
-      "k": "example",
-      "parts": [
-        [
-          "n",
-          "Er merkte, dass er"
-        ],
-        [
-          "hl",
-          "seinen Pass vergessen hatte"
-        ],
-        [
-          "n",
-          "."
-        ]
-      ]
-    }
+    { "k": "example", "parts": [["n", "Als wir ankamen,"], ["hl", "war der Zug schon abgefahren"], ["n", "."]] },
+    { "k": "example", "parts": [["n", "Nachdem sie"], ["hl", "die Unterkunft gebucht hatte"], ["n", ", kaufte sie die Fahrkarten."]] },
+    { "k": "example", "parts": [["n", "Er merkte, dass er"], ["hl", "seinen Pass vergessen hatte"], ["n", "."]] }
   ],
   "example": "Als wir ankamen, war der Zug schon abgefahren.",
   "stepExamples": [
     "Als wir ankamen, war der Zug schon abgefahren.",
     "Nachdem sie die Unterkunft gebucht hatte, kaufte sie die Fahrkarten.",
-    "Er merkte, dass er seinen Pass vergessen hatte."
+    "Er merkte, dass er seinen Pass vergessen hatte.",
+    "Bevor sie die Wohnung bezog, hatte sie sie gründlich geprüft."
   ],
   "pitfallPair": "Als wir ankamen, hatte der Zug schon abgefahren. → Als wir ankamen, war der Zug schon abgefahren.",
-  "links": [
-    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
-  ],
+  "links": ["https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"],
   "i18n": {
     "de": {
       "title": "Plusquamperfekt und zeitliche Abfolge",
-      "lead": "Mache mit dem Plusquamperfekt deutlich, welches vergangene Ereignis zuerst geschah.",
+      "lead": "Mit dem Plusquamperfekt zeigst du, welches vergangene Ereignis zuerst passiert war. Es steht vor allem in Erzählungen und Berichten neben dem Präteritum oder Perfekt.",
       "steps": [
-        {
-          "text": "Früheres Ereignis mit sein",
-          "why": "Die Abfahrt geschah zuerst, abfahren bildet das Perfekt mit sein."
-        },
-        {
-          "text": "Vorzeitigkeit mit nachdem",
-          "why": "Nachdem nennt das frühere Ereignis, hatte steht am Ende des Nebensatzes."
-        },
-        {
-          "text": "Rückblick aus der Vergangenheit",
-          "why": "Das Vergessen liegt vor dem Bemerken, daher Plusquamperfekt."
-        }
+        { "text": "Früheres Ereignis mit sein", "why": "`war … abgefahren` ist Plusquamperfekt: Die Abfahrt geschah vor dem Ankommen. `abfahren` bildet das Perfekt mit `sein`, deshalb steht hier `war`." },
+        { "text": "Vorzeitigkeit mit nachdem", "why": "Der nachdem-Satz nennt das frühere Ereignis im Plusquamperfekt, `hatte` steht am Ende. Der Hauptsatz erzählt das spätere Ereignis im Präteritum." },
+        { "text": "Rückblick aus der Vergangenheit", "why": "Das Vergessen liegt vor dem Bemerken. Deshalb steht `vergessen hatte` im Plusquamperfekt, während `merkte` im Präteritum erzählt." },
+        { "text": "bevor: das Frühere steht im Hauptsatz", "why": "Der bevor-Satz nennt das spätere Ereignis (`bezog`). Das frühere Prüfen steht deshalb im Hauptsatz im Plusquamperfekt: `hatte … geprüft`." }
       ],
       "explain": [
-        "Bevor beschreibt den späteren Einzug, das Prüfen kam zuerst."
+        "Das Plusquamperfekt bildest du mit dem Präteritum von `haben` oder `sein` und dem Partizip II: `ich hatte gebucht`, `der Zug war abgefahren`. Das Hilfsverb wählst du wie im Perfekt: Verben der Bewegung und der Zustandsänderung sowie `bleiben`, `sein` und `werden` nehmen `sein` (`war angekommen`, `war eingeschlafen`, `war geblieben`), die meisten anderen Verben `haben` (`hatte gekauft`, `hatte angefangen`). Im Nebensatz steht `hatte` oder `war` am Ende: `…, nachdem sie gebucht hatte.`",
+        "Das Plusquamperfekt steht nie allein: Es zeigt, dass etwas vor einem anderen vergangenen Ereignis geschehen war. Typische Signale sind `nachdem`, `als … schon`, `bereits` und `bevor`. Bei `nachdem` gilt eine feste Zeitenfolge: Steht der Hauptsatz im Präteritum oder Perfekt, steht der nachdem-Satz im Plusquamperfekt; steht der Hauptsatz im Präsens oder Futur, reicht das Perfekt: `Nachdem ich gegessen habe, gehe ich los.` Bei `bevor` ist es umgekehrt: Der bevor-Satz enthält das spätere Ereignis, das frühere steht im Hauptsatz."
       ],
-      "pitfall": "Die Abfahrt geschah zuerst, abfahren bildet das Perfekt mit sein.",
+      "pitfall": "`abfahren` bildet das Perfekt mit `sein`, also auch das Plusquamperfekt: `war abgefahren`, nicht `hatte abgefahren`.",
       "recall": [
-        "Wie lautet das Plusquamperfekt von der Zug fährt ab?",
-        "`der Zug war abgefahren`"
+        "Welche Zeit steht im nachdem-Satz, wenn der Hauptsatz im Präteritum steht?",
+        "Das Plusquamperfekt: `Nachdem sie gebucht hatte, kaufte sie die Karten.`"
       ],
-      "linkTitles": [
-        "Inhaltsübersicht · telc"
-      ]
+      "linkTitles": ["Inhaltsübersicht · telc"]
     },
     "ar": {
       "title": "الماضي الأسبق وتسلسل الأحداث",
-      "lead": "بيّن بالماضي الأسبق أيّ حدث وقع أولًا.",
+      "lead": "تبيّن بصيغة Plusquamperfekt أيّ حدث ماضٍ وقع أولًا. وتُستعمل خاصة في السرد والتقارير إلى جانب Präteritum أو Perfekt.",
+      "translation": "عندما وصلنا كان القطار قد غادر.",
       "steps": [
-        {
-          "text": "حدث أسبق مع sein",
-          "why": "حدثت المغادرة أولًا، ويأخذ abfahren الفعل sein."
-        },
-        {
-          "text": "أسبقية مع nachdem",
-          "why": "يذكر nachdem الحدث الأسبق ويأتي hatte في آخر الجملة التابعة."
-        },
-        {
-          "text": "الرجوع إلى حدث ماضٍ أسبق",
-          "why": "وقع النسيان قبل الملاحظة، لذا استُعمل Plusquamperfekt."
-        }
+        { "text": "حدث أسبق مع sein", "why": "`war … abgefahren` صيغة Plusquamperfekt: المغادرة وقعت قبل الوصول. ويُصرَّف `abfahren` في Perfekt مع `sein`، لذلك نستعمل `war`." },
+        { "text": "الأسبقية مع nachdem", "why": "تذكر جملة `nachdem` الحدث الأسبق بصيغة Plusquamperfekt، ويأتي `hatte` في آخرها. أما الجملة الرئيسية فتروي الحدث اللاحق بصيغة Präteritum." },
+        { "text": "الرجوع من الماضي إلى ما قبله", "why": "النسيان وقع قبل الملاحظة، لذلك جاء `vergessen hatte` بصيغة Plusquamperfekt، بينما يروي `merkte` الحدث بصيغة Präteritum." },
+        { "text": "مع bevor يأتي الأسبق في الجملة الرئيسية", "why": "تذكر جملة `bevor` الحدث اللاحق (`bezog`)، لذلك يأتي الفحص الأسبق في الجملة الرئيسية بصيغة Plusquamperfekt: `hatte … geprüft`." }
       ],
       "explain": [
-        "يصف bevor الانتقال اللاحق، وحدث الفحص أولًا."
+        "تُبنى صيغة Plusquamperfekt من `haben` أو `sein` في صيغة Präteritum مع اسم المفعول: `ich hatte gebucht`، `der Zug war abgefahren`. ويُختار الفعل المساعد كما في Perfekt: أفعال الحركة وتغيّر الحال، وكذلك `bleiben` و`sein` و`werden`، تأخذ `sein` (`war angekommen`، `war eingeschlafen`، `war geblieben`)، ومعظم الأفعال الأخرى تأخذ `haben` (`hatte gekauft`، `hatte angefangen`). وفي الجملة التابعة يأتي `hatte` أو `war` في الآخر: `…, nachdem sie gebucht hatte.`",
+        "لا تُستعمل Plusquamperfekt وحدها، بل تبيّن أن أمرًا وقع قبل حدث ماضٍ آخر. ومن علاماتها `nachdem` و`als … schon` و`bereits` و`bevor`. ومع `nachdem` يُتَّبع تسلسل ثابت للأزمنة: إذا كانت الجملة الرئيسية في Präteritum أو Perfekt جاءت جملة `nachdem` في Plusquamperfekt، وإذا كانت الرئيسية في المضارع أو المستقبل كفى Perfekt: `Nachdem ich gegessen habe, gehe ich los.` أما مع `bevor` فالعكس: جملة `bevor` تحمل الحدث اللاحق، والحدث الأسبق يأتي في الجملة الرئيسية."
       ],
-      "pitfall": "حدثت المغادرة أولًا، ويأخذ abfahren الفعل sein.",
+      "pitfall": "يُصرَّف `abfahren` في Perfekt مع `sein`، وكذلك في Plusquamperfekt: `war abgefahren` لا `hatte abgefahren`.",
       "recall": [
-        "ما صيغة الماضي الأسبق للجملة der Zug fährt ab؟",
-        "`der Zug war abgefahren`"
+        "ما الزمن في جملة `nachdem` إذا كانت الجملة الرئيسية في Präteritum؟",
+        "Plusquamperfekt: `Nachdem sie gebucht hatte, kaufte sie die Karten.`"
       ],
-      "linkTitles": [
-        "الفهرس · telc"
-      ],
-      "translation": "عندما وصلنا كان القطار قد غادر."
+      "linkTitles": ["الفهرس · telc"]
     }
   },
   "questions": [
     {
-      "type": "cloze",
-      "text": "Als wir ankamen, {{1}}.",
-      "blanks": [
-        [
-          "war der Zug schon abgefahren"
-        ]
-      ],
-      "id": "b2-plusquamperfekt-1",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Früheres Ereignis mit sein.",
-          "explain": "Die Abfahrt geschah zuerst, abfahren bildet das Perfekt mit sein.",
-          "hints": [
-            "Früheres Ereignis mit sein"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. حدث أسبق مع sein.",
-          "explain": "حدثت المغادرة أولًا، ويأخذ abfahren الفعل sein.",
-          "hints": [
-            "حدث أسبق مع sein"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Nachdem sie {{1}}, kaufte sie die Fahrkarten.",
-      "blanks": [
-        [
-          "die Unterkunft gebucht hatte"
-        ]
-      ],
-      "id": "b2-plusquamperfekt-2",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Vorzeitigkeit mit nachdem.",
-          "explain": "Nachdem nennt das frühere Ereignis, hatte steht am Ende des Nebensatzes.",
-          "hints": [
-            "Vorzeitigkeit mit nachdem"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. أسبقية مع nachdem.",
-          "explain": "يذكر nachdem الحدث الأسبق ويأتي hatte في آخر الجملة التابعة.",
-          "hints": [
-            "أسبقية مع nachdem"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Er merkte, dass er {{1}}.",
-      "blanks": [
-        [
-          "seinen Pass vergessen hatte"
-        ]
-      ],
-      "id": "b2-plusquamperfekt-3",
-      "difficulty": 1,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Rückblick aus der Vergangenheit.",
-          "explain": "Das Vergessen liegt vor dem Bemerken, daher Plusquamperfekt.",
-          "hints": [
-            "Rückblick aus der Vergangenheit"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. الرجوع إلى حدث ماضٍ أسبق.",
-          "explain": "وقع النسيان قبل الملاحظة، لذا استُعمل Plusquamperfekt.",
-          "hints": [
-            "الرجوع إلى حدث ماضٍ أسبق"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
-      "text": "Bevor sie die Wohnung bezog, {{1}}.",
-      "blanks": [
-        [
-          "hatte sie sie gründlich geprüft"
-        ]
-      ],
-      "id": "b2-plusquamperfekt-4",
-      "difficulty": 2,
-      "i18n": {
-        "de": {
-          "prompt": "Vervollständige das Beispiel. Das frühere Ereignis im Hauptsatz.",
-          "explain": "Bevor beschreibt den späteren Einzug, das Prüfen kam zuerst.",
-          "hints": [
-            "Das frühere Ereignis im Hauptsatz"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل جملة المثال. الحدث الأسبق في الجملة الرئيسية.",
-          "explain": "يصف bevor الانتقال اللاحق، وحدث الفحص أولًا.",
-          "hints": [
-            "الحدث الأسبق في الجملة الرئيسية"
-          ]
-        }
-      }
-    },
-    {
-      "type": "cloze",
+      "id": "b2-plusquamperfekt-1", "type": "cloze", "difficulty": 1,
       "text": "Wir {{1}} schon alle Tickets gekauft, als die Reise abgesagt wurde.",
-      "blanks": [
-        [
-          "hatten"
-        ]
-      ],
-      "id": "b2-plusquamperfekt-5",
-      "difficulty": 2,
+      "blanks": [["hatten"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Kaufen bildet das Perfekt mit haben, hier im Präteritum hatten.",
-          "hints": [
-            "Frühere Handlung mit kaufen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يأخذ kaufen الفعل haben، وهنا بصيغة الماضي hatten.",
-          "hints": [
-            "عمل أسبق باستعمال kaufen"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Hilfsverb im Plusquamperfekt.", "explain": "`kaufen` bildet das Perfekt mit `haben`. Im Plusquamperfekt steht `haben` im Präteritum, zu `wir` passt `hatten`.", "hints": ["Welches Hilfsverb nimmt `kaufen` im Perfekt?"] },
+        "ar": { "prompt": "أكمل بالفعل المساعد في Plusquamperfekt.", "explain": "يُصرَّف `kaufen` في Perfekt مع `haben`، وفي Plusquamperfekt يأتي `haben` بصيغة Präteritum، ومع `wir` نقول `hatten`.", "hints": ["أيّ فعل مساعد يأخذه `kaufen` في Perfekt؟"] }
       }
     },
     {
-      "type": "cloze",
+      "id": "b2-plusquamperfekt-2", "type": "cloze", "difficulty": 1,
       "text": "Das Gepäck {{1}} bereits angekommen, als ich zum Schalter ging.",
-      "blanks": [
-        [
-          "war"
-        ]
-      ],
-      "id": "b2-plusquamperfekt-6",
-      "difficulty": 2,
+      "blanks": [["war"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Ankommen verlangt sein, in der dritten Person Singular war.",
-          "hints": [
-            "Hilfsverb für ankommen"
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يأخذ ankommen الفعل sein بصيغة war للمفرد الغائب.",
-          "hints": [
-            "الفعل المساعد لـ ankommen"
-          ]
-        }
+        "de": { "prompt": "Ergänze das Hilfsverb im Plusquamperfekt.", "explain": "`ankommen` bildet das Perfekt mit `sein`. Im Plusquamperfekt heißt es für `das Gepäck` (3. Person Singular) `war`.", "hints": ["Beschreibt `ankommen` eine Bewegung zu einem Ziel?"] },
+        "ar": { "prompt": "أكمل بالفعل المساعد في Plusquamperfekt.", "explain": "يُصرَّف `ankommen` في Perfekt مع `sein`، وفي Plusquamperfekt نقول مع `das Gepäck` (المفرد الغائب) `war`.", "hints": ["هل يدل `ankommen` على حركة نحو هدف؟"] }
       }
     },
     {
-      "type": "mcq",
-      "options": [
-        "Er stieg aus.",
-        "Er rief an.",
-        "Beides geschah gleichzeitig."
-      ],
+      "id": "b2-plusquamperfekt-3", "type": "cloze", "difficulty": 1,
+      "text": "Nachdem sie die Unterkunft {{1}} hatte, kaufte sie die Fahrkarten. (buchen)",
+      "blanks": [["gebucht"]],
+      "i18n": {
+        "de": { "prompt": "Ergänze das Partizip II von `buchen`.", "explain": "`buchen` ist regelmäßig: `ge-` + `buch` + `-t` = `gebucht`. Zusammen mit `hatte` ergibt das Plusquamperfekt.", "hints": ["Regelmäßige Verben bilden das Partizip mit ge- … -t."] },
+        "ar": { "prompt": "أكمل باسم المفعول من `buchen`.", "explain": "`buchen` فعل منتظم: `ge-` + `buch` + `-t` = `gebucht`، ومع `hatte` تتكوّن صيغة Plusquamperfekt.", "hints": ["الأفعال المنتظمة تبني اسم المفعول على وزن ge- … -t."] }
+      }
+    },
+    {
+      "id": "b2-plusquamperfekt-4", "type": "mcq", "difficulty": 1,
       "answer": 0,
-      "id": "b2-plusquamperfekt-7",
-      "difficulty": 2,
       "i18n": {
-        "de": {
-          "prompt": "Was passierte zuerst: Nachdem er ausgestiegen war, rief er an?",
-          "explain": "Der nachdem-Satz beschreibt den abgeschlossenen ersten Schritt.",
-          "hints": [
-            "Achte auf das Plusquamperfekt."
-          ]
-        },
-        "ar": {
-          "prompt": "ماذا حدث أولًا في الجملة؟",
-          "explain": "تصف جملة nachdem الخطوة الأولى المكتملة.",
-          "hints": [
-            "لاحظ صيغة الماضي الأسبق."
-          ]
-        }
+        "de": { "prompt": "Was passierte zuerst? `Nachdem er ausgestiegen war, rief er an.`", "explain": "Der nachdem-Satz im Plusquamperfekt (`ausgestiegen war`) nennt das frühere Ereignis: Erst stieg er aus, dann rief er an.", "hints": ["Welcher Satzteil steht im Plusquamperfekt?"], "options": ["Er stieg aus.", "Er rief an.", "Beides geschah gleichzeitig."] },
+        "ar": { "prompt": "ماذا حدث أولًا؟ `Nachdem er ausgestiegen war, rief er an.`", "explain": "تذكر جملة `nachdem` بصيغة Plusquamperfekt (`ausgestiegen war`) الحدث الأسبق: نزل أولًا ثم اتصل.", "hints": ["أيّ جزء من الجملة جاء بصيغة Plusquamperfekt؟"], "options": ["نزل من المركبة.", "أجرى المكالمة.", "وقع الأمران في الوقت نفسه."] }
       }
     },
     {
-      "type": "cloze",
+      "id": "b2-plusquamperfekt-5", "type": "cloze", "difficulty": 2,
+      "text": "Als ich am Kino ankam, {{1}} der Film schon {{2}}. (anfangen)",
+      "blanks": [["hatte"], ["angefangen"]],
+      "i18n": {
+        "de": { "prompt": "Setze `anfangen` ins Plusquamperfekt.", "explain": "`anfangen` bildet das Perfekt mit `haben` (`Der Film hat angefangen`), denn es ist keine Ortsveränderung. Deshalb heißt es `hatte … angefangen`; `-ge-` steht zwischen `an` und `fangen`.", "hints": ["Ändert der Film seinen Ort?", "Bei trennbaren Verben steht -ge- nach der Vorsilbe."] },
+        "ar": { "prompt": "ضع `anfangen` في صيغة Plusquamperfekt.", "explain": "يُصرَّف `anfangen` في Perfekt مع `haben` (`Der Film hat angefangen`)، لأنه لا يدل على انتقال من مكان إلى آخر. لذلك نقول `hatte … angefangen`، وتأتي `-ge-` بين `an` و`fangen`.", "hints": ["هل ينتقل الفيلم من مكان إلى آخر؟", "في الأفعال المنفصلة تأتي -ge- بعد البادئة."] }
+      }
+    },
+    {
+      "id": "b2-plusquamperfekt-6", "type": "cloze", "difficulty": 2,
       "text": "Sie hat heute bemerkt, dass sie gestern falsch gebucht {{1}}.",
-      "blanks": [
-        [
-          "hatte"
-        ]
-      ],
-      "id": "b2-plusquamperfekt-8",
-      "difficulty": 3,
+      "blanks": [["hatte"]],
       "i18n": {
-        "de": {
-          "prompt": "Ergänze die Lücke.",
-          "explain": "Die frühere Buchung steht im Plusquamperfekt, auch wenn das spätere Ereignis im Perfekt erzählt wird.",
-          "hints": [
-            "Das Buchen liegt vor dem Bemerken."
-          ]
-        },
-        "ar": {
-          "prompt": "أكمل الفراغ.",
-          "explain": "يأتي الحجز الأسبق بصيغة Plusquamperfekt ولو رُوي الحدث اللاحق بـ Perfekt.",
-          "hints": [
-            "الحجز سابق للملاحظة."
-          ]
-        }
+        "de": { "prompt": "Ergänze das Hilfsverb im Plusquamperfekt.", "explain": "Das Buchen (gestern) liegt vor dem Bemerken (heute). Deshalb steht es im Plusquamperfekt, auch wenn der Hauptsatz im Perfekt erzählt. Im dass-Satz steht `hatte` am Ende.", "hints": ["Welches Ereignis war zuerst?"] },
+        "ar": { "prompt": "أكمل بالفعل المساعد في Plusquamperfekt.", "explain": "الحجز (أمس) سابق للملاحظة (اليوم)، لذلك يأتي بصيغة Plusquamperfekt ولو رُويت الجملة الرئيسية بصيغة Perfekt. وفي جملة `dass` يأتي `hatte` في الآخر.", "hints": ["أيّ الحدثين وقع أولًا؟"] }
       }
     },
     {
-      "type": "text",
-      "answer": "Nachdem die Reisenden ihr Gepäck gefunden hatten, verließen sie den Flughafen.",
-      "id": "b2-plusquamperfekt-9",
-      "difficulty": 3,
+      "id": "b2-plusquamperfekt-7", "type": "order", "difficulty": 2,
+      "items": ["Nachdem", "der Regen", "aufgehört", "hatte,", "gingen", "wir", "spazieren."],
       "i18n": {
-        "de": {
-          "prompt": "Verbinde mit nachdem: Die Reisenden fanden ihr Gepäck. Sie verließen den Flughafen.",
-          "explain": "Gefunden hatten ist die vorzeitige Handlung.",
-          "hints": [
-            "Die Suche endete vor dem Verlassen."
-          ]
-        },
-        "ar": {
-          "prompt": "ادمج الجملتين باستعمال nachdem.",
-          "explain": "يمثّل gefunden hatten العمل الأسبق.",
-          "hints": [
-            "انتهى البحث قبل المغادرة."
-          ]
-        }
+        "de": { "prompt": "Ordne den Satz. Beginne mit `Nachdem`.", "explain": "Im nachdem-Satz steht `hatte` am Ende. Der Nebensatz besetzt Position 1, deshalb folgt direkt das Verb `gingen`, dann das Subjekt `wir`.", "hints": ["Nach dem Komma kommt zuerst das konjugierte Verb."] },
+        "ar": { "prompt": "رتّب الجملة، وابدأ بـ `Nachdem`.", "explain": "في جملة `nachdem` يأتي `hatte` في الآخر. والجملة التابعة تشغل الموقع الأول، لذلك يليها الفعل `gingen` مباشرة ثم الفاعل `wir`.", "hints": ["بعد الفاصلة يأتي الفعل المصرَّف أولًا."] }
+      }
+    },
+    {
+      "id": "b2-plusquamperfekt-8", "type": "mcq", "difficulty": 2,
+      "options": ["Nachdem sie das Fenster geschlossen hatte, verließ sie das Haus.", "Nachdem sie das Haus verlassen hatte, schloss sie das Fenster.", "Nachdem sie das Fenster schloss, hatte sie das Haus verlassen."],
+      "answer": 0,
+      "i18n": {
+        "de": { "prompt": "Zuerst schloss sie das Fenster, dann verließ sie das Haus. Welcher Satz passt?", "explain": "Das frühere Ereignis (das Fenster schließen) steht im nachdem-Satz im Plusquamperfekt, das spätere im Hauptsatz im Präteritum. Satz 2 dreht die Reihenfolge um, Satz 3 vertauscht die Zeiten.", "hints": ["Welches Ereignis gehört in den nachdem-Satz?"] },
+        "ar": { "prompt": "أغلقت النافذة أولًا ثم غادرت البيت. أيّ جملة تناسب ذلك؟", "explain": "الحدث الأسبق (إغلاق النافذة) يأتي في جملة `nachdem` بصيغة Plusquamperfekt، واللاحق في الجملة الرئيسية بصيغة Präteritum. الجملة الثانية تعكس الترتيب، والثالثة تبدّل الزمنين.", "hints": ["أيّ حدث مكانه جملة `nachdem`؟"] }
+      }
+    },
+    {
+      "id": "b2-plusquamperfekt-9", "type": "mcq", "difficulty": 3,
+      "options": ["habe", "hatte", "bin"],
+      "answer": 0,
+      "i18n": {
+        "de": { "prompt": "Ergänze: `Nachdem ich gefrühstückt ___, gehe ich zur Arbeit.`", "explain": "Der Hauptsatz steht im Präsens (`gehe`). Dann steht der nachdem-Satz im Perfekt, nicht im Plusquamperfekt: `gefrühstückt habe`. `frühstücken` bildet das Perfekt mit `haben`.", "hints": ["In welcher Zeit steht der Hauptsatz?"] },
+        "ar": { "prompt": "أكمل: `Nachdem ich gefrühstückt ___, gehe ich zur Arbeit.`", "explain": "الجملة الرئيسية في المضارع (`gehe`)، لذلك تأتي جملة `nachdem` في Perfekt لا في Plusquamperfekt: `gefrühstückt habe`. ويُصرَّف `frühstücken` في Perfekt مع `haben`.", "hints": ["ما زمن الجملة الرئيسية؟"] }
+      }
+    },
+    {
+      "id": "b2-plusquamperfekt-10", "type": "cloze", "difficulty": 3,
+      "text": "Bevor sie die Wohnung bezog, {{1}} sie sie gründlich {{2}}. (prüfen)",
+      "blanks": [["hatte"], ["geprüft"]],
+      "i18n": {
+        "de": { "prompt": "Setze `prüfen` ins Plusquamperfekt.", "explain": "Der bevor-Satz nennt das spätere Ereignis (den Einzug). Das Prüfen geschah vorher und steht daher im Hauptsatz im Plusquamperfekt: `hatte … geprüft`.", "hints": ["Was war zuerst: das Prüfen oder der Einzug?"] },
+        "ar": { "prompt": "ضع `prüfen` في صيغة Plusquamperfekt.", "explain": "تذكر جملة `bevor` الحدث اللاحق (الانتقال إلى الشقة)، أما الفحص فوقع قبله، لذلك يأتي في الجملة الرئيسية بصيغة Plusquamperfekt: `hatte … geprüft`.", "hints": ["ماذا حدث أولًا: الفحص أم الانتقال؟"] }
+      }
+    },
+    {
+      "id": "b2-plusquamperfekt-11", "type": "text", "difficulty": 3,
+      "context": "Die Reisenden fanden ihr Gepäck. Dann verließen sie den Flughafen.",
+      "answer": "Nachdem die Reisenden ihr Gepäck gefunden hatten, verließen sie den Flughafen.",
+      "i18n": {
+        "de": { "prompt": "Verbinde die Sätze mit `nachdem`. Beginne mit `Nachdem` und lass `Dann` weg.", "explain": "Das Finden war früher: `gefunden hatten` (Plural, `hatten` am Ende). Danach folgt der Hauptsatz mit dem Verb zuerst: `verließen sie`.", "hints": ["Das frühere Ereignis kommt in den nachdem-Satz.", "Das Subjekt steht im Plural."] },
+        "ar": { "prompt": "اربط الجملتين بـ `nachdem`، وابدأ بـ `Nachdem` واحذف `Dann`.", "explain": "العثور على الأمتعة وقع أولًا: `gefunden hatten` (جمع، و`hatten` في الآخر). ثم تأتي الجملة الرئيسية وفعلها أولًا: `verließen sie`.", "hints": ["الحدث الأسبق مكانه جملة `nachdem`.", "الفاعل جمع."] }
+      }
+    },
+    {
+      "id": "b2-plusquamperfekt-12", "type": "text", "difficulty": 3,
+      "context": "Der Unterricht begann. Danach kam ich in die Schule.",
+      "answer": "Als ich in die Schule kam, hatte der Unterricht schon begonnen.",
+      "i18n": {
+        "de": { "prompt": "Verbinde mit `als` und `schon`. Beginne mit `Als ich`; das frühere Ereignis steht im Plusquamperfekt.", "explain": "Mein Kommen ist das spätere Ereignis und steht im als-Satz im Präteritum. Der Unterricht begann früher: `hatte … begonnen`, denn `beginnen` bildet das Perfekt mit `haben`.", "hints": ["Welches Hilfsverb nimmt `beginnen` im Perfekt?"] },
+        "ar": { "prompt": "اربط بـ `als` و`schon`، وابدأ بـ `Als ich`، وضع الحدث الأسبق في Plusquamperfekt.", "explain": "وصولي هو الحدث اللاحق، ويأتي في جملة `als` بصيغة Präteritum. أما بدء الدرس فكان أسبق: `hatte … begonnen`، لأن `beginnen` يُصرَّف في Perfekt مع `haben`.", "hints": ["أيّ فعل مساعد يأخذه `beginnen` في Perfekt؟"] }
       }
     }
   ]
