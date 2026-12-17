@@ -70,7 +70,7 @@ test('progress counts lessons, words, writing tasks and checked exam parts', () 
   assert.equal(tests.total, exams.length * 5, 'three reading and two Sprachbausteine parts per B1 exam');
   state.settings.level = 'B2';
   assert.deepEqual(grammarProgress(ctx, state), { done: 0, total: 24 });
-  assert.deepEqual(testsProgress(ctx, state), { done: 0, total: 8 + 48 + 12 }, 'eight parts of the practice set, every Sprachbausteine 2 text and the twelve original parts of the B2 model tests; placeholders are not counted');
+  assert.deepEqual(testsProgress(ctx, state), { done: 0, total: 8 + 48 + 4 * 32 }, 'eight parts of the practice set, every Sprachbausteine 2 text and the four original parts of each B2 model test; placeholders are not counted');
   addWord(state, 'Umzug', day);
   assert.deepEqual(vocabProgress(state), { words: 1, last: { word: 'Umzug', day } });
   addWord(state, 'Ausweis', '2026-11-13');

@@ -38,25 +38,26 @@ test('the dataset has 32 valid exams in B1 order and keeps every old task', () =
   }
 });
 
-// These exams have original Lesen and Sprachbausteine 1 tasks.
-const ORIGINAL = ['b2-telc-03', 'b2-telc-04', 'b2-telc-05'];
+// Every exam has original Lesen and Sprachbausteine 1 tasks.
+const ORIGINAL = data.models.map(model => model.id);
 
-test('a part without an original task is a placeholder', () => {
+test('reading and Sprachbausteine 1 are original in every exam, listening parts are placeholders', () => {
   for (const model of data.models) {
     for (const part of model.sections) {
       if (['sprache-2', 'schreiben'].includes(partOf(part))) continue;
-      if (ORIGINAL.includes(model.id) && !part.id.startsWith('hoeren-')) {
-        assert.equal(part.tag, 'original');
+      if (!part.id.startsWith('hoeren-')) {
+        assert.equal(part.tag, 'original', `${model.id}/${part.id}`);
         continue;
       }
       assert.ok(isPlaceholder(part), `${model.id}/${part.id}`);
       assert.deepEqual(part.items, []);
     }
+    assert.equal(readyParts(model).length, 6, model.id);
   }
-  for (const id of ORIGINAL) assert.equal(readyParts(data.models.find(entry => entry.id === id)).length, 6);
-  const model = data.models.find(entry => !section(entry, 'sprache-2-b') && !ORIGINAL.includes(entry.id));
-  assert.equal(readyParts(model).length, 2);
-  assert.deepEqual(modelProgress(model, { modelExams: {} }), { done: 0, total: 1 });
+  const single = data.models.find(entry => !section(entry, 'sprache-2-b'));
+  const double = data.models.find(entry => section(entry, 'sprache-2-b'));
+  assert.deepEqual(modelProgress(single, { modelExams: {} }), { done: 0, total: 5 });
+  assert.deepEqual(modelProgress(double, { modelExams: {} }), { done: 0, total: 6 });
 });
 
 test('every filled part carries a provenance tag, the strongest evidence first', () => {
@@ -100,7 +101,7 @@ test('the validator rejects broken tests', () => {
   section(broken.models[1], 'schreiben').from = section(broken.models[2], 'schreiben').from;
   assert.match(validateB2ModelTests(broken).join(), /came from/);
   broken = copy();
-  broken.models[5].sections[0].sheet = broken.models[6].sections[0].sheet;
+  section(broken.models[5], 'hoeren-1').sheet = section(broken.models[6], 'hoeren-1').sheet;
   assert.match(validateB2ModelTests(broken).join(), /own complete archive sheet/);
 });
 
@@ -129,8 +130,9 @@ test('the exam list filters by origin and shows the tags in both languages', () 
 test('a part without a task is not remembered as the last stop', async () => {
   const { areaOf } = await import('../src/js/engine/areas.js');
   const ctx = context();
-  assert.equal(areaOf(parse('#model-exams/b2-telc-06/lesen-1', ctx)), null);
-  assert.equal(parse('#model-exams/b2-telc-06/lesen-1', ctx).placeholder, true);
+  assert.equal(areaOf(parse('#model-exams/b2-telc-06/hoeren-1', ctx)), null);
+  assert.equal(parse('#model-exams/b2-telc-06/hoeren-1', ctx).placeholder, true);
+  assert.equal(areaOf(parse('#model-exams/b2-telc-06/lesen-1', ctx)), 'tests');
   assert.equal(areaOf(parse('#model-exams/b2-telc-03/sprache-2', ctx)), 'tests');
   assert.equal(areaOf(parse('#model-exams/b2-telc-03/schreiben', ctx)), 'writing');
   assert.equal(areaOf(parse('#model-exams/b2-telc-03/schreiben-b', ctx)), 'writing');
@@ -192,14 +194,14 @@ test('newer answers in a merged exam win over an old entry', () => {
 });
 
 test('on the local server a part shows its archive sheet and shares its answers', () => {
-  const placeholder = data.models[0].sections[0];
-  const sheet = { id: `b2-archiv-lesen-1-${placeholder.sheet}`, sections: [{ id: 'lesen-1', scanOnly: true, source: {}, items: [{ number: 1, choices: { a: 'a', b: 'b' } }] }] };
+  const placeholder = section(data.models[0], 'hoeren-1');
+  const sheet = { id: `b2-archiv-hoeren-1-${placeholder.sheet}`, sections: [{ id: 'hoeren-1', scanOnly: true, source: {}, items: [{ number: 41, choices: { a: 'a', b: 'b' } }] }] };
   const [linked] = linkSections([data.models[0]], [sheet], new Map());
-  const part = linked.sections[0];
+  const part = section(linked, 'hoeren-1');
   assert.ok(!isPlaceholder(part));
   assert.equal(part.draft, sheet.id);
-  const state = { modelExams: { [sheet.id]: { 'lesen-1': { responses: { 1: 'a' } } } } };
-  assert.deepEqual(savedDraft(state, linked, part), { responses: { 1: 'a' } });
+  const state = { modelExams: { [sheet.id]: { 'hoeren-1': { responses: { 41: 'a' } } } } };
+  assert.deepEqual(savedDraft(state, linked, part), { responses: { 41: 'a' } });
   assert.deepEqual(modelTags(linked), modelTags(data.models[0]), 'a linked sheet does not change the tags of the exam');
   assert.equal(examAliases([linked]).size, examAliases([data.models[0]]).size);
 });
@@ -247,7 +249,7 @@ test('a checked original part explains every answer, also in the gaps', () => {
   state.settings.level = 'B2';
   const app = appFor(ctx, state);
   for (const id of [...ORIGINAL, 'b2-stadt-und-alltag']) {
-    const parts = ctx.modelTests.get(id).sections.filter(part => part.tag !== 'training-book' && /^(lesen|sprache)-/.test(part.id));
+    const parts = ctx.modelTests.get(id).sections.filter(part => ['original', undefined].includes(part.tag) && /^(lesen|sprache)-/.test(part.id));
     assert.ok(parts.length >= 4, id);
     state.modelExams[id] = Object.fromEntries(parts.map(part => [part.id, { checked: true, responses: {} }]));
     for (const part of parts) {

@@ -29,7 +29,7 @@ The extracted indexes are book pages 4–5 in both volumes. The local server off
 | B2.2 | 11 · Realität und Fiktion · 47 | Konjunktiv I in reported speech and word order |
 | B2.2 | 12 · Fit für die Prüfung · 57 | Preparation through the exam trainer and vocabulary for task instructions |
 
-The course includes 24 grammar lessons, 216 core questions, 24 worked application questions, 72 grammar recall cards, 96 chapter vocabulary cards and 11 short writing tasks. **Stadt und Alltag** is original practice with 40 objective items, a B2-length writing task and three speaking prompts. The official mock exam provides the full listening material and exam instructions. [telc Deutsch B2 and official mock exam](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/)
+The course includes 24 grammar lessons, 288 core questions, 24 worked application questions, 72 grammar recall cards, 96 chapter vocabulary cards and 11 short writing tasks. **Stadt und Alltag** is original practice with 40 objective items, a B2-length writing task and three speaking prompts. The official mock exam provides the full listening material and exam instructions. [telc Deutsch B2 and official mock exam](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/)
 
 ## May 2025 attachment audit
 
@@ -80,9 +80,10 @@ Keep the local `reviewed.json`, `official-pages/`, `audio/` and extracted indexe
 | --- | --- |
 | Sprachbausteine 2 | All 48 texts. 16 tests have a second text, `sprache-2-b`. |
 | Schreiben | All 64 tasks, two per test (`schreiben` and `schreiben-b`), as in the exam, where candidates choose one of two. |
-| Lesen 1–3, Sprachbausteine 1, Hören 1–3 | A pointer to one archive sheet (`"placeholder": true`, `"sheet": "<label>"`, `"tag"`). No sheet is used twice. |
+| Lesen 1–3, Sprachbausteine 1 | Original tasks in all 32 tests (`"tag": "original"`, same format as the practice set): 960 items with German explanations and Arabic translations. |
+| Hören 1–3 | A pointer to one archive sheet (`"placeholder": true`, `"sheet": "<label>"`, `"tag"`). No sheet is used twice. |
 
-Exams 3, 4 and 5 (`b2-telc-03` to `b2-telc-05`) have original tasks for Lesen 1–3 and Sprachbausteine 1 (`"tag": "original"`, same format as the practice set), so six of their nine parts work without the archive. Their listening parts still point to a sheet.
+So six of the nine parts of every test work without the archive. Tests 3, 4 and 5 got their original tasks first; the other 29 followed on 17 December 2026. Each new task was solved a second time from a copy without the key, and any distractor that could also fit was replaced. Each test was written on its own topics, but a few Lesen 3 ads in different tests have similar themes (a first-aid course, an observatory). No teacher has read them yet. The listening parts still point to a sheet.
 
 A section with `part` is a second version of that exam part. The index of an exam shows one entry per part, and the page has a switch between the versions.
 
