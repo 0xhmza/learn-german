@@ -402,7 +402,7 @@ function renderGapFeedback(app, model, section, item, responses) {
     ${icons.chevron}
   </summary><div class="exam-feedback-body">
     ${value && !correct ? `<p>${t('yourAnswer')} · ${de(choices[value])}</p>` : ''}
-    ${feedback ? `<p>${prose(feedback[getLang()])}</p>` : ''}
+    ${feedback ? `<p>${prose(feedback[getLang()])}</p>` : item.explain ? `<p lang="de" dir="ltr">${esc(item.explain)}</p>` : ''}
     ${target ? `<a class="exam-lesson-link" href="#${target}" target="_blank" rel="noopener" title="${esc(t('examOpenLesson'))}">${prose(label)} ↗<span class="sr-only"> · ${t('examOpenLesson')}</span></a>` : ''}
   </div></details>`;
 }

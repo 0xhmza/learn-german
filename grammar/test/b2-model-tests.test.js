@@ -38,15 +38,23 @@ test('the dataset has 32 valid exams in B1 order and keeps every old task', () =
   }
 });
 
-test('Sprachbausteine 2 is present where a complete source exists and every other part is a placeholder', () => {
+// These exams have original Lesen and Sprachbausteine 1 tasks.
+const ORIGINAL = ['b2-telc-03', 'b2-telc-04', 'b2-telc-05'];
+
+test('a part without an original task is a placeholder', () => {
   for (const model of data.models) {
     for (const part of model.sections) {
       if (['sprache-2', 'schreiben'].includes(partOf(part))) continue;
+      if (ORIGINAL.includes(model.id) && !part.id.startsWith('hoeren-')) {
+        assert.equal(part.tag, 'original');
+        continue;
+      }
       assert.ok(isPlaceholder(part), `${model.id}/${part.id}`);
       assert.deepEqual(part.items, []);
     }
   }
-  const model = data.models.find(entry => !section(entry, 'sprache-2-b'));
+  for (const id of ORIGINAL) assert.equal(readyParts(data.models.find(entry => entry.id === id)).length, 6);
+  const model = data.models.find(entry => !section(entry, 'sprache-2-b') && !ORIGINAL.includes(entry.id));
   assert.equal(readyParts(model).length, 2);
   assert.deepEqual(modelProgress(model, { modelExams: {} }), { done: 0, total: 1 });
 });
@@ -56,6 +64,7 @@ test('every filled part carries a provenance tag, the strongest evidence first',
   for (const model of data.models) {
     for (const part of model.sections.filter(entry => !isPlaceholder(entry))) {
       assert.ok(TAGS.includes(part.tag), `${model.id}/${part.id}`);
+      if (part.tag === 'original') continue;
       seen.add(part.tag);
       const rank = tag => TAGS.indexOf(tag);
       assert.equal(part.tag, [...part.origin.sources.map(source => source.tag), ...(part.origin.reported ? ['reported'] : [])].sort((a, b) => rank(a) - rank(b))[0]);
@@ -76,6 +85,12 @@ test('the validator rejects broken tests', () => {
   filled(target).items[0].answer = filled(target).items[1].answer;
   assert.match(validateB2ModelTests(broken).join(), /unused answer/);
   broken = copy();
+  section(broken.models.find(model => model.id === ORIGINAL[0]), 'lesen-1').items[0].answer = 'z';
+  assert.match(validateB2ModelTests(broken).join(), /invalid or repeated answer/);
+  broken = copy();
+  section(broken.models.find(model => model.id === ORIGINAL[0]), 'lesen-3').items.pop();
+  assert.match(validateB2ModelTests(broken).join(), /not a complete original part/);
+  broken = copy();
   delete section(broken.models[3], 'schreiben').tag;
   assert.match(validateB2ModelTests(broken).join(), /needs a tag and an origin/);
   broken = copy();
@@ -85,7 +100,7 @@ test('the validator rejects broken tests', () => {
   section(broken.models[1], 'schreiben').from = section(broken.models[2], 'schreiben').from;
   assert.match(validateB2ModelTests(broken).join(), /came from/);
   broken = copy();
-  broken.models[1].sections[0].sheet = broken.models[2].sections[0].sheet;
+  broken.models[5].sections[0].sheet = broken.models[6].sections[0].sheet;
   assert.match(validateB2ModelTests(broken).join(), /own complete archive sheet/);
 });
 
@@ -114,8 +129,8 @@ test('the exam list filters by origin and shows the tags in both languages', () 
 test('a part without a task is not remembered as the last stop', async () => {
   const { areaOf } = await import('../src/js/engine/areas.js');
   const ctx = context();
-  assert.equal(areaOf(parse('#model-exams/b2-telc-03/lesen-1', ctx)), null);
-  assert.equal(parse('#model-exams/b2-telc-03/lesen-1', ctx).placeholder, true);
+  assert.equal(areaOf(parse('#model-exams/b2-telc-06/lesen-1', ctx)), null);
+  assert.equal(parse('#model-exams/b2-telc-06/lesen-1', ctx).placeholder, true);
   assert.equal(areaOf(parse('#model-exams/b2-telc-03/sprache-2', ctx)), 'tests');
   assert.equal(areaOf(parse('#model-exams/b2-telc-03/schreiben', ctx)), 'writing');
   assert.equal(areaOf(parse('#model-exams/b2-telc-03/schreiben-b', ctx)), 'writing');
@@ -221,6 +236,24 @@ test('every part of every test renders in both languages, placeholders explain t
         if (isPlaceholder(part)) assert.match(html, /class="panel exam-placeholder"/);
         else assert.match(html, /exam-origin/, `${model.id}/${part.id}: shows where it comes from`);
       }
+    }
+  }
+});
+
+test('a checked original part explains every answer, also in the gaps', () => {
+  setLang('de');
+  const ctx = context();
+  const state = freshState(ctx, day);
+  state.settings.level = 'B2';
+  const app = appFor(ctx, state);
+  for (const id of [...ORIGINAL, 'b2-stadt-und-alltag']) {
+    const parts = ctx.modelTests.get(id).sections.filter(part => part.tag !== 'training-book' && /^(lesen|sprache)-/.test(part.id));
+    assert.ok(parts.length >= 4, id);
+    state.modelExams[id] = Object.fromEntries(parts.map(part => [part.id, { checked: true, responses: {} }]));
+    for (const part of parts) {
+      app.route = parse(`#model-exams/${id}/${part.id}`, ctx);
+      const html = modelExams.render(app, app.route);
+      for (const item of part.items) assert.ok(html.includes(`>${item.explain}</p>`), `${id}/${part.id}/${item.number}`);
     }
   }
 });

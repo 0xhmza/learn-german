@@ -82,6 +82,8 @@ Keep the local `reviewed.json`, `official-pages/`, `audio/` and extracted indexe
 | Schreiben | All 64 tasks, two per test (`schreiben` and `schreiben-b`), as in the exam, where candidates choose one of two. |
 | Lesen 1–3, Sprachbausteine 1, Hören 1–3 | A pointer to one archive sheet (`"placeholder": true`, `"sheet": "<label>"`, `"tag"`). No sheet is used twice. |
 
+Exams 3, 4 and 5 (`b2-telc-03` to `b2-telc-05`) have original tasks for Lesen 1–3 and Sprachbausteine 1 (`"tag": "original"`, same format as the practice set), so six of their nine parts work without the archive. Their listening parts still point to a sheet.
+
 A section with `part` is a second version of that exam part. The index of an exam shows one entry per part, and the page has a switch between the versions.
 
 Sheets: on the local server `linkSections` in `src/js/engine/model-exams.js` replaces each pointer with the archive exercise, so the test is complete. Answers are saved with the sheet and are the same in the archive. Without the archive the part explains that its sheet is only on the local server, and no score, progress count or "last stop" includes it. The scans are not published.

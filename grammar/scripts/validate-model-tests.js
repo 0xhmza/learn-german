@@ -283,6 +283,13 @@ export function validateB2ModelTests(data, reserved = [], archive = null) {
         sheets.add(sheet);
         continue;
       }
+      // Written for this platform: the same rules as the practice set.
+      if (!origins[kind] && part.tag === 'original' && Object.hasOwn(objectiveParts, part.id) && !isListening(part)) {
+        const [first, last] = objectiveParts[part.id];
+        if (!hasOnly(part, ['id', 'tag', 'passage', 'choices', 'ads', 'items']) || !numbered(part.items, first, last)) errors.push(`${where} is not a complete original part`);
+        else validateObjectiveSection(errors, where, part);
+        continue;
+      }
       if (!origins[kind]) {
         errors.push(`${where} is not available yet and must be a placeholder`);
         continue;

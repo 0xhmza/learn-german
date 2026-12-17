@@ -263,31 +263,368 @@
    "sections": [
     {
      "id": "lesen-1",
-     "placeholder": true,
-     "sheet": "1",
-     "tag": "reported",
-     "items": []
+     "tag": "original",
+     "passage": [
+      "1 · In vier Dörfern des Landkreises gibt es seit Jahren keine Hausarztpraxis mehr. Nun hält dort jeden Dienstag und Donnerstag ein umgebauter Linienbus. Im vorderen Teil befindet sich ein kleiner Warteraum, im hinteren behandelt eine Ärztin ihre Patienten. Blutdruck messen, Rezepte ausstellen, Wunden versorgen: All das ist im Bus möglich. Nur wer geröntgt werden muss, fährt weiterhin in die Kreisstadt. Das Angebot wird vor allem von älteren Menschen ohne Auto genutzt.",
+      "2 · Ein Versicherungsunternehmen hat einen Versuch gewagt: Drei Monate lang durften die 120 Beschäftigten zwischen neun und zwölf Uhr keine internen Nachrichten verschicken. Wer eine dringende Frage hatte, musste anrufen oder persönlich vorbeikommen. Anfangs gab es viel Skepsis. Am Ende berichteten jedoch fast drei Viertel der Teilnehmenden, sie hätten sich besser konzentrieren können und seien seltener länger im Büro geblieben. Die Regelung soll deshalb dauerhaft gelten.",
+      "3 · In vielen Bäckereien bleibt am Abend ein Teil der Ware übrig. Zwei Brüder wollten sich damit nicht abfinden. Sie holen unverkauftes Brot ab, trocknen und mahlen es und verwenden es beim Bierbrauen anstelle eines Teils des Getreides. Geschmacklich sei kaum ein Unterschied festzustellen, sagen die beiden. Inzwischen beliefern sie rund vierzig Gaststätten, und die beteiligten Bäckereien sparen Entsorgungskosten.",
+      "4 · Das Stadtmuseum hatte lange darüber gerätselt, warum junge Erwachsene kaum zu Besuch kamen. Statt teure Werbung zu schalten, lud die Direktorin zwanzig Personen zwischen 18 und 25 Jahren ein, eine eigene Ausstellung zu planen. Die Gruppe suchte Objekte im Archiv aus, schrieb die Texte dazu und bestimmte die Öffnungszeiten. Freitags ist nun bis Mitternacht geöffnet. Seitdem hat sich die Zahl der Gäste dieser Altersgruppe verdoppelt.",
+      "5 · Igel gelten vielerorts als gefährdet, doch genaue Zahlen fehlen. Eine Universität bittet deshalb Menschen mit Garten um Mithilfe. Sie bekommen für zwei Wochen einen flachen Tunnel, in dem die Tiere beim Durchlaufen Fußabdrücke hinterlassen. Fotos der Spuren laden die Freiwilligen auf eine Internetseite hoch, wo Fachleute sie auswerten. So soll erstmals eine Karte entstehen, die zeigt, wo die Tiere noch häufig vorkommen."
+     ],
+     "choices": {
+      "a": "Neuer Linienbus bringt Kranke schneller in die Klinik",
+      "b": "Junge Leute gestalten das Programm eines Museums mit",
+      "c": "Weniger Nachrichten, mehr Konzentration bei der Arbeit",
+      "d": "Gartenbesitzer klagen über Schäden durch Wildtiere",
+      "e": "Aus altem Brot entsteht ein neues Getränk",
+      "f": "Museum lockt junges Publikum mit teurer Werbekampagne",
+      "g": "Die ärztliche Sprechstunde kommt zu den Patienten",
+      "h": "Angestellte wehren sich gegen die Kontrolle ihrer E-Mails",
+      "i": "Freiwillige helfen bei der Suche nach bedrohten Tieren",
+      "j": "Bäckereien senken am Abend ihre Preise"
+     },
+     "items": [
+      {
+       "number": 1,
+       "prompt": "Text 1",
+       "answer": "g",
+       "explain": "Die Ärztin arbeitet in einem Bus, der zweimal pro Woche in den Dörfern hält."
+      },
+      {
+       "number": 2,
+       "prompt": "Text 2",
+       "answer": "c",
+       "explain": "Ohne interne Nachrichten am Vormittag konnten sich die meisten besser konzentrieren."
+      },
+      {
+       "number": 3,
+       "prompt": "Text 3",
+       "answer": "e",
+       "explain": "Das übrig gebliebene Brot wird zum Bierbrauen verwendet."
+      },
+      {
+       "number": 4,
+       "prompt": "Text 4",
+       "answer": "b",
+       "explain": "Zwanzig junge Erwachsene haben selbst eine Ausstellung geplant."
+      },
+      {
+       "number": 5,
+       "prompt": "Text 5",
+       "answer": "i",
+       "explain": "Menschen mit Garten sammeln Igelspuren für eine Universität."
+      }
+     ]
     },
     {
      "id": "lesen-2",
-     "placeholder": true,
-     "sheet": "1",
-     "tag": "reported",
-     "items": []
+     "tag": "original",
+     "passage": [
+      "Miete zahlen mit Zeit",
+      "Als Jonas Berger im vergangenen Herbst die Zusage für seinen Studienplatz bekam, hatte er drei Wochen Zeit, um in der fremden Stadt ein Zimmer zu finden. Er besichtigte elf Wohnungen und bekam elf Absagen. Erst ein Aushang in der Mensa brachte ihn auf eine Idee, von der er bis dahin noch nie gehört hatte: Ältere Menschen stellen jungen Leuten ein Zimmer zur Verfügung und bekommen dafür keine Miete, sondern Unterstützung im Alltag.",
+      "Seitdem wohnt der 20-Jährige bei Ingrid Sommer, einer 78 Jahre alten ehemaligen Lehrerin. Als Faustregel gilt: Für jeden Quadratmeter Wohnfläche leistet der Mieter eine Stunde Hilfe im Monat. Bei Jonas sind das sechzehn Stunden. Er kauft ein, mäht den Rasen und kümmert sich um den Computer. Pflege gehört ausdrücklich nicht dazu. Strom, Wasser und Heizung bezahlt er anteilig selbst. All das steht im Vertrag, damit später niemand falsche Erwartungen hat.",
+      "Vermittelt werden die Wohnpaare vom Studierendenwerk. Dessen Mitarbeiterin Meral Aydin führt mit beiden Seiten lange Gespräche, bevor sie ein erstes Treffen vorschlägt. Entscheidend sei nicht, ob jemand gut putzen könne, sagt sie. Viel wichtiger sei, dass die Vorstellungen vom Zusammenleben übereinstimmten: Wie viel Ruhe braucht man, darf Besuch übernachten, wird gemeinsam gegessen? Nach einer vierwöchigen Probezeit können beide ohne Angabe von Gründen absagen. Das komme allerdings selten vor.",
+      "Trotzdem wächst das Projekt langsamer als erhofft. An Studierenden mangelt es nicht, auf einen freien Platz kommen etwa acht Bewerbungen. Viele ältere Menschen hätten zwar genügend Platz, scheuten sich aber, jemand Fremdes in die Wohnung zu lassen. Um ihnen diese Sorge zu nehmen, lädt das Studierendenwerk seit einiger Zeit zu Kaffeenachmittagen ein, bei denen erfahrene Wohnpaare von ihrem Alltag erzählen. Seitdem bieten mehr Menschen ein Zimmer an als zuvor.",
+      "Ingrid Sommer hatte anfangs vor allem an den Garten gedacht, den sie allein nicht mehr schaffte. Heute würde sie etwas anderes zuerst nennen. „Seit Jonas hier ist, wird abends wieder diskutiert“, sagt sie. Dass er laut telefoniert und seine Schuhe im Flur stehen lässt, nimmt sie in Kauf. Und Jonas? Er könnte inzwischen in eine Wohngemeinschaft ziehen, denn ein Freund hat ihm dort ein Zimmer angeboten. Er hat abgelehnt, zumindest bis zum Ende des Studiums."
+     ],
+     "items": [
+      {
+       "number": 6,
+       "prompt": "Wie wurde Jonas Berger auf das Projekt aufmerksam?",
+       "choices": {
+        "a": "Durch einen Zettel an der Hochschule.",
+        "b": "Durch eine Vermieterin, die ihm abgesagt hatte.",
+        "c": "Durch einen Freund, der bereits so wohnte."
+       },
+       "answer": "a",
+       "explain": "Er las einen Aushang in der Mensa."
+      },
+      {
+       "number": 7,
+       "prompt": "Was ist im Vertrag geregelt?",
+       "choices": {
+        "a": "Jonas übernimmt im Notfall die Pflege.",
+        "b": "Jonas beteiligt sich an den Nebenkosten.",
+        "c": "Die Zahl der Stunden wird jeden Monat neu vereinbart."
+       },
+       "answer": "b",
+       "explain": "Jonas bezahlt seinen Anteil an Strom, Wasser und Heizung. Pflege ist ausgeschlossen."
+      },
+      {
+       "number": 8,
+       "prompt": "Worauf kommt es laut Meral Aydin vor allem an?",
+       "choices": {
+        "a": "Die Studierenden sollen Erfahrung im Haushalt haben.",
+        "b": "Die Probezeit soll möglichst lange dauern.",
+        "c": "Beide Seiten sollen Ähnliches vom gemeinsamen Wohnen erwarten."
+       },
+       "answer": "c",
+       "explain": "Die Vorstellungen vom Zusammenleben müssen übereinstimmen."
+      },
+      {
+       "number": 9,
+       "prompt": "Warum veranstaltet das Studierendenwerk Kaffeenachmittage?",
+       "choices": {
+        "a": "Um älteren Menschen Bedenken zu nehmen.",
+        "b": "Um mehr Studierende für das Projekt zu gewinnen.",
+        "c": "Um Streit zwischen Wohnpaaren zu schlichten."
+       },
+       "answer": "a",
+       "explain": "Viele Ältere haben Angst, jemand Fremdes aufzunehmen. An Studierenden fehlt es nicht."
+      },
+      {
+       "number": 10,
+       "prompt": "Was schätzt Ingrid Sommer heute am meisten?",
+       "choices": {
+        "a": "Dass ihr Garten gepflegt ist.",
+        "b": "Dass Jonas Ordnung hält.",
+        "c": "Dass sie sich abends mit jemandem austauschen kann."
+       },
+       "answer": "c",
+       "explain": "Sie freut sich, dass abends wieder diskutiert wird."
+      }
+     ]
     },
     {
      "id": "lesen-3",
-     "placeholder": true,
-     "sheet": "1",
-     "tag": "reported",
-     "items": []
+     "tag": "original",
+     "ads": [
+      {
+       "code": "a",
+       "title": "Umzug mit Studierenden",
+       "text": "Drei kräftige Helfer und ein Transporter: Wir tragen Ihre Möbel und bauen sie auf Wunsch ab und wieder auf. Abrechnung nach Stunden, auch kurzfristig und am Wochenende. Kein Verleih von Fahrzeugen ohne Fahrer."
+      },
+      {
+       "code": "b",
+       "title": "Gästezimmer am Klinikum",
+       "text": "Für Angehörige von Patienten: ruhige Einzel- und Doppelzimmer, fünf Gehminuten vom Krankenhaus. Buchung ab einer Nacht, auf Wunsch mit Frühstück. Haustiere sind leider nicht erlaubt."
+      },
+      {
+       "code": "c",
+       "title": "Vorlesen im Kindergarten",
+       "text": "Lesen Sie gern vor? Unser Kindergarten sucht Erwachsene, die einmal in der Woche vormittags eine Stunde lang Geschichten vorlesen. Die Tätigkeit ist ehrenamtlich. Erfahrung ist nicht nötig."
+      },
+      {
+       "code": "d",
+       "title": "Schwimmen für Erwachsene",
+       "text": "Es ist nie zu spät! In kleinen Gruppen lernen Erwachsene ohne Vorkenntnisse schwimmen. Zehn Abende, jeweils dienstags um 20 Uhr, wenn das Bad für andere Gäste geschlossen ist."
+      },
+      {
+       "code": "e",
+       "title": "Hundebetreuung im Grünen",
+       "text": "Sie fahren in den Urlaub und Ihr Hund kann nicht mit? Wir nehmen ihn tage- oder wochenweise auf. Viel Auslauf, keine Zwinger. Kennenlernen vorab erwünscht. Andere Tiere können wir nicht aufnehmen."
+      },
+      {
+       "code": "f",
+       "title": "Steuern leicht gemacht",
+       "text": "Im Wochenendseminar erfahren Angestellte, welche Ausgaben sie angeben können, und füllen ihre Steuererklärung am eigenen Laptop aus. Nicht geeignet für Selbstständige."
+      },
+      {
+       "code": "g",
+       "title": "Alte Fotos, neu gesehen",
+       "text": "Wir digitalisieren Ihre Papierfotos, Dias und Filme und entfernen auf Wunsch Kratzer und Flecken. Sie erhalten die Dateien auf einem USB-Stick. Die Originale bekommen Sie selbstverständlich zurück."
+      },
+      {
+       "code": "h",
+       "title": "Wandern ohne Gepäck",
+       "text": "Sieben Tage durch den Harz: Sie laufen, wir bringen Ihre Koffer von Hotel zu Hotel. Karten und Unterkünfte sind im Preis enthalten. Die Touren finden ohne Reiseleitung statt."
+      },
+      {
+       "code": "i",
+       "title": "Buffets von Löwenherz",
+       "text": "Vegetarische und vegane Buffets für Feste und Firmenfeiern ab 20 Personen. Wir liefern, bauen auf und holen das Geschirr am nächsten Tag wieder ab. Bestellung mindestens eine Woche im Voraus."
+      },
+      {
+       "code": "j",
+       "title": "Lastenräder zum Ausprobieren",
+       "text": "Im Laden beraten wir Sie zu Lastenrädern und leihen Ihnen Ihr Wunschmodell kostenlos für ein Wochenende. Danach entscheiden Sie in Ruhe, ob Sie es kaufen."
+      },
+      {
+       "code": "k",
+       "title": "Klavier sucht neues Zuhause",
+       "text": "Gut erhaltenes Klavier, zuletzt vor zwei Jahren gestimmt, kostenlos abzugeben. Es muss selbst abgeholt werden. Erdgeschoss, keine Treppen."
+      },
+      {
+       "code": "l",
+       "title": "Bewerben mit Profis",
+       "text": "Erfahrene Fachleute lesen Ihre Unterlagen, geben Ihnen schriftlich Rückmeldung und üben mit Ihnen Vorstellungsgespräche. Einzeltermine, auch per Video."
+      }
+     ],
+     "items": [
+      {
+       "number": 11,
+       "prompt": "Ihre Großmutter kann nicht schwimmen. Sie möchte es endlich lernen, aber ohne Zuschauer.",
+       "answer": "d",
+       "explain": "Der Kurs ist für Anfänger, und das Bad ist dann für andere Gäste geschlossen."
+      },
+      {
+       "number": 12,
+       "prompt": "Sie heiraten und suchen für 60 Gäste ein Essen ohne Fleisch.",
+       "answer": "i",
+       "explain": "Die Firma liefert vegetarische Buffets für Feste ab 20 Personen."
+      },
+      {
+       "number": 13,
+       "prompt": "Ihr Vater liegt im Krankenhaus. Sie möchten zwei Nächte in seiner Nähe verbringen.",
+       "answer": "b",
+       "explain": "Die Zimmer sind für Angehörige gedacht und liegen nahe am Krankenhaus."
+      },
+      {
+       "number": 14,
+       "prompt": "Sie verreisen für drei Wochen und brauchen jemanden, der sich um Ihre Katze kümmert.",
+       "answer": "x",
+       "explain": "Die Tierbetreuung nimmt nur Hunde auf."
+      },
+      {
+       "number": 15,
+       "prompt": "Sie überlegen, ein Fahrrad für den Transport Ihrer Kinder anzuschaffen, möchten es aber vorher im Alltag testen.",
+       "answer": "j",
+       "explain": "Das Lastenrad kann man ein Wochenende lang kostenlos ausprobieren."
+      },
+      {
+       "number": 16,
+       "prompt": "Eine Freundin hat bald ein Vorstellungsgespräch und möchte sich darauf vorbereiten.",
+       "answer": "l",
+       "explain": "Die Fachleute üben Vorstellungsgespräche in Einzelterminen."
+      },
+      {
+       "number": 17,
+       "prompt": "Sie haben im Keller beschädigte Bilder aus Ihrer Kindheit gefunden und möchten sie am Computer ansehen.",
+       "answer": "g",
+       "explain": "Die Firma digitalisiert Fotos und entfernt Kratzer und Flecken."
+      },
+      {
+       "number": 18,
+       "prompt": "Ihr Nachbar ist Rentner, hat vormittags Zeit und möchte sich für Kinder engagieren.",
+       "answer": "c",
+       "explain": "Der Kindergarten sucht Erwachsene, die vormittags ehrenamtlich vorlesen."
+      },
+      {
+       "number": 19,
+       "prompt": "Sie ziehen am Samstag in eine andere Wohnung und können schwere Sachen nicht selbst tragen.",
+       "answer": "a",
+       "explain": "Die Helfer tragen die Möbel und arbeiten auch am Wochenende."
+      },
+      {
+       "number": 20,
+       "prompt": "Sie sind angestellt und wissen nicht, wie man eine Steuererklärung macht.",
+       "answer": "f",
+       "explain": "Im Seminar füllen Angestellte ihre eigene Steuererklärung aus."
+      }
+     ]
     },
     {
      "id": "sprache-1",
-     "placeholder": true,
-     "sheet": "1",
-     "tag": "reported",
-     "items": []
+     "tag": "original",
+     "passage": [
+      "Liebe Frau Hoffmann,",
+      "vielen Dank für Ihre Nachricht, {21} ich mich sehr gefreut habe. Es ist schön zu hören, dass Sie sich nach dem Umzug gut eingelebt haben. Sie wollten wissen, {22} unser Lesekreis weiterhin stattfindet. Ja, wir treffen uns nach {23} vor am ersten Montag im Monat, allerdings nicht mehr im Café, {24} es dort am Abend zu laut geworden ist, sondern in der Volkshochschule.",
+      "Das neue Buch haben die meisten schon gelesen. Hätte ich früher {25} Ihrem Interesse gewusst, hätte ich Ihnen mein Exemplar geschickt. Der Roman handelt von einer Frau, {26} es gelingt, mit wenig Geld ein Hotel zu eröffnen. Je länger man liest, {27} spannender wird die Geschichte.",
+      "Außerdem möchte ich Sie {28} etwas bitten: Könnten Sie beim nächsten Treffen etwas über den Autor erzählen? Sie kennen sich mit seinem Leben ja besser {29} als wir alle. Geben Sie mir bitte bis Freitag Bescheid, damit ich das Programm rechtzeitig {30}.",
+      "Herzliche Grüße\nClaudia Renner"
+     ],
+     "items": [
+      {
+       "number": 21,
+       "choices": {
+        "a": "über die",
+        "b": "auf die",
+        "c": "für die"
+       },
+       "answer": "a",
+       "explain": "Über etwas, das schon da ist, freut man sich. Auf etwas freut man sich, wenn es noch kommt."
+      },
+      {
+       "number": 22,
+       "choices": {
+        "a": "dass",
+        "b": "ob",
+        "c": "wenn"
+       },
+       "answer": "b",
+       "explain": "Ob leitet eine indirekte Frage ohne Fragewort ein."
+      },
+      {
+       "number": 23,
+       "choices": {
+        "a": "als",
+        "b": "so",
+        "c": "wie"
+       },
+       "answer": "c",
+       "explain": "Die feste Wendung lautet nach wie vor und bedeutet weiterhin."
+      },
+      {
+       "number": 24,
+       "choices": {
+        "a": "da",
+        "b": "deshalb",
+        "c": "obwohl"
+       },
+       "answer": "a",
+       "explain": "Da nennt den Grund und leitet einen Nebensatz ein."
+      },
+      {
+       "number": 25,
+       "choices": {
+        "a": "über",
+        "b": "von",
+        "c": "an"
+       },
+       "answer": "b",
+       "explain": "Wissen von steht mit dem Dativ. Über würde den Akkusativ verlangen."
+      },
+      {
+       "number": 26,
+       "choices": {
+        "a": "die",
+        "b": "deren",
+        "c": "der"
+       },
+       "answer": "c",
+       "explain": "Gelingen verlangt den Dativ. Das Relativpronomen für Frau lautet deshalb der."
+      },
+      {
+       "number": 27,
+       "choices": {
+        "a": "umso",
+        "b": "so",
+        "c": "als"
+       },
+       "answer": "a",
+       "explain": "Je und umso verbinden zwei Komparative."
+      },
+      {
+       "number": 28,
+       "choices": {
+        "a": "für",
+        "b": "um",
+        "c": "nach"
+       },
+       "answer": "b",
+       "explain": "Die Verbindung lautet jemanden um etwas bitten."
+      },
+      {
+       "number": 29,
+       "choices": {
+        "a": "auf",
+        "b": "an",
+        "c": "aus"
+       },
+       "answer": "c",
+       "explain": "Das Verb lautet sich auskennen."
+      },
+      {
+       "number": 30,
+       "choices": {
+        "a": "verschicken kann",
+        "b": "kann verschicken",
+        "c": "zu verschicken"
+       },
+       "answer": "a",
+       "explain": "Im Nebensatz mit damit steht das konjugierte Verb am Ende."
+      }
+     ]
     },
     {
      "id": "sprache-2",
@@ -514,31 +851,368 @@
    "sections": [
     {
      "id": "lesen-1",
-     "placeholder": true,
-     "sheet": "2",
-     "tag": "reported",
-     "items": []
+     "tag": "original",
+     "passage": [
+      "1 · Wer in der Innenstadt von Erlenbach einkaufen geht, findet dort seit dem Frühjahr an vielen Stellen rote Stühle. Sie sind weder festgeschraubt, noch gehören sie zu einem Café. Jeder darf sie dorthin stellen, wo er möchte, und sich ausruhen. Kritiker hatten befürchtet, die Möbel würden schnell gestohlen. Nach einem halben Jahr fehlen jedoch nur drei von hundert. Besonders ältere Menschen loben, dass sie nun längere Wege zu Fuß schaffen.",
+      "2 · An einer Grundschule gibt es einmal in der Woche keinen Unterricht im Klassenzimmer. Die Kinder rechnen mit Kastanien, messen Baumstämme und schreiben Geschichten auf einer Wiese. Zwei Jahre lang hat eine Forschungsgruppe diese Klassen mit anderen verglichen. Das Ergebnis: Im Lesen und Rechnen sind beide Gruppen gleich gut. Die Kinder, die regelmäßig draußen lernen, bewegen sich jedoch deutlich mehr und streiten seltener.",
+      "3 · Viele Handwerksbetriebe klagen über fehlenden Nachwuchs. Die Dachdeckermeisterin Nele Brandt geht deshalb einen ungewöhnlichen Weg: Sie bietet Jugendlichen eine bezahlte Ferienwoche auf der Baustelle an. Wer danach eine Ausbildung beginnt, bekommt den Führerschein zur Hälfte finanziert. In den vergangenen drei Jahren hat sie auf diese Weise fünf Lehrstellen besetzt, die vorher leer geblieben waren.",
+      "4 · Kaum jemand unter vierzig spricht im Tal noch den alten Dialekt. Damit er nicht verloren geht, nimmt der Heimatverein Gespräche mit älteren Bewohnern auf. Mehr als zweihundert Stunden sind schon zusammengekommen. Eine App macht die Aufnahmen zugänglich: Wer auf der Karte einen Ort antippt, hört, wie man dort früher grüßte, schimpfte oder Kuchenrezepte weitergab. Auch Schulen arbeiten inzwischen damit.",
+      "5 · In Rechenzentren entsteht viel Wärme, die meist ungenutzt in die Luft gelangt. In einem Vorort wird das nun anders gemacht. Die warme Luft erhitzt Wasser, das durch Rohre in ein benachbartes Hallenbad und in rund neunzig Wohnungen fließt. Die Mieter zahlen dadurch weniger für ihre Heizung. Ganz ohne Gas kommt die Siedlung allerdings nicht aus: An sehr kalten Tagen springt weiterhin ein Kessel ein."
+     ],
+     "choices": {
+      "a": "Kinder lernen im Wald schlechter lesen als in der Schule",
+      "b": "Ein Verein bewahrt eine Mundart mit Tonaufnahmen",
+      "c": "Cafés müssen ihre Stühle von der Straße räumen",
+      "d": "Wärme aus Computern heizt Wohnungen",
+      "e": "Immer mehr Jugendliche brechen ihre Ausbildung ab",
+      "f": "Kostenlose Sitzplätze erleichtern den Stadtbummel",
+      "g": "Eine App übersetzt Dialekte ins Hochdeutsche",
+      "h": "Unterricht im Freien: gleiche Leistungen, mehr Bewegung",
+      "i": "Hallenbad muss wegen hoher Energiekosten schließen",
+      "j": "Ein Betrieb gewinnt Auszubildende mit besonderen Angeboten"
+     },
+     "items": [
+      {
+       "number": 1,
+       "prompt": "Text 1",
+       "answer": "f",
+       "explain": "Die Stühle darf jeder benutzen. Ältere Menschen schaffen dadurch längere Wege."
+      },
+      {
+       "number": 2,
+       "prompt": "Text 2",
+       "answer": "h",
+       "explain": "Beim Lesen und Rechnen gibt es keinen Unterschied, aber die Kinder bewegen sich mehr."
+      },
+      {
+       "number": 3,
+       "prompt": "Text 3",
+       "answer": "j",
+       "explain": "Bezahlte Ferienwochen und Geld für den Führerschein bringen neue Auszubildende."
+      },
+      {
+       "number": 4,
+       "prompt": "Text 4",
+       "answer": "b",
+       "explain": "Der Heimatverein nimmt Gespräche im alten Dialekt auf."
+      },
+      {
+       "number": 5,
+       "prompt": "Text 5",
+       "answer": "d",
+       "explain": "Mit der Wärme eines Rechenzentrums werden rund neunzig Wohnungen beheizt."
+      }
+     ]
     },
     {
      "id": "lesen-2",
-     "placeholder": true,
-     "sheet": "2",
-     "tag": "reported",
-     "items": []
+     "tag": "original",
+     "passage": [
+      "Das Dorf macht auf",
+      "Vor sechs Jahren schloss in Wiesenthal der letzte Lebensmittelladen. Der Inhaber ging in Rente, ein Nachfolger fand sich nicht. Von da an mussten die 800 Einwohner für einen Liter Milch zwölf Kilometer fahren. Dass es heute wieder frische Brötchen im Ort gibt, ist nicht einer Handelskette zu verdanken. Die großen Unternehmen hatten alle abgewinkt: Der Standort sei zu klein, um Gewinn zu bringen.",
+      "Also nahmen die Bewohner die Sache selbst in die Hand. Sie gründeten eine Genossenschaft, für die jeder Haushalt Anteile zu je 100 Euro erwerben konnte. Innerhalb von acht Wochen kamen 62.000 Euro zusammen, mehr als doppelt so viel wie erhofft. Mit dem Geld wurden Regale, Kühltruhen und eine gebrauchte Kasse angeschafft. Die Räume stellt die Gemeinde zur Verfügung, ohne dafür Miete zu verlangen.",
+      "Geführt wird der Laden von Sabine Krüger, die früher eine Filiale in der Stadt geleitet hat. Sie und zwei Teilzeitkräfte sind fest angestellt, rund dreißig Freiwillige räumen Waren ein oder fahren Bestellungen aus. Anfangs, erzählt Krüger, habe sie das Sortiment eines normalen Supermarkts anbieten wollen. Vieles sei aber liegen geblieben. Dann habe sie an der Tür eine Tafel aufgehängt, auf der die Kundschaft ihre Wünsche notieren könne. Seither gibt es weniger Auswahl, dafür aber fast keine Abfälle mehr.",
+      "Reich wird mit dem Laden niemand. Im vergangenen Jahr blieb zum ersten Mal ein kleiner Überschuss übrig. Die Mitglieder hätten ihn unter sich aufteilen können. Stattdessen stimmten sie dafür, davon eine Kaffeemaschine und einen großen Tisch zu kaufen. An diesem Tisch sitzen nun jeden Vormittag Menschen, die sich früher höchstens im Vorbeifahren gegrüßt haben. Für manche Ältere sei das der wichtigste Termin des Tages, sagt Krüger.",
+      "Inzwischen kommen Gruppen aus anderen Dörfern, um sich Rat zu holen. Krüger zeigt ihnen gern die Abrechnungen, warnt jedoch vor zu viel Begeisterung. Ein Laden lasse sich schnell eröffnen. Schwierig werde es erst im zweiten Jahr, wenn der Reiz des Neuen vorbei sei und die Leute aus Bequemlichkeit wieder in der Stadt einkauften. Wer seinen Dorfladen behalten wolle, müsse ihn auch benutzen, und zwar nicht nur, wenn zu Hause das Salz fehle."
+     ],
+     "items": [
+      {
+       "number": 6,
+       "prompt": "Warum wollte keine Handelskette nach Wiesenthal kommen?",
+       "choices": {
+        "a": "Im Ort gab es keine geeigneten Räume.",
+        "b": "Die Unternehmen rechneten nicht mit Gewinn.",
+        "c": "Die Bewohner waren gegen einen Supermarkt."
+       },
+       "answer": "b",
+       "explain": "Den Unternehmen war der Standort zu klein, um Gewinn zu bringen."
+      },
+      {
+       "number": 7,
+       "prompt": "Was erfährt man über die Finanzierung des Ladens?",
+       "choices": {
+        "a": "Die Gemeinde kaufte die meisten Anteile.",
+        "b": "Sabine Krüger lieh dem Dorf Geld.",
+        "c": "Die Bewohner gaben mehr Geld als erwartet."
+       },
+       "answer": "c",
+       "explain": "Es kam mehr als doppelt so viel zusammen wie erhofft."
+      },
+      {
+       "number": 8,
+       "prompt": "Wie hat Sabine Krüger das Angebot verändert?",
+       "choices": {
+        "a": "Sie richtet sich nach den Wünschen der Kundschaft.",
+        "b": "Sie bietet mehr Waren an als zu Beginn.",
+        "c": "Sie verkauft nur noch Produkte aus der Region."
+       },
+       "answer": "a",
+       "explain": "Auf einer Tafel notiert die Kundschaft, was sie braucht. Die Auswahl ist kleiner als am Anfang."
+      },
+      {
+       "number": 9,
+       "prompt": "Was geschah mit dem Überschuss?",
+       "choices": {
+        "a": "Er wurde unter den Mitgliedern verteilt.",
+        "b": "Er wurde für einen Treffpunkt im Laden ausgegeben.",
+        "c": "Er wurde für höhere Löhne verwendet."
+       },
+       "answer": "b",
+       "explain": "Die Mitglieder kauften eine Kaffeemaschine und einen großen Tisch."
+      },
+      {
+       "number": 10,
+       "prompt": "Wovor warnt Krüger andere Dörfer?",
+       "choices": {
+        "a": "Dass die Eröffnung viele Jahre dauert.",
+        "b": "Dass sich keine Freiwilligen finden.",
+        "c": "Dass das Interesse nach einiger Zeit nachlässt."
+       },
+       "answer": "c",
+       "explain": "Im zweiten Jahr ist der Laden nicht mehr neu, und viele kaufen wieder in der Stadt ein."
+      }
+     ]
     },
     {
      "id": "lesen-3",
-     "placeholder": true,
-     "sheet": "2",
-     "tag": "reported",
-     "items": []
+     "tag": "original",
+     "ads": [
+      {
+       "code": "a",
+       "title": "Kochabend Syrien",
+       "text": "Gemeinsam bereiten wir ein syrisches Menü mit vier Gängen zu und essen es anschließend an einer langen Tafel. Freitags von 18 bis 22 Uhr. Getränke sind im Preis enthalten."
+      },
+      {
+       "code": "b",
+       "title": "Nachhilfe in Mathematik",
+       "text": "Lehramtsstudentin hilft Schülern der Klassen 5 bis 10 bei Hausaufgaben und Prüfungsvorbereitung. Ich komme zu Ihnen nach Hause. Die erste Stunde ist kostenlos."
+      },
+      {
+       "code": "c",
+       "title": "Proberaum zu vermieten",
+       "text": "Trockener, beheizter Raum im Gewerbegebiet, ideal für Bands. Ein Schlagzeug ist vorhanden. Nutzung rund um die Uhr möglich, da keine Nachbarn. Mindestmietdauer sechs Monate."
+      },
+      {
+       "code": "d",
+       "title": "Mit dem Bus in die Berge",
+       "text": "Jeden Samstag um 6 Uhr fährt unser Bus vom Hauptbahnhof direkt zu den Wanderwegen und am Abend wieder zurück. Tickets gibt es online. Hunde fahren kostenlos mit."
+      },
+      {
+       "code": "e",
+       "title": "Brillen für andere",
+       "text": "Sie haben eine neue Brille und brauchen die alte nicht mehr? Wir sammeln gut erhaltene Brillen und schicken sie an Hilfsprojekte im Ausland. Abgabe im Geschäft oder per Post."
+      },
+      {
+       "code": "f",
+       "title": "Erste Hilfe am Kind",
+       "text": "Was tun, wenn ein Kleinkind sich verschluckt oder verbrennt? An einem Samstag üben Eltern und Großeltern die wichtigsten Handgriffe. Babys dürfen mitgebracht werden."
+      },
+      {
+       "code": "g",
+       "title": "Möbel auf Zeit",
+       "text": "Sie arbeiten nur einige Monate in unserer Stadt? Wir vermieten Betten, Schränke und Küchengeräte, liefern sie und holen sie am Ende wieder ab. Kein Verkauf."
+      },
+      {
+       "code": "h",
+       "title": "Chor ohne Noten",
+       "text": "Singen macht Spaß, auch wenn man keine Noten lesen kann. Wir treffen uns mittwochs um 19.30 Uhr und singen Popsongs. Vorsingen ist nicht nötig, neue Stimmen sind immer willkommen."
+      },
+      {
+       "code": "i",
+       "title": "Rechtsberatung für Mieter",
+       "text": "Ärger mit der Kündigung oder der Nebenkostenabrechnung? Unsere Anwältinnen beraten Mitglieder kostenlos. Die Mitgliedschaft kostet 70 Euro im Jahr und gilt ab sofort."
+      },
+      {
+       "code": "j",
+       "title": "Garten zum Mitmachen",
+       "text": "Auf unserem Gemeinschaftsfeld bekommen Sie ein eigenes Beet für eine Saison. Geräte und Wasser sind vorhanden, Fachleute geben Tipps. Vorkenntnisse sind nicht erforderlich."
+      },
+      {
+       "code": "k",
+       "title": "Sicher fahren im Alter",
+       "text": "Fühlen Sie sich im Straßenverkehr unsicher? Mit einem Fahrlehrer üben Personen ab 65 im eigenen Auto auf einem abgesperrten Platz. Das Ergebnis wird keiner Behörde gemeldet."
+      },
+      {
+       "code": "l",
+       "title": "Flohmarkt am Fluss",
+       "text": "Am ersten Sonntag im Monat verkaufen Privatpersonen Bücher, Spielzeug und Kleidung. Ein Stand kostet 15 Euro. Keine Händler, keine Neuware. Anmeldung bis Donnerstag."
+      }
+     ],
+     "items": [
+      {
+       "number": 11,
+       "prompt": "Ihr Enkelkind ist ein Jahr alt. Sie möchten wissen, was bei einem Unfall zu tun ist.",
+       "answer": "f",
+       "explain": "Der Kurs richtet sich auch an Großeltern und behandelt Unfälle kleiner Kinder."
+      },
+      {
+       "number": 12,
+       "prompt": "Sie haben weder Balkon noch Garten und würden gern selbst Gemüse anbauen.",
+       "answer": "j",
+       "explain": "Auf dem Gemeinschaftsfeld bekommt man ein eigenes Beet."
+      },
+      {
+       "number": 13,
+       "prompt": "Sie möchten am Wochenende wandern, haben aber kein Auto.",
+       "answer": "d",
+       "explain": "Der Bus fährt samstags vom Bahnhof zu den Wanderwegen."
+      },
+      {
+       "number": 14,
+       "prompt": "Sie sind für vier Monate beruflich in der Stadt und haben eine leere Wohnung gemietet.",
+       "answer": "g",
+       "explain": "Die Firma vermietet Möbel für einige Monate."
+      },
+      {
+       "number": 15,
+       "prompt": "Ihr Vermieter hat Ihnen gekündigt, und Sie möchten wissen, ob er das darf.",
+       "answer": "i",
+       "explain": "Anwältinnen beraten Mieter auch bei einer Kündigung."
+      },
+      {
+       "number": 16,
+       "prompt": "Sie möchten Gitarre lernen und suchen eine Lehrerin.",
+       "answer": "x",
+       "explain": "Es gibt einen Proberaum und einen Chor, aber keinen Gitarrenunterricht."
+      },
+      {
+       "number": 17,
+       "prompt": "Eine Freundin singt gern, hat aber nie Musikunterricht gehabt.",
+       "answer": "h",
+       "explain": "Im Chor braucht man keine Noten zu lesen und muss nicht vorsingen."
+      },
+      {
+       "number": 18,
+       "prompt": "Ihre Kinder sind aus vielen Sachen herausgewachsen. Sie möchten diese verkaufen.",
+       "answer": "l",
+       "explain": "Auf dem Flohmarkt verkaufen Privatpersonen Spielzeug und Kleidung."
+      },
+      {
+       "number": 19,
+       "prompt": "Ihr 82-jähriger Vater fährt noch Auto, fühlt sich dabei aber nicht mehr sicher.",
+       "answer": "k",
+       "explain": "Personen ab 65 üben mit einem Fahrlehrer im eigenen Auto."
+      },
+      {
+       "number": 20,
+       "prompt": "Sie möchten mit anderen zusammen ein Gericht aus einem anderen Land zubereiten.",
+       "answer": "a",
+       "explain": "Am Kochabend wird gemeinsam ein syrisches Menü gekocht."
+      }
+     ]
     },
     {
      "id": "sprache-1",
-     "placeholder": true,
-     "sheet": "2",
-     "tag": "reported",
-     "items": []
+     "tag": "original",
+     "passage": [
+      "Sehr geehrte Damen und Herren,",
+      "vom 3. bis 10. Mai habe ich mit meiner Familie in Ihrem Hotel gewohnt. Leider waren wir {21} unserem Aufenthalt nicht zufrieden. Schon bei der Ankunft gab es Probleme: Obwohl wir zwei Zimmer mit Balkon {22}, bekamen wir nur eines. Ihre Mitarbeiterin versprach uns, {23} am nächsten Tag darum zu kümmern. Das ist {24} bis zu unserer Abreise nicht geschehen.",
+      "Hinzu kam, dass die Klimaanlage nicht funktionierte, {25} wir kaum schlafen konnten. An der Rezeption sagte man uns, das Gerät {26} erst in der folgenden Woche repariert werden. {27} dieser Mängel halte ich den vollen Preis für nicht gerechtfertigt.",
+      "Ich bitte Sie daher, uns einen Teil des Geldes {28}. Fotos, {29} die Schäden deutlich zu sehen sind, habe ich dieser E-Mail beigefügt. Ich würde mich freuen, {30} Sie mir innerhalb von zwei Wochen antworten würden.",
+      "Mit freundlichen Grüßen\nMartin Seidel"
+     ],
+     "items": [
+      {
+       "number": 21,
+       "choices": {
+        "a": "von",
+        "b": "mit",
+        "c": "über"
+       },
+       "answer": "b",
+       "explain": "Zufrieden sein steht mit der Präposition mit."
+      },
+      {
+       "number": 22,
+       "choices": {
+        "a": "gebucht hatten",
+        "b": "hatten gebucht",
+        "c": "zu buchen"
+       },
+       "answer": "a",
+       "explain": "Im Nebensatz mit obwohl steht das konjugierte Verb am Ende."
+      },
+      {
+       "number": 23,
+       "choices": {
+        "a": "uns",
+        "b": "ihr",
+        "c": "sich"
+       },
+       "answer": "c",
+       "explain": "Die Mitarbeiterin will sich kümmern. Das Reflexivpronomen bezieht sich auf sie."
+      },
+      {
+       "number": 24,
+       "choices": {
+        "a": "jedoch",
+        "b": "sondern",
+        "c": "denn"
+       },
+       "answer": "a",
+       "explain": "Jedoch drückt den Gegensatz aus und kann mitten im Satz stehen."
+      },
+      {
+       "number": 25,
+       "choices": {
+        "a": "damit",
+        "b": "sodass",
+        "c": "obwohl"
+       },
+       "answer": "b",
+       "explain": "Sodass leitet die Folge ein. Die defekte Klimaanlage war die Ursache."
+      },
+      {
+       "number": 26,
+       "choices": {
+        "a": "können",
+        "b": "gekonnt",
+        "c": "könne"
+       },
+       "answer": "c",
+       "explain": "In der indirekten Rede steht der Konjunktiv I: das Gerät könne repariert werden."
+      },
+      {
+       "number": 27,
+       "choices": {
+        "a": "Trotz",
+        "b": "Wegen",
+        "c": "Während"
+       },
+       "answer": "b",
+       "explain": "Die Mängel sind der Grund. Wegen steht mit dem Genitiv."
+      },
+      {
+       "number": 28,
+       "choices": {
+        "a": "zurückzuzahlen",
+        "b": "zurückzahlen",
+        "c": "zurückgezahlt"
+       },
+       "answer": "a",
+       "explain": "Auf bitten folgt hier ein Infinitiv mit zu."
+      },
+      {
+       "number": 29,
+       "choices": {
+        "a": "auf die",
+        "b": "die",
+        "c": "auf denen"
+       },
+       "answer": "c",
+       "explain": "Auf den Fotos sieht man die Schäden. Das Relativpronomen steht im Dativ Plural."
+      },
+      {
+       "number": 30,
+       "choices": {
+        "a": "wenn",
+        "b": "als",
+        "c": "ob"
+       },
+       "answer": "a",
+       "explain": "Mit wenn und dem Konjunktiv II formuliert man eine höfliche Bitte."
+      }
+     ]
     },
     {
      "id": "sprache-2",
@@ -761,31 +1435,368 @@
    "sections": [
     {
      "id": "lesen-1",
-     "placeholder": true,
-     "sheet": "3",
-     "tag": "reported",
-     "items": []
+     "tag": "original",
+     "passage": [
+      "1 · In der Kleinstadt Rotheim kostet eine Busfahrt seit einem Jahr nichts mehr. Die Stadt wollte damit erreichen, dass weniger Menschen mit dem Auto in die Altstadt fahren. Die Busse sind tatsächlich voller geworden, doch auf den Straßen hat sich wenig verändert. Umgestiegen sind nämlich vor allem Leute, die vorher zu Fuß gegangen oder mit dem Rad gefahren sind. Der Gemeinderat will das Modell nun überprüfen.",
+      "2 · Einmal in der Woche kommen zwanzig Rentnerinnen und Rentner in die Realschule. Sie erzählen nicht von früher, sondern lassen sich etwas beibringen: Jugendliche zeigen ihnen, wie man Fahrkarten mit dem Handy kauft, Fotos verschickt oder betrügerische Nachrichten erkennt. Für die Schüler ist das Projekt Teil des Unterrichts. Viele sagen, sie hätten dabei vor allem gelernt, geduldiger zu sein.",
+      "3 · Wer für die Firma Holm Büros reinigt, arbeitet seit Januar tagsüber statt nachts. Viele Kunden waren zunächst dagegen, weil sie Lärm und Störungen fürchteten. Inzwischen hat sich die Stimmung geändert. Man kenne sich nun, heißt es, und die Räume würden sorgfältiger behandelt. Die Reinigungskräfte wiederum können abends bei ihren Familien sein. Die Zahl der Kündigungen ist um die Hälfte gesunken.",
+      "4 · Der Kurort Hohenfels lebte jahrzehntelang von seinen Skipisten. Weil immer öfter Schnee fehlt, hat die Gemeinde beide Lifte abgebaut. Stattdessen gibt es nun Wanderwege mit beheizten Hütten und einen Platz, von dem aus man nachts die Sterne beobachten kann. Im ersten Winter kamen zwar weniger Tagesgäste, dafür blieben die Urlauber im Durchschnitt zwei Nächte länger. Die Hotels sind zufrieden.",
+      "5 · Viele Kinder trauen sich nicht, vor der Klasse vorzulesen. Im Tierheim haben sie ein Publikum, das nicht lacht und niemanden verbessert: Sie lesen den Katzen vor. Die Kinder werden mit der Zeit sicherer, und auch die Katzen haben etwas davon. Scheue Tiere gewöhnen sich an menschliche Stimmen und finden schneller ein neues Zuhause. Die Termine sind für Monate ausgebucht."
+     ],
+     "choices": {
+      "a": "Vorlesen hilft Kindern und Tieren",
+      "b": "Rentner unterrichten als Aushilfslehrer an Schulen",
+      "c": "Putzen bei Tageslicht bringt allen Vorteile",
+      "d": "Gemeinde investiert in künstlichen Schnee",
+      "e": "Kostenlose Busse verringern den Autoverkehr kaum",
+      "f": "Reinigungsfirma ersetzt Personal durch Maschinen",
+      "g": "Jugendliche bringen Älteren den Umgang mit Technik bei",
+      "h": "Stadt streicht eine Buslinie wegen fehlender Fahrgäste",
+      "i": "Kinder dürfen Haustiere mit in die Schule bringen",
+      "j": "Ein Wintersportort setzt erfolgreich auf Ruhe"
+     },
+     "items": [
+      {
+       "number": 1,
+       "prompt": "Text 1",
+       "answer": "e",
+       "explain": "Die Busse sind voller, aber auf den Straßen fahren fast so viele Autos wie vorher."
+      },
+      {
+       "number": 2,
+       "prompt": "Text 2",
+       "answer": "g",
+       "explain": "Die Jugendlichen zeigen den Rentnern, was man mit dem Handy machen kann."
+      },
+      {
+       "number": 3,
+       "prompt": "Text 3",
+       "answer": "c",
+       "explain": "Die Kunden, die Reinigungskräfte und die Firma sind mit der neuen Arbeitszeit zufrieden."
+      },
+      {
+       "number": 4,
+       "prompt": "Text 4",
+       "answer": "j",
+       "explain": "Statt Skipisten bietet der Ort Wanderwege und Sterne. Die Gäste bleiben länger."
+      },
+      {
+       "number": 5,
+       "prompt": "Text 5",
+       "answer": "a",
+       "explain": "Die Kinder werden sicherer, und die Katzen gewöhnen sich an Menschen."
+      }
+     ]
     },
     {
      "id": "lesen-2",
-     "placeholder": true,
-     "sheet": "3",
-     "tag": "reported",
-     "items": []
+     "tag": "original",
+     "passage": [
+      "Freitags bleibt die Werkstatt zu",
+      "Wer freitags in der Tischlerei Reuter anruft, hört nur eine freundliche Ansage. Seit anderthalb Jahren arbeiten die vierzehn Beschäftigten von Montag bis Donnerstag. Auf die Idee kam der Chef, Tobias Reuter, nicht durch Bücher über moderne Unternehmensführung. Zwei seiner besten Leute hatten innerhalb eines Monats gekündigt, weil ihnen neben der Arbeit zu wenig Zeit blieb. Mehr Lohn, so stellte sich in den Gesprächen heraus, hätte sie nicht gehalten.",
+      "Reuter stellte seinem Team zwei Möglichkeiten vor: entweder 36 Stunden bei vollem Lohn, verteilt auf vier Tage, oder alles bleibt, wie es war. Er war überrascht, dass nicht alle sofort zustimmten. Vor allem Eltern kleiner Kinder machten sich Sorgen, weil ein Arbeitstag nun neun Stunden dauern sollte. Für sie fand man eine Ausnahme: Sie dürfen später anfangen und die fehlende Zeit zu Hause mit Planungsarbeiten nachholen.",
+      "Damit die Rechnung aufging, musste sich einiges ändern. Früher fuhr jedes Team mehrmals am Tag ins Lager, weil Schrauben oder Werkzeug fehlten. Heute wird das Material am Vorabend gepackt. Besprechungen finden im Stehen statt und dauern höchstens zehn Minuten. Reuter hatte damit gerechnet, im ersten Jahr etwa ein Zehntel seines Umsatzes zu verlieren. Tatsächlich blieb dieser fast gleich, und die Zahl der Krankheitstage ging deutlich zurück.",
+      "Nicht alle Kunden waren begeistert. Einige Architekturbüros beschwerten sich, dass sie am Freitag niemanden erreichten. Verloren hat der Betrieb trotzdem nur einen Auftraggeber. Bei dringenden Schäden, etwa einer eingeschlagenen Tür, hilft freitags ein Tischler aus dem Nachbarort aus. Im Gegenzug übernimmt Reuter dessen Notfälle, wenn dieser im Urlaub ist.",
+      "Anderen Betrieben rät Reuter, das Modell nicht einfach zu kopieren. In einer Bäckerei oder einem Pflegeheim gälten andere Regeln. Wichtig sei, die Beschäftigten von Anfang an mitreden zu lassen und eine Probezeit zu vereinbaren. Er selbst hat den freien Tag übrigens lange nicht genutzt, sondern freitags die Buchhaltung erledigt. Erst als ihn seine Mitarbeiter darauf ansprachen, ließ er den Computer aus. Nun geht er angeln."
+     ],
+     "items": [
+      {
+       "number": 6,
+       "prompt": "Warum führte Tobias Reuter die neue Arbeitszeit ein?",
+       "choices": {
+        "a": "Er hatte in einem Buch davon gelesen.",
+        "b": "Er wollte Lohnkosten senken.",
+        "c": "Er hatte wichtige Mitarbeiter verloren."
+       },
+       "answer": "c",
+       "explain": "Zwei seiner besten Leute hatten gekündigt, weil ihnen Zeit fehlte."
+      },
+      {
+       "number": 7,
+       "prompt": "Wie reagierte das Team auf den Vorschlag?",
+       "choices": {
+        "a": "Einige hatten Bedenken wegen der längeren Arbeitstage.",
+        "b": "Alle waren sofort einverstanden.",
+        "c": "Die meisten wollten lieber mehr Geld."
+       },
+       "answer": "a",
+       "explain": "Eltern kleiner Kinder machten sich Sorgen, weil ein Arbeitstag neun Stunden dauern sollte."
+      },
+      {
+       "number": 8,
+       "prompt": "Wie hat sich die Umstellung wirtschaftlich ausgewirkt?",
+       "choices": {
+        "a": "Der Umsatz sank um etwa zehn Prozent.",
+        "b": "Der Betrieb nimmt ungefähr so viel ein wie vorher.",
+        "c": "Die Kosten für Material sind gestiegen."
+       },
+       "answer": "b",
+       "explain": "Mit einem Verlust hatte Reuter nur gerechnet. Der Umsatz blieb fast gleich."
+      },
+      {
+       "number": 9,
+       "prompt": "Was passiert, wenn freitags eine dringende Reparatur nötig ist?",
+       "choices": {
+        "a": "Ein Tischler aus einem anderen Ort springt ein.",
+        "b": "Einer von Reuters Mitarbeitern hat Bereitschaftsdienst.",
+        "c": "Die Kunden müssen bis Montag warten."
+       },
+       "answer": "a",
+       "explain": "Ein Tischler aus dem Nachbarort übernimmt freitags dringende Schäden."
+      },
+      {
+       "number": 10,
+       "prompt": "Was empfiehlt Reuter anderen Betrieben?",
+       "choices": {
+        "a": "Sie sollen das Modell genau so übernehmen.",
+        "b": "Sie sollen die Buchhaltung am Freitag erledigen.",
+        "c": "Sie sollen die Angestellten an der Entscheidung beteiligen."
+       },
+       "answer": "c",
+       "explain": "Die Beschäftigten sollen von Anfang an mitreden."
+      }
+     ]
     },
     {
      "id": "lesen-3",
-     "placeholder": true,
-     "sheet": "3",
-     "tag": "reported",
-     "items": []
+     "tag": "original",
+     "ads": [
+      {
+       "code": "a",
+       "title": "Ferien im Tauschhaus",
+       "text": "Sie wohnen in unserem Haus am See, wir in Ihrer Stadtwohnung. Familie mit zwei Kindern sucht für die Sommerferien Tauschpartner. Drei Wochen, keine Miete."
+      },
+      {
+       "code": "b",
+       "title": "Blutspende im Rathaus",
+       "text": "Am Mittwoch von 15 bis 20 Uhr. Gesunde Erwachsene ab 18 Jahren können ohne Termin kommen. Bitte bringen Sie einen Ausweis mit. Anschließend gibt es einen Imbiss."
+      },
+      {
+       "code": "c",
+       "title": "Taxi von Frau zu Frau",
+       "text": "Frauen fahren Frauen: Ab 20 Uhr bringen unsere Fahrerinnen Sie zum halben Preis nach Hause. Nur im Stadtgebiet, Bestellung per Telefon oder App."
+      },
+      {
+       "code": "d",
+       "title": "Aushilfe im Buchladen",
+       "text": "Für die Wochen vor Weihnachten suchen wir freundliche Menschen, die Bücher einpacken und an der Kasse helfen. Zehn bis fünfzehn Stunden pro Woche, gern Studierende."
+      },
+      {
+       "code": "e",
+       "title": "Sprechen vor Publikum",
+       "text": "In diesem Tageskurs lernen Sie, Ihre Nervosität zu beherrschen und einen Vortrag klar aufzubauen. Jede Übung wird gefilmt und gemeinsam besprochen. Höchstens acht Teilnehmende."
+      },
+      {
+       "code": "f",
+       "title": "Stadtführung für die Nase",
+       "text": "Kaffeerösterei, Gewürzspeicher, Fischmarkt: Auf diesem Rundgang lernen Sie den Hafen über seine Gerüche kennen. Auch für blinde und sehbehinderte Gäste geeignet. Sonntags um 11 Uhr."
+      },
+      {
+       "code": "g",
+       "title": "Kinderbetreuung im Notfall",
+       "text": "Ihr Babysitter ist krank und Sie müssen zur Arbeit? Unsere ausgebildeten Betreuerinnen kommen innerhalb von zwei Stunden zu Ihnen nach Hause. Werktags von 6 bis 20 Uhr."
+      },
+      {
+       "code": "h",
+       "title": "Polnisch für die Reise",
+       "text": "An vier Samstagen lernen Sie die wichtigsten Sätze für Restaurant, Hotel und Bahnhof. Kein Grammatikunterricht, keine Prüfung. Das Buch ist im Preis enthalten."
+      },
+      {
+       "code": "i",
+       "title": "Alte Handys, neues Leben",
+       "text": "Geben Sie Ihr ausgedientes Mobiltelefon bei uns ab. Wir löschen alle Daten und gewinnen die Rohstoffe zurück. Für jedes Gerät spenden wir zwei Euro an den Naturschutz."
+      },
+      {
+       "code": "j",
+       "title": "Rückentraining in der Firma",
+       "text": "Wir kommen in Ihren Betrieb und zeigen Ihrem Team in der Mittagspause einfache Übungen gegen Rückenschmerzen. Ab sechs Personen. Einzeltermine bieten wir nicht an."
+      },
+      {
+       "code": "k",
+       "title": "Niemand isst allein",
+       "text": "Jeden Donnerstag um 12.30 Uhr kochen Ehrenamtliche im Gemeindehaus ein Mittagessen für alle, die Gesellschaft suchen. Jeder zahlt, so viel er kann."
+      },
+      {
+       "code": "l",
+       "title": "Pflanzen zum Mieten",
+       "text": "Wir stellen Pflanzen in Ihre Büroräume, gießen sie regelmäßig und ersetzen kranke Exemplare kostenlos. Der Vertrag ist monatlich kündbar. Kein Angebot für Privathaushalte."
+      }
+     ],
+     "items": [
+      {
+       "number": 11,
+       "prompt": "Sie müssen nächsten Monat im Beruf etwas präsentieren und sind sehr aufgeregt.",
+       "answer": "e",
+       "explain": "Im Kurs lernt man, die Nervosität vor einem Vortrag zu beherrschen."
+      },
+      {
+       "number": 12,
+       "prompt": "Ihre Schwester kommt oft erst nachts von der Arbeit und geht im Dunkeln ungern allein nach Hause.",
+       "answer": "c",
+       "explain": "Ab 20 Uhr fahren Fahrerinnen Frauen nach Hause."
+      },
+      {
+       "number": 13,
+       "prompt": "Sie sind Studentin und möchten vor den Feiertagen etwas Geld verdienen.",
+       "answer": "d",
+       "explain": "Der Buchladen sucht für die Zeit vor Weihnachten Aushilfen."
+      },
+      {
+       "number": 14,
+       "prompt": "Sie haben Rückenschmerzen und suchen Einzelunterricht bei einem Trainer.",
+       "answer": "x",
+       "explain": "Das Rückentraining gibt es nur für Gruppen ab sechs Personen."
+      },
+      {
+       "number": 15,
+       "prompt": "Ein älterer Nachbar lebt allein und hätte beim Mittagessen gern Gesellschaft.",
+       "answer": "k",
+       "explain": "Donnerstags kann man im Gemeindehaus mit anderen zu Mittag essen."
+      },
+      {
+       "number": 16,
+       "prompt": "Ihre Tagesmutter hat heute abgesagt, und Sie haben einen wichtigen Termin im Büro.",
+       "answer": "g",
+       "explain": "Eine Betreuerin kommt innerhalb von zwei Stunden ins Haus."
+      },
+      {
+       "number": 17,
+       "prompt": "In Ihrer Schublade liegt ein altes Smartphone, das Sie umweltfreundlich loswerden möchten.",
+       "answer": "i",
+       "explain": "Die Sammelstelle gewinnt aus alten Handys Rohstoffe zurück."
+      },
+      {
+       "number": 18,
+       "prompt": "Sie möchten mit Ihrer Familie am Wasser Urlaub machen, ohne für die Unterkunft zu bezahlen.",
+       "answer": "a",
+       "explain": "Das Haus am See wird ohne Miete gegen eine Stadtwohnung getauscht."
+      },
+      {
+       "number": 19,
+       "prompt": "Sie fahren bald nach Krakau und möchten sich dort ein wenig verständigen können.",
+       "answer": "h",
+       "explain": "Der Kurs behandelt die wichtigsten polnischen Sätze für die Reise."
+      },
+      {
+       "number": 20,
+       "prompt": "Eine blinde Bekannte besucht Sie am Wochenende. Sie möchten mit ihr etwas in der Stadt unternehmen.",
+       "answer": "f",
+       "explain": "Der Rundgang am Sonntag ist auch für blinde Gäste geeignet."
+      }
+     ]
     },
     {
      "id": "sprache-1",
-     "placeholder": true,
-     "sheet": "3",
-     "tag": "reported",
-     "items": []
+     "tag": "original",
+     "passage": [
+      "Liebe Kolleginnen und Kollegen,",
+      "wie viele von Ihnen bereits {21}, zieht unsere Abteilung im März in das neue Gebäude um. Der Umzug beginnt am 4. März und wird voraussichtlich drei Tage {22}. Während {23} Zeit sind wir nur per E-Mail erreichbar.",
+      "Bitte packen Sie Ihre persönlichen Sachen selbst ein. {24} die Möbel und Computer kümmert sich eine Firma. Beschriften Sie jeden Karton mit Ihrem Namen, {25} nichts verloren geht. Unterlagen, die nicht mehr {26} werden, gehören in die grauen Behälter. Wer an diesen Tagen {27} Homeoffice arbeiten möchte, spricht das bitte mit der Teamleitung {28}.",
+      "Im neuen Haus stehen uns deutlich {29} Besprechungsräume zur Verfügung als bisher. Am 8. März möchten wir mit Ihnen auf den Neuanfang anstoßen. Ich freue mich schon {30}, Ihnen alles zu zeigen.",
+      "Viele Grüße\nAndrea Wolters"
+     ],
+     "items": [
+      {
+       "number": 21,
+       "choices": {
+        "a": "weiß",
+        "b": "gewusst",
+        "c": "wissen"
+       },
+       "answer": "c",
+       "explain": "Das Subjekt viele ist Plural. Das Verb lautet deshalb wissen."
+      },
+      {
+       "number": 22,
+       "choices": {
+        "a": "dauern",
+        "b": "gedauert",
+        "c": "zu dauern"
+       },
+       "answer": "a",
+       "explain": "Das Futur wird mit werden und dem Infinitiv gebildet."
+      },
+      {
+       "number": 23,
+       "choices": {
+        "a": "diese",
+        "b": "dieser",
+        "c": "diesem"
+       },
+       "answer": "b",
+       "explain": "Während steht mit dem Genitiv, Zeit ist feminin."
+      },
+      {
+       "number": 24,
+       "choices": {
+        "a": "Für",
+        "b": "Über",
+        "c": "Um"
+       },
+       "answer": "c",
+       "explain": "Die Verbindung lautet sich um etwas kümmern."
+      },
+      {
+       "number": 25,
+       "choices": {
+        "a": "damit",
+        "b": "weil",
+        "c": "um"
+       },
+       "answer": "a",
+       "explain": "Damit nennt den Zweck. Um bräuchte einen Infinitiv mit zu."
+      },
+      {
+       "number": 26,
+       "choices": {
+        "a": "brauchen",
+        "b": "gebraucht",
+        "c": "zu brauchen"
+       },
+       "answer": "b",
+       "explain": "Das Passiv wird mit werden und dem Partizip II gebildet."
+      },
+      {
+       "number": 27,
+       "choices": {
+        "a": "im",
+        "b": "am",
+        "c": "zum"
+       },
+       "answer": "a",
+       "explain": "Die übliche Verbindung lautet im Homeoffice arbeiten."
+      },
+      {
+       "number": 28,
+       "choices": {
+        "a": "an",
+        "b": "aus",
+        "c": "ab"
+       },
+       "answer": "c",
+       "explain": "Etwas mit jemandem absprechen bedeutet, sich darüber zu einigen."
+      },
+      {
+       "number": 29,
+       "choices": {
+        "a": "viel",
+        "b": "mehr",
+        "c": "viele"
+       },
+       "answer": "b",
+       "explain": "Vor als steht hier der Komparativ von viel."
+      },
+      {
+       "number": 30,
+       "choices": {
+        "a": "darüber",
+        "b": "daran",
+        "c": "darauf"
+       },
+       "answer": "c",
+       "explain": "Auf etwas, das noch kommt, freut man sich. Deshalb steht hier darauf."
+      }
+     ]
     },
     {
      "id": "sprache-2",

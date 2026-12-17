@@ -62,7 +62,7 @@ npm start
 
 Open http://127.0.0.1:4180. On Windows you can also double-click `Start-Grammatik.cmd`.
 
-Select **B2 → Prüfung** on the local server to open the imported exercise archive. Select **B2 → Grammatik** to download the two tables of contents. The local scans, publisher audio and reviewed transcriptions live under `../private/telc-b2/`. The static build contains the original B2 course, listening recordings, the complete practice set, and Sprachbausteine 2 and Schreiben of 32 model tests. On the local server the other seven parts of those tests show a sheet from the archive; elsewhere they say that the sheet is only available locally. Select **B2 → Hören** for guided practice, the Hörcheck and links to the official listening material.
+Select **B2 → Prüfung** on the local server to open the imported exercise archive. Select **B2 → Grammatik** to download the two tables of contents. The local scans, publisher audio and reviewed transcriptions live under `../private/telc-b2/`. The static build contains the original B2 course, listening recordings, the complete practice set, and Sprachbausteine 2 and Schreiben of 32 model tests. Model tests 3, 4 and 5 also have original tasks for Lesen and Sprachbausteine 1. On the local server the remaining parts of those tests show a sheet from the archive; elsewhere they say that the sheet is only available locally. Select **B2 → Hören** for guided practice, the Hörcheck and links to the official listening material.
 
 To regenerate the original B2 audio, install `piper-tts` and `numpy` in Python and put FFmpeg on your path. Run `python -m piper.download_voices --download-dir ../.models/piper de_DE-kerstin-low de_DE-thorsten-medium` and `python scripts/prepare-listening-b2.py` from this directory.
 
