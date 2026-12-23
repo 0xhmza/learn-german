@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { setLang } from '../src/js/i18n/index.js';
 import { parse } from '../src/js/router.js';
-import { cleanWord, cleanText, addWord, removeWord, wordList, library, libraryDeck, metaOf, setLearned, setBuried, MAX_WORDS } from '../src/js/engine/words.js';
+import { cleanWord, cleanText, addWord, addOwnWord, removeWord, wordList, library, libraryDeck, metaOf, setLearned, setBuried, MAX_WORDS } from '../src/js/engine/words.js';
 import { buildTranslator } from '../src/js/engine/translate.js';
 import { verbMeanings } from '../src/js/engine/verb-gym.js';
 import * as F from '../src/js/engine/flashcards.js';
@@ -113,6 +113,30 @@ test('learned entries stay until they are buried, and can be dug up again', () =
   assert.deepEqual(texts('learned'), ['Umzug']);
   removeWord(state, 'Umzug');
   assert.deepEqual(state.wordMeta, {});
+});
+
+test('entries typed by hand keep their own translation', () => {
+  const ctx = context();
+  const state = freshState(ctx, day);
+  assert.deepEqual(addOwnWord(state, ' Feierabend! ', '  end of\n work ', day), { word: 'Feierabend', existed: false });
+  assert.equal(addOwnWord(state, 'Feierabend', '   ', day), null, 'a translation is required');
+  assert.equal(addOwnWord(state, 'نص عربي', 'text', day), null, 'the entry is German');
+  setBuried(state, 'Feierabend', true);
+  assert.deepEqual(addOwnWord(state, 'Feierabend', 'نهاية الدوام', '2026-11-20'), { word: 'Feierabend', existed: true });
+  assert.deepEqual(state.words, { Feierabend: day }, 'the first day stays');
+  assert.deepEqual(metaOf(state, 'Feierabend'), { translation: 'نهاية الدوام' });
+  const restored = importBackup(JSON.parse(JSON.stringify(exportBackup(state, ctx))), ctx, day);
+  assert.deepEqual(restored.wordMeta, state.wordMeta);
+  addOwnWord(state, 'Feierabend', '<b>after work</b>', day);
+  const [card] = libraryDeck(state, () => null, { de: 'x', ar: 'x' }).cards;
+  assert.equal(card.ar, '<b>after work</b>');
+  assert.equal(card.own, true);
+  for (const lang of ['de', 'ar']) {
+    setLang(lang);
+    const html = vocab.render(fakeApp(ctx, state));
+    assert.match(html, /<form class="lib-form"/);
+    assert.match(html, /<p class="lib-ar own" dir="auto">&lt;b&gt;after work&lt;\/b&gt;<\/p>/);
+  }
 });
 
 test('translations cover whole sentences, several sentences and pieces of one', () => {

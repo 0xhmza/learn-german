@@ -336,3 +336,29 @@ button.exam-filled:hover { outline: 1px solid currentColor; }
 .exam-origin ul { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
 .exam-origin small { color: var(--muted); }
 .exam-origin details ul { margin-block-start: 6px; font-size: .88rem; color: var(--muted); }
+
+/* The exam page's two views, and the exercises of one exam part. */
+.exam-view-switch { display: flex; gap: 4px; inline-size: fit-content; max-inline-size: 100%; margin-block-end: 18px; padding: 4px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.exam-view-switch a { padding: 8px 18px; border-radius: 10px; color: var(--ink-2); font-weight: 700; text-align: center; text-decoration: none; }
+.exam-view-switch a[aria-current] { background: var(--brand-soft); color: var(--brand-ink); }
+.exam-part-tabs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 10.5rem), 1fr)); gap: 8px; margin-block-end: 22px; }
+.exam-part-tabs a { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); font-weight: 700; font-size: .88rem; text-decoration: none; }
+.exam-part-tabs small { color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+.exam-part-tabs a:is(:hover, :focus-visible) { border-color: var(--brand); }
+.exam-part-tabs a[aria-current] { background: var(--brand-soft); border-color: var(--brand); color: var(--brand-ink); }
+.exercise-progress { display: grid; gap: 4px; margin-block-end: 14px; color: var(--muted); font-size: .85rem; }
+.exercise-progress progress { block-size: 5px; }
+.exercise-group { margin-block: 22px 10px; font-size: 1.05rem; }
+.exercise-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: 12px; }
+.exercise-list li { display: flex; min-inline-size: 0; }
+.exercise-card { display: flex; flex-direction: column; gap: 6px; inline-size: 100%; min-inline-size: 0; color: var(--ink); text-decoration: none; }
+.exercise-card:is(:hover, :focus-visible) { border-color: var(--brand); background: var(--brand-soft); text-decoration: none; }
+.exercise-card.done { border-color: var(--good-line); }
+.exercise-number { color: var(--muted); font-size: .78rem; font-weight: 700; }
+.exercise-preview { font-weight: 700; line-height: 1.45; overflow-wrap: anywhere; text-align: start; }
+.exercise-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; color: var(--muted); }
+.exercise-status { margin-block-start: auto; }
+#content[data-listing-view="list"] .exercise-list { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+#content[data-listing-view="list"] .exercise-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding-block: 10px; align-items: center; }
+#content[data-listing-view="list"] .exercise-card > :not(.exercise-status) { grid-column: 1; }
+#content[data-listing-view="list"] .exercise-status { grid-area: 1 / 2 / 4 / 3; margin: 0; }

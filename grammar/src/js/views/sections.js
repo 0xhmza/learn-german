@@ -10,14 +10,32 @@ import { resumeCard, levelSoonCard } from '../components/widgets.js';
 import { stopFor } from '../components/stops.js';
 import { icons } from '../components/icons.js';
 import { esc, prose, link, button, crumbs, formatDay, plainText } from '../components/html.js';
-import { FILTERS, library, removeWord, setBuried, setLearned } from '../engine/words.js';
+import { FILTERS, MAX_TEXT_LENGTH, addOwnWord, cleanText, cleanTranslation, library, removeWord, setBuried, setLearned } from '../engine/words.js';
 import * as writingCourse from './writing-course.js';
 
 // Wörter und Sätze: everything the learner saved, newest first, with its
 // translation. Learned entries stay until the learner buries them.
 let libraryFilter = 'all';
+// The form for adding an entry by hand. What is typed stays when the page is
+// drawn again, for example when the translations arrive.
+const draft = { open: false, de: '', translation: '' };
 
-function translation(app, text) {
+function addForm() {
+  const field = (name, label, attributes) => `<label for="own-${name}">${label}
+    <input type="text" id="own-${name}" data-own="${name}" value="${esc(draft[name])}" maxlength="${MAX_TEXT_LENGTH}" autocomplete="off" aria-describedby="own-status" ${attributes}></label>`;
+  return `<details class="lib-add" ${draft.open ? 'open' : ''}>
+    <summary data-action="word-form">${t('ownAdd')}</summary>
+    <form class="lib-form" novalidate>
+      ${field('de', t('ownGerman'), 'lang="de" dir="ltr"')}
+      ${field('translation', t('ownTranslation'), 'dir="auto"')}
+      <button type="submit" class="btn primary" data-action="word-add">${t('ownSave')}</button>
+      <p class="lib-form-status" id="own-status" role="status"></p>
+    </form>
+  </details>`;
+}
+
+function translation(app, text, own) {
+  if (own) return `<p class="lib-ar own" dir="auto">${esc(own)}</p>`;
   if (!app.translator) return `<p class="lib-ar pending">${t(app.translationsFailed ? 'libLoadFailed' : 'libLoading')}</p>`;
   const found = app.translator.translate(text);
   if (!found) return `<p class="lib-ar pending">${t('libNoTranslation')}</p>`;
@@ -29,11 +47,11 @@ function translation(app, text) {
   return words + context;
 }
 
-function libraryItem(app, { text, day, learned, buried, word }) {
+function libraryItem(app, { text, day, learned, buried, translation: own, word }) {
   const lang = getLang();
   const action = (name, label, icon = '') => `<button type="button" class="btn quiet lib-action" data-action="${name}" data-word="${esc(text)}" aria-label="${esc(`${label}: ${text}`)}">${icon}${label}</button>`;
   return `<li class="lib-item ${learned ? 'learned' : ''} ${word ? '' : 'sentence'}">
-    <div class="lib-text"><p class="my-word" lang="de" dir="ltr">${esc(text)}</p>${translation(app, text)}</div>
+    <div class="lib-text"><p class="my-word" lang="de" dir="ltr">${esc(text)}</p>${translation(app, text, own)}</div>
     <p class="lib-meta">${learned ? `<span class="lib-badge">${icons.check}${t('libLearnedOn', esc(formatDay(learned, 'short')))}</span>` : ''}<small lang="${lang}" dir="auto">${esc(formatDay(day, 'short'))}</small></p>
     <div class="lib-actions">
       ${buried ? action('word-unbury', t('libUnbury')) : learned ? `${action('word-bury', t('libBury'))}${action('word-unlearn', t('libUnlearn'))}` : action('word-learned', t('libLearned'), icons.check)}
@@ -50,6 +68,7 @@ function myLibrary(app) {
       <div class="section-row"><h2 id="my-words-title" tabindex="-1">${t('myWords')} <span class="count-chip">${num(counts.all)}</span></h2>
         ${saved ? button('words-copy', t('wordsCopy'), 'quiet') : ''}</div>
       <p class="muted my-words-how">${t('myWordsHow')}</p>
+      ${addForm()}
       ${counts.all ? `<p class="actions lib-start">${link('vokabeln/karten', `${icons.cards}<span>${practice ? t('libPractise', num(practice)) : t('libCards')}</span>`, 'primary')}</p>` : ''}
       ${saved ? `<div class="fc-kinds" role="group" aria-label="${esc(t('libFilter'))}">${FILTERS.map(filter =>
         `<button type="button" class="fc-kind" data-action="lib-filter" data-filter="${filter}" aria-pressed="${filter === libraryFilter}">${t('libFilters')[filter]} <bdi>${num(counts[filter])}</bdi></button>`).join('')}</div>` : ''}
@@ -88,7 +107,37 @@ export const vocab = {
     <p class="actions">${link('karten', t('fcTitle'), 'secondary')}${levelHasContent(currentLevel(app.state)) ? link('cards', t(decks.length ? 'cardsTitle' : 'vocabBridge'), 'secondary') : ''}</p>`;
   },
   mount(app) { app.loadTranslations?.(); },
+  onInput(app, event) {
+    const name = event.target.dataset?.own;
+    if (name) draft[name] = event.target.value;
+  },
   actions: {
+    // The click that opens or closes the form is handled here, so that a
+    // redraw keeps it that way.
+    'word-form'(app, target) {
+      const details = target.closest('details');
+      draft.open = details.open = !details.open;
+    },
+    'word-add'(app) {
+      const german = document.querySelector('#own-de');
+      const meaning = document.querySelector('#own-translation');
+      const missing = !cleanText(german.value) ? german : !cleanTranslation(meaning.value) ? meaning : null;
+      if (missing) {
+        document.querySelector('#own-status').textContent = t(missing === german ? 'ownNeedGerman' : 'ownNeedTranslation');
+        german.removeAttribute('aria-invalid');
+        meaning.removeAttribute('aria-invalid');
+        missing.setAttribute('aria-invalid', 'true');
+        missing.focus();
+        return;
+      }
+      const added = app.store.update(state => addOwnWord(state, german.value, meaning.value, app.day()));
+      Object.assign(draft, { open: true, de: '', translation: '' });
+      // Show the new entry even when another filter was chosen.
+      libraryFilter = 'all';
+      app.rerender();
+      document.querySelector('#own-de')?.focus({ preventScroll: true });
+      document.querySelector('#own-status').textContent = t(added.existed ? 'ownUpdated' : 'ownAdded', added.word);
+    },
     'lib-filter'(app, target) {
       libraryFilter = target.dataset.filter;
       app.rerender();
@@ -103,7 +152,7 @@ export const vocab = {
     },
     async 'words-copy'(app, target) {
       const text = library(app.state, libraryFilter).map(entry => {
-        const found = app.translator?.translate(entry.text);
+        const found = entry.translation ? { ar: entry.translation, exact: true } : app.translator?.translate(entry.text);
         return found?.exact ? `${entry.text}\t${found.ar}` : entry.text;
       }).join('\n');
       let message;

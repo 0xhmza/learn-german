@@ -155,6 +155,9 @@ export function examResult(section, responses) {
   };
 }
 
+export const hasWork = draft => Boolean(draft.checked || draft.previouslyChecked || draft.reviewed || draft.writing?.trim() || Object.keys(draft.responses || {}).length);
+export const isFinished = (section, draft) => Boolean(draft.checked || draft.previouslyChecked || draft.reviewed || lastReadingResult(section, draft));
+
 // Keep the last assessed response separate from a new practice draft.
 export function lastReadingResult(section, draft) {
   if (!isReading(section) || !draft) return null;

@@ -2,7 +2,7 @@ import { dictionaries, getLang, t, num } from '../i18n/index.js';
 import { button, crumbs, de, esc, link, meter, prose } from '../components/html.js';
 import { completionPercent, listingStatus, statusLabel } from '../components/listing.js';
 import { lessonTitle } from '../content.js';
-import { TAGS, draftOwner, examChoices, examMistakeId, examParts, examResult, hasInlineGaps, isListening, isMatching, isPlaceholder, isReading, isScorable, isWriting, lastReadingResult, modelTags, partOf, readyParts, savedDraft } from '../engine/model-exams.js';
+import { TAGS, draftOwner, examChoices, examMistakeId, examParts, examResult, hasInlineGaps, hasWork, isFinished, isListening, isMatching, isPlaceholder, isReading, isScorable, isWriting, lastReadingResult, modelTags, partOf, readyParts, savedDraft } from '../engine/model-exams.js';
 import { dropGap, wordChips, mountDragDrop, focusAfterPlacing } from '../components/dragdrop.js';
 import { icons } from '../components/icons.js';
 import { currentLevel, examLevel, levelHasContent, modelProgress, modelsFor } from '../engine/areas.js';
@@ -14,6 +14,7 @@ import { eachLanguage, rememberMistake } from '../engine/mistakes.js';
 import { examFeedback } from '../engine/exam-feedback.js';
 import { archiveExercise, archiveGroup, archiveOverview, scanWorkspace, sourcePages } from './exam-archive.js';
 import { examIndexButton, syncExamIndex, toggleExamIndex } from '../components/panels.js';
+import { exerciseBar, exerciseContext, examViewOf, partsOverview, rememberExamView, tagBadge, viewSwitch } from './exam-parts.js';
 
 const routeFor = (model, section) => `model-exams/${model.id}${section ? `/${section.id}` : ''}`;
 const partTitle = section => section.title?.[getLang()] ? esc(section.title[getLang()]) : t('examPartTitle')[partOf(section)];
@@ -26,11 +27,9 @@ const sectionTitle = (model, section) => {
 const modelTitle = model => model.title?.[getLang()] ?? t('examArchiveExercise', model.archive?.label);
 const modelNumber = model => t('examModel', num(model.number));
 const savedSection = (app, model, section) => savedDraft(app.state, model, section) || {};
-const hasWork = draft => draft.checked || draft.previouslyChecked || draft.reviewed || draft.writing?.trim() || Object.keys(draft.responses || {}).length;
 const partsDone = ({ done, total }) => t('examSectionsDone', num(done), num(total));
 const percentLabel = ({ done, total }) => `<bdi dir="ltr">${num(completionPercent(done, total))}%</bdi>`;
 const plain = value => num(value).replace(/[.,٬٫\s]/g, '');
-const tagBadge = tag => `<span class="exam-tag exam-tag-${tag}" title="${esc(t('examTagHelp')[tag])}">${esc(t('examTags')[tag])}</span>`;
 const tagBadges = model => modelTags(model).length ? `<span class="exam-tags">${modelTags(model).map(tagBadge).join('')}</span>` : '';
 
 // Where an exercise comes from: the strongest evidence first, then the
@@ -152,9 +151,10 @@ function list(app, route) {
   if (!info || !levelHasContent(level) || !exams.length) {
     return `<header class="page-head exam-intro"><h1>${t('examTrainerTitle')}</h1><p>${t('examTrainerIntro')}</p></header>${levelSoonCard()}`;
   }
+  if (examViewOf(app, route) === 'parts') return `${hero(info)}${viewSwitch('parts')}${partsOverview(app, route)}`;
   const shown = route?.tag ? exams.filter(({ model }) => modelTags(model).includes(route.tag)) : exams;
   const stop = stopFor(app, 'tests');
-  return `${hero(info)}${examChart(exams)}
+  return `${hero(info)}${viewSwitch('exams')}${examChart(exams)}
     <section aria-labelledby="exam-catalog-title">
       <div class="listing-heading"><h2 id="exam-catalog-title">${t('allModels', num(exams.length))}</h2><div data-listing-controls></div></div>
       ${tagFilter(exams, route?.tag)}
@@ -174,7 +174,7 @@ function menu(app, model, current, sample) {
     if (!own.length) return '';
     return `<section class="exam-menu-section">${own.length > 1 ? `<h2>${t(label)}</h2>` : ''}<ul>${own.map(({ sections }) => {
       const drafts = sections.map(section => savedSection(app, model, section));
-      const finished = drafts.every((draft, i) => draft.checked || draft.previouslyChecked || draft.reviewed || lastReadingResult(sections[i], draft));
+      const finished = drafts.every((draft, i) => isFinished(sections[i], draft));
       const status = finished ? 'done' : drafts.some(hasWork) ? 'started' : 'new';
       const note = sections.every(isPlaceholder) ? `<small>${t('examSoon')}</small>`
         : !current ? listingStatus(status) : status !== 'new' ? `<small>${t(status === 'done' ? 'examChecked' : 'examInProgress')}</small>` : '';
@@ -214,10 +214,18 @@ export function render(app, route) {
   const sampleRoute = route.section === 'audio-practice' || route.section === 'speaking-practice';
   const open = Boolean(section || sampleRoute);
   const name = esc(modelTitle(model));
+  const exercise = section && examViewOf(app) === 'parts' ? exerciseContext(app, model, section) : null;
   const heading = section ? sectionTitle(model, section) : sampleRoute ? t(route.section === 'audio-practice' ? 'listeningSample' : 'speakingSample') : name;
   const draft = !open && model.sections.find(part => isWriting(part) && savedSection(app, model, part).writing?.trim());
   const body = section ? section.speaking ? renderSpeaking(section) : section.writing ? renderWriting(app, model, section, sample) : renderPart(app, model, section)
     : sampleRoute && sample ? renderSample(route.section, sample, app.ctx.examAudio) : '';
+  if (exercise) {
+    return `${crumbs([['model-exams', t('examTrainerNav')], [exercise.route, exercise.partLabel], [null, exercise.label]])}
+      <section class="simple-banner practice-head"><h1>${exercise.partLabel} · ${exercise.label}</h1>
+        <p><a href="#${routeFor(model)}">${modelNumber(model)} · ${name}</a></p></section>
+      ${exerciseBar(exercise)}
+      <div class="exam-layout"><div class="exam-main">${body}</div></div>`;
+  }
   return `${crumbs([section?.writing ? ['schreiben', t('navWriting')] : ['model-exams', t('examTrainerNav')], [open ? routeFor(model) : null, name], ...(open ? [[null, heading]] : [])])}
     <section class="simple-banner practice-head"><h1>${heading}</h1>
       <p>${open ? `${modelNumber(model)} · ${name}` : `${modelNumber(model)} · ${partsReady(model)}`}</p>${open ? '' : tagBadges(model)}</section>
@@ -552,6 +560,7 @@ export const actions = {
 
 // Sprachbausteine part 2: drag words from the list into the gaps.
 export function mount(app, root, route) {
+  rememberExamView(app, route);
   syncExamIndex(root);
   const editor = root.querySelector('#exam-writing');
   if (editor) updateWritingMeter(editor);

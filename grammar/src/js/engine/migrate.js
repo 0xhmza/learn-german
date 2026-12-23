@@ -160,6 +160,9 @@ export function normalizeState(raw, ctx, day) {
     state.listeningSample = { correct: right, total: listeningCount };
   }
   if (LEVELS.includes(settings.level)) state.settings.level = settings.level;
+  // Exam page view per level: sorted by exams or by exercise type.
+  const views = Object.entries(plain(settings.examView) ? settings.examView : {}).filter(([level, view]) => LEVELS.includes(level) && ['exams', 'parts'].includes(view));
+  if (views.length) state.settings.examView = Object.fromEntries(views);
 
   for (const [id, value] of Object.entries(plain(raw.completed) ? raw.completed : {})) {
     if (ctx.lessons.has(id) && value) state.completed[id] = dayOr(value, day);

@@ -112,7 +112,7 @@ test('the exam list filters by origin and shows the tags in both languages', () 
     const state = freshState(ctx, day);
     state.settings.level = 'B2';
     const app = appFor(ctx, state);
-    const all = modelExams.render(app, parse('#model-exams', ctx));
+    const all = modelExams.render(app, parse('#model-exams/pruefungen', ctx));
     assert.equal((all.match(/href="#model-exams\/b2-telc-\d\d" class="panel exam-card"/g) ?? []).length, 32, lang);
     assert.match(all, /exam-tag-telc-official/);
     const route = parse('#model-exams/tag-training-book', ctx);

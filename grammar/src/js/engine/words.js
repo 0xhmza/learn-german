@@ -1,7 +1,8 @@
 // The learner's own library: German words, sentences and other pieces of
 // text picked anywhere on the platform, saved as the exact string with the
 // day they were added (state.words). What the learner does with an entry –
-// learned, buried, flashcard schedule – is kept in state.wordMeta.
+// learned, buried, flashcard schedule – is kept in state.wordMeta, and so is
+// the translation the learner typed when adding the entry by hand.
 export const MAX_WORDS = 3000;
 export const MAX_WORD_LENGTH = 60;
 export const MAX_TEXT_LENGTH = 600;
@@ -55,6 +56,22 @@ export function addWord(state, text, day) {
   return word;
 }
 
+// A translation typed by the learner: any language, one line.
+export const cleanTranslation = text => String(text ?? '').normalize('NFC').replace(/\s+/g, ' ').trim().slice(0, MAX_TEXT_LENGTH).trim();
+
+// Adds an entry typed by hand. Typing a saved text again replaces its
+// translation and brings it back if it was buried. Returns null unless both
+// the German text and the translation are usable.
+export function addOwnWord(state, text, translation, day) {
+  const word = cleanText(text);
+  const own = cleanTranslation(translation);
+  if (!word || !own) return null;
+  const existed = hasWord(state, word);
+  addWord(state, word, day);
+  setMeta(state, word, { translation: own, buried: false });
+  return { word, existed };
+}
+
 export function removeWord(state, word) {
   delete state.words[word];
   delete state.wordMeta[word];
@@ -87,8 +104,8 @@ export const FILTERS = ['all', 'words', 'sentences', 'learned', 'buried'];
 // Every entry with its status. Buried entries show only under "buried".
 export function library(state, filter = 'all') {
   return wordList(state).map(([text, day]) => {
-    const { learned = null, buried = false } = metaOf(state, text);
-    return { text, day, learned, buried, word: isWord(text) };
+    const { learned = null, buried = false, translation = null } = metaOf(state, text);
+    return { text, day, learned, buried, translation, word: isWord(text) };
   }).filter(entry => (filter === 'buried' ? entry.buried : !entry.buried &&
     (filter === 'all' || (filter === 'learned' ? entry.learned : filter === 'words' ? entry.word : !entry.word))));
 }
@@ -97,12 +114,12 @@ export function library(state, filter = 'all') {
 // entries never appear; learned ones only when asked for.
 export function libraryDeck(state, translate, title) {
   const cards = library(state).flatMap(entry => {
-    const found = translate(entry.text);
+    const found = entry.translation ? { ar: entry.translation, exact: true } : translate(entry.text);
     if (!found) return [];
     const context = found.exact ? null : found.context;
     return [{
       id: entry.text, deck: LIBRARY_DECK, kind: LIBRARY_DECK, store: 'words', de: entry.text, ar: found.ar, extra: '',
-      example: context?.de || '', exampleAr: context?.ar || '', learned: Boolean(entry.learned), sentence: !entry.word
+      example: context?.de || '', exampleAr: context?.ar || '', learned: Boolean(entry.learned), sentence: !entry.word, own: Boolean(entry.translation)
     }];
   });
   return { id: LIBRARY_DECK, kind: LIBRARY_DECK, emoji: '📒', tone: 'sky', title, cards };
@@ -129,6 +146,8 @@ export function normalizeWordMeta(raw, words, isDay) {
     const entry = {};
     if (isDay(value.learned)) entry.learned = value.learned;
     if (value.buried === true) entry.buried = true;
+    const translation = typeof value.translation === 'string' ? cleanTranslation(value.translation) : '';
+    if (translation) entry.translation = translation;
     const card = value.card;
     if (card && typeof card === 'object' && isDay(card.due)) {
       entry.card = { box: count(card.box, 5), due: card.due, reps: count(card.reps, 1e5), lapses: count(card.lapses, 1e5) };

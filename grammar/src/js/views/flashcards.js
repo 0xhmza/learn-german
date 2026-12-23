@@ -114,6 +114,10 @@ function modeAvailable(deck, mode) {
   return mode === 'flip' || (mode === 'quiz' && F.supportsQuiz(deck)) || (mode === 'type' && F.supportsTyping(deck));
 }
 
+// A translation typed by the learner can be in any language, so the browser
+// picks its direction; everything else in that place is Arabic.
+const meaningAttrs = card => (card.own ? 'dir="auto"' : 'lang="ar" dir="rtl"');
+
 function deckPage(app, deck) {
   const day = app.day();
   const stats = F.deckStats(app.state, deck, day);
@@ -124,7 +128,7 @@ function deckPage(app, deck) {
     const record = F.recordOf(app.state, c);
     const box = record?.box || 0;
     const front = deck.kind === 'grammar' ? prose(c[lang()] || c.de) : german(c.de, c.sentence);
-    const back = deck.kind === 'grammar' ? prose(c.answer[lang()] || c.answer.de) : `<span lang="ar" dir="rtl">${esc(c.ar)}</span>`;
+    const back = deck.kind === 'grammar' ? prose(c.answer[lang()] || c.answer.de) : `<span ${meaningAttrs(c)}>${esc(c.ar)}</span>`;
     return `<li class="fc-mini ${record && record.due <= day ? 'due' : ''}">
       <span class="fc-mini-front">${front}</span><span class="fc-mini-back">${back}</span>
       <span class="fc-boxes" role="img" aria-label="${esc(t('fcStrength', num(box)))}">${[1, 2, 3, 4, 5].map(n => `<i class="${n <= box ? 'on' : ''}"></i>`).join('')}</span>
@@ -218,7 +222,7 @@ function face(app, card, side) {
       : `<span class="fc-kind-label">${t('fcAnswer')}</span><p class="fc-answer">${prose(card.answer[lang()] || card.answer.de)}</p>`;
   }
   const germanSide = `<span class="fc-kind-label">${kindName(deck.kind)}</span><p class="fc-word${card.sentence ? ' long' : ''}">${german(card.de, card.sentence)}</p>${sayBtn(card.de)}`;
-  const arabicSide = `<span class="fc-kind-label">${t('fcMeaning')}</span><p class="fc-meaning${card.sentence ? ' long' : ''}" lang="ar" dir="rtl">${esc(card.ar)}</p>`;
+  const arabicSide = `<span class="fc-kind-label">${t('fcMeaning')}</span><p class="fc-meaning${card.sentence ? ' long' : ''}" ${meaningAttrs(card)}>${esc(card.ar)}</p>`;
   const details = `${card.extra && card.extra !== '—' ? `<p class="fc-extra">${deck.kind === 'vocab' && F.articleOf(card.de) ? `${t('fcPlural')} ` : ''}${german(card.extra)}</p>` : ''}
     ${card.example ? `<p class="fc-example" lang="de" dir="ltr">${esc(card.example)} ${sayBtn(card.example)}</p>` : ''}${card.exampleAr && card.exampleAr !== card.ar ? `<p class="fc-example" lang="ar" dir="rtl">${esc(card.exampleAr)}</p>` : ''}`;
   if (side === 'front') return dir === 'de' ? germanSide : arabicSide;
@@ -237,7 +241,7 @@ function quizBody(app, card) {
   return `<div class="fc-quiz" role="group" aria-label="${esc(t('fcChoose'))}">${session.options.map((option, i) => {
     const state = session.answered ? (option === card ? 'right' : option.id === session.answered ? 'wrong' : '') : '';
     return `<button type="button" class="fc-choice ${state}" data-action="fc-choose" data-card="${esc(option.id)}" ${session.answered ? 'disabled' : ''}
-      ${field === 'ar' ? 'lang="ar" dir="rtl"' : 'lang="de" dir="ltr"'}><kbd aria-hidden="true">${i + 1}</kbd><span>${field === 'ar' ? esc(option.ar) : german(option.de, option.sentence)}</span></button>`;
+      ${field === 'ar' ? meaningAttrs(option) : 'lang="de" dir="ltr"'}><kbd aria-hidden="true">${i + 1}</kbd><span>${field === 'ar' ? esc(option.ar) : german(option.de, option.sentence)}</span></button>`;
   }).join('')}</div>`;
 }
 
