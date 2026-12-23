@@ -1,5 +1,5 @@
-// The games section, the same on every level: articles, plural forms,
-// feminine forms and the Verben-Gym.
+// The games section, the same on every level: articles, plural and feminine
+// forms, prepositions, comparatives, opposites and the Verben-Gym.
 import { getLang, num, t } from '../i18n/index.js';
 import { trainingLabel as g, trainingText } from '../i18n/training.js';
 import { crumbs, button, link, de, ar, esc, prose, levelChip, meter, stars } from '../components/html.js';
@@ -11,7 +11,7 @@ import { FLASH_LEVELS } from '../engine/flashcards.js';
 import { GAMES, GAME_MODES, GAME_LENGTHS, gameConfig, gamePool, gameQuestion, makeGameRound, gameCorrect } from '../engine/games.js';
 import { gymCard } from './verb-gym.js';
 
-const MARKS = { artikel: 'der', plural: '+e', feminin: '-in' };
+const MARKS = { artikel: 'der', plural: '+e', feminin: '-in', praeposition: 'auf', komparativ: '-er', gegenteil: '↔' };
 const home = 'spiele';
 const path = game => `${home}/${game}`;
 

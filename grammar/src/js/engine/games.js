@@ -1,9 +1,13 @@
-// Word games shared by every level: the article of a noun, its plural and
-// the feminine form of a person noun. Nouns come from the flashcard decks,
-// person nouns from content/games.json.
+// Word games shared by every level: the article of a noun, its plural, the
+// feminine form of a person noun, the preposition of a verb, the comparative
+// of an adjective and opposites. Nouns come from the flashcard decks, the
+// rest from content/games.json.
 import { FLASH_LEVELS } from './flashcards.js';
 
-export const GAMES = ['artikel', 'plural', 'feminin'];
+export const GAMES = ['artikel', 'plural', 'feminin', 'praeposition', 'komparativ', 'gegenteil'];
+const CASES = { A: 'Akkusativ', D: 'Dativ' };
+// The games that read one list of content/games.json.
+const LISTS = { feminin: 'persons', praeposition: 'prepositions', komparativ: 'comparatives', gegenteil: 'opposites' };
 export const GAME_MODES = ['choice', 'type'];
 export const GAME_LENGTHS = [10, 20];
 const ARTICLES = ['der', 'die', 'das'];
@@ -38,7 +42,11 @@ export function buildGameWords(flash, raw = {}) {
   for (const [male, female, ar, level] of raw.feminine ?? []) {
     persons.set(slug(bare(male)), { id: slug(bare(male)), male, female, ar, level });
   }
-  return { nouns, persons };
+  const list = (rows, build) => new Map((rows ?? []).map(row => build(...row)).map(item => [item.id, item]));
+  const prepositions = list(raw.prepositions, (verb, preposition, kasus, ar, level) => ({ id: slug(verb), verb, preposition, kasus, ar, level }));
+  const comparatives = list(raw.comparative, (adjective, comparative, superlative, ar, level) => ({ id: slug(adjective), adjective, comparative, superlative, ar, level }));
+  const opposites = list(raw.opposites, (word, opposite, ar, level) => ({ id: slug(word), word, opposite, ar, level }));
+  return { nouns, persons, prepositions, comparatives, opposites };
 }
 
 export function gameConfig(raw = {}, level = 'B1') {
@@ -53,7 +61,7 @@ export function gameConfig(raw = {}, level = 'B1') {
 export function gamePool(words, game, level) {
   const top = FLASH_LEVELS.indexOf(level);
   const within = item => FLASH_LEVELS.indexOf(item.level) <= top;
-  if (game === 'feminin') return [...words.persons.values()].filter(within);
+  if (LISTS[game]) return [...words[LISTS[game]].values()].filter(within);
   return [...words.nouns.values()].filter(item => within(item) && (game === 'artikel' || item.plural));
 }
 
@@ -113,6 +121,39 @@ function wrongForms(word, right) {
   return [...new Set(options)].filter(option => option !== right.form);
 }
 
+export function comparativeRule(adjective, comparative) {
+  if (comparative === adjective + 'er') return 'compRegular';
+  if (comparative === umlaut(adjective) + 'er') return 'compUmlaut';
+  if (comparative === adjective.replace(/e([lr])$/, '$1') + 'er') return 'compDropE';
+  return 'compSpecial';
+}
+
+const withCase = (preposition, kasus) => `${preposition} + ${CASES[kasus]}`;
+
+function listQuestion(words, game, id) {
+  const item = words[LISTS[game]].get(id);
+  if (!item) return null;
+  const base = { game, key: `${game}:${id}`, item, level: item.level };
+  if (game === 'praeposition') {
+    const answer = withCase(item.preposition, item.kasus);
+    const wrong = ['auf A', 'an A', 'an D', 'über A', 'für A', 'um A', 'mit D', 'von D', 'nach D', 'zu D', 'vor D', 'unter D']
+      .map(entry => entry.split(' ')).filter(([preposition]) => preposition !== item.preposition).map(entry => withCase(...entry));
+    return { ...base, prompt: item.verb, answer, accept: item.preposition, choices: choicesFor(id, answer, wrong), rule: 'prepRule' };
+  }
+  if (game === 'komparativ') {
+    const { adjective, comparative } = item;
+    const wrong = [adjective + 'er', umlaut(adjective) + 'er', 'mehr ' + adjective, adjective + 'ere', umlaut(adjective) + 'ste']
+      .filter(option => option !== comparative);
+    return { ...base, prompt: adjective, answer: comparative, accept: comparative,
+      choices: choicesFor(id, comparative, [...new Set(wrong)]), rule: comparativeRule(adjective, comparative) };
+  }
+  // Wrong opposites are answers of the same kind of word.
+  const kind = text => (/^(der|die|das) /.test(text) ? 'noun' : /en$/.test(text) && !/(trocken|offen)$/.test(text) ? 'verb' : 'other');
+  const wrong = [...words.opposites.values()].map(entry => entry.opposite)
+    .filter(option => option !== item.opposite && option !== item.word && kind(option) === kind(item.opposite));
+  return { ...base, prompt: item.word, answer: item.opposite, accept: bare(item.opposite), choices: choicesFor(id, item.opposite, wrong), rule: 'oppRule' };
+}
+
 function choicesFor(id, right, wrong) {
   const seed = hash(id);
   const picked = wrong.sort((a, b) => hash(id + a) - hash(id + b)).slice(0, 3);
@@ -123,6 +164,7 @@ function choicesFor(id, right, wrong) {
 }
 
 export function gameQuestion(words, game, id) {
+  if (LISTS[game] && game !== 'feminin') return listQuestion(words, game, id);
   if (game === 'feminin') {
     const person = words.persons.get(id);
     if (!person) return null;

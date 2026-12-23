@@ -1,0 +1,512 @@
+{
+  "id": "b2-nominalstil",
+  "level": "B2.2",
+  "island": "b2-lektion-11",
+  "order": 3,
+  "prereqs": [],
+  "emoji": "🔁",
+  "german": "Nebensätze in Präpositionalangaben umformen",
+  "source": {
+    "lektion": 11,
+    "kind": "toc"
+  },
+  "pattern": [
+    "weil → wegen",
+    "obwohl → trotz",
+    "nachdem → nach",
+    "bevor → vor"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "hl",
+          "Nach der Prüfung"
+        ],
+        [
+          "n",
+          "feiern wir."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "hl",
+          "Vor der Abfahrt"
+        ],
+        [
+          "n",
+          "prüfen wir das Gepäck."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "hl",
+          "Trotz seiner Erfahrung"
+        ],
+        [
+          "n",
+          "machte er einen Fehler."
+        ]
+      ]
+    }
+  ],
+  "example": "Nach der Prüfung feiern wir.",
+  "stepExamples": [
+    "Nach der Prüfung feiern wir.",
+    "Vor der Abfahrt prüfen wir das Gepäck.",
+    "Trotz seiner Erfahrung machte er einen Fehler.",
+    "Durch regelmäßiges Üben verbessert man die Aussprache."
+  ],
+  "pitfallPair": "Trotz er müde war, arbeitete er weiter. → Trotz seiner Müdigkeit arbeitete er weiter.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bac-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Nominalstil und Verbalstil",
+      "lead": "Denselben Inhalt kannst du mit einem Nebensatz oder mit Präposition und Nomen sagen. Formelle Texte bevorzugen oft die kurze Form mit Nomen.",
+      "steps": [
+        {
+          "text": "Zeit: nachdem → nach + Dativ",
+          "why": "Der Nebensatz wird zu Präposition plus Nomen: `nachdem er angekommen war → nach seiner Ankunft`."
+        },
+        {
+          "text": "Zeit: bevor → vor, während → während",
+          "why": "`vor` steht mit Dativ, `während` mit Genitiv: `vor der Abfahrt`, `während der Fahrt`."
+        },
+        {
+          "text": "Grund und Gegengrund: wegen, trotz",
+          "why": "`weil` wird zu `wegen`, `obwohl` zu `trotz`, beide mit Genitiv."
+        },
+        {
+          "text": "Bedingung und Mittel: bei, durch",
+          "why": "`wenn` wird oft zu `bei` + Dativ, `indem` zu `durch` + Akkusativ."
+        }
+      ],
+      "explain": [
+        "Bei der Umformung wird aus dem Verb ein Nomen: `ankommen → die Ankunft`, `abfahren → die Abfahrt`, `prüfen → die Prüfung`, `üben → das Üben`. Das Subjekt wird zum Possessivartikel oder zum Genitiv: `als er ankam → bei seiner Ankunft`. Ein Akkusativobjekt wird zum Genitiv: `man prüft den Vertrag → die Prüfung des Vertrags`. Aus dem Adverb wird ein Adjektiv: `regelmäßig üben → regelmäßiges Üben`.",
+        "Die wichtigsten Paare sind: `weil → wegen`, `obwohl → trotz`, `während → während`, `nachdem → nach`, `bevor → vor`, `seitdem → seit`, `bis → bis zu`, `wenn → bei`, `indem → durch`, `damit/um … zu → zu`. Der Nominalstil ist kurz und sachlich, zum Beispiel in Schlagzeilen, Berichten und Regeln. Im Gespräch klingt der Verbalstil natürlicher. In der Prüfung musst du beide Richtungen verstehen."
+      ],
+      "table": [
+        [
+          "Verbalstil",
+          "Nominalstil"
+        ],
+        [
+          "weil",
+          "wegen + Genitiv"
+        ],
+        [
+          "obwohl",
+          "trotz + Genitiv"
+        ],
+        [
+          "nachdem",
+          "nach + Dativ"
+        ],
+        [
+          "wenn",
+          "bei + Dativ"
+        ],
+        [
+          "indem",
+          "durch + Akkusativ"
+        ]
+      ],
+      "pitfall": "Nach einer Präposition steht ein Nomen, kein ganzer Nebensatz.",
+      "recall": [
+        "Welche Präposition entspricht `obwohl`?",
+        "`trotz`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "الأسلوب الاسمي والأسلوب الفعلي",
+      "lead": "يمكنك قول المعنى نفسه بجملة فرعية أو بحرف جر واسم. وتفضّل النصوص الرسمية غالبًا الصيغة الاسمية القصيرة.",
+      "steps": [
+        {
+          "text": "الزمن: `nachdem` ← `nach` + داتيف",
+          "why": "تتحوّل الجملة الفرعية إلى حرف جر واسم."
+        },
+        {
+          "text": "الزمن: `bevor` ← `vor`، و`während` تبقى",
+          "why": "تأتي `vor` مع الداتيف و`während` مع الجينيتيف."
+        },
+        {
+          "text": "السبب والاعتراض: `wegen` و`trotz`",
+          "why": "تصبح `weil` هكذا `wegen`، و`obwohl` هكذا `trotz`، وكلتاهما مع الجينيتيف."
+        },
+        {
+          "text": "الشرط والوسيلة: `bei` و`durch`",
+          "why": "تصبح `wenn` غالبًا `bei` + داتيف، و`indem` هكذا `durch` + أكوزاتيف."
+        }
+      ],
+      "explain": [
+        "عند التحويل يصبح الفعل اسمًا: `ankommen → die Ankunft` و`prüfen → die Prüfung`. ويصبح الفاعل ضمير ملكية أو جينيتيف، والمفعول به جينيتيف، والظرف صفة: `regelmäßiges Üben`.",
+        "أهم الأزواج: `weil → wegen` و`obwohl → trotz` و`nachdem → nach` و`bevor → vor` و`wenn → bei` و`indem → durch` و`um … zu → zu`. الأسلوب الاسمي موجز وموضوعي، والأسلوب الفعلي أكثر طبيعية في الحديث."
+      ],
+      "table": [
+        [
+          "الأسلوب الفعلي",
+          "الأسلوب الاسمي"
+        ],
+        [
+          "weil",
+          "wegen + Genitiv"
+        ],
+        [
+          "obwohl",
+          "trotz + Genitiv"
+        ],
+        [
+          "nachdem",
+          "nach + Dativ"
+        ],
+        [
+          "wenn",
+          "bei + Dativ"
+        ],
+        [
+          "indem",
+          "durch + Akkusativ"
+        ]
+      ],
+      "pitfall": "بعد حرف الجر يأتي اسم لا جملة فرعية.",
+      "recall": [
+        "ما حرف الجر المقابل لـ `obwohl`؟",
+        "`trotz`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "نحتفل بعد الامتحان."
+    }
+  },
+  "questions": [
+    {
+      "id": "b2-nominalstil-1",
+      "type": "cloze",
+      "difficulty": 1,
+      "text": "{{1}} dem Unterricht gehe ich einkaufen. (Zeit: danach)",
+      "blanks": [
+        [
+          "Nach"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "`nachdem der Unterricht zu Ende ist` wird zu `nach dem Unterricht`.",
+          "hints": [
+            "Die Präposition steht mit Dativ."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تصبح الجملة `nach dem Unterricht`.",
+          "hints": [
+            "حرف الجر مع الداتيف."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-nominalstil-2",
+      "type": "cloze",
+      "difficulty": 1,
+      "text": "{{1}} der Abreise muss ich noch packen. (Zeit: davor)",
+      "blanks": [
+        [
+          "Vor"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "`bevor` entspricht `vor`.",
+          "hints": [
+            "Gesucht ist die Präposition zu `bevor`."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تقابل `bevor` حرف الجر `vor`.",
+          "hints": [
+            "المطلوب حرف الجر المقابل لـ `bevor`."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-nominalstil-3",
+      "type": "mcq",
+      "difficulty": 1,
+      "options": [
+        "wegen der Krankheit",
+        "weil der Krankheit",
+        "wegen er krank ist"
+      ],
+      "answer": 0,
+      "i18n": {
+        "de": {
+          "prompt": "Welche Angabe ersetzt `weil er krank ist`?",
+          "explain": "Präposition `wegen` plus Nomen.",
+          "hints": [
+            "Nach der Präposition steht ein Nomen."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ عبارة تحلّ محلّ `weil er krank ist`؟",
+          "explain": "حرف الجر `wegen` مع اسم.",
+          "hints": [
+            "بعد حرف الجر يأتي اسم."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-nominalstil-4",
+      "type": "cloze",
+      "difficulty": 1,
+      "text": "Die {{1}} des Zuges ist um acht Uhr. (abfahren)",
+      "blanks": [
+        [
+          "Abfahrt"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Zu `abfahren` heißt das Nomen `die Abfahrt`.",
+          "hints": [
+            "Das Nomen endet auf `-t`."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "الاسم من `abfahren` هو `die Abfahrt`.",
+          "hints": [
+            "ينتهي الاسم بـ `-t`."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-nominalstil-5",
+      "type": "mcq",
+      "difficulty": 2,
+      "options": [
+        "Bei schönes Wetter essen wir draußen.",
+        "Bei schönem Wetter essen wir draußen.",
+        "Wenn schönem Wetter essen wir draußen."
+      ],
+      "answer": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz entspricht `Wenn das Wetter schön ist, essen wir draußen`?",
+          "explain": "`wenn` wird zu `bei` mit Dativ: `bei schönem Wetter`.",
+          "hints": [
+            "`bei` verlangt den Dativ."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة تطابق `Wenn das Wetter schön ist, essen wir draußen`؟",
+          "explain": "تصبح `wenn` هكذا `bei` مع الداتيف.",
+          "hints": [
+            "تتطلب `bei` الداتيف."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-nominalstil-6",
+      "type": "cloze",
+      "difficulty": 2,
+      "text": "Durch {{1}} Sparen kann man viel Geld zurücklegen. (regelmäßig)",
+      "blanks": [
+        [
+          "regelmäßiges"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Aus dem Adverb wird ein Adjektiv: `durch regelmäßiges Sparen`.",
+          "hints": [
+            "`Sparen` ist neutral, ohne Artikel."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يصبح الظرف صفة.",
+          "hints": [
+            "`Sparen` محايد بلا أداة."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-nominalstil-7",
+      "type": "order",
+      "difficulty": 2,
+      "items": [
+        "Trotz",
+        "des schlechten Wetters",
+        "fand",
+        "das Fest",
+        "im Park",
+        "statt."
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ordne den Satz.",
+          "explain": "Die Angabe steht vorn, dann folgt `fand`, die Vorsilbe `statt` steht am Ende.",
+          "hints": [
+            "`stattfinden` ist trennbar."
+          ]
+        },
+        "ar": {
+          "prompt": "رتّب الجملة.",
+          "explain": "تأتي العبارة أولًا ثم `fand` والبادئة `statt` في الآخر.",
+          "hints": [
+            "الفعل `stattfinden` منفصل."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-nominalstil-8",
+      "type": "text",
+      "difficulty": 2,
+      "answer": "Nach seiner Ankunft rief er uns an.",
+      "i18n": {
+        "de": {
+          "prompt": "Forme um mit `nach`: `Nachdem er angekommen war, rief er uns an.`",
+          "explain": "Der Nebensatz wird zu `nach seiner Ankunft`.",
+          "hints": [
+            "Zu `ankommen` gehört `die Ankunft`."
+          ]
+        },
+        "ar": {
+          "prompt": "حوّل بـ `nach`: `Nachdem er angekommen war, rief er uns an.`",
+          "explain": "تصبح الجملة الفرعية `nach seiner Ankunft`.",
+          "hints": [
+            "اسم `ankommen` هو `die Ankunft`."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-nominalstil-9",
+      "type": "cloze",
+      "difficulty": 3,
+      "text": "Die {{1}} des Vertrags dauert eine Woche. (prüfen)",
+      "blanks": [
+        [
+          "Prüfung"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Das Objekt wird zum Genitiv: `die Prüfung des Vertrags`.",
+          "hints": [
+            "Das Nomen endet auf `-ung`."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يصبح المفعول به جينيتيف.",
+          "hints": [
+            "ينتهي الاسم بـ `-ung`."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-nominalstil-10",
+      "type": "mcq",
+      "difficulty": 3,
+      "options": [
+        "Weil die Nachfrage hoch ist, werden die Preise nicht erhöht.",
+        "Nachdem die Nachfrage hoch ist, werden die Preise nicht erhöht.",
+        "Obwohl die Nachfrage hoch ist, werden die Preise nicht erhöht."
+      ],
+      "answer": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Nebensatz entspricht `Trotz hoher Nachfrage werden die Preise nicht erhöht`?",
+          "explain": "`trotz` entspricht `obwohl`.",
+          "hints": [
+            "Ist es ein Grund oder ein Gegengrund?"
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة تطابق `Trotz hoher Nachfrage werden die Preise nicht erhöht`؟",
+          "explain": "تقابل `trotz` الأداة `obwohl`.",
+          "hints": [
+            "هل هو سبب أم اعتراض؟"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-nominalstil-11",
+      "type": "text",
+      "difficulty": 3,
+      "answer": "Wegen des Streiks fallen viele Flüge aus.",
+      "i18n": {
+        "de": {
+          "prompt": "Forme um mit `wegen`: `Weil gestreikt wird, fallen viele Flüge aus.`",
+          "explain": "`weil gestreikt wird` wird zu `wegen des Streiks`.",
+          "hints": [
+            "Das Nomen heißt `der Streik`."
+          ]
+        },
+        "ar": {
+          "prompt": "حوّل بـ `wegen`: `Weil gestreikt wird, fallen viele Flüge aus.`",
+          "explain": "تصبح `weil gestreikt wird` هكذا `wegen des Streiks`.",
+          "hints": [
+            "الاسم هو `der Streik`."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-nominalstil-12",
+      "type": "cloze",
+      "difficulty": 3,
+      "text": "{{1}} seiner Kindheit lebt er in Köln. (seitdem er ein Kind war)",
+      "blanks": [
+        [
+          "Seit"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "`seitdem` entspricht `seit` mit Dativ.",
+          "hints": [
+            "Der Zustand dauert bis heute."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تقابل `seitdem` حرف الجر `seit` مع الداتيف.",
+          "hints": [
+            "الحالة مستمرة حتى الآن."
+          ]
+        }
+      }
+    }
+  ]
+}

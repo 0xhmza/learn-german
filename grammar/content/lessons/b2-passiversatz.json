@@ -1,0 +1,543 @@
+{
+  "id": "b2-passiversatz",
+  "level": "B2.2",
+  "island": "b2-lektion-7",
+  "order": 3,
+  "prereqs": [],
+  "emoji": "🧩",
+  "german": "Passiversatzformen",
+  "source": {
+    "lektion": 7,
+    "kind": "toc"
+  },
+  "pattern": [
+    "sich lassen + Infinitiv",
+    "sein + zu + Infinitiv",
+    "sein + Adjektiv auf -bar",
+    "man"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Der Termin"
+        ],
+        [
+          "hl",
+          "lässt sich"
+        ],
+        [
+          "n",
+          "leicht"
+        ],
+        [
+          "hl",
+          "verschieben"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die Gebühr"
+        ],
+        [
+          "hl",
+          "ist"
+        ],
+        [
+          "n",
+          "bis Freitag"
+        ],
+        [
+          "hl",
+          "zu bezahlen"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Die Schrift"
+        ],
+        [
+          "hl",
+          "ist"
+        ],
+        [
+          "n",
+          "kaum"
+        ],
+        [
+          "hl",
+          "lesbar"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Der Termin lässt sich leicht verschieben.",
+  "stepExamples": [
+    "Der Termin lässt sich leicht verschieben.",
+    "Die Gebühr ist bis Freitag zu bezahlen.",
+    "Die Schrift ist kaum lesbar.",
+    "In der Bibliothek spricht man leise."
+  ],
+  "pitfallPair": "Das Fenster lässt sich nicht geöffnet. → Das Fenster lässt sich nicht öffnen.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bac-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Ersatzformen für das Passiv",
+      "lead": "Was getan werden kann oder muss, lässt sich auch ohne Passiv sagen. Die Ersatzformen klingen kürzer und sind in Anleitungen und Berichten häufig.",
+      "steps": [
+        {
+          "text": "sich lassen + Infinitiv: Es ist möglich.",
+          "why": "`Das lässt sich ändern` bedeutet: Das kann geändert werden."
+        },
+        {
+          "text": "sein + zu + Infinitiv: muss oder kann",
+          "why": "Je nach Zusammenhang heißt die Form `muss` (Pflicht) oder `kann` (Möglichkeit)."
+        },
+        {
+          "text": "sein + -bar: Möglichkeit als Adjektiv",
+          "why": "Die Endung `-bar` am Verbstamm heißt: man kann es tun. `lesbar` = kann gelesen werden."
+        },
+        {
+          "text": "man + Aktiv: wer handelt, ist egal",
+          "why": "`man` ersetzt das Passiv, wenn die handelnde Person unwichtig ist."
+        }
+      ],
+      "explain": [
+        "`sich lassen` wird konjugiert, der Infinitiv des Vollverbs steht am Satzende: `Die Frage lässt sich beantworten`, `Die Fragen lassen sich beantworten`. Bei `sein … zu` steht `zu` direkt vor dem Infinitiv, bei trennbaren Verben dazwischen: `ist abzugeben`. Adjektive mit `-bar` entstehen aus dem Verbstamm: `machbar`, `erreichbar`, `trennbar`; mit `un-` sind sie verneint: `unbezahlbar`. Manche Verben nehmen `-lich`: `verständlich`, `unvergesslich`.",
+        "Im Passiv mit Modalverb steht `kann/muss + Partizip II + werden`. Die Ersatzformen sagen dasselbe kürzer: `Das kann gemessen werden = Das lässt sich messen = Das ist messbar = Man kann das messen.` Das Subjekt des Passivsatzes bleibt bei `sich lassen`, `sein … zu` und `-bar` Subjekt. Bei `man` wird es zum Akkusativobjekt: `Der Fehler wird gefunden → Man findet den Fehler.`"
+      ],
+      "table": [
+        [
+          "Passiv",
+          "Ersatzform"
+        ],
+        [
+          "kann geöffnet werden",
+          "lässt sich öffnen"
+        ],
+        [
+          "muss geprüft werden",
+          "ist zu prüfen"
+        ],
+        [
+          "kann erreicht werden",
+          "ist erreichbar"
+        ],
+        [
+          "wird gesagt",
+          "man sagt"
+        ]
+      ],
+      "pitfall": "Nach `sich lassen` steht der Infinitiv ohne `zu` und kein Partizip.",
+      "recall": [
+        "Welche Endung bedeutet „man kann es tun“?",
+        "`-bar`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "بدائل المبني للمجهول",
+      "lead": "يمكن التعبير عمّا يمكن أو يجب فعله من دون المبني للمجهول. وهذه البدائل أقصر وتكثر في التعليمات والتقارير.",
+      "steps": [
+        {
+          "text": "`sich lassen` + مصدر: الأمر ممكن",
+          "why": "`Das lässt sich ändern` تعني: يمكن تغيير ذلك."
+        },
+        {
+          "text": "`sein … zu` + مصدر: يجب أو يمكن",
+          "why": "تعني هذه الصيغة حسب السياق الوجوب أو الإمكان."
+        },
+        {
+          "text": "`sein` + صفة بـ `-bar`: الإمكان",
+          "why": "اللاحقة `-bar` تعني: يمكن فعل ذلك."
+        },
+        {
+          "text": "`man` + المبني للمعلوم: الفاعل غير مهم",
+          "why": "تحلّ `man` محلّ المبني للمجهول حين لا يهم من يقوم بالفعل."
+        }
+      ],
+      "explain": [
+        "يُصرَّف `lassen` ويأتي مصدر الفعل الأساسي في آخر الجملة: `Die Frage lässt sich beantworten`. وفي `sein … zu` تأتي `zu` قبل المصدر، وفي الأفعال المنفصلة داخله: `ist abzugeben`. وتُشتق صفات `-bar` من جذر الفعل: `machbar` و`erreichbar`، وتُنفى بـ `un-`.",
+        "المبني للمجهول مع فعل مساعد صيغته `kann/muss + Partizip II + werden`، والبدائل تقول المعنى نفسه باختصار: `Das lässt sich messen = Das ist messbar = Man kann das messen.` ومع `man` يصبح الفاعل مفعولًا به في الأكوزاتيف."
+      ],
+      "table": [
+        [
+          "المبني للمجهول",
+          "البديل"
+        ],
+        [
+          "kann geöffnet werden",
+          "lässt sich öffnen"
+        ],
+        [
+          "muss geprüft werden",
+          "ist zu prüfen"
+        ],
+        [
+          "kann erreicht werden",
+          "ist erreichbar"
+        ],
+        [
+          "wird gesagt",
+          "man sagt"
+        ]
+      ],
+      "pitfall": "بعد `sich lassen` يأتي المصدر دون `zu` وليس Partizip.",
+      "recall": [
+        "ما اللاحقة التي تعني «يمكن فعله»؟",
+        "`-bar`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "يمكن تأجيل الموعد بسهولة."
+    }
+  },
+  "questions": [
+    {
+      "id": "b2-passiversatz-1",
+      "type": "cloze",
+      "difficulty": 1,
+      "text": "Das Fahrrad lässt {{1}} noch reparieren.",
+      "blanks": [
+        [
+          "sich"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Die Form heißt `sich lassen` + Infinitiv.",
+          "hints": [
+            "Es fehlt ein Reflexivpronomen."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "الصيغة هي `sich lassen` + مصدر.",
+          "hints": [
+            "ينقص ضمير منعكس."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiversatz-2",
+      "type": "cloze",
+      "difficulty": 1,
+      "text": "Das Ziel ist in zwanzig Minuten erreich{{1}}.",
+      "blanks": [
+        [
+          "bar"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "`erreichbar` = kann erreicht werden.",
+          "hints": [
+            "Gesucht ist eine Endung."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "`erreichbar` = يمكن بلوغه.",
+          "hints": [
+            "المطلوب لاحقة."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiversatz-3",
+      "type": "mcq",
+      "difficulty": 1,
+      "options": [
+        "Der Antrag ist online auszufüllen.",
+        "Der Antrag ist online zu ausfüllen.",
+        "Der Antrag ist online ausgefüllt zu."
+      ],
+      "answer": 0,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz ist richtig?",
+          "explain": "Bei trennbaren Verben steht `zu` zwischen Vorsilbe und Verb.",
+          "hints": [
+            "`ausfüllen` ist trennbar."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة صحيحة؟",
+          "explain": "في الأفعال المنفصلة تأتي `zu` بين البادئة والفعل.",
+          "hints": [
+            "الفعل `ausfüllen` منفصل."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiversatz-4",
+      "type": "cloze",
+      "difficulty": 1,
+      "text": "In diesem Restaurant kann {{1}} draußen sitzen.",
+      "blanks": [
+        [
+          "man"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "`man` steht für eine beliebige Person.",
+          "hints": [
+            "Die handelnde Person ist unwichtig."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تدلّ `man` على أيّ شخص.",
+          "hints": [
+            "الفاعل غير مهم."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiversatz-5",
+      "type": "cloze",
+      "difficulty": 2,
+      "text": "Die Ergebnisse {{1}} sich gut vergleichen.",
+      "blanks": [
+        [
+          "lassen"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Das Subjekt steht im Plural: `lassen`.",
+          "hints": [
+            "Achte auf die Zahl des Subjekts."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "الفاعل جمع: `lassen`.",
+          "hints": [
+            "انتبه إلى عدد الفاعل."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiversatz-6",
+      "type": "mcq",
+      "difficulty": 2,
+      "options": [
+        "Diese Rechnung kann sofort bezahlt werden.",
+        "Diese Rechnung muss sofort bezahlt werden.",
+        "Diese Rechnung wurde sofort bezahlt."
+      ],
+      "answer": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Was bedeutet `Diese Rechnung ist sofort zu bezahlen`?",
+          "explain": "Bei einer Rechnung drückt `sein … zu` eine Pflicht aus.",
+          "hints": [
+            "Darf man wählen?"
+          ]
+        },
+        "ar": {
+          "prompt": "ما معنى `Diese Rechnung ist sofort zu bezahlen`؟",
+          "explain": "مع الفاتورة تدلّ `sein … zu` على الوجوب.",
+          "hints": [
+            "هل في الأمر خيار؟"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiversatz-7",
+      "type": "order",
+      "difficulty": 2,
+      "items": [
+        "Der Fehler",
+        "ließ",
+        "sich",
+        "trotz aller Mühe",
+        "nicht",
+        "finden."
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ordne den Satz.",
+          "explain": "Im Präteritum heißt die Form `ließ sich`, der Infinitiv steht am Ende.",
+          "hints": [
+            "Der Infinitiv steht am Ende."
+          ]
+        },
+        "ar": {
+          "prompt": "رتّب الجملة.",
+          "explain": "في الماضي الصيغة `ließ sich` والمصدر في الآخر.",
+          "hints": [
+            "المصدر في الآخر."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiversatz-8",
+      "type": "text",
+      "difficulty": 2,
+      "answer": "Das Gerät lässt sich leicht bedienen.",
+      "i18n": {
+        "de": {
+          "prompt": "Forme um mit `sich lassen`: `Das Gerät kann leicht bedient werden.`",
+          "explain": "`kann bedient werden` wird zu `lässt sich bedienen`.",
+          "hints": [
+            "Das Subjekt bleibt gleich."
+          ]
+        },
+        "ar": {
+          "prompt": "حوّل بـ `sich lassen`: `Das Gerät kann leicht bedient werden.`",
+          "explain": "تتحوّل `kann bedient werden` إلى `lässt sich bedienen`.",
+          "hints": [
+            "الفاعل لا يتغيّر."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiversatz-9",
+      "type": "cloze",
+      "difficulty": 3,
+      "text": "Die Aufgabe war in der kurzen Zeit nicht zu {{1}}. (schaffen)",
+      "blanks": [
+        [
+          "schaffen"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "`war … zu schaffen` = konnte nicht geschafft werden.",
+          "hints": [
+            "Nach `zu` steht welche Verbform?"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تعني: لم يكن إنجازها ممكنًا.",
+          "hints": [
+            "ما صيغة الفعل بعد `zu`؟"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiversatz-10",
+      "type": "mcq",
+      "difficulty": 3,
+      "options": [
+        "Man muss die Unterlagen bis Montag eingereicht.",
+        "Die Unterlagen muss man bis Montag eingereicht werden.",
+        "Man muss die Unterlagen bis Montag einreichen."
+      ],
+      "answer": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz entspricht `Die Unterlagen sind bis Montag einzureichen`?",
+          "explain": "Mit `man` steht das Verb im Aktiv, `die Unterlagen` ist Akkusativobjekt.",
+          "hints": [
+            "`man` verlangt das Aktiv."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة تطابق `Die Unterlagen sind bis Montag einzureichen`؟",
+          "explain": "مع `man` يكون الفعل مبنيًا للمعلوم.",
+          "hints": [
+            "تتطلب `man` المبني للمعلوم."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiversatz-11",
+      "type": "text",
+      "difficulty": 3,
+      "answer": "Diese Entscheidung ist nicht verständlich.",
+      "i18n": {
+        "de": {
+          "prompt": "Verwende ein Adjektiv: `Diese Entscheidung kann man nicht verstehen.`",
+          "explain": "Zu `verstehen` heißt das Adjektiv `verständlich`, nicht „verstehbar“ im üblichen Gebrauch.",
+          "hints": [
+            "Das Adjektiv endet auf `-lich`."
+          ]
+        },
+        "ar": {
+          "prompt": "استعمل صفة: `Diese Entscheidung kann man nicht verstehen.`",
+          "explain": "الصفة الشائعة من `verstehen` هي `verständlich`.",
+          "hints": [
+            "تنتهي الصفة بـ `-lich`."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-passiversatz-12",
+      "type": "cloze",
+      "difficulty": 3,
+      "text": "Der Vertrag ist vor der Unterschrift genau {{1}} {{2}}. (prüfen)",
+      "blanks": [
+        [
+          "zu"
+        ],
+        [
+          "prüfen"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Pflicht: `ist zu prüfen`.",
+          "hints": [
+            "Zwei Wörter: Partikel und Infinitiv."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "وجوب: `ist zu prüfen`.",
+          "hints": [
+            "كلمتان: أداة ومصدر."
+          ]
+        }
+      }
+    }
+  ]
+}

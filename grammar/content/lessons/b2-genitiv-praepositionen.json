@@ -1,0 +1,504 @@
+{
+  "id": "b2-genitiv-praepositionen",
+  "level": "B2.1",
+  "island": "b2-lektion-2",
+  "order": 3,
+  "prereqs": [],
+  "emoji": "🗂️",
+  "german": "Genitiv und Präpositionen mit Genitiv",
+  "source": {
+    "lektion": 2,
+    "kind": "toc"
+  },
+  "pattern": [
+    "wegen, trotz, während …",
+    "Artikel im Genitiv",
+    "Nomen + -(e)s"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "hl",
+          "Wegen des Streiks"
+        ],
+        [
+          "n",
+          "fährt heute kein Zug."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "hl",
+          "Trotz der hohen Kosten"
+        ],
+        [
+          "n",
+          "wird das Projekt fortgesetzt."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "hl",
+          "Während eines langen Gesprächs"
+        ],
+        [
+          "n",
+          "haben wir alles geklärt."
+        ]
+      ]
+    }
+  ],
+  "example": "Wegen des Streiks fährt heute kein Zug.",
+  "stepExamples": [
+    "Wegen des Streiks fährt heute kein Zug.",
+    "Trotz der hohen Kosten wird das Projekt fortgesetzt.",
+    "Während eines langen Gesprächs haben wir alles geklärt.",
+    "Bitte antworten Sie innerhalb einer Woche."
+  ],
+  "pitfallPair": "Wegen dem Wetter bleiben wir hier. → Wegen des Wetters bleiben wir hier.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Präpositionen mit Genitiv",
+      "lead": "`wegen`, `trotz`, `während` und `(an)statt` stehen in der Schriftsprache mit dem Genitiv. Sie fassen einen Grund, Gegengrund oder Zeitraum in ein Satzglied.",
+      "steps": [
+        {
+          "text": "Grund: wegen + Genitiv",
+          "why": "Maskuline und neutrale Nomen bekommen `des` und `-(e)s`: `wegen des Streiks`."
+        },
+        {
+          "text": "Gegengrund: trotz + Genitiv",
+          "why": "Feminine Nomen und der Plural haben `der`, ohne Endung am Nomen: `trotz der Kritik`."
+        },
+        {
+          "text": "Zeitraum: während + Genitiv",
+          "why": "Nach `des` oder `eines` endet das Adjektiv auf `-en`: `während eines langen Gesprächs`."
+        },
+        {
+          "text": "Ersatz: (an)statt, innerhalb, außerhalb",
+          "why": "Auch diese Präpositionen verlangen den Genitiv: `innerhalb einer Woche`."
+        }
+      ],
+      "explain": [
+        "Im Genitiv heißen die Artikel `des` (maskulin und neutral), `der` (feminin und Plural), entsprechend `eines` und `einer`. Maskuline und neutrale Nomen bekommen `-s` oder `-es`: `des Vertrags`, `des Hauses`. Nomen der n-Deklination bekommen nur `-(e)n`: `wegen des Kollegen`. Im Plural ohne Artikel braucht der Genitiv ein Adjektiv (`wegen starker Regenfälle`), sonst nimmt man `von`.",
+        "Die Genitiv-Präposition ersetzt oft einen Nebensatz: `weil es regnet → wegen des Regens`, `obwohl er krank war → trotz seiner Krankheit`, `während wir arbeiten → während der Arbeit`. So schreibt man in Berichten und formellen Mails. In der Umgangssprache hört man nach `wegen` und `trotz` auch den Dativ, in der Prüfung solltest du den Genitiv verwenden. Mit Personalpronomen sagt man `meinetwegen`, `deinetwegen` oder `wegen mir` (umgangssprachlich)."
+      ],
+      "table": [
+        [
+          "Genus",
+          "bestimmt",
+          "unbestimmt"
+        ],
+        [
+          "maskulin",
+          "des Streiks",
+          "eines Streiks"
+        ],
+        [
+          "neutral",
+          "des Gesprächs",
+          "eines Gesprächs"
+        ],
+        [
+          "feminin",
+          "der Kritik",
+          "einer Woche"
+        ]
+      ],
+      "pitfall": "In der Schriftsprache steht nach `wegen` der Genitiv: `wegen des Wetters`.",
+      "recall": [
+        "Wie heißt der Genitiv von `der Vertrag`?",
+        "`des Vertrags`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "حروف الجر مع الجينيتيف",
+      "lead": "تأتي `wegen` و`trotz` و`während` و`(an)statt` في اللغة المكتوبة مع الجينيتيف، وتختصر السبب أو الاعتراض أو المدّة في عنصر واحد.",
+      "steps": [
+        {
+          "text": "السبب: `wegen` + جينيتيف",
+          "why": "الأسماء المذكّرة والمحايدة تأخذ `des` والنهاية `-(e)s`."
+        },
+        {
+          "text": "الاعتراض: `trotz` + جينيتيف",
+          "why": "المؤنث والجمع يأخذان `der` دون نهاية على الاسم."
+        },
+        {
+          "text": "المدّة: `während` + جينيتيف",
+          "why": "بعد `des` أو `eines` تنتهي الصفة بـ `-en`."
+        },
+        {
+          "text": "البديل والحدود: `(an)statt` و`innerhalb` و`außerhalb`",
+          "why": "تتطلب هذه الحروف أيضًا الجينيتيف."
+        }
+      ],
+      "explain": [
+        "أدوات الجينيتيف هي `des` للمذكر والمحايد و`der` للمؤنث والجمع، ومثلها `eines` و`einer`. تأخذ الأسماء المذكرة والمحايدة `-s` أو `-es`، وأسماء n-Deklination تأخذ `-(e)n` فقط. وفي الجمع بلا أداة يحتاج الجينيتيف إلى صفة: `wegen starker Regenfälle`.",
+        "كثيرًا ما يحلّ حرف الجر مع الجينيتيف محلّ جملة فرعية: `weil es regnet → wegen des Regens`. وهذا أسلوب التقارير والرسائل الرسمية. وفي العامية يُسمع الداتيف بعد `wegen` و`trotz`، لكن استعمل الجينيتيف في الامتحان."
+      ],
+      "table": [
+        [
+          "الجنس",
+          "معرفة",
+          "نكرة"
+        ],
+        [
+          "مذكر",
+          "des Streiks",
+          "eines Streiks"
+        ],
+        [
+          "محايد",
+          "des Gesprächs",
+          "eines Gesprächs"
+        ],
+        [
+          "مؤنث",
+          "der Kritik",
+          "einer Woche"
+        ]
+      ],
+      "pitfall": "في اللغة المكتوبة يأتي الجينيتيف بعد `wegen`: `wegen des Wetters`.",
+      "recall": [
+        "ما صيغة الجينيتيف من `der Vertrag`؟",
+        "`des Vertrags`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "بسبب الإضراب لا يسير أي قطار اليوم."
+    }
+  },
+  "questions": [
+    {
+      "id": "b2-genitiv-praepositionen-1",
+      "type": "cloze",
+      "difficulty": 1,
+      "text": "Wegen {{1}} Unfalls ist die Straße gesperrt.",
+      "blanks": [
+        [
+          "des",
+          "eines"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "`Unfall` ist maskulin, im Genitiv `des Unfalls`.",
+          "hints": [
+            "Das Nomen hat schon die Endung `-s`."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "`Unfall` مذكر، وجينيتيفه `des Unfalls`.",
+          "hints": [
+            "الاسم يحمل النهاية `-s`."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-genitiv-praepositionen-2",
+      "type": "cloze",
+      "difficulty": 1,
+      "text": "Während {{1}} Pause lese ich meine Mails.",
+      "blanks": [
+        [
+          "der"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "`Pause` ist feminin: `der Pause`.",
+          "hints": [
+            "Welches Genus hat `Pause`?"
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "`Pause` مؤنث: `der Pause`.",
+          "hints": [
+            "ما جنس `Pause`؟"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-genitiv-praepositionen-3",
+      "type": "mcq",
+      "difficulty": 1,
+      "options": [
+        "Trotz der Verspätung kamen wir pünktlich an.",
+        "Trotz die Verspätung kamen wir pünktlich an.",
+        "Trotz den Verspätung kamen wir pünktlich an."
+      ],
+      "answer": 0,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz ist richtig?",
+          "explain": "Feminin im Genitiv: `der Verspätung`.",
+          "hints": [
+            "`trotz` braucht den Genitiv."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة صحيحة؟",
+          "explain": "المؤنث في الجينيتيف: `der Verspätung`.",
+          "hints": [
+            "تحتاج `trotz` إلى الجينيتيف."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-genitiv-praepositionen-4",
+      "type": "cloze",
+      "difficulty": 1,
+      "text": "Statt eines {{1}} schicke ich dir eine Nachricht. (Brief)",
+      "blanks": [
+        [
+          "Briefes",
+          "Briefs"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Maskulin im Genitiv: Nomen + `-(e)s`.",
+          "hints": [
+            "Das Nomen braucht eine Endung."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "المذكر في الجينيتيف: الاسم + `-(e)s`.",
+          "hints": [
+            "الاسم يحتاج إلى نهاية."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-genitiv-praepositionen-5",
+      "type": "mcq",
+      "difficulty": 2,
+      "options": [
+        "Während eines wichtiges Termins war mein Handy aus.",
+        "Während eines wichtigen Termins war mein Handy aus.",
+        "Während einem wichtigen Termin war mein Handy aus gewesen sein."
+      ],
+      "answer": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz ist richtig?",
+          "explain": "Nach `eines` endet das Adjektiv auf `-en`.",
+          "hints": [
+            "Achte auf die Adjektivendung."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة صحيحة؟",
+          "explain": "بعد `eines` تنتهي الصفة بـ `-en`.",
+          "hints": [
+            "انتبه إلى نهاية الصفة."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-genitiv-praepositionen-6",
+      "type": "cloze",
+      "difficulty": 2,
+      "text": "Die Lieferung kommt innerhalb {{1}} Monats. (ein)",
+      "blanks": [
+        [
+          "eines"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "`Monat` ist maskulin: `eines Monats`.",
+          "hints": [
+            "Unbestimmter Artikel im Genitiv."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "`Monat` مذكر: `eines Monats`.",
+          "hints": [
+            "أداة النكرة في الجينيتيف."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-genitiv-praepositionen-7",
+      "type": "order",
+      "difficulty": 2,
+      "items": [
+        "Wegen",
+        "der starken Regenfälle",
+        "wurde",
+        "das Konzert",
+        "abgesagt."
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ordne den Satz.",
+          "explain": "Die Angabe mit `wegen` bildet das erste Satzglied, danach folgt `wurde`.",
+          "hints": [
+            "Das finite Verb steht an zweiter Stelle."
+          ]
+        },
+        "ar": {
+          "prompt": "رتّب الجملة.",
+          "explain": "تشكّل عبارة `wegen` العنصر الأول ويليها `wurde`.",
+          "hints": [
+            "الفعل المصرّف في الموقع الثاني."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-genitiv-praepositionen-8",
+      "type": "text",
+      "difficulty": 2,
+      "answer": "Wegen des Staus kommen wir später.",
+      "i18n": {
+        "de": {
+          "prompt": "Forme um mit `wegen`: `Weil es einen Stau gibt, kommen wir später.`",
+          "explain": "Der Nebensatz wird zu `wegen des Staus`, danach steht sofort das Verb.",
+          "hints": [
+            "Verwende `der Stau` im Genitiv."
+          ]
+        },
+        "ar": {
+          "prompt": "حوّل بـ `wegen`: `Weil es einen Stau gibt, kommen wir später.`",
+          "explain": "تتحوّل الجملة الفرعية إلى `wegen des Staus` ويليها الفعل مباشرة.",
+          "hints": [
+            "استعمل `der Stau` في الجينيتيف."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-genitiv-praepositionen-9",
+      "type": "cloze",
+      "difficulty": 3,
+      "text": "Trotz {{1}} Proteste wurde das Gesetz beschlossen. (stark)",
+      "blanks": [
+        [
+          "starker"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Ohne Artikel zeigt das Adjektiv den Genitiv Plural: `starker`.",
+          "hints": [
+            "Es gibt keinen Artikel."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "بلا أداة تُظهر الصفة جينيتيف الجمع: `starker`.",
+          "hints": [
+            "لا توجد أداة."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-genitiv-praepositionen-10",
+      "type": "mcq",
+      "difficulty": 3,
+      "options": [
+        "Wegen des neuen Kollegens wurde der Plan geändert.",
+        "Wegen des neuen Kollege wurde der Plan geändert.",
+        "Wegen des neuen Kollegen wurde der Plan geändert."
+      ],
+      "answer": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz ist richtig?",
+          "explain": "`Kollege` gehört zur n-Deklination: im Genitiv nur `-n`.",
+          "hints": [
+            "Denke an die n-Deklination."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة صحيحة؟",
+          "explain": "`Kollege` من أسماء n-Deklination: يأخذ `-n` فقط.",
+          "hints": [
+            "تذكّر n-Deklination."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-genitiv-praepositionen-11",
+      "type": "text",
+      "difficulty": 3,
+      "answer": "Trotz seiner Erkältung geht er zur Arbeit.",
+      "i18n": {
+        "de": {
+          "prompt": "Forme um mit `trotz`: `Obwohl er eine Erkältung hat, geht er zur Arbeit.`",
+          "explain": "`obwohl er eine Erkältung hat` wird zu `trotz seiner Erkältung`.",
+          "hints": [
+            "Verwende `seiner`."
+          ]
+        },
+        "ar": {
+          "prompt": "حوّل بـ `trotz`: `Obwohl er eine Erkältung hat, geht er zur Arbeit.`",
+          "explain": "تتحوّل الجملة إلى `trotz seiner Erkältung`.",
+          "hints": [
+            "استعمل `seiner`."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-genitiv-praepositionen-12",
+      "type": "cloze",
+      "difficulty": 3,
+      "text": "Außerhalb {{1}} Stadt ist die Luft besser.",
+      "blanks": [
+        [
+          "der"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "`Stadt` ist feminin: `außerhalb der Stadt`.",
+          "hints": [
+            "`außerhalb` verlangt den Genitiv."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "`Stadt` مؤنث: `außerhalb der Stadt`.",
+          "hints": [
+            "تتطلب `außerhalb` الجينيتيف."
+          ]
+        }
+      }
+    }
+  ]
+}

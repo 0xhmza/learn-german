@@ -36,6 +36,8 @@ import * as flashcards from './views/flashcards.js';
 import * as quiz from './views/quiz.js';
 import * as progress from './views/progress.js';
 import * as settings from './views/settings.js';
+import { AUTO_BACKUP_KEY, backupDue } from './engine/auto-backup.js';
+import { defaultState, normalizeState } from './engine/migrate.js';
 import * as readings from './views/readings.js';
 import * as sprachbausteine from './views/sprachbausteine.js';
 import * as cards from './views/cards.js';
@@ -406,9 +408,25 @@ async function boot() {
   content.addEventListener('input', event => view?.onInput?.(app, event));
   content.addEventListener('change', event => view?.onChange?.(app, event));
 
+  // Once a day the progress is saved to a file, on the first visit and when
+  // a tab that stayed open is used again on a new day. Automated browsers are
+  // left alone, so test runs do not fill the download folder.
+  function autoBackup() {
+    const day = today();
+    const fresh = normalizeState(defaultState(day), ctx, day);
+    if (navigator.webdriver || !backupDue(store.state, fresh, safeGet(storage, AUTO_BACKUP_KEY), day)) return;
+    if (!safeSet(storage, AUTO_BACKUP_KEY, day)) return;
+    settings.downloadBackup(app);
+    app.notify(t('autoBackupDone'), '💾');
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') autoBackup();
+  });
+
   watchExamIndex();
   applyChrome();
   render(true);
+  autoBackup();
 }
 
 boot();

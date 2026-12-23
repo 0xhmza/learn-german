@@ -1,0 +1,527 @@
+{
+  "id": "b2-komparativ",
+  "level": "B2.1",
+  "island": "b2-lektion-5",
+  "order": 3,
+  "prereqs": [],
+  "emoji": "📈",
+  "german": "Komparativ, Superlativ und je … desto",
+  "source": {
+    "lektion": 5,
+    "kind": "toc"
+  },
+  "pattern": [
+    "je + Komparativ",
+    "Verb am Ende",
+    "desto + Komparativ",
+    "Verb"
+  ],
+  "frames": [
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Dieser Sommer ist"
+        ],
+        [
+          "hl",
+          "wärmer als"
+        ],
+        [
+          "n",
+          "der letzte."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Der Fluss ist"
+        ],
+        [
+          "hl",
+          "genauso sauber wie"
+        ],
+        [
+          "n",
+          "früher."
+        ]
+      ]
+    },
+    {
+      "k": "example",
+      "parts": [
+        [
+          "n",
+          "Wir brauchen"
+        ],
+        [
+          "hl",
+          "einen niedrigeren Verbrauch"
+        ],
+        [
+          "n",
+          "."
+        ]
+      ]
+    }
+  ],
+  "example": "Dieser Sommer ist wärmer als der letzte.",
+  "stepExamples": [
+    "Dieser Sommer ist wärmer als der letzte.",
+    "Der Fluss ist genauso sauber wie früher.",
+    "Wir brauchen einen niedrigeren Verbrauch.",
+    "Je länger es trocken bleibt, desto größer wird die Waldbrandgefahr."
+  ],
+  "pitfallPair": "Je mehr ich lese, desto ich verstehe mehr. → Je mehr ich lese, desto mehr verstehe ich.",
+  "links": [
+    "https://shop.telc.net/media/catalog/product/file/4/0/4009-bab-2501a_bib_1.pdf"
+  ],
+  "i18n": {
+    "de": {
+      "title": "Vergleiche mit je … desto",
+      "lead": "Mit Komparativ und Superlativ vergleichst du Dinge. `je … desto` zeigt, dass sich zwei Größen gemeinsam verändern.",
+      "steps": [
+        {
+          "text": "Komparativ: Adjektiv + -er + als",
+          "why": "Bei Ungleichheit steht `als`: `wärmer als`. Viele kurze Adjektive bekommen einen Umlaut."
+        },
+        {
+          "text": "Gleichheit: so … wie",
+          "why": "Sind zwei Dinge gleich, stehen `so`, `genauso` oder `ebenso` mit `wie` und der Grundform."
+        },
+        {
+          "text": "Vor dem Nomen: Komparativ + Adjektivendung",
+          "why": "Als Attribut bekommt der Komparativ zusätzlich die normale Endung: `ein niedriger-er Verbrauch`."
+        },
+        {
+          "text": "je + Nebensatz, desto + Hauptsatz",
+          "why": "Im `je`-Satz steht das Verb am Ende. Nach `desto` folgt der Komparativ, dann sofort das Verb."
+        }
+      ],
+      "explain": [
+        "Der Komparativ endet auf `-er`, der Superlativ auf `-(e)st`: `klein – kleiner – am kleinsten`. Viele einsilbige Adjektive mit `a`, `o` oder `u` bekommen einen Umlaut: `alt – älter`, `groß – größer`, `kurz – kürzer`. Unregelmäßig sind `gut – besser – am besten`, `viel – mehr – am meisten`, `gern – lieber – am liebsten`, `hoch – höher` und `nah – näher`. Vor einem Nomen kommt die Adjektivendung dazu: `der höhere Preis`, `die beste Lösung`.",
+        "Mit `als` vergleichst du Ungleiches (`teurer als`), mit `wie` Gleiches (`so teuer wie`). In `je … desto` (auch `je … umso`) steht zuerst ein Nebensatz mit dem Verb am Ende, danach ein Hauptsatz, in dem `desto` plus Komparativ das erste Satzglied bildet: `Je früher du buchst, desto weniger bezahlst du.` Zu `desto` gehört auch das Nomen: `desto mehr Zeit haben wir`."
+      ],
+      "table": [
+        [
+          "Grundform",
+          "Komparativ",
+          "Superlativ"
+        ],
+        [
+          "groß",
+          "größer",
+          "am größten"
+        ],
+        [
+          "gut",
+          "besser",
+          "am besten"
+        ],
+        [
+          "viel",
+          "mehr",
+          "am meisten"
+        ],
+        [
+          "hoch",
+          "höher",
+          "am höchsten"
+        ]
+      ],
+      "pitfall": "Nach `desto` folgt das Verb direkt nach dem Komparativ: `desto größer wird die Gefahr`.",
+      "recall": [
+        "Welches Wort steht nach einem Komparativ beim Vergleich?",
+        "`als`"
+      ],
+      "linkTitles": [
+        "Inhaltsübersicht · telc"
+      ]
+    },
+    "ar": {
+      "title": "المقارنة بـ je … desto",
+      "lead": "تقارن بين الأشياء بصيغتي المقارنة والتفضيل، وتبيّن بـ `je … desto` أن مقدارين يتغيّران معًا.",
+      "steps": [
+        {
+          "text": "صيغة المقارنة: الصفة + `-er` + `als`",
+          "why": "عند عدم التساوي نستعمل `als`: `wärmer als`. وكثير من الصفات القصيرة تأخذ Umlaut."
+        },
+        {
+          "text": "التساوي: `so … wie`",
+          "why": "إذا تساوى الشيئان استعملنا `so` أو `genauso` أو `ebenso` مع `wie` والصفة المجرّدة."
+        },
+        {
+          "text": "قبل الاسم: صيغة المقارنة + نهاية الصفة",
+          "why": "حين تصف صيغة المقارنة اسمًا تأخذ أيضًا النهاية المعتادة للصفة."
+        },
+        {
+          "text": "`je` + جملة فرعية، `desto` + جملة رئيسية",
+          "why": "في جملة `je` يأتي الفعل في الآخر، وبعد `desto` تأتي صيغة المقارنة ثم الفعل مباشرة."
+        }
+      ],
+      "explain": [
+        "تنتهي صيغة المقارنة بـ `-er` وصيغة التفضيل بـ `-(e)st`: `klein – kleiner – am kleinsten`. وكثير من الصفات ذات المقطع الواحد تأخذ Umlaut: `alt – älter`. ومن الشواذ `gut – besser – am besten` و`viel – mehr – am meisten` و`gern – lieber – am liebsten` و`hoch – höher`. وقبل الاسم تضاف نهاية الصفة: `der höhere Preis`.",
+        "نقارن غير المتساويين بـ `als` والمتساويين بـ `wie`. وفي `je … desto` (أو `je … umso`) تأتي أولًا جملة فرعية فعلها في الآخر، ثم جملة رئيسية يشكّل فيها `desto` مع صيغة المقارنة العنصر الأول: `Je früher du buchst, desto weniger bezahlst du.`"
+      ],
+      "table": [
+        [
+          "الأصل",
+          "المقارنة",
+          "التفضيل"
+        ],
+        [
+          "groß",
+          "größer",
+          "am größten"
+        ],
+        [
+          "gut",
+          "besser",
+          "am besten"
+        ],
+        [
+          "viel",
+          "mehr",
+          "am meisten"
+        ],
+        [
+          "hoch",
+          "höher",
+          "am höchsten"
+        ]
+      ],
+      "pitfall": "بعد `desto` وصيغة المقارنة يأتي الفعل مباشرة: `desto größer wird die Gefahr`.",
+      "recall": [
+        "ما الكلمة التي تأتي بعد صيغة المقارنة؟",
+        "`als`"
+      ],
+      "linkTitles": [
+        "الفهرس · telc"
+      ],
+      "translation": "هذا الصيف أدفأ من الماضي."
+    }
+  },
+  "questions": [
+    {
+      "id": "b2-komparativ-1",
+      "type": "cloze",
+      "difficulty": 1,
+      "text": "Die Stadt ist im Sommer heißer {{1}} das Land.",
+      "blanks": [
+        [
+          "als"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Nach dem Komparativ `heißer` steht `als`.",
+          "hints": [
+            "Die beiden sind nicht gleich."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "بعد صيغة المقارنة `heißer` تأتي `als`.",
+          "hints": [
+            "الطرفان غير متساويين."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-komparativ-2",
+      "type": "cloze",
+      "difficulty": 1,
+      "text": "Mein Fahrrad ist genauso schnell {{1}} deins.",
+      "blanks": [
+        [
+          "wie"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "`genauso` verlangt `wie`.",
+          "hints": [
+            "Hier sind beide gleich."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تتطلب `genauso` الأداة `wie`.",
+          "hints": [
+            "الطرفان متساويان هنا."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-komparativ-3",
+      "type": "mcq",
+      "difficulty": 1,
+      "options": [
+        "Der Zug ist teurer als der Bus.",
+        "Der Zug ist mehr teuer als der Bus.",
+        "Der Zug ist teurer wie der Bus."
+      ],
+      "answer": 0,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz ist richtig?",
+          "explain": "Der Komparativ wird mit `-er` gebildet, nicht mit `mehr`, und verlangt `als`.",
+          "hints": [
+            "Achte auf Form und Vergleichswort."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة صحيحة؟",
+          "explain": "تُصاغ المقارنة بـ `-er` لا بـ `mehr`، وتليها `als`.",
+          "hints": [
+            "انتبه إلى الصيغة وأداة المقارنة."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-komparativ-4",
+      "type": "cloze",
+      "difficulty": 1,
+      "text": "Von allen Vorschlägen gefällt mir dieser am {{1}}. (gut)",
+      "blanks": [
+        [
+          "besten"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Der Superlativ von `gut` ist unregelmäßig: `am besten`.",
+          "hints": [
+            "Die Form ist unregelmäßig."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "صيغة التفضيل من `gut` شاذّة: `am besten`.",
+          "hints": [
+            "الصيغة شاذّة."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-komparativ-5",
+      "type": "cloze",
+      "difficulty": 2,
+      "text": "Die Mieten sind dieses Jahr noch {{1}} geworden. (hoch)",
+      "blanks": [
+        [
+          "höher"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "`hoch` verliert im Komparativ das `c`: `höher`.",
+          "hints": [
+            "Ein Buchstabe fällt weg."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تفقد `hoch` حرف `c` في المقارنة: `höher`.",
+          "hints": [
+            "يسقط حرف واحد."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-komparativ-6",
+      "type": "mcq",
+      "difficulty": 2,
+      "options": [
+        "Wir suchen eine umweltfreundlicher Lösung.",
+        "Wir suchen eine umweltfreundlichere Lösung.",
+        "Wir suchen eine mehr umweltfreundliche Lösung."
+      ],
+      "answer": 1,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz ist richtig?",
+          "explain": "Vor dem Nomen bekommt der Komparativ die Adjektivendung: `umweltfreundlicher` + `e`.",
+          "hints": [
+            "`Lösung` ist feminin, Akkusativ."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة صحيحة؟",
+          "explain": "قبل الاسم تأخذ صيغة المقارنة نهاية الصفة.",
+          "hints": [
+            "`Lösung` مؤنث في الأكوزاتيف."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-komparativ-7",
+      "type": "order",
+      "difficulty": 2,
+      "items": [
+        "Je früher",
+        "wir",
+        "buchen,",
+        "desto weniger",
+        "bezahlen",
+        "wir."
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ordne den Satz.",
+          "explain": "Im `je`-Satz steht `buchen` am Ende, nach `desto weniger` sofort das Verb `bezahlen`.",
+          "hints": [
+            "Beginne mit dem `je`-Satz."
+          ]
+        },
+        "ar": {
+          "prompt": "رتّب الجملة.",
+          "explain": "في جملة `je` يأتي الفعل في الآخر، وبعد `desto weniger` يأتي الفعل مباشرة.",
+          "hints": [
+            "ابدأ بجملة `je`."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-komparativ-8",
+      "type": "text",
+      "difficulty": 2,
+      "answer": "Je mehr ich übe, desto sicherer werde ich.",
+      "i18n": {
+        "de": {
+          "prompt": "Verbinde mit `je … desto`: `Ich übe mehr. Ich werde sicherer.`",
+          "explain": "`ich übe` steht nach `je mehr` mit dem Verb am Ende, nach `desto sicherer` folgt `werde ich`.",
+          "hints": [
+            "Das Verb folgt direkt auf den Komparativ."
+          ]
+        },
+        "ar": {
+          "prompt": "اربط بـ `je … desto`: `Ich übe mehr. Ich werde sicherer.`",
+          "explain": "بعد `je mehr` يأتي الفعل في الآخر، وبعد `desto sicherer` يأتي `werde ich`.",
+          "hints": [
+            "الفعل يلي صيغة المقارنة مباشرة."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-komparativ-9",
+      "type": "cloze",
+      "difficulty": 3,
+      "text": "Je {{1}} die Tage werden, desto mehr Strom brauchen wir für das Licht. (kurz)",
+      "blanks": [
+        [
+          "kürzer"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "`kurz` bekommt im Komparativ einen Umlaut: `kürzer`.",
+          "hints": [
+            "Denke an den Umlaut."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "تأخذ `kurz` Umlaut في المقارنة.",
+          "hints": [
+            "تذكّر الـ Umlaut."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-komparativ-10",
+      "type": "mcq",
+      "difficulty": 3,
+      "options": [
+        "Je weniger wir wegwerfen, desto es ist besser für die Umwelt.",
+        "Je weniger wir werfen weg, desto besser ist es für die Umwelt.",
+        "Je weniger wir wegwerfen, desto besser ist es für die Umwelt."
+      ],
+      "answer": 2,
+      "i18n": {
+        "de": {
+          "prompt": "Welcher Satz ist richtig?",
+          "explain": "Im `je`-Satz steht das trennbare Verb zusammen am Ende, nach `desto besser` folgt `ist`.",
+          "hints": [
+            "Prüfe beide Verbpositionen."
+          ]
+        },
+        "ar": {
+          "prompt": "أيّ جملة صحيحة؟",
+          "explain": "في جملة `je` يأتي الفعل المنفصل متّصلًا في الآخر، وبعد `desto besser` يأتي `ist`.",
+          "hints": [
+            "تحقّق من موقع الفعلين."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-komparativ-11",
+      "type": "text",
+      "difficulty": 3,
+      "answer": "Die Luft auf dem Land ist sauberer als in der Stadt.",
+      "i18n": {
+        "de": {
+          "prompt": "Vergleiche mit `sauber`: `die Luft auf dem Land – in der Stadt` (Das Land gewinnt.)",
+          "explain": "Komparativ `sauberer` und `als`.",
+          "hints": [
+            "Beginne mit `Die Luft auf dem Land`."
+          ]
+        },
+        "ar": {
+          "prompt": "قارن بالصفة `sauber`: الهواء في الريف أفضل منه في المدينة.",
+          "explain": "صيغة المقارنة `sauberer` ثم `als`.",
+          "hints": [
+            "ابدأ بـ `Die Luft auf dem Land`."
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2-komparativ-12",
+      "type": "cloze",
+      "difficulty": 3,
+      "text": "Je mehr Bäume gepflanzt werden, {{1}} angenehmer wird das Klima in der Stadt.",
+      "blanks": [
+        [
+          "desto",
+          "umso"
+        ]
+      ],
+      "i18n": {
+        "de": {
+          "prompt": "Ergänze die Lücke.",
+          "explain": "Der zweite Teil beginnt mit `desto` oder `umso`.",
+          "hints": [
+            "Gesucht ist die zweite Hälfte des Paares."
+          ]
+        },
+        "ar": {
+          "prompt": "أكمل الفراغ.",
+          "explain": "يبدأ الجزء الثاني بـ `desto` أو `umso`.",
+          "hints": [
+            "المطلوب هو النصف الثاني من الأداة المزدوجة."
+          ]
+        }
+      }
+    }
+  ]
+}

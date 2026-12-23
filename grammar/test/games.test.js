@@ -56,6 +56,20 @@ test('plural and feminine patterns are named', () => {
   assert.equal(feminineRule('der Kaufmann', 'die Kauffrau'), 'femOther');
 });
 
+test('the preposition, comparative and opposite games ask from their lists', () => {
+  const { games } = context();
+  for (const [game, list] of [['praeposition', 'prepositions'], ['komparativ', 'comparative'], ['gegenteil', 'opposites']]) {
+    assert.equal(gamePool(games, game, 'C1').length, raw.games[list].length, `${game}: no duplicate ids`);
+    assert.ok(gamePool(games, game, 'B2').length >= 20, game);
+  }
+  const wait = gameQuestion(games, 'praeposition', 'warten');
+  assert.equal(wait.answer, 'auf + Akkusativ');
+  assert.ok(gameCorrect(wait, 'auf'));
+  assert.equal(gameQuestion(games, 'komparativ', 'alt').rule, 'compUmlaut');
+  assert.equal(gameQuestion(games, 'komparativ', 'teuer').rule, 'compDropE');
+  assert.ok(gameCorrect(gameQuestion(games, 'gegenteil', 'der-vorteil'), 'Nachteil'));
+});
+
 test('typed answers count with or without the article, but umlauts must be right', () => {
   const { games } = context();
   const doctor = gameQuestion(games, 'feminin', 'arzt');

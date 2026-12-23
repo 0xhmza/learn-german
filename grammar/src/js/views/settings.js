@@ -51,7 +51,8 @@ export function render(app) {
     </div>
     <div class="section-heading"><h2>${t('dataTitle')}</h2></div>
     <div class="settings-grid">
-      <section class="panel"><h3>${t('backup')}</h3><p class="muted">${prose(t('backupText'))}</p><div class="actions">${button('backup', t('backup'), 'primary')}</div></section>
+      <section class="panel"><h3>${t('backup')}</h3><p class="muted">${prose(t('backupText'))}</p><div class="actions">${button('backup', t('backup'), 'primary')}</div>
+        <label class="check-field"><input type="checkbox" data-setting="auto-backup" ${state.settings.autoBackup ? 'checked' : ''}><span><strong>${t('autoBackup')}</strong><small>${t('autoBackupText')}</small></span></label></section>
       <section class="panel"><h3>${t('restore')}</h3><p class="muted">${prose(t('restoreText'))}</p>
         <label class="btn secondary file-btn">${t('restore')}<input type="file" accept="application/json,.json" data-setting="restore" class="sr-only"></label></section>
       <section class="panel danger"><h3>${t('resetAll')}</h3><p class="muted">${t('resetAllText')}</p>
@@ -90,6 +91,7 @@ export async function onChange(app, event) {
   if (setting === 'theme') app.setTheme(target.value);
   if (setting === 'goal') app.store.update(state => { state.settings.dailyGoal = Number(target.value); });
   if (setting === 'level' && app.setLevel(target.value)) document.querySelector('#set-level')?.focus({ preventScroll: true });
+  if (setting === 'auto-backup') app.store.update(state => { state.settings.autoBackup = target.checked; });
   if (setting === 'motion') app.store.update(state => { state.settings.reduceMotion = target.checked; });
   if (setting === 'restore' && target.files?.[0]) {
     let text = '';

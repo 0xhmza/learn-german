@@ -11,7 +11,7 @@ const count = (list, type) => list.filter(q => q.type === type).length;
 test('the deeper version covers existing B2 lessons only', () => {
   const ids = new Set(lessons.map(lesson => lesson.id));
   for (const id of DEEP) assert.ok(ids.has(id), id);
-  assert.equal(lessons.length, 24);
+  assert.equal(lessons.length, 28);
 });
 
 for (const lesson of lessons) {

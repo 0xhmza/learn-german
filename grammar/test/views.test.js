@@ -245,7 +245,7 @@ test('switching the level changes the dashboard and the area pages', () => {
   state.settings.level = 'B2';
   const dashboard = home.render(app, parse('#home', ctx));
   assert.match(dashboard, /href="#level" aria-label="Aktuelle Stufe: B2/);
-  assert.match(dashboard, /0 von 24 Lektionen gelernt/);
+  assert.match(dashboard, /0 von 28 Lektionen gelernt/);
   assert.match(grammar.render(app, parse('#grammatik', ctx)), /Einfach weiter! Deutsch B2/);
   assert.match(writing.render(app), /#model-exams\/b2-stadt-und-alltag\/schreiben/);
   assert.match(modelExams.render(app, parse('#model-exams', ctx)), /Offizieller telc Übungstest mit Audio/);

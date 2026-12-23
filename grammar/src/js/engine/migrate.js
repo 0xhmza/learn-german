@@ -23,7 +23,7 @@ export function defaultState(day) {
   return {
     v: STATE_VERSION,
     createdAt: day,
-    settings: { level: 'B1', levelFilter: 'all', dailyGoal: 30, reduceMotion: false, roadmap: 'islands', hideCompleted: false },
+    settings: { level: 'B1', levelFilter: 'all', dailyGoal: 30, reduceMotion: false, roadmap: 'islands', hideCompleted: false, autoBackup: true },
     completed: {},
     started: {},
     viewed: {},
@@ -133,6 +133,7 @@ export function normalizeState(raw, ctx, day) {
   state.settings.reduceMotion = settings.reduceMotion === true;
   if (settings.roadmap === 'telc') state.settings.roadmap = 'telc';
   state.settings.hideCompleted = settings.hideCompleted === true;
+  state.settings.autoBackup = settings.autoBackup !== false;
   state.words = normalizeWords(raw.words, isDay);
   state.wordMeta = normalizeWordMeta(raw.wordMeta, state.words, isDay);
   state.last = moveStops(normalizeLast(raw.last, isDay), ctx);

@@ -354,7 +354,8 @@
       "title": "Arbeit und Beruf",
       "lessons": [
         "b2-praepositionen",
-        "b2-relativsaetze"
+        "b2-relativsaetze",
+        "b2-genitiv-praepositionen"
       ]
     },
     {
@@ -378,7 +379,8 @@
       "title": "Klima und Natur",
       "lessons": [
         "b2-nominalisierung",
-        "b2-nomen-vorsilben"
+        "b2-nomen-vorsilben",
+        "b2-komparativ"
       ]
     },
     {
@@ -395,7 +397,8 @@
       "title": "Bildung",
       "lessons": [
         "b2-passiv",
-        "b2-negation"
+        "b2-negation",
+        "b2-passiversatz"
       ]
     },
     {
@@ -428,7 +431,8 @@
       "title": "Realität und Fiktion",
       "lessons": [
         "b2-indirekte-rede",
-        "b2-wortstellung"
+        "b2-wortstellung",
+        "b2-nominalstil"
       ]
     }
   ],
@@ -768,6 +772,62 @@
         "de": "Zeitangabe im Vorfeld",
         "ar": "ظرف الزمن في البداية"
       }
+    },
+    "b2-komparativ": {
+      "de": "`als` steht nach dem Komparativ.",
+      "ar": "تأتي `als` بعد صيغة المقارنة.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Die Luft ist heute besser als gestern.",
+      "alternative": "Die Luft ist heute besser wie gestern.",
+      "hint": {
+        "de": "Ungleiches vergleichen",
+        "ar": "قارن غير المتساويين"
+      }
+    },
+    "b2-genitiv-praepositionen": {
+      "de": "`trotz` steht formell mit Genitiv.",
+      "ar": "تأتي `trotz` في الأسلوب الرسمي مع الجينيتيف.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Trotz des Regens gehen wir spazieren.",
+      "alternative": "Trotz den Regen gehen wir spazieren.",
+      "hint": {
+        "de": "Gegengrund mit Genitiv",
+        "ar": "اعتراض مع الجينيتيف"
+      }
+    },
+    "b2-passiversatz": {
+      "de": "Nach `sich lassen` steht der reine Infinitiv.",
+      "ar": "بعد `sich lassen` يأتي المصدر المجرّد.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Das lässt sich schnell erklären.",
+      "alternative": "Das lässt sich schnell zu erklären.",
+      "hint": {
+        "de": "Infinitiv ohne zu",
+        "ar": "مصدر دون zu"
+      }
+    },
+    "b2-nominalstil": {
+      "de": "`nachdem` wird zu `nach` mit Dativ.",
+      "ar": "تصبح `nachdem` هكذا `nach` مع الداتيف.",
+      "task": {
+        "de": "Welcher Satz passt zur Regel?",
+        "ar": "أيّ الجملتين تتوافق مع القاعدة؟"
+      },
+      "correct": "Nach dem Essen gehen wir spazieren.",
+      "alternative": "Nachdem dem Essen gehen wir spazieren.",
+      "hint": {
+        "de": "Präposition statt Konjunktion",
+        "ar": "حرف جر بدل أداة الربط"
+      }
     }
   },
   "learning": {
@@ -867,6 +927,22 @@
       "b2-wortstellung": {
         "de": "Nutze das Vorfeld für den thematischen Anschluss und beachte Verbklammer, Nebensatz und neutrale Objektstellung.",
         "ar": "استعمل بداية الجملة للربط بالموضوع وراعِ القوس الفعلي والجملة التابعة والترتيب المعتاد للمفاعيل."
+      },
+      "b2-komparativ": {
+        "de": "Vergleiche genau und beschreibe mit je … desto, wie zwei Entwicklungen zusammenhängen.",
+        "ar": "قارن بدقّة وصِف ارتباط تطورين بـ je … desto."
+      },
+      "b2-genitiv-praepositionen": {
+        "de": "Nenne Gründe, Gegengründe und Zeiträume formell mit Präpositionen und Genitiv.",
+        "ar": "عبّر رسميًا عن الأسباب والاعتراضات والمدد بحروف الجر مع الجينيتيف."
+      },
+      "b2-passiversatz": {
+        "de": "Drücke Möglichkeit und Pflicht mit sich lassen, sein … zu, -bar und man aus.",
+        "ar": "عبّر عن الإمكان والوجوب بـ sich lassen وsein … zu و‎-bar وman."
+      },
+      "b2-nominalstil": {
+        "de": "Forme Nebensätze in kurze Angaben mit Präposition und Nomen um und zurück.",
+        "ar": "حوّل الجمل الفرعية إلى عبارات بحرف جر واسم، والعكس."
       }
     },
     "islands": {
@@ -970,11 +1046,13 @@
       },
       "lessons": [
         "b2-praepositionen",
-        "b2-relativsaetze"
+        "b2-relativsaetze",
+        "b2-genitiv-praepositionen"
       ],
       "additionalQuestions": [
         "b2-praepositionen-8",
-        "b2-relativsaetze-8"
+        "b2-relativsaetze-8",
+        "b2-genitiv-praepositionen-8"
       ]
     },
     {
@@ -1027,11 +1105,13 @@
       },
       "lessons": [
         "b2-nominalisierung",
-        "b2-nomen-vorsilben"
+        "b2-nomen-vorsilben",
+        "b2-komparativ"
       ],
       "additionalQuestions": [
         "b2-nominalisierung-8",
-        "b2-nomen-vorsilben-8"
+        "b2-nomen-vorsilben-8",
+        "b2-komparativ-8"
       ]
     },
     {
@@ -1067,11 +1147,13 @@
       },
       "lessons": [
         "b2-passiv",
-        "b2-negation"
+        "b2-negation",
+        "b2-passiversatz"
       ],
       "additionalQuestions": [
         "b2-passiv-8",
-        "b2-negation-8"
+        "b2-negation-8",
+        "b2-passiversatz-8"
       ]
     },
     {
@@ -1145,11 +1227,13 @@
       },
       "lessons": [
         "b2-indirekte-rede",
-        "b2-wortstellung"
+        "b2-wortstellung",
+        "b2-nominalstil"
       ],
       "additionalQuestions": [
         "b2-indirekte-rede-8",
-        "b2-wortstellung-8"
+        "b2-wortstellung-8",
+        "b2-nominalstil-8"
       ]
     }
   ],
@@ -1560,6 +1644,74 @@
         "Angaben neutral anordnen. Ergänze: Heute hat sie … recherchiert.",
         "رتّب الظروف ترتيبًا اعتياديًا. أكمل: `Heute hat sie … recherchiert.`",
         "aus Zeitgründen nur kurz im Büro"
+      ]
+    },
+    "b2-komparativ": {
+      "beispiel-1": [
+        "Ungleichheit. Ergänze: Dieser Sommer ist … der letzte.",
+        "عدم التساوي. أكمل: `Dieser Sommer ist … der letzte.`",
+        "wärmer als"
+      ],
+      "beispiel-2": [
+        "Gleichheit. Ergänze: Der Fluss ist … früher.",
+        "التساوي. أكمل: `Der Fluss ist … früher.`",
+        "genauso sauber wie"
+      ],
+      "beispiel-3": [
+        "Zwei Größen. Ergänze: Je länger es trocken bleibt, … wird die Gefahr.",
+        "مقداران. أكمل: `Je länger es trocken bleibt, … wird die Gefahr.`",
+        "desto größer"
+      ]
+    },
+    "b2-genitiv-praepositionen": {
+      "beispiel-1": [
+        "Grund. Ergänze: … fährt heute kein Zug.",
+        "السبب. أكمل: `… fährt heute kein Zug.`",
+        "Wegen des Streiks"
+      ],
+      "beispiel-2": [
+        "Gegengrund. Ergänze: … wird das Projekt fortgesetzt.",
+        "الاعتراض. أكمل: `… wird das Projekt fortgesetzt.`",
+        "Trotz der hohen Kosten"
+      ],
+      "beispiel-3": [
+        "Frist. Ergänze: Bitte antworten Sie ….",
+        "المهلة. أكمل: `Bitte antworten Sie ….`",
+        "innerhalb einer Woche"
+      ]
+    },
+    "b2-passiversatz": {
+      "beispiel-1": [
+        "Möglich. Ergänze: Der Termin … leicht verschieben.",
+        "ممكن. أكمل: `Der Termin … leicht verschieben.`",
+        "lässt sich"
+      ],
+      "beispiel-2": [
+        "Pflicht. Ergänze: Die Gebühr ist bis Freitag ….",
+        "واجب. أكمل: `Die Gebühr ist bis Freitag ….`",
+        "zu bezahlen"
+      ],
+      "beispiel-3": [
+        "Möglichkeit als Adjektiv. Ergänze: Die Schrift ist kaum ….",
+        "إمكان بصيغة صفة. أكمل: `Die Schrift ist kaum ….`",
+        "lesbar"
+      ]
+    },
+    "b2-nominalstil": {
+      "beispiel-1": [
+        "Zeit nach einem Ereignis. Ergänze: … feiern wir.",
+        "وقت بعد حدث. أكمل: `… feiern wir.`",
+        "Nach der Prüfung"
+      ],
+      "beispiel-2": [
+        "Gegengrund. Ergänze: … machte er einen Fehler.",
+        "الاعتراض. أكمل: `… machte er einen Fehler.`",
+        "Trotz seiner Erfahrung"
+      ],
+      "beispiel-3": [
+        "Mittel. Ergänze: … verbessert man die Aussprache.",
+        "الوسيلة. أكمل: `… verbessert man die Aussprache.`",
+        "Durch regelmäßiges Üben"
       ]
     }
   },
@@ -2586,6 +2738,142 @@
         [
           "*Weil es stark regnete, fiel* das Konzert *aus*.",
           "أُلغيت الحفلة الموسيقية بسبب المطر الغزير."
+        ]
+      ]
+    },
+    "b2-komparativ": {
+      "steps": [
+        "هذا الصيف أدفأ من الماضي.",
+        "النهر نظيف كما كان من قبل.",
+        "نحتاج إلى استهلاك أقل.",
+        "كلما طال الجفاف ازداد خطر حرائق الغابات."
+      ],
+      "examples": [
+        [
+          "Dieser Sommer ist *wärmer als* der letzte.",
+          "هذا الصيف أدفأ من الماضي."
+        ],
+        [
+          "Der Fluss ist *genauso sauber wie* früher.",
+          "النهر نظيف كما كان من قبل."
+        ],
+        [
+          "Wir brauchen *einen niedrigeren Verbrauch*.",
+          "نحتاج إلى استهلاك أقل."
+        ],
+        [
+          "*Je länger* es trocken bleibt, *desto größer* wird die Waldbrandgefahr.",
+          "كلما طال الجفاف ازداد خطر حرائق الغابات."
+        ],
+        [
+          "Am *meisten* Energie verbraucht die Heizung.",
+          "التدفئة هي الأكثر استهلاكًا للطاقة."
+        ],
+        [
+          "*Je mehr* Menschen Rad fahren, *umso sauberer* ist die Luft.",
+          "كلما زاد عدد راكبي الدراجات صار الهواء أنظف."
+        ]
+      ]
+    },
+    "b2-genitiv-praepositionen": {
+      "steps": [
+        "بسبب الإضراب لا يسير أي قطار اليوم.",
+        "يستمر المشروع رغم التكاليف المرتفعة.",
+        "أوضحنا كل شيء خلال حديث طويل.",
+        "يرجى الرد خلال أسبوع."
+      ],
+      "examples": [
+        [
+          "*Wegen des Streiks* fährt heute kein Zug.",
+          "بسبب الإضراب لا يسير أي قطار اليوم."
+        ],
+        [
+          "*Trotz der hohen Kosten* wird das Projekt fortgesetzt.",
+          "يستمر المشروع رغم التكاليف المرتفعة."
+        ],
+        [
+          "*Während eines langen Gesprächs* haben wir alles geklärt.",
+          "أوضحنا كل شيء خلال حديث طويل."
+        ],
+        [
+          "Bitte antworten Sie *innerhalb einer Woche*.",
+          "يرجى الرد خلال أسبوع."
+        ],
+        [
+          "*Außerhalb der Bürozeiten* ist niemand erreichbar.",
+          "لا يمكن الوصول إلى أحد خارج أوقات الدوام."
+        ],
+        [
+          "*Statt eines Autos* hat sie sich ein Lastenrad gekauft.",
+          "اشترت دراجة شحن بدلًا من سيارة."
+        ]
+      ]
+    },
+    "b2-passiversatz": {
+      "steps": [
+        "يمكن تأجيل الموعد بسهولة.",
+        "يجب دفع الرسوم قبل يوم الجمعة.",
+        "الخط يكاد لا يُقرأ.",
+        "يتكلّم المرء بصوت خافت في المكتبة."
+      ],
+      "examples": [
+        [
+          "Der Termin *lässt sich* leicht *verschieben*.",
+          "يمكن تأجيل الموعد بسهولة."
+        ],
+        [
+          "Die Gebühr *ist* bis Freitag *zu bezahlen*.",
+          "يجب دفع الرسوم قبل يوم الجمعة."
+        ],
+        [
+          "Die Schrift *ist* kaum *lesbar*.",
+          "الخط يكاد لا يُقرأ."
+        ],
+        [
+          "In der Bibliothek *spricht man* leise.",
+          "يتكلّم المرء بصوت خافت في المكتبة."
+        ],
+        [
+          "Dieses Problem *ist* nicht so einfach *zu lösen*.",
+          "ليس من السهل حلّ هذه المشكلة."
+        ],
+        [
+          "Die Geräte *lassen sich* nicht mehr *reparieren*.",
+          "لم يعد إصلاح الأجهزة ممكنًا."
+        ]
+      ]
+    },
+    "b2-nominalstil": {
+      "steps": [
+        "نحتفل بعد الامتحان.",
+        "نتفقّد الأمتعة قبل الانطلاق.",
+        "ارتكب خطأ رغم خبرته.",
+        "يتحسّن النطق بالتمرّن المنتظم."
+      ],
+      "examples": [
+        [
+          "*Nach der Prüfung* feiern wir.",
+          "نحتفل بعد الامتحان."
+        ],
+        [
+          "*Vor der Abfahrt* prüfen wir das Gepäck.",
+          "نتفقّد الأمتعة قبل الانطلاق."
+        ],
+        [
+          "*Trotz seiner Erfahrung* machte er einen Fehler.",
+          "ارتكب خطأ رغم خبرته."
+        ],
+        [
+          "*Durch regelmäßiges Üben* verbessert man die Aussprache.",
+          "يتحسّن النطق بالتمرّن المنتظم."
+        ],
+        [
+          "*Bei starkem Regen* fällt das Fest aus.",
+          "تُلغى الحفلة عند هطول مطر غزير."
+        ],
+        [
+          "*Zur Verbesserung* der Luft werden Bäume gepflanzt.",
+          "تُزرع الأشجار لتحسين الهواء."
         ]
       ]
     }
