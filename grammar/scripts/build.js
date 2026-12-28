@@ -16,9 +16,10 @@ const dist = path.join(root, 'dist');
 export const singleFile = path.join(dist, 'Deutsch-Grammatik-B1.html');
 // B1 and B2 recordings and series excerpts are embedded for offline use.
 // Translations of all German texts add about 1.5 MB. The games section
-// raised the script budget from 480 to 512 KB, and the original tasks in
-// all 32 B2 model tests the single-file budget from 9 to 10 MB.
-const BUDGET = { single: 10 * 1024 * 1024, script: 512 * 1024 };
+// raised the script budget from 480 to 512 KB, the unified exam UI from
+// 512 to 544 KB, and the original tasks in all 32 B2 model tests the
+// single-file budget from 9 to 10 MB.
+const BUDGET = { single: 10 * 1024 * 1024, script: 544 * 1024 };
 
 const between = (text, start, end, replacement) => {
   const a = text.indexOf(start);

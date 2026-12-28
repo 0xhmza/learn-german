@@ -1103,7 +1103,7 @@
             "closing": [
               "Für weitere Informationen füllen Sie bitte unser Kontaktformular aus."
             ],
-            "instruction": "Sie haben eine kleine Wohnung ohne Grünfläche und wollen gerne frisches Obst und Gemüse anbauen, dafür aber nicht aufs Land fahren müssen. Bisher haben Sie noch keine Erfahrungen beim Gärtnern gesammelt, möchten aber gerne von Profis lernen, wie es geht.\n\nSchreiben Sie „Grüner Daumen“ und bitten Sie um mehr Information.\n\nBehandeln Sie darin entweder\n a) drei der folgenden Punkte\noder\n b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie haben eine kleine Wohnung ohne Grünfläche und wollen gerne frisches Obst und Gemüse anbauen, dafür aber nicht aufs Land fahren müssen. Bisher haben Sie noch keine Erfahrungen beim Gärtnern gesammelt, möchten aber gerne von Profis lernen, wie es geht.\n\nSchreiben Sie an „Grüner Daumen“ und bitten Sie um mehr Informationen.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Erklären Sie, warum Sie am Gemeinschaftsgarten Interesse haben.",
               "Legen Sie dar, welche Erwartungen Sie haben, wenn Sie Mitglied werden.",
@@ -1140,7 +1140,7 @@
             "greeting": "Trainingscamp am Nürburgring: Theorie – Praxis – Spaß",
             "body": [
               "Eine Woche Nürburgring live erleben!",
-              "Sie fahren Porsche, Mercedes, BMW, Audi ...\nJeden Morgen Theorie mit erfahrenen Fahrlehrern\nFahrtraining auf trockener und nasser Straße\nAbschlussrennen auf dem Nürburgring\nJeden Abend Filme von berühmten Rennen und Rennfahrern\nUnterbringung im 3-Sterne-Hotel, Halbpension",
+              "Sie fahren Porsche, Mercedes, BMW, Audi …\nJeden Morgen Theorie mit erfahrenen Fahrlehrern\nFahrtraining auf trockener und nasser Straße\nAbschlussrennen auf dem Nürburgring\nJeden Abend Filme von berühmten Rennen und Rennfahrern\nUnterbringung im 3-Sterne-Hotel, Halbpension",
               "Preis für eine Woche und jede Menge Fahrpraxis: unglaubliche € 1200,–"
             ],
             "closing": [
@@ -1673,7 +1673,7 @@
             "intro": "Sie lesen folgende Anzeige:",
             "greeting": "Erste internationale Begegnung der Nationen",
             "body": [
-              "in Leipzig vom 1. bis 3. September",
+              "In Leipzig vom 1. bis 3. September",
               "Der „Verein für Internationale Begegnung“ lädt junge Leute aus der ganzen Welt ein zum Miteinanderreden, Tanzen, Musizieren und Kennenlernen!",
               "Wir suchen noch Einzelpersonen oder Gruppen, die\n• ihr Heimatland in Kurzreferaten vorstellen (PowerPoint-Präsentationen möglich),\n• Musik aus ihren Heimatländern vorspielen,\n• Volkstänze vorführen,\n• typisches Essen vorbereiten,\n• Amateurkünstler (Theaterspiel, Zauberei etc.) sind.",
               "Die Teilnahme an dem Fest ist kostenlos.",
@@ -1685,7 +1685,7 @@
               "Verein für Internationale Begegnung",
               "Postfach 12345, 60013 Frankfurt am Main, E-Mail: vfib@t-online.de"
             ],
-            "instruction": "Sie haben an der Begegnung in Leipzig teilgenommen. Leider waren Sie überhaupt nicht zufrieden.\nSchreiben Sie eine Beschwerde an den Veranstalter. Behandeln Sie darin entweder:\na) drei der folgenden Punkte oder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie haben an der Begegnung in Leipzig teilgenommen. Leider waren Sie überhaupt nicht zufrieden.\nSchreiben Sie eine Beschwerde an den Veranstalter. Behandeln Sie darin entweder\na) drei der folgenden Punkte oder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Beschreiben Sie, was Sie auf der Veranstaltung erlebt haben.",
               "Erläutern Sie Ihre Erwartungen nach der Lektüre der Anzeige.",
@@ -1729,7 +1729,7 @@
               "Kursbegleitendes Kulturprogramm"
             ],
             "closing": [],
-            "instruction": "Schreiben Sie einen Brief an die Sprachschule „International“ und schildern Sie Ihre Beschwerden.\n\nBehandeln Sie dann entweder\na. mindestens drei der folgenden Punkte\noder\nb. mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.\n\nÜberlegen Sie eine passende Reihenfolge der Punkte, eine passende Einleitung und einen passenden Schluss. Vergessen Sie nicht Absender, Adresse, Datum, Betreffzeile, Anrede und Schlussformel.",
+            "instruction": "Schreiben Sie einen Brief an die Sprachschule „International“ und schildern Sie Ihre Beschwerden.\n\nBehandeln Sie darin entweder\na. mindestens drei der folgenden Punkte\noder\nb. mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.\n\nÜberlegen Sie eine passende Reihenfolge der Punkte, eine passende Einleitung und einen passenden Schluss. Vergessen Sie nicht Absender, Adresse, Datum, Betreffzeile, Anrede und Schlussformel.",
             "points": [
               "Verlangen Sie einen Teil der Kursgebühr zurück.",
               "Geben Sie an, wie Sie erreichbar sind.",
@@ -2302,7 +2302,7 @@
               "Zwei Wochen, günstige Preise"
             ],
             "closing": [],
-            "instruction": "Schreiben Sie einen Brief an „Wow-Reisen“ und schildern Sie Ihre Beschwerden.\n\nBehandeln Sie dann entweder\na. mindestens drei der folgenden Punkte\noder\nb. mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.\n\nÜberlegen Sie eine passende Reihenfolge der Punkte, eine passende Einleitung und einen passenden Schluss. Vergessen Sie nicht Absender, Adresse, Datum, Betreffzeile, Anrede und Schlussformel.",
+            "instruction": "Schreiben Sie einen Brief an „Wow-Reisen“ und schildern Sie Ihre Beschwerden.\n\nBehandeln Sie darin entweder\na. mindestens drei der folgenden Punkte\noder\nb. mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.\n\nÜberlegen Sie eine passende Reihenfolge der Punkte, eine passende Einleitung und einen passenden Schluss. Vergessen Sie nicht Absender, Adresse, Datum, Betreffzeile, Anrede und Schlussformel.",
             "points": [
               "Beschreiben Sie Ihre Erwartungen nach Lektüre der Werbeanzeige.",
               "Schildern Sie die tatsächlichen Gegebenheiten (kaum Veranstaltungen, sondern nur Grillen im Camp, Ferienwohnungen waren nicht gut ausgestattet, der Preis war nicht günstig, …).",
@@ -2717,7 +2717,7 @@
             "Wer kennt nicht die Geschichte vom Zappelphilipp, der auf dem Stuhl hin und her wippt, {31} er nach hinten kippt und das Tischtuch mit allen Speisen und dem Geschirr herunterreißt? „Sitzen ist langweilig“, dachte damals der Zappelphilipp und wurde für sein Zappeln ausgeschimpft. Niemand {32} damals geglaubt, was wir heute definitiv wissen: Langes Sitzen macht krank, denn es ist anstrengend und führt oft zu Rückenproblemen.",
             "Der normale Büro- oder Schulstuhl lädt zur Passivität ein. Lehnen und Polster stützen den Körper, der Rücken wird rund, die Rückenmuskulatur verkümmert. Es ist also ganz selbstverständlich, {33} Arbeitsmediziner und Möbelhersteller immer weiter nach neuen Stuhlformen forschen.",
             "Ob Hockstuhl oder Sitzball, heute findet man in Büros schon die verschiedensten Sitzgeräte. Sie sehen {34} alle lustig aus und sollen die Arbeit am Schreibtisch erträglicher machen, {35} auch bei diesen Sitzmöbeln sitzt man relativ still und benutzt die Rückenmuskulatur nur wenig.",
-            "Das kann jetzt anders werden. „Die Bewegung fehlt ihnen einfach, {36} wackeln alle Kinder so gern auf den Stühlen hin und her. Bewegung macht Spaß und lenkt von der Monotonie ab“, überlegte die Designerin Simone Kielhorn und erfand kurzerhand den Kippelstuhl. Sie nahm einen Hocker, sägte die zwei vorderen Beine kürzer und drehte ihn dann zum Sitzen um 90°, {37} kippelt der „Sitzer“ auf den zwei seitlichen Stuhlbeinen und entlastet die Wirbelsäule. Ein einfaches und darum geniales Sitzgerät. Der Kippel-Philipp fördert die Balance und das wirkt sich auch positiv {38} das Konzentrationsvermögen aus, denn der Gleichgewichtssinn mobilisiert die Gehirnaktivität.",
+            "Das kann jetzt anders werden. „Die Bewegung fehlt ihnen einfach, {36} wackeln alle Kinder so gern auf den Stühlen hin und her. Bewegung macht Spaß und lenkt von der Monotonie ab“, überlegte die Designerin Simone Kielhorn und erfand kurzerhand den Kippelstuhl. Sie nahm einen Hocker, sägte die zwei vorderen Beine kürzer und drehte ihn dann zum Sitzen um 90°; {37} kippelt der „Sitzer“ auf den zwei seitlichen Stuhlbeinen und entlastet die Wirbelsäule. Ein einfaches und darum geniales Sitzgerät. Der Kippel-Philipp fördert die Balance und das wirkt sich auch positiv {38} das Konzentrationsvermögen aus, denn der Gleichgewichtssinn mobilisiert die Gehirnaktivität.",
             "Der Zappelphilipp war also gar nicht so dumm, {39} wir immer dachten. Das Fazit des Kippel-Philipps: Viele Benutzer sitzen jetzt richtig am Schreibtisch – und dürfen nach Herzenslust hin und her wippen. Und von Rückenschmerzen keine Spur. {40} hätte man wirklich schon früher kommen können."
           ],
           "choices": {
@@ -2822,7 +2822,7 @@
             "greeting": "Party-Service Fischer",
             "body": [
               "Frisch und lecker – entführen Sie Ihre Gäste ins Land des guten Geschmacks!",
-              "Ob Hochzeit, Geburtstag, Taufe ... ganz egal, was oder wie Sie feiern wollen, privat oder beruflich ... es gibt immer einen Grund zum Feiern.",
+              "Ob Hochzeit, Geburtstag, Taufe … ganz egal, was oder wie Sie feiern wollen, privat oder beruflich … es gibt immer einen Grund zum Feiern.",
               "Und wir bieten den passenden Service:\n☆ ab 30 Gästen\n☆ hochwertige Speisen und Getränke\n☆ auch besondere Wünsche oder Mietkoch am Ort\n☆ Service von A wie Aufbau bis Z wie Zusammenpacken\n☆ alles aus einer Hand",
               "Wir freuen uns auf Ihre Anfrage!"
             ],
@@ -3497,7 +3497,7 @@
               "Sie bringen mit:\n• Deutschkenntnisse auf dem Niveau von mindestens A1\n• Interesse und Aufgeschlossenheit\n• Tatkraft und Begeisterung\n• eine gute Schulbildung und möglichst berufliche Ausbildung und Erfahrung"
             ],
             "closing": [],
-            "instruction": "Schreiben Sie einen Bewerbungsbrief an die Stadtverwaltung Musterstadt. Ihr Brief sollte mindestens zwei der folgenden Punkte und einen weiteren Aspekt enthalten:\n\nÜberlegen Sie eine passende Reihenfolge der Punkte, eine passende Einleitung und einen passenden Schluss. Vergessen Sie nicht Absender, Adresse, Datum, Betreffzeile, Anrede und Schlussformel.",
+            "instruction": "Schreiben Sie einen Bewerbungsbrief an die Stadtverwaltung Musterstadt. Ihr Brief sollte mindestens zwei der folgenden Punkte und einen weiteren Aspekt enthalten.\n\nÜberlegen Sie eine passende Reihenfolge der Punkte, eine passende Einleitung und einen passenden Schluss. Vergessen Sie nicht Absender, Adresse, Datum, Betreffzeile, Anrede und Schlussformel.",
             "points": [
               "Beschreiben Sie Ihre Interessen, Hobbys und Sportaktivitäten.",
               "Stellen Sie Fragen zu den Arbeitsbedingungen.",
@@ -3543,7 +3543,7 @@
             "closing": [
               "Bewerbungen unter: foe@wald-rlp.de"
             ],
-            "instruction": "Schreiben Sie eine Bewerbung per E-Mail an die oben genannte Mailadresse.\n\nIhre E-Mail sollte mindestens zwei der folgenden Punkte und einen weiteren Aspekt enthalten:\n\nÜberlegen Sie eine passende Reihenfolge der Punkte, eine passende Einleitung und einen passenden Schluss. Vergessen Sie nicht Betreffzeile, Anrede und Schlussformel.",
+            "instruction": "Schreiben Sie eine Bewerbung per E-Mail an die oben genannte Mailadresse.\n\nIhre E-Mail sollte mindestens zwei der folgenden Punkte und einen weiteren Aspekt enthalten.\n\nÜberlegen Sie eine passende Reihenfolge der Punkte, eine passende Einleitung und einen passenden Schluss. Vergessen Sie nicht Betreffzeile, Anrede und Schlussformel.",
             "points": [
               "Erklären Sie, warum Sie sich für das FÖJ interessieren.",
               "Beschreiben Sie Ihre Schulbildung und Ihre bisherige Ausbildung oder Ihre beruflichen Erfahrungen.",
@@ -4839,7 +4839,7 @@
             "body": [
               "Der Stadtlauf findet jedes Jahr in Frankfurt am Main statt. Auch dieses Jahr werden wieder Zehntausende von Läufern auf einer Strecke von ca. 5 km im Stadtgebiet erwartet.",
               "Das Startgeld kostet 30 € pro Teilnehmer/in. 20 % davon fließen den 300 gemeinnützigen Vereinen der Stadt zu. Also machen Sie mit: Laufen Sie und tun Sie gleichzeitig etwas Gutes!",
-              "Beginnen Sie rechtzeitig mit der Organisation und vor allem dem Training. Ganz gleich, ob einzeln oder in der Gruppe … – Überzeugen Sie auch Ihre Freunde und Kollegen davon, am Stadtlauf mitzumachen! Die Innenstadt ist an diesem Tag für den Verkehr gesperrt!",
+              "Beginnen Sie rechtzeitig mit der Organisation und vor allem dem Training. Ganz gleich, ob einzeln oder in der Gruppe – überzeugen Sie auch Ihre Freunde und Kollegen davon, am Stadtlauf mitzumachen! Die Innenstadt ist an diesem Tag für den Verkehr gesperrt!",
               "Zu allen Fragen rund um den STADTLAUF können Sie uns gern kontaktieren:"
             ],
             "closing": [
@@ -4889,7 +4889,7 @@
               "Konzertreisen Schneider KG, Postfach 123478, 10130 Berlin",
               "info@konzertreisen-schneider.de"
             ],
-            "instruction": "Sie haben eine Konzertreise gemacht. Leider waren Sie nicht zufrieden.\nSchreiben Sie an den Veranstalter, Konzertreisen Schneider KG. Beschweren Sie sich.\n\nBehandeln Sie entweder\n a) drei der folgenden Punkte\noder\n b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie haben eine Konzertreise gemacht. Leider waren Sie nicht zufrieden.\nSchreiben Sie an den Veranstalter, Konzertreisen Schneider KG. Beschweren Sie sich.\n\nBehandeln Sie entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Erklären Sie, warum Sie das Angebot sehr interessiert hat.",
               "Beschreiben Sie ausführlich, welche Probleme es gab.",
@@ -5395,7 +5395,7 @@
           "part": "sprache-2",
           "from": "b2-test-24",
           "passage": [
-            "Sitz, Platz, Pfötchen geben: Nur die wenigsten Katzen befolgen Kommandos. Dabei sind sie durchaus in der {31}, ihren Namen aus anderen Wörtern herauszuhören, berichtet ein japanisches Forschungsteam im Fachblatt „Scientific Reports“. Nach eigenen {32} haben sie den ersten experimentellen Nachweis geliefert, dass Katzen Laute von Menschen verstehen können. Erst als ihnen ihr eigener Name vorgespielt wurde, zeigten die meisten Versuchstiere eine Reaktion. Sie bewegten beispielsweise ihre Ohren oder drehten den Kopf. Der Effekt war auch zu beobachten, wenn nicht der Katzenbesitzer selbst zu seinem Tier sprach, {33} eine fremde Person. Lebten mehrere Katzen in einem Haushalt, konnten einige Katzen ihren Namen von {34} ihrer Artgenossen unterscheiden. Die Forscher hatten das {35} von 78 Katzen untersucht. {36} spielten sie den Tieren vier japanische Wörter vom Band vor, die ähnlich klangen wie der Name der Katze. Dabei nahm die Aufmerksamkeit der Katzen immer {37} ab. Doch wenn die Tiere ihren Namen und einzelne Gesten verstehen, warum ist es {38} so schwierig, ihnen Tricks beizubringen? Laut dem Biologen Dennis Turner sei dies durchaus möglich, allerdings verlören die meisten Halter schnell die Geduld. Turner hält die japanische Studie für „seriös durchgeführt“. Die Ergebnisse aus Japan seien sicher auch auf deutsche Katzen übertragbar, so Turner. Überrascht ist er von dem Ergebnis allerdings nicht. „Katzen sind sehr intelligente und lernfähige Tiere – {39} sie bereit sind mitzumachen“, sagt Turner, der nicht an der Studie beteiligt war. Aus vorherigen Untersuchungen ist {40}, dass es Katzen verstehen, wenn Menschen mit dem Finger den Weg zum Fressnapf zeigen. Zudem ändern zumindest einige Katzen ihr Verhalten, je nachdem, ob ihr Herrchen grimmig oder fröhlich schaute."
+            "Sitz, Platz, Pfötchen geben: Nur die wenigsten Katzen befolgen Kommandos. Dabei sind sie durchaus in der {31}, ihren Namen aus anderen Wörtern herauszuhören, berichtet ein japanisches Forschungsteam im Fachblatt „Scientific Reports“. Nach eigenen {32} haben sie den ersten experimentellen Nachweis geliefert, dass Katzen Laute von Menschen verstehen können. Erst als ihnen ihr eigener Name vorgespielt wurde, zeigten die meisten Versuchstiere eine Reaktion. Sie bewegten beispielsweise ihre Ohren oder drehten den Kopf. Der Effekt war auch zu beobachten, wenn nicht der Katzenbesitzer selbst zu seinem Tier sprach, {33} eine fremde Person. Lebten mehrere Katzen in einem Haushalt, konnten einige Katzen ihren Namen von {34} ihrer Artgenossen unterscheiden. Die Forscher hatten das {35} von 78 Katzen untersucht. {36} spielten sie den Tieren vier japanische Wörter vom Band vor, die ähnlich klangen wie der Name der Katze. Dabei nahm die Aufmerksamkeit der Katzen immer {37} ab. Doch wenn die Tiere ihren Namen und einzelne Gesten verstehen, warum ist es {38} so schwierig, ihnen Tricks beizubringen? Laut dem Biologen Dennis Turner sei dies durchaus möglich, allerdings verlören die meisten Halter schnell die Geduld. Turner hält die japanische Studie für „seriös durchgeführt“. Die Ergebnisse aus Japan seien sicher auch auf deutsche Katzen übertragbar, so Turner. Überrascht ist er von dem Ergebnis allerdings nicht. „Katzen sind sehr intelligente und lernfähige Tiere – {39} sie bereit sind mitzumachen“, sagt Turner, der nicht an der Studie beteiligt war. Aus vorherigen Untersuchungen ist {40}, dass es Katzen verstehen, wenn Menschen mit dem Finger den Weg zum Fressnapf zeigen. Zudem ändern zumindest einige Katzen ihr Verhalten, je nachdem, ob ihr Herrchen grimmig oder fröhlich schaut."
           ],
           "choices": {
             "a": "ZUNÄCHST",
@@ -5502,7 +5502,7 @@
             "intro": "Sie haben in der Zeitung die folgende Werbeanzeige gelesen:",
             "greeting": "Umzugsunternehmen Bühler – der perfekte Partner für Ihren Umzug!",
             "body": [
-              "Ein Umzug muss nicht immer stressig sein ... Überlassen Sie die Arbeit einfach uns und ziehen Sie entspannt in Ihre neue Wohnung. Wir haben uns auf private Wohnungsumzüge spezialisiert und garantieren Ihnen einen zuverlässigen und fachgerechten Service.",
+              "Ein Umzug muss nicht immer stressig sein … Überlassen Sie die Arbeit einfach uns und ziehen Sie entspannt in Ihre neue Wohnung. Wir haben uns auf private Wohnungsumzüge spezialisiert und garantieren Ihnen einen zuverlässigen und fachgerechten Service.",
               "UNSER ANGEBOT:\nEIN- UND AUSPACKEN ALLER GEGENSTÄNDE AUS IHREM HAUSHALT · MÖBELABBAU UND -AUFBAU · VERLADEN · TRANSPORT · PROFESSIONELLE UMZUGSHELFER · KÜCHENMONTAGE · VERPACKUNGSMATERIAL · NAH- UND FERNUMZÜGE · ALLES ZUM FESTPREIS",
               "Auf Wunsch bieten wir auch fachmännische Renovierungsarbeiten, Entrümpelung und Lagerung an. Ihre Möbel sind bei uns in guten Händen. Vereinbaren Sie noch heute einen Termin für ein Beratungsgespräch!"
             ],
@@ -5560,7 +5560,7 @@
               "Mi–So 14:00 Uhr – 16:00 Uhr",
               "Mo und Di geschlossen"
             ],
-            "instruction": "Sie möchten gerne ein Haustier. Bitten Sie in einem Schreiben an das Tierheim Hausen e. V. um nähere Informationen.\n\nBehandeln Sie darin entweder\n a) drei der folgenden Punkte\noder\n b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie möchten gerne ein Haustier. Bitten Sie in einem Schreiben an das Tierheim Hausen e. V. um nähere Informationen.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Beschreiben Sie ausführlich, was für ein Tier Sie sich wünschen.",
               "Erklären Sie, warum Sie ein Tier aus dem Tierheim und nicht vom Züchter möchten.",
@@ -6071,7 +6071,7 @@
             "Rekord in Spanien",
             "Bürger sind offenbar auch immer mehr {36}, in journalistische Projekte zu investieren. In Perugia wurden auch mehrere Online-Magazine vorgestellt, die durch Crowdfunding finanziert werden. „De Correspondent“, 2013 in den Niederlanden gestartet, ist das {37} bekannteste Modell in Europa, das rund 1,3 Millionen Euro durch Mitgliedschaften gesammelt hat. Am meisten Unterstützungen hat jedoch das spanische Projekt „El Español“ erfahren: 1,7 Millionen Euro. Die „Krautreporter“ sammelten zwischen Mai und Juni 2014 rund eine Million ein und zählten 17.585 Mitglieder.",
             "Neue Online-Projekte am Start",
-            "Es gibt weitere journalistische Projekte, die vor kurzem an den Start gegangen sind und {38} Crowdfunding finanziert werden. In Perugia wurden auch Printproduktionen vorgestellt, die erst seit kurzem am Markt sind und sich {39} behaupten: das opulent gestaltete Magazin „Flaneur“, das 2013 erstmals erschienen ist und im Halbjahresrhythmus erscheint; „Berlin Quarterly“, eine englischsprachige Vierteljahreszeitschrift, und „Outpost“, ein im Arabischen Frühling in Beirut gestartetes Magazin, das sich explizit an junge Leser wendet. „Wir haben es als Printprodukt gestartet, weil {40} ein Qualitätsanspruch verbunden ist. Wir wollen ein Sprachrohr für die Jungen sein“, erläuterte Gründer Ibrahim Nehme."
+            "Es gibt weitere journalistische Projekte, die vor Kurzem an den Start gegangen sind und {38} Crowdfunding finanziert werden. In Perugia wurden auch Printproduktionen vorgestellt, die erst seit Kurzem am Markt sind und sich {39} behaupten: das opulent gestaltete Magazin „Flaneur“, das 2013 erstmals erschienen ist und im Halbjahresrhythmus erscheint; „Berlin Quarterly“, eine englischsprachige Vierteljahreszeitschrift, und „Outpost“, ein im Arabischen Frühling in Beirut gestartetes Magazin, das sich explizit an junge Leser wendet. „Wir haben es als Printprodukt gestartet, weil {40} ein Qualitätsanspruch verbunden ist. Wir wollen ein Sprachrohr für die Jungen sein“, erläuterte Gründer Ibrahim Nehme."
           ],
           "choices": {
             "a": "VORSTELLEN",
@@ -6174,7 +6174,7 @@
             "intro": "Sie haben bereits ein Smartphone, sind aber mit Ihrem Anbieter unzufrieden. Sie lesen folgende Anzeige:",
             "greeting": "Supergünstiger Vertrag für Ihr Smartphone",
             "body": [
-              "für nur € 9,98 im Monat",
+              "Für nur € 9,98 im Monat",
               "Mit einer monatlichen Zuzahlung von nur € 4,98 erhalten Sie ein unbegrenztes Datenvolumen und können somit unbegrenzt im Internet surfen und telefonieren.",
               "Gleich heute anmelden!\nSofort richten wir Ihren Vertrag ein, damit Sie sofort telefonieren und surfen können."
             ],
@@ -6642,7 +6642,7 @@
             "Im Restaurant",
             "Eine unterhaltsame, schöne und gesellige Zeit. Das stellt man sich unter einem guten Essen vor. Störend wirkt da der anschauliche Erlebnisbericht der letzten Operation im Krankenhaus oder das Klingeln des Handys. Sowohl Gastgeber als auch Gast sollen alles dafür tun, dass das gemeinsame Essen Freude macht. Das Handy stellt man selbstverständlich ab.",
             "Das Essen beginnt, wenn der Gastgeber zur Serviette greift oder zum Gruß sein Glas erhebt. Besonders bei Kindern ein unbeliebtes Thema: die richtige Körperhaltung beim Essen. Die Arme {31} nicht auf den Tisch und die Hände nicht unter den Tisch. Man sitzt gerade, ohne unruhig hin und her zu rücken. Die Beine werden nebeneinander gestellt, nicht übereinander gelegt. Die Schuhe {32} man in jedem Fall an.",
-            "Nur keine Angst vor guten Restaurants mit ihrem Luxus! Denn je besser die Küche, umso aufmerksamer ist in der Regel das Personal. Doch schon die korrekte Anrede der Bedienung bereitet so {33} Probleme. Die Bedienung {34} der Anrede „Fräulein“ an den Tisch zu rufen, ist in Zeiten der Gleichberechtigung veraltet. „Herr Ober“ oder „Bedienung“ ist {35} zwar korrekt, aber in der Zwischenzeit auch eher unüblich. Am besten versucht man sich Blickkontakt zu verschaffen, um mit einem kleinen {36} mit der Hand den Kellner an den Tisch zu bitten.",
+            "Nur keine Angst vor guten Restaurants mit ihrem Luxus! Denn je besser die Küche, umso aufmerksamer ist in der Regel das Personal. Doch schon die korrekte Anrede der Bedienung bereitet so {33} Probleme. Die Bedienung {34} der Anrede „Fräulein“ an den Tisch zu rufen, ist in Zeiten der Gleichberechtigung veraltet. „Herr Ober“ oder „Bedienung“ ist {35} zwar korrekt, aber in der Zwischenzeit auch eher unüblich. Am besten versucht man, sich Blickkontakt zu verschaffen, um mit einem kleinen {36} mit der Hand den Kellner an den Tisch zu bitten.",
             "Zudem gibt es zwischen Gast und Service eine Zeichensprache. Schließt der Gast die Speisekarte und legt sie auf den Tisch, ist dies für den Kellner das Signal, die Bestellung aufzunehmen. Wenn man mit dem Essen {37} ist, platziert man das Besteck parallel nebeneinander auf den rechten Tellerrand. Der Kellner wird dann abräumen. Macht man hingegen nur eine Pause, wird es gekreuzt oder offen auf den Teller gelegt.",
             "Beim Bezahlen ist {38} wichtig. Wenn einer der Gäste die Kosten übernehmen möchte, macht er dies dem Kellner {39}. Ein „Bringen Sie mir bitte die Rechnung“ reicht da völlig aus. Möchte man hingegen getrennt bezahlen, {40} durchaus üblich ist, teilt man dies ebenfalls rechtzeitig der Bedienung mit. In Deutschland gibt man, je nach Zufriedenheit mit dem Service und der Höhe der Gesamtsumme, zwischen drei und zehn Prozent Trinkgeld. Ist man mit dem Service unzufrieden gewesen, gibt man kein Trinkgeld."
           ],
@@ -6889,7 +6889,7 @@
             "intro": "Sie haben in einer Zeitung folgende Werbeanzeige gelesen:",
             "greeting": "Partyservice Francke – Feiern ohne Küchenstress",
             "body": [
-              "Sie planen eine Feier? Ob Geburtstag, Hochzeit, Jubiläum oder geschäftliche Veranstaltung, wir bieten den passenden Service: Essen, Getränke, Geschirr, Personal, Tischdekoration ...\nWir erledigen alles ganz nach Ihren Wünschen, zuverlässig und in professioneller Qualität.",
+              "Sie planen eine Feier? Ob Geburtstag, Hochzeit, Jubiläum oder geschäftliche Veranstaltung, wir bieten den passenden Service: Essen, Getränke, Geschirr, Personal, Tischdekoration …\nWir erledigen alles ganz nach Ihren Wünschen, zuverlässig und in professioneller Qualität.",
               "Unser Angebot:\nkaltes oder warmes Buffet · Salatbuffet · Spezialitäten aus der Region · Kuchen und Torten · Desserts · Auf- und Abbau des Buffets · Getränkeservice · Geschirrverleih · Servicepersonal für Ihre Feier · Raum- und Tischdekoration",
               "Auf Wunsch kochen wir auch rein vegetarisch. Für bis zu 150 Personen.\nWir machen Ihnen gerne ein individuelles Angebot."
             ],
@@ -7433,7 +7433,7 @@
             "closing": [
               "Hotel an der Therme, Thermenallee 5, 61352 Bad Homburg"
             ],
-            "instruction": "Sie haben ein Wochenende in diesem Hotel verbracht und die Therme besucht. Leider waren Sie nicht zufrieden. Schreiben Sie eine Beschwerde.\n\nBehandeln Sie darin entweder\n a) drei der folgenden Punkte\noder\n b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie haben ein Wochenende in diesem Hotel verbracht und die Therme besucht. Leider waren Sie nicht zufrieden. Schreiben Sie eine Beschwerde.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Schreiben Sie, was Sie von Ihrem Aufenthalt erwartet hatten.",
               "Beschreiben Sie, wovon Sie sich erholen wollten.",
@@ -7483,7 +7483,7 @@
             "closing": [
               "E-Mail: team@mainzer-stadtmarathon.de"
             ],
-            "instruction": "Sie würden gerne bei dem Marathon helfen. Bitten Sie in einem Schreiben um weitere Informationen.\n\nBehandeln Sie darin entweder\n a) drei der folgenden Punkte\noder\n b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie würden gerne bei dem Marathon helfen. Bitten Sie in einem Schreiben um weitere Informationen.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Legen Sie dar, warum Sie gerne helfen möchten.",
               "Erklären Sie, welche Aufgaben Sie gerne übernehmen würden.",
@@ -7992,8 +7992,8 @@
           "from": "b2-test-26",
           "passage": [
             "Der Hund als intelligentes Wesen",
-            "Hunde sind beliebte Begleiter vieler Menschen. Gerade in den Großstädten Deutschlands und Österreichs gibt es eine große Anzahl an Hundebesitzern, die das Tier als Freund, manchmal sogar als Helfer schätzen. Bislang galt die Auffassung, Hunde seien zwar treu, aber {31} ihre Intelligenz betrifft, eher mit geringen Begabungen ausgestattet. Doch {32} haben wissenschaftliche Experimente {33} der Universität Wien und am Max-Planck-Institut in Leipzig die Hundeehre gerettet und bewiesen: Der Hund ist ein außerordentlich intelligentes Lebewesen und kommt in einer Vielzahl von Strategien, die er anwendet, an menschliche Denkmuster durchaus heran.",
-            "Friederike Range von der Universität Wien setzte ihren Hund vor einen Computer. Der Hund sollte {34} verschiedenen Bildern, von denen jeweils zwei auf dem Monitor zu sehen waren, das richtige auswählen und {35} entweder einen Menschen oder eine Landschaft erkennen. Der Monitor war mit einem Touchscreen ausgestattet, {36} der Hund mit der Schnauze auf das jeweils richtige Bild tippen konnte. Lag er richtig, bekam er ein Stück Trockenfutter als Belohnung, lag er falsch, wurde der Bildschirm kurz rot und zeigte gleich im Anschluss das nächste Bilderpaar.",
+            "Hunde sind beliebte Begleiter vieler Menschen. Gerade in den Großstädten Deutschlands und Österreichs gibt es eine große Anzahl an Hundebesitzern, die das Tier als Freund, manchmal sogar als Helfer schätzen. Bislang galt die Auffassung, Hunde seien zwar treu, aber, {31} ihre Intelligenz betrifft, eher mit geringen Begabungen ausgestattet. Doch {32} haben wissenschaftliche Experimente {33} der Universität Wien und am Max-Planck-Institut in Leipzig die Hundeehre gerettet und bewiesen: Der Hund ist ein außerordentlich intelligentes Lebewesen und kommt in einer Vielzahl von Strategien, die er anwendet, an menschliche Denkmuster durchaus heran.",
+            "Friederike Range von der Universität Wien setzte ihren Hund vor einen Computer. Der Hund sollte {34} verschiedenen Bildern, von denen jeweils zwei auf dem Monitor zu sehen waren, das richtige auswählen und {35} entweder einen Menschen oder eine Landschaft erkennen. Der Monitor war mit einem Touchscreen ausgestattet, {36} der Hund mit der Schnauze auf das jeweils richtige Bild tippen konnte. Lag er richtig, bekam er ein Stück Trockenfutter als Belohnung. Lag er falsch, wurde der Bildschirm kurz rot und zeigte gleich im Anschluss das nächste Bilderpaar.",
             "Das Ergebnis war verblüffend. Der Hund hing {37} mit einer ähnlichen Begeisterung und Ausdauer am Bildschirm wie manch Jugendlicher an der Playstation, sondern er war auch bei seinen Entscheidungen äußerst treffsicher. Die Leipziger Forscherin Juliane Kaminski setzte ihren Hund vor zwei Gefäße, von {38} eins Futter enthielt, das andere nicht. Danach schaute sie in die Richtung des Behälters, in dem das Fleischstück lag. Der Hund beobachtete sie dabei und interpretierte die menschliche Mimik richtig.",
             "Dasselbe Experiment wurde mit dem gleichen Ergebnis mit Hundebabys wiederholt. Daraus schließen die Forscher in Leipzig, {39} bestimmte Muster menschlicher Gestik und Mimik von den Hunden sehr treffsicher interpretiert werden können und diese Fähigkeiten bereits seit langem bei Hunden vorhanden sein müssen. Man kann also mit Recht annehmen, dass die Interpretationsfähigkeit menschlicher Mimik und Gestik bei den Hunden genetisch verankert ist.",
             "Ähnliche Experimente mit Wölfen, die als die Vorfahren des Haushundes gelten, brachten {40} vergleichbaren Resultate. Ein weiterer Beweis also dafür, dass der Hund diese Fähigkeiten gelernt und verinnerlicht haben muss."
@@ -8171,7 +8171,7 @@
               "info@waldschule.de",
               "www.waldschule.de"
             ],
-            "instruction": "Sie haben an einem vierzehntägigen Deutschkurs in der Waldschule teilgenommen und waren nicht zufrieden. Schreiben Sie an die Waldschule.\n\nBehandeln Sie darin entweder\n a) mindestens drei der folgenden Punkte\noder\n b) mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie haben an einem vierzehntägigen Deutschkurs in der Waldschule teilgenommen und waren nicht zufrieden. Schreiben Sie an die Waldschule.\n\nBehandeln Sie darin entweder\na) mindestens drei der folgenden Punkte\noder\nb) mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Beschreiben Sie Ihre Erfahrungen mit anderen Sprachschulen.",
               "Beschreiben Sie Ihre Erwartungen nach dem Lesen der Anzeige.",
@@ -8780,13 +8780,13 @@
             "intro": "Sie haben in der Zeitung folgende Werbeanzeige gelesen:",
             "greeting": "Sie wollen in Ihrer Freizeit mehr erleben? Neue Leute aus Mainz kennenlernen? Am Wochenende nie mehr allein sein? Dann werden Sie Mitglied im Freizeitverein!",
             "body": [
-              "Wir organisieren verschiedene Aktivitäten in Mainz und Umgebung:\nWanderungen, Restaurantbesuche, Ausflüge, Fahrradtouren, Museums- und Theaterbesuche, Spiele- und Kinoabende ...",
+              "Wir organisieren verschiedene Aktivitäten in Mainz und Umgebung:\nWanderungen, Restaurantbesuche, Ausflüge, Fahrradtouren, Museums- und Theaterbesuche, Spiele- und Kinoabende …",
               "Jede Woche stehen mindestens zwei unterschiedliche Angebote auf dem Programm.\nOb Sport oder Kultur – bei uns kommt jeder auf seine Kosten. Sie können viel Neues ausprobieren und lernen dabei nette Leute kennen.\nUnsere Mitglieder sind zwischen 25 und 80 Jahre alt. Bei uns ist jeder willkommen, ob Student oder Seniorin. Sie finden bei uns neue Freunde und Bekannte, mit denen Sie viel erleben können. Probieren Sie es doch einfach mal aus!\nDie Mitgliedschaft kostet 20 € pro Monat."
             ],
             "closing": [
               "Freizeitverein Mainz, Hohe Bleiche 10, 55126 Mainz"
             ],
-            "instruction": "Sie sind seit zwei Wochen Mitglied im Freizeitverein. Doch Sie sind nicht zufrieden. Schreiben Sie eine Beschwerde.\n\nBehandeln Sie darin entweder\n a) drei der folgenden Punkte\noder\n b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie sind seit zwei Wochen Mitglied im Freizeitverein. Doch Sie sind nicht zufrieden. Schreiben Sie eine Beschwerde.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Erklären Sie, warum Sie mit dem Angebot des Freizeitvereins nicht zufrieden sind.",
               "Erklären Sie, was Sie nach dem Lesen der Anzeige erwartet hatten.",
@@ -9375,7 +9375,7 @@
               "Buchung online unter reisebuero-sonnenschein.net",
               "Reisebüro Sonnenschein, Käfergasse 5, 01109 Dresden"
             ],
-            "instruction": "Sie haben bei diesem Reisebüro eine Pauschalreise gebucht. Als Sie abends im Hotel ankamen, gab es kein freies Zimmer für Sie. Schreiben Sie eine Beschwerde an das Reisebüro.\n\nBehandeln Sie darin entweder\n a) drei der folgenden Punkte\noder\n b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie haben bei diesem Reisebüro eine Pauschalreise gebucht. Als Sie abends im Hotel ankamen, gab es kein freies Zimmer für Sie. Schreiben Sie eine Beschwerde an das Reisebüro.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Berichten Sie, was Sie an diesem Abend gemacht haben.",
               "Beschreiben Sie, wie der Reiseleiter reagiert hat.",
@@ -9833,7 +9833,7 @@
           "passage": [
             "Maßgeschneidert nach Bodyscanning",
             "Haben Sie sich schon einmal {31} geärgert, dass Sie zwar in vielen Geschäften viele schöne Kleidungsstücke sehen konnten, Ihnen aber dann bei der Anprobe keines gepasst hat? Dann geht es Ihnen wie zurzeit der Mehrheit der deutschen Bevölkerung: Die Kleidungsstücke, die in den Modehäusern angeboten werden, gibt es fast {32} noch in den falschen Größen.",
-            "Eine Untersuchung des Textilforschungszentrums Hohenstein brachte nun {33} Licht, dass die Modeproduzenten den Grund dafür, dass viele Konfektionsgrößen offenbar {34} den Kundinnen noch den Kunden passen, in der körperlichen Entwicklung der Bevölkerung in Deutschland suchen {35}. Seit den 1960er Jahren seien die Deutschen im Durchschnitt um bis zu acht Zentimeter sowohl größer als auch dicker geworden. Die Länge der Arme habe zugenommen, besonders aber an den Hüften hätten die Deutschen beträchtlich zugelegt.",
+            "Eine Untersuchung des Textilforschungszentrums Hohenstein brachte nun {33} Licht, dass die Modeproduzenten den Grund dafür, dass viele Konfektionsgrößen offenbar {34} den Kundinnen noch den Kunden passen, in der körperlichen Entwicklung der Bevölkerung in Deutschland suchen {35}. Seit den 1960er-Jahren seien die Deutschen im Durchschnitt um bis zu acht Zentimeter sowohl größer als auch dicker geworden. Die Länge der Arme habe zugenommen, besonders aber an den Hüften hätten die Deutschen beträchtlich zugelegt.",
             "{36} der Handel natürlich daran interessiert ist, die Kleidungsstücke in den richtigen Größen in ausreichender Zahl zu produzieren, wurde jetzt ein neues Projekt geplant, {37} Aufschluss darüber geben soll, welche Größen die Kunden eigentlich brauchen.",
             "Die neue Body-Scan-Technologie soll Männer und Frauen neu vermessen. Mehrere Kameras tasten mit Laserlicht die menschlichen Körper ab und erstellen ein dreidimensionales Ebenbild der gescannten Person. Diese dreidimensionalen Bilder {38} es ermöglichen, in Zukunft genauere Informationen über die durchschnittliche Körpergröße zu erhalten.",
             "Ähnliche Messungen werden auch in Großbritannien, den Niederlanden, den skandinavischen Ländern, Frankreich und den USA vorgenommen. Mehr als zwei Millionen Euro wollen die Modefirmen dafür investieren, das Ergebnis lohnt sich aber für sie auf jeden Fall.",
@@ -10632,7 +10632,7 @@
             "closing": [
               "Volkshochschule Bad Zwischenahn, Rotdornweg 6, 26160 Bad Zwischenahn"
             ],
-            "instruction": "Sie müssen bald einen Vortrag halten und würden gerne an dem Kurs teilnehmen. Bitten Sie vorher in einem Schreiben um weitere Informationen.\n\nBehandeln Sie darin entweder\n a) drei der folgenden Punkte\noder\n b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie müssen bald einen Vortrag halten und würden gerne an dem Kurs teilnehmen. Bitten Sie vorher in einem Schreiben um weitere Informationen.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Erklären Sie, zu welchem Anlass Sie den Vortrag halten werden.",
               "Berichten Sie von Ihren bisherigen Erfahrungen mit Vorträgen, Präsentationen oder Referaten.",
@@ -11184,7 +11184,7 @@
             "Man(n) kocht selbst",
             "Immer mehr deutsche Männer nehmen die Töpfe selbst in die Hand",
             "Selbst ist der Mann. Von der Wahrheit dieser alten deutschen Redewendung haben Frauen Generationen lang geträumt, wenn es um typische Hausarbeiten wie Waschen, Putzen oder Kochen ging. Zumindest bei Letzterem scheint sich jedoch in den letzten Jahren vieles zu ändern. {31} immer mehr Männer in Deutschland greifen jetzt selbst zum Kochtopf. Ein Grund {32} diese Entwicklung mag sein, dass es immer mehr Ein-Personen-Haushalte in Deutschland gibt. Es ist einfach niemand anderes da, der die Kocharbeit übernehmen könnte. Und Hunger zwingt bekanntlich zum Handeln. Andererseits ist das Kochen inzwischen ein allgemein akzeptiertes Hobby geworden, besonders unter Männern. Doch welch ein Unterschied besteht {33} den Ansprüchen einer traditionellen Hausfrau und denen eines Hobbykochs, was die Ausstattung der Küche angeht! Nicht {34} Topf darf es für den selbsternannten Drei-Sterne-Küchenchef sein: Gebürsteter Edelstahl mit versiegelter Antihaftbeschichtung und integrierter digitaler Temperaturanzeige ist der Mindeststandard für einen echten kochenden Mann. Alles andere gilt als stillos.",
-            "Die zweite Voraussetzung {35}, dass die Gerichte auch gelingen, ist das Wissen, wie man welche Speise am besten zubereitet. Zu diesem Zweck bieten die Buchhandlungen Berge von Kochbüchern an – mit Rezepten von Alaska bis Zimbabwe, mit oder ohne Fleisch, für zu Dicke und zu Dünne. Jetzt hängt es nur noch {36} ab, was der Hobbykoch aus den Kochideen der Buchautoren macht. Wird es ein exzellentes Mahl oder wäre unser „Chefkoch“ nicht doch lieber zum Dönerstand um die Ecke gegangen? Überraschungen gehören zum Kochen dazu. Helfen die Bücher nicht {37}, bieten zum Beispiel die Volkshochschulen zahlreiche Kochkurse an, die in der Regel – zumeist von kochwilligen Männern – gut besucht sind. Das Kursangebot umfasst neben deutscher Hausmannskost wie Schnitzel, Krautwickel oder Rinderbraten zumeist auch die mediterrane und die asiatische Küche. Das führt {38}, dass man(n) zu Hause immer öfter international kocht.",
+            "Die zweite Voraussetzung {35}, dass die Gerichte auch gelingen, ist das Wissen, wie man welche Speise am besten zubereitet. Zu diesem Zweck bieten die Buchhandlungen Berge von Kochbüchern an – mit Rezepten von Alaska bis Simbabwe, mit oder ohne Fleisch, für zu Dicke und zu Dünne. Jetzt hängt es nur noch {36} ab, was der Hobbykoch aus den Kochideen der Buchautoren macht. Wird es ein exzellentes Mahl oder wäre unser „Chefkoch“ nicht doch lieber zum Dönerstand um die Ecke gegangen? Überraschungen gehören zum Kochen dazu. Helfen die Bücher nicht {37}, bieten zum Beispiel die Volkshochschulen zahlreiche Kochkurse an, die in der Regel – zumeist von kochwilligen Männern – gut besucht sind. Das Kursangebot umfasst neben deutscher Hausmannskost wie Schnitzel, Krautwickel oder Rinderbraten zumeist auch die mediterrane und die asiatische Küche. Das führt {38}, dass man(n) zu Hause immer öfter international kocht.",
             "Das größte Problem der Hobbyköche ist aber, {39} es viel zu aufwändig ist, für sich alleine zu kochen. Daher sind zurzeit Internetseiten wie www.allein-kochen-ist-doof.de beliebt, wo sich Hobbyköche und -köchinnen Kochpartner für das gemeinsame Kochen und Essen suchen können. Das Interessante {40} ist, dass dabei unsere männlichen Chefköche feststellen müssen, dass es andere Menschen gibt, die mit vielleicht weniger Aufwand genauso gut ein Festmahl zubereiten können wie sie: nämlich die Frauen."
           ],
           "choices": {
@@ -11355,7 +11355,7 @@
             ],
             "closing": [
               "Kontaktieren Sie unsere regionalen Verkaufsagenten",
-              "unter 0800 - 12131415",
+              "unter 0800-12131415",
               "oder mailen Sie uns: info-verkaufsparty@naturpur.net"
             ],
             "instruction": "Sie haben auf der Kosmetik-Party zahlreiche Produkte gekauft, sind aber nicht zufrieden. Schreiben Sie eine Beschwerde an den Hersteller der Kosmetikprodukte.\n\nBehandeln Sie entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
@@ -11897,7 +11897,7 @@
               "Gute-Laune-Reisen",
               "Vulkanstraße",
               "10315 Berlin-Lichtenberg",
-              "Telefon: 030 - 85 95 65",
+              "Telefon: 030-85 95 65",
               "gute-laune-reisen@info.de"
             ],
             "instruction": "Sie haben an dieser Fahrt teilgenommen und waren überhaupt nicht zufrieden. Nur der Reisebus hat Ihnen sehr gut gefallen. Schreiben Sie an den Reiseveranstalter und beschweren Sie sich.\n\nBehandeln Sie entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
@@ -11955,7 +11955,7 @@
               "E-Mail: festival@club.kulturen.net",
               "Internet: www.club.kulturen.net/festival"
             ],
-            "instruction": "Sie haben die oben stehende Anzeige gelesen und möchten bei dem Festival in Köln helfen.\nSchreiben Sie an den Club der Kulturen. Äußern Sie Ihr Interesse und bieten Sie Ihre Mithilfe an.\nGehen Sie auf die Anzeige ein.\n\nBehandeln Sie darin entweder\n a) drei der folgenden Punkte\noder\n b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie haben die oben stehende Anzeige gelesen und möchten bei dem Festival in Köln helfen.\nSchreiben Sie an den Club der Kulturen. Äußern Sie Ihr Interesse und bieten Sie Ihre Mithilfe an.\nGehen Sie auf die Anzeige ein.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Beschreiben Sie, wie Sie mithelfen möchten.",
               "Beschreiben Sie Ihre Erfahrungen mit ähnlichen Veranstaltungen.",
@@ -12365,7 +12365,7 @@
           "passage": [
             "Deutschland – ein Paradies für Kinder?",
             "17 Millionen Kinder leben in Deutschland. Verglichen {31} der Bevölkerungszahl von ungefähr 80 Millionen ist das fast ein Viertel der Einwohner. Doch nur für jedes zehnte Kind unter drei Jahren steht ein Betreuungsplatz in einer Kindertagesstätte zur Verfügung. Die Folge: Nur etwas mehr als die Hälfte der Mütter dieser Kinder ist berufstätig – und nur ein Viertel kann ganztägig zur Arbeit gehen.",
-            "Um dem entgegenzuwirken, gibt es in Deutschland die dreijährige Elternzeit, die es einem Elternteil ermöglichen soll, drei Jahre {32} dem Kind zu Hause zu bleiben, {33} hat den Vorteil, dass der zu Hause bleibende Elternteil seinen Arbeitsplatz nicht verliert. Dennoch wird die Elternzeit für viele Eltern in finanzieller Hinsicht zu einem gravierenden Problem. Außerdem gilt die Elternzeit nur für Angestellte. Mütter zum Beispiel, die vor der Geburt ihres Kindes selbständig waren und mit dem Baby zu Hause bleiben wollen, stehen weit schlechter da. Kind und Karriere zu vereinbaren ist daher in Deutschland für die meisten Mütter so gut wie unmöglich. Dies scheinen die Hauptgründe {34} zu sein, warum in Deutschland zurzeit weltweit die wenigsten Kinder geboren werden.",
+            "Um dem entgegenzuwirken, gibt es in Deutschland die dreijährige Elternzeit, die es einem Elternteil ermöglichen soll, drei Jahre {32} dem Kind zu Hause zu bleiben. {33} hat den Vorteil, dass der zu Hause bleibende Elternteil seinen Arbeitsplatz nicht verliert. Dennoch wird die Elternzeit für viele Eltern in finanzieller Hinsicht zu einem gravierenden Problem. Außerdem gilt die Elternzeit nur für Angestellte. Mütter zum Beispiel, die vor der Geburt ihres Kindes selbständig waren und mit dem Baby zu Hause bleiben wollen, stehen weit schlechter da. Kind und Karriere zu vereinbaren ist daher in Deutschland für die meisten Mütter so gut wie unmöglich. Dies scheinen die Hauptgründe {34} zu sein, warum in Deutschland zurzeit weltweit die wenigsten Kinder geboren werden.",
             "Doch auch andere Dinge machen Familien mit Kindern in Deutschland das Leben schwer: In Restaurants zum Beispiel sind Kinder selten willkommen. Sie sitzen eben nicht still am Tisch, {35} stören mit ihrem Lachen und lauten Sprechen die anderen (kinderlosen) Gäste. Bei den kinderlosen Erwachsenen werden andere Maßstäbe angelegt. {36} diese selbst häufig lautstark telefonieren, stört das niemanden: Telefonate sind eben wichtiger als Kinder.",
             "In zahlreichen deutschen Städten wie Mainz strengen Anwohner Prozesse gegen Kindergärten und Spielplätze an, {37} die Kinder die Ruhe der benachbarten (kinderlosen) Hausbewohner stören. Die Folge: Spielplätze werden von Gerichts wegen geschlossen. An Wiesen, auf denen früher Kinder tobten und Ball spielten, stehen nun Schilder: Betreten und Spielen verboten. Bei Zuwiderhandlung drohen Geldstrafen.",
             "Eltern, die mit der Deutschen Bahn mit ihren Kindern verreisen möchten, haben schlechte Karten. In den meisten Zügen sind die Gänge so angeordnet, {38} mit einem Kinderwagen kein Durchkommen ist. Und in den Mutter-Kind-Abteilen haben sich schon andere Reisende breitgemacht, die nicht einsehen, warum sie Müttern mit Kind Platz machen sollten. Schließlich hätten sie ja eine Fahrkarte gekauft und damit Anspruch {39} einen Platz. In vielen Berichten in Zeitungen oder im Fernsehen, die sich mit Kindern, ihrer Erziehung oder mit dem Schulsystem befassen, spricht man in Deutschland gerne {40} „Problemen“. Man meint damit die Kinder. Kann eine Gesellschaft, in der ein Kind als ein Problemfall angesehen wird, ein Paradies für Kinder sein?"
@@ -12571,7 +12571,7 @@
             "closing": [
               "Bahnreisen Lehmann, Hasengasse 34, 63701 Aschaffenburg"
             ],
-            "instruction": "Sie haben an der Bahnreise nach Berlin teilgenommen. Leider gab es viele Probleme mit der Zugfahrt, dem Hotel und dem Programm. Schreiben Sie eine Beschwerde an den Veranstalter.\n\nBehandeln Sie darin entweder\n a) drei der folgenden Punkte\noder\n b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie haben an der Bahnreise nach Berlin teilgenommen. Leider gab es viele Probleme mit der Zugfahrt, dem Hotel und dem Programm. Schreiben Sie eine Beschwerde an den Veranstalter.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Legen Sie dar, warum Sie unzufrieden sind.",
               "Erzählen Sie von Ihren früheren Erfahrungen mit Bahnreisen.",
@@ -13030,9 +13030,9 @@
           "from": "b2-test-23",
           "passage": [
             "Sicherer Schulweg",
-            "Kinder sind oft mit dem Straßenverkehr überfordert, {31} ist es wichtig, dass sich Eltern und Bezugspersonen den besten Schulweg überlegen und mit ihren Kindern üben. {32} immer ist der kürzeste Weg auch der ungefährlichste. Zum Üben sollte man sich Zeit nehmen und sich voll auf das Kind {33}. Eltern sollten im Verkehr immer auch an ihre Vorbildfunktion denken: Verkehrsregeln nicht nur erklären, sondern sich auch {34} daran halten. Wegen ihrer geringeren Körpergröße haben Kinder ein anderes Sichtfeld als Erwachsene. Dessen müssen sich die Erwachsenen bewusst sein. Manchmal ist es {35}, wenn die Großen sich von ihren Kindern erzählen lassen, was diese sehen.",
+            "Kinder sind oft mit dem Straßenverkehr überfordert. {31} ist es wichtig, dass sich Eltern und Bezugspersonen den besten Schulweg überlegen und mit ihren Kindern üben. {32} immer ist der kürzeste Weg auch der ungefährlichste. Zum Üben sollte man sich Zeit nehmen und sich voll auf das Kind {33}. Eltern sollten im Verkehr immer auch an ihre Vorbildfunktion denken: Verkehrsregeln nicht nur erklären, sondern sich auch {34} daran halten. Wegen ihrer geringeren Körpergröße haben Kinder ein anderes Sichtfeld als Erwachsene. Dessen müssen sich die Erwachsenen bewusst sein. Manchmal ist es {35}, wenn die Großen sich von ihren Kindern erzählen lassen, was diese sehen.",
             "Um das Kind langsam an den Schulweg zu gewöhnen, sollte es anfangs nur das letzte Stück allein gehen. Diese Strecke kann man dann Schritt {36} Schritt verlängern. Dasselbe gilt für den Nachhauseweg. Auch ist es sinnvoll, zu Schulbeginn nochmals kurz und klar die wichtigsten Regeln für das {37} im Straßenverkehr mit den Kindern zu wiederholen.",
-            "Wenn der Schulweg kein Problem mehr darstellt, kann man noch mögliche {38} Situationen besprechen. Wie zum Beispiel „Was machst du, wenn der Gehweg gesperrt ist?“ oder „Was tust du, wenn die Ampel ausgefallen ist?“ oder „Was machst du, wenn auf der anderen Straßenseite jemand nach dir ruft oder jemand bei Rot über die Kreuzung rennt?“.",
+            "Wenn der Schulweg kein Problem mehr darstellt, kann man noch mögliche {38} Situationen besprechen, wie zum Beispiel „Was machst du, wenn der Gehweg gesperrt ist?“ oder „Was tust du, wenn die Ampel ausgefallen ist?“ oder „Was machst du, wenn auf der anderen Straßenseite jemand nach dir ruft oder jemand bei Rot über die Kreuzung rennt?“.",
             "So lernt das Kind, sich {39} im Straßenverkehr zu verhalten und selbstständig {40} zu finden. Und die Erwachsenen können sicher sein, dass ihr Kind zumindest auf die Standardsituationen vorbereitet ist."
           ],
           "choices": {
@@ -13206,7 +13206,7 @@
               "info@dasschnellste.net",
               "Tel. 030 245 876 432"
             ],
-            "instruction": "Es gab jedoch Probleme. Schreiben Sie dem Anbieter und beschweren Sie sich.\n\nBehandeln Sie entweder\n a) mindestens drei der folgenden Punkte\noder\n b) mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Es gab jedoch Probleme. Schreiben Sie dem Anbieter und beschweren Sie sich.\n\nBehandeln Sie entweder\na) mindestens drei der folgenden Punkte\noder\nb) mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Beschreiben Sie Ihre Erwartungen bei Vertragsabschluss.",
               "Erklären Sie, warum Sie mit der Leistung nicht zufrieden sind.",
@@ -13879,7 +13879,7 @@
               "+49 40 – 26 77 60 56",
               "service@hollandblumen-onlineshop.de"
             ],
-            "instruction": "Sie haben durch den Hollandblumen-Onlineshop jemanden beliefern lassen. Sie sind nicht zufrieden.\nSchreiben Sie eine Beschwerde an den Hollandblumen-Onlineshop.\n\nBehandeln Sie darin entweder\n a) drei der folgenden Punkte\noder\n b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie haben durch den Hollandblumen-Onlineshop jemanden beliefern lassen. Sie sind nicht zufrieden.\nSchreiben Sie eine Beschwerde an den Hollandblumen-Onlineshop.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Beschreiben Sie ausführlich, für welchen Anlass Sie welche Ware bestellten.",
               "Erklären Sie den Grund Ihrer Unzufriedenheit.",
@@ -14383,7 +14383,7 @@
             "Die wichtigsten Regeln auf der Skipiste",
             "Wer beim Skifahren fahrlässig einen anderen Sportler verletzt oder gefährdet, muss auch mit rechtlichen Folgen {31}. Das Strafgesetzbuch ist sowohl auf der Straße als auch auf der Piste {32}. Laut Gesetz gibt es Freiheitsstrafen bis zu 3 Monaten oder eine entsprechende Geldstrafe. Bei schwerer Körperverletzung sieht das Gesetz Freiheitsstrafen bis zu 6 Monaten {33}. Der Deutsche Skiverband hat eine Pistenordnung erarbeitet, die bei gerichtlichen Entscheidungen angewandt wird. Jeder Wintersportler {34} diese Regeln kennen:",
             "Jeder Skifahrer muss sich stets {35} verhalten, dass er keinen anderen gefährdet oder schädigt. Er muss die Zeichen und Hinweisschilder an der Piste kennen und beachten. Er muss die eigene Geschwindigkeit und Fahrweise seinem Können und dem Gelände sowie den herrschenden Wetterverhältnissen {36}.",
-            "Ein von hinten kommender Skifahrer muss seine Fahrspur so wählen, dass er vor ihm fahrende Skifahrer nicht gefährdet. Überholen darf man rechts oder links, {37} immer in einem Abstand, der dem überholten Skifahrer genug Raum für seine Bewegungen lässt. Aufsteigende Skifahrer dürfen nur den {38} einer Abfahrtstrecke benützen. Dasselbe gilt für einen Skifahrer, der zu Fuß absteigt. Bei schlechten Sichtverhältnissen ist die Benutzung des Pistenrands verboten und der Skifahrer muss diesen verlassen. Niemand sollte sich an unübersichtlichen oder engen Stellen aufhalten. Gestürzte Skifahrer müssen eine solche {39} so schnell wie möglich freimachen. Bei Unfällen ist jeder zur Hilfeleistung verpflichtet. Jeder Zeuge oder Verantwortliche muss bei einem Unfall außerdem seine Personalien {40}.",
+            "Ein von hinten kommender Skifahrer muss seine Fahrspur so wählen, dass er vor ihm fahrende Skifahrer nicht gefährdet. Überholen darf man rechts oder links, {37} immer in einem Abstand, der dem überholten Skifahrer genug Raum für seine Bewegungen lässt. Aufsteigende Skifahrer dürfen nur den {38} einer Abfahrtsstrecke benützen. Dasselbe gilt für einen Skifahrer, der zu Fuß absteigt. Bei schlechten Sichtverhältnissen ist die Benutzung des Pistenrands verboten und der Skifahrer muss diesen verlassen. Niemand sollte sich an unübersichtlichen oder engen Stellen aufhalten. Gestürzte Skifahrer müssen eine solche {39} so schnell wie möglich freimachen. Bei Unfällen ist jeder zur Hilfeleistung verpflichtet. Jeder Zeuge oder Verantwortliche muss bei einem Unfall außerdem seine Personalien {40}.",
             "Durch Beachtung dieser Regeln ist die Sicherheit auf den Pisten deutlich gestiegen."
           ],
           "choices": {
@@ -14511,7 +14511,7 @@
               "Haben Sie Fragen?",
               "Dann wenden Sie sich an unser bundesweites Servicetelefon: 0800 4545 700 oder schreiben Sie uns eine E-Mail: erste-hilfe-fuer-alle@info.de"
             ],
-            "instruction": "Sie möchten an einem Erste-Hilfe-Kurs teilnehmen. Bitten Sie in einem Schreiben um nähere Informationen.\n\nBehandeln Sie darin entweder\n a) drei der folgenden Punkte\noder\n b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie möchten an einem Erste-Hilfe-Kurs teilnehmen. Bitten Sie in einem Schreiben um nähere Informationen.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Erklären Sie, warum Sie Interesse an einem Erste-Hilfe-Kurs haben.",
               "Beschreiben Sie, für welchen Kurs Sie sich interessieren und warum.",
@@ -14656,7 +14656,7 @@
             "Mittwochabends wird es in der ehemaligen Buchhandlung am Marktplatz von Haldenau laut. An zwanzig kleinen Tischen sitzen jeweils zwei Menschen und unterhalten sich, mal auf Deutsch, mal auf Spanisch, Arabisch oder Ukrainisch. Gegründet hat das Sprachcafé Marta Kowalczyk, die vor neun Jahren aus Polen nach Deutschland kam. Damals hatte sie zwar mehrere Kurse besucht, doch im Alltag traute sie sich kaum, den Mund aufzumachen. Das änderte sich erst, als sie im Supermarkt einen Zettel entdeckte: Ein pensionierter Ingenieur suchte jemanden, der ihm Polnisch beibringt, weil seine Enkelin in Krakau lebt. Die beiden trafen sich ein Jahr lang jede Woche, und Martas Deutsch wurde von Mal zu Mal sicherer.",
             "Aus dieser Erfahrung ist das Konzept des Cafés entstanden. Auf jedem Tisch steht eine Sanduhr. Ist sie nach einer halben Stunde abgelaufen, wird die Sprache gewechselt, damit beide gleich viel üben. Korrigiert wird nur, wenn jemand ausdrücklich darum bittet. „Wer ständig unterbrochen wird, hört irgendwann auf zu sprechen“, sagt Kowalczyk. Worüber sich die Paare unterhalten, bleibt ihnen überlassen. Für alle, denen der Anfang schwerfällt, liegen Karten mit Fragen bereit, etwa nach dem Lieblingsessen oder dem ersten Arbeitstag in Deutschland.",
             "Anmelden muss sich niemand, und Geld wird auch nicht verlangt. Wer zum ersten Mal kommt, wird am Eingang von einer Ehrenamtlichen empfangen. In einem kurzen Gespräch fragt sie, welche Sprachen jemand spricht und welche er lernen möchte, und sucht dann einen passenden Partner aus. Dabei zeigte sich schnell ein Problem: Deutsch wollten fast alle lernen, doch Menschen mit Deutsch als Muttersprache kamen nur wenige. Deshalb arbeitet das Café inzwischen mit der Hochschule der Nachbarstadt zusammen. Studierende, die eine Fremdsprache lernen, erhalten für ihre Teilnahme eine Bescheinigung, die im Studium angerechnet wird.",
-            "Nicht alle sind von dem Konzept begeistert. Eine Lehrerin, die seit Jahren Integrationskurse leitet, gibt zu bedenken, dass man Grammatik nicht nebenbei beim Plaudern lerne. Kowalczyk widerspricht ihr nicht. Das Café solle keinen Unterricht ersetzen, sagt sie, und tatsächlich besuchen die meisten Teilnehmenden parallel einen Kurs. Was dort oft zu kurz komme, sei etwas anderes: der Mut, einfach drauflos zu reden, auch wenn nicht jeder Satz stimmt. Ein Kursleiter der Volkshochschule, der regelmäßig vorbeischaut, bestätigt das: Seine Teilnehmer trauten sich seitdem auch im Unterricht mehr zu.",
+            "Nicht alle sind von dem Konzept begeistert. Eine Lehrerin, die seit Jahren Integrationskurse leitet, gibt zu bedenken, dass man Grammatik nicht nebenbei beim Plaudern lerne. Kowalczyk widerspricht ihr nicht. Das Café solle keinen Unterricht ersetzen, sagt sie, und tatsächlich besuchen die meisten Teilnehmenden parallel einen Kurs. Was dort oft zu kurz komme, sei etwas anderes: der Mut, einfach draufloszureden, auch wenn nicht jeder Satz stimmt. Ein Kursleiter der Volkshochschule, der regelmäßig vorbeischaut, bestätigt das: Seine Teilnehmer trauten sich seitdem auch im Unterricht mehr zu.",
             "Manche Tandems treffen sich längst auch außerhalb des Cafés, gehen zusammen wandern oder feiern gemeinsam Geburtstag. Weil der Andrang wächst, hat die Stadt im vergangenen Frühjahr angeboten, das Café kostenlos in einen großen Saal im Bürgerhaus zu verlegen. Kowalczyk hat abgelehnt. In einem Saal mit hundert Stühlen gehe genau das verloren, was die Besucher an der alten Buchhandlung schätzten: dass es eng, gemütlich und ein bisschen chaotisch sei. Stattdessen gibt es seit Mai einen zweiten Termin am Samstagvormittag."
           ],
           "items": [
@@ -15215,7 +15215,7 @@
               "70173 Stuttgart",
               "info@ige-stuttgart.de"
             ],
-            "instruction": "Sie interessieren sich für das Angebot und haben noch einige Fragen.\nSchreiben Sie an das Institut für gesunde Ernährung und bitten Sie um mehr Informationen.\n\nBehandeln Sie entweder\n a) mindestens drei der folgenden Punkte\noder\n b) mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie interessieren sich für das Angebot und haben noch einige Fragen.\nSchreiben Sie an das Institut für gesunde Ernährung und bitten Sie um mehr Informationen.\n\nBehandeln Sie entweder\na) mindestens drei der folgenden Punkte\noder\nb) mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Erläutern Sie, warum Sie sich für das Thema „Ernährung“ interessieren.",
               "Beschreiben Sie genau, wie Sie sich zurzeit ernähren.",
@@ -15313,7 +15313,7 @@
           "tag": "original",
           "passage": [
             "Damit nichts verloren geht",
-            "Jeden Donnerstagvormittag sitzen im Lesesaal der Stadtteilbibliothek von Kirchwalden acht Menschen an einem langen Tisch und schreiben. Der jüngste ist 71, die älteste 93 Jahre alt. Geleitet wird die Schreibwerkstatt von Johanna Reiter, die früher als Journalistin gearbeitet hat. Auf die Idee kam sie vor fünf Jahren, als ihr Vater starb. Beim Aufräumen seiner Wohnung stieß sie auf eine Kiste mit Fotos, auf deren Rückseite weder Namen noch Orte standen. „Da habe ich gemerkt, wie wenig ich über seine Jugend wusste“, sagt sie. Von ähnlichen Projekten hatte sie damals noch nie gehört.",
+            "Jeden Donnerstagvormittag sitzen im Lesesaal der Stadtteilbibliothek von Kirchwalden acht Menschen an einem langen Tisch und schreiben. Der Jüngste ist 71, die Älteste 93 Jahre alt. Geleitet wird die Schreibwerkstatt von Johanna Reiter, die früher als Journalistin gearbeitet hat. Auf die Idee kam sie vor fünf Jahren, als ihr Vater starb. Beim Aufräumen seiner Wohnung stieß sie auf eine Kiste mit Fotos, auf deren Rückseite weder Namen noch Orte standen. „Da habe ich gemerkt, wie wenig ich über seine Jugend wusste“, sagt sie. Von ähnlichen Projekten hatte sie damals noch nie gehört.",
             "Jedes Treffen beginnt mit einem Anstoß: einem Gegenstand, den Reiter mitbringt, etwa einem alten Schulranzen, oder einer Frage wie „Wie roch die Küche Ihrer Kindheit?“. Danach schreiben alle zwanzig Minuten lang mit der Hand. Manche benutzen dabei noch die alte deutsche Schreibschrift, die Reiter selbst erst mühsam lernen musste. Anschließend darf vorlesen, wer möchte. Rechtschreibung und Stil spielen keine Rolle, Reiter korrigiert grundsätzlich nichts. Wichtig sei nur, dass die Erinnerungen möglichst genau werden: nicht „Wir waren arm“, sondern wie viele Kinder sich ein Paar Winterschuhe teilen mussten.",
             "Walter Grieshaber war früher Lokführer. Zur ersten Sitzung kam der heute 84-Jährige nur, weil seine Tochter ihn angemeldet hatte. Er sei überzeugt gewesen, dass sein Leben für niemanden interessant sei, erzählt er. Inzwischen hat er rund vierzig Seiten über seine Lehrzeit und die Jahre nach dem Krieg geschrieben. Seine Enkel hätten die Texte gelesen und ihn danach zum ersten Mal nach seiner Kindheit gefragt, erzählt er stolz. Am schwersten fiel ihm etwas anderes: In den ersten Wochen bat er Reiter jedes Mal, seine Texte für ihn vorzulesen, weil ihm beim bloßen Gedanken daran die Stimme versagte.",
             "Nicht alle Erinnerungen sind angenehm. Immer wieder kommen Erlebnisse aus dem Krieg zur Sprache, der Verlust von Geschwistern oder eine Flucht. Reiter verbietet keine Themen, betont aber, dass sie keine Therapeutin ist. Jeder dürfe jederzeit aufhören, und wer merke, dass ihn eine Erinnerung nicht mehr loslasse, bekomme von ihr die Nummer einer Beratungsstelle, mit der sie zusammenarbeitet. Die meisten Teilnehmenden empfinden das Schreiben jedoch als Erleichterung. Eine Frau habe nach sechzig Jahren zum ersten Mal über den Tod ihrer Schwester sprechen können, berichtet Reiter.",
@@ -15829,7 +15829,7 @@
               "28209 Bremen",
               "E-Mail: info@pytheas.de"
             ],
-            "instruction": "Sie sollen einen Museumsbesuch im Naturmuseum für Ihre Sprachkursgruppe organisieren. Schreiben Sie an das Naturmuseum Pytheas und bitten Sie um mehr Information.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie sollen einen Museumsbesuch im Naturmuseum für Ihre Sprachkursgruppe organisieren. Schreiben Sie an das Naturmuseum Pytheas und bitten Sie um mehr Informationen.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Beschreiben Sie Ihre Erfahrungen mit Museen in Ihrer Heimat.",
               "Beschreiben Sie die Gruppe und Ihre Exkursionsplanung.",
@@ -16400,7 +16400,7 @@
               "Gemeinsam-lokal-essen e. V.",
               "Hasengasse 12, 60313 Frankfurt"
             ],
-            "instruction": "Sie interessieren sich für diese Idee und haben noch Fragen.\nSchreiben Sie an den Verein und bitten Sie um mehr Informationen.\n\nBehandeln Sie entweder\n a) mindestens drei der folgenden Punkte\noder\n b) mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.\n\nSie haben 30 Minuten Zeit, den Brief zu schreiben.",
+            "instruction": "Sie interessieren sich für diese Idee und haben noch Fragen.\nSchreiben Sie an den Verein und bitten Sie um mehr Informationen.\n\nBehandeln Sie entweder\na) mindestens drei der folgenden Punkte\noder\nb) mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.\n\nSie haben 30 Minuten Zeit, den Brief zu schreiben.",
             "points": [
               "Beschreiben Sie, warum Sie sich für das Thema „Günstig kochen für Alleinerziehende“ interessieren.",
               "Beschreiben Sie genau, was und wie Sie kochen.",
@@ -16942,7 +16942,7 @@
             "Die Zahl der Flugreisen steigt zwar weiter an, aber aus {33} des Umweltschutzes rücken andere Transportmittel wieder stärker in den Fokus. Kommt der Nachtzug also wieder in {34}? Und könnten komfortable Schlafwagen tatsächlich dem Flugzeug als Reisemittel {35} machen?",
             "Stefan Wiese, der als passionierter Bahnfahrer ein Blog für Zugreisende betreibt, ist skeptisch: „In den engen Schlafabteilen ist es manchmal {36} schön ungemütlich und stickig.“ {37} schrecke die lange Reisezeit viele ab. Mit dem Flugzeug schaffe man es in 90 Minuten von München nach Rom, mit der Bahn brauche man 13 Stunden.",
             "Dennoch: Es muss nicht immer das Flugzeug sein. {38} umweltschonendes Transportmittel ist der Nachtzug aktueller denn je. Zumal er auch einige romantische Vorstellungen weckt: Vor den Zugfenstern ziehen malerische Landschaften vorbei, {39} man von dem sanften Rattern des Zuges in den Schlaf gewiegt wird.",
-            "Sicher ist jedenfalls: Wer schon bedauert hatte, dass mit dem Verschwinden des Nachtzugs ein Stück Reisekultur verlorengehen könnte, war etwas {40}. Als sanfte Alternative zum Fliegen hat er durchaus eine Zukunft."
+            "Sicher ist jedenfalls: Wer schon bedauert hatte, dass mit dem Verschwinden des Nachtzugs ein Stück Reisekultur verloren gehen könnte, war etwas {40}. Als sanfte Alternative zum Fliegen hat er durchaus eine Zukunft."
           ],
           "choices": {
             "a": "WÄHREND",
@@ -17515,7 +17515,7 @@
             "In England zelebriert man um 17 Uhr die Teatime, in Deutschland trifft man sich am Sonntagnachmittag {31} Kaffee und Kuchen. Schon unsere Großeltern haben diese Tradition zu schätzen gewusst. {32} lange es den Brauch in der uns bekannten Form gibt, ist jedoch nicht bekannt. {33} ist nur, dass sich dieses Getränk im 17. Jahrhundert in Europa als Genussmittel verbreitete. {34} entstanden zahlreiche Kaffeehäuser – erst in Italien, dann in anderen Ländern. Das erste Café in Deutschland wurde im Jahr 1673 in Bremen eröffnet.",
             "Die Kaffeehäuser begannen schnell, zu dem bitteren Kaffee süße Speisen zu servieren. Dort wurde jedoch nicht nur gespeist und getrunken, {35} man konnte in Gesellschaft sein, und es fanden sogar kleine Konzerte statt. So wurde 1732 die berühmte Kaffeekantate {36} Johann Sebastian Bach in dem Leipziger Kaffeehaus „Zimmermann“ uraufgeführt.",
             "Das schwarze Getränk war zu dieser Zeit aber noch ein Luxusgut, das sich nur Adelige und wohlhabende Bürger leisten {37}. Erst mit der Industrialisierung wurde es für den Großteil der Bevölkerung erschwinglich. 1965 wurde Kaffee zum ersten Mal vor Bier zum Lieblingsgetränk der Deutschen gekürt – und ist es {38} heute geblieben.",
-            "Gegen Ende des 20. Jahrhunderts kam noch einmal Bewegung in die deutsche Kaffeewelt: Spezialitäten {39} aller Welt wie Café au Lait oder Latte Macchiato wurden beliebter, die Zubereitungsarten vielfältiger. Der klassischen Filterkaffeemaschine setzten seitdem Espressokocher oder Kaffeevollautomaten {40} häufiger Konkurrenz. Die Auswahl ist also größer geworden, doch die Liebe der Deutschen zu Kaffee und Kuchen bleibt nach wie vor unverändert."
+            "Gegen Ende des 20. Jahrhunderts kam noch einmal Bewegung in die deutsche Kaffeewelt: Spezialitäten {39} aller Welt wie Café au Lait oder Latte Macchiato wurden beliebter, die Zubereitungsarten vielfältiger. Der klassischen Filterkaffeemaschine machten seitdem Espressokocher oder Kaffeevollautomaten {40} häufiger Konkurrenz. Die Auswahl ist also größer geworden, doch die Liebe der Deutschen zu Kaffee und Kuchen bleibt nach wie vor unverändert."
           ],
           "choices": {
             "a": "BEI",
@@ -17628,7 +17628,7 @@
             "closing": [
               "Kontakt: info@autovermietung-neustadt.de"
             ],
-            "instruction": "Sie haben bei der Autovermietung Neustadt ein Auto fürs Wochenende gemietet. Leider waren Sie mit dem Auto und mit dem Service der Firma sehr unzufrieden. Das Auto war weder modern noch sauber und Sie konnten keinen Service-Mitarbeiter erreichen. Schreiben Sie eine E-Mail, in der Sie sich über die Unannehmlichkeiten beschweren.\n\nBehandeln Sie darin entweder\n a) mindestens drei der folgenden Punkte\noder\n b) mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie haben bei der Autovermietung Neustadt ein Auto fürs Wochenende gemietet. Leider waren Sie mit dem Auto und mit dem Service der Firma sehr unzufrieden. Das Auto war weder modern noch sauber und Sie konnten keinen Service-Mitarbeiter erreichen. Schreiben Sie eine E-Mail, in der Sie sich über die Unannehmlichkeiten beschweren.\n\nBehandeln Sie darin entweder\na) mindestens drei der folgenden Punkte\noder\nb) mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Schreiben Sie, warum Sie sich für die Autovermietung Neustadt entschieden haben.",
               "Schreiben Sie, welche Probleme es mit dem Auto gab.",
@@ -17675,7 +17675,7 @@
               "Telefon: 0 30 – 85 95 65 · Fax: 0 30 – 85 95 66 · E-Mail: gute-laune-reisen@info.de",
               "Service-Hotline: 0800 – 230 403 405"
             ],
-            "instruction": "Sie haben an dieser Fahrt teilgenommen und waren überhaupt nicht zufrieden. Nur der Reisebus hat Ihnen sehr gut gefallen. Schreiben Sie eine Beschwerde an den Reiseveranstalter.\n\nBehandeln Sie darin entweder\n a) drei der folgenden Punkte\noder\n b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie haben an dieser Fahrt teilgenommen und waren überhaupt nicht zufrieden. Nur der Reisebus hat Ihnen sehr gut gefallen. Schreiben Sie eine Beschwerde an den Reiseveranstalter.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Beschreiben Sie, warum Sie sich für den Tagesausflug entschieden haben.",
               "Erklären Sie, was Ihnen an dem Besichtigungsprogramm nicht gefallen hat.",
@@ -17850,7 +17850,7 @@
             {
               "code": "b",
               "title": "Digitale Hilfe für Senioren",
-              "text": "Smartphone, Tablet oder Laptop machen Ihnen Sorgen? Wir besuchen Sie zu Hause, richten Ihre Geräte ein und erklären geduldig, wie Sie Nachrichten, Fotos und Videoanrufe verschicken. Montag bis Freitag. Keine Reparaturen."
+              "text": "Smartphone, Tablet oder Laptop machen Ihnen Sorgen? Wir besuchen Sie zu Hause, richten Ihre Geräte ein und erklären geduldig, wie Sie Nachrichten und Fotos verschicken und Videoanrufe führen. Montag bis Freitag. Keine Reparaturen."
             },
             {
               "code": "c",
@@ -18200,7 +18200,7 @@
               "Preis: 49,99 €"
             ],
             "closing": [
-              "Sie haben Fragen oder brauchen weitere Information?",
+              "Sie haben Fragen oder brauchen weitere Informationen?",
               "Dann schreiben Sie eine E-Mail an unseren Kundenservice:",
               "info@lilipresso.net"
             ],
@@ -18250,7 +18250,7 @@
               "Web: www.shootingwerkstatt.de",
               "Mail: studio@shootingwerkstatt.de"
             ],
-            "instruction": "Sie haben an dem Fotokurs teilgenommen, waren aber sehr unzufrieden. Nichts war so, wie es in der Ankündigung beschrieben wurde, und auch die Termine wurden kurzfristig geändert.\n\nSchreiben Sie an das Studio und beschweren Sie sich.\n\nBehandeln Sie darin entweder\n a) mindestens drei der folgenden Punkte\noder\n b) mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie haben an dem Fotokurs teilgenommen, waren aber sehr unzufrieden. Nichts war so, wie es in der Ankündigung beschrieben wurde, und auch die Termine wurden kurzfristig geändert.\n\nSchreiben Sie an das Studio und beschweren Sie sich.\n\nBehandeln Sie darin entweder\na) mindestens drei der folgenden Punkte\noder\nb) mindestens zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Beschreiben Sie Ihre konkreten Erwartungen an den Kurs.",
               "Äußern Sie Ihre Kritik an der Kursorganisation.",
@@ -18770,7 +18770,7 @@
           "id": "schreiben",
           "from": "b2-test-40",
           "writing": {
-            "intro": "Sie haben in der Zeitung folgende Werbeanzeige gelesen.",
+            "intro": "Sie haben in der Zeitung folgende Werbeanzeige gelesen:",
             "greeting": "Free Beat:",
             "body": [
               "Kabelloser Kopfhörer mit exzellentem Klang.",
@@ -19442,7 +19442,7 @@
           "id": "lesen-1",
           "tag": "original",
           "passage": [
-            "1 · Rennen ist verboten, Körperkontakt auch: Beim TSV Rehbach trainiert seit einem Jahr eine Gruppe, die Fußball im Gehen spielt. Die meisten der 25 Spieler sind über 60 Jahre alt, der älteste ist 81. Viele haben früher selbst im Verein gespielt, mussten aber wegen Knie- oder Rückenproblemen aufhören. Weil niemand sprinten darf, kommt es kaum zu Verletzungen. Spaß mache es trotzdem, sagen die Teilnehmer, und anstrengender als gedacht sei es auch. Im Herbst richtet der Verein das erste Turnier aus.",
+            "1 · Rennen ist verboten, Körperkontakt auch: Beim TSV Rehbach trainiert seit einem Jahr eine Gruppe, die Fußball im Gehen spielt. Die meisten der 25 Spieler sind über 60 Jahre alt, der Älteste ist 81. Viele haben früher selbst im Verein gespielt, mussten aber wegen Knie- oder Rückenproblemen aufhören. Weil niemand sprinten darf, kommt es kaum zu Verletzungen. Spaß mache es trotzdem, sagen die Teilnehmer, und anstrengender als gedacht sei es auch. Im Herbst richtet der Verein das erste Turnier aus.",
             "2 · Wer ein neues Smartphone kauft, bekommt an der Kasse oft gleich eine Versicherung angeboten. Eine Verbraucherberatung hat zwanzig solcher Verträge untersucht und rät zur Vorsicht. Viele seien im Verhältnis zum Gerätepreis teuer und zahlten in wichtigen Fällen gar nicht, etwa wenn das Handy aus einem unverschlossenen Auto gestohlen werde. Außerdem sei ein Teil der Schäden bereits über die Hausratversicherung abgedeckt. Die Beraterinnen empfehlen deshalb, die Bedingungen in Ruhe zu Hause zu lesen, bevor man unterschreibt.",
             "3 · Bei Brillen ist die Rücksendequote im Internet besonders hoch, denn ob ein Gestell passt, merkt man oft erst auf der Nase. Ein Online-Optiker aus Hallerbruck bietet deshalb eine virtuelle Anprobe an. Kundinnen und Kunden laden ein Foto ihres Gesichts hoch und sehen sofort, wie verschiedene Modelle an ihnen aussehen. Das Foto wird nach 24 Stunden automatisch gelöscht. Seit Einführung der Funktion werden nach Angaben des Unternehmens rund ein Drittel weniger Brillen zurückgeschickt.",
             "4 · Wie erkennt man die Spuren eines Fuchses? Warum braucht ein Specht totes Holz? Solche Fragen beantworten im Naturpark Lindenhöhe seit diesem Jahr Kinder zwischen acht und zwölf Jahren, die einmal im Monat mit den Rangern unterwegs sind. Die Junior-Ranger bauen Nistkästen, zählen Kröten und Frösche und lernen, sich ohne Handy im Wald zu orientieren. Die Nachfrage ist so groß, dass es eine Warteliste gibt. Der Naturpark will deshalb im kommenden Jahr eine zweite Gruppe gründen.",
@@ -19924,7 +19924,7 @@
             "greeting": "Deutsch in Dresden",
             "body": [
               "Lernen Sie Deutsch an einem der schönsten Plätze Deutschlands!",
-              "Wir bieten:\n• ein topausgebildetes und engagiertes junges Lehrteam\n• halbtägige oder ganztägige Intensivkurse, 5 Tage in der Woche\n• Kleingruppen mit 4–6 Teilnehmenden\n• alle Stufen von A1 bis C2\n• Unterbringung nach Ihrer Wahl in Familie, Appartement oder Hotel, mit Frühstück oder Halbpension (im Appartement nur Selbstverpflegung)\n• Freizeitangebot\n• Preise ab 900,– € pro Woche bei Halbtagesintensivkurs (25 UE) und Familienunterkunft"
+              "Wir bieten:\n• ein top ausgebildetes und engagiertes junges Lehrteam\n• halbtägige oder ganztägige Intensivkurse, 5 Tage in der Woche\n• Kleingruppen mit 4–6 Teilnehmenden\n• alle Stufen von A1 bis C2\n• Unterbringung nach Ihrer Wahl in Familie, Appartement oder Hotel, mit Frühstück oder Halbpension (im Appartement nur Selbstverpflegung)\n• Freizeitangebot\n• Preise ab 900,– € pro Woche bei Halbtagesintensivkurs (25 UE) und Familienunterkunft"
             ],
             "closing": [
               "Informationen und Anmeldung bei:",
@@ -19934,7 +19934,7 @@
               "Tel.: 0351/123456, Fax: 0351/123457",
               "Internet: www.wortundsatz-dresden.de"
             ],
-            "instruction": "Schreiben Sie einen Brief an das Institut, um genauere Informationen zu erhalten.\n\nBehandeln Sie darin entweder\n a) drei der folgenden Punkte\noder\n b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Schreiben Sie einen Brief an das Institut, um genauere Informationen zu erhalten.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Beschreiben Sie, welche Unterbringung und Verpflegung Sie wünschen, und fragen Sie auch nach dem Preis dafür.",
               "Beschreiben Sie Ihre Freizeitinteressen.",
@@ -19981,7 +19981,7 @@
             "closing": [
               "www.zeitschriften-abonnentenservice.net"
             ],
-            "instruction": "Sie haben eine Zeitschrift abonniert, sind aber nicht zufrieden. Schreiben Sie eine Beschwerde an den Zeitschriften-Abonnentenservice, aber drohen Sie nicht gleich mit dem Anwalt.\n\nBehandeln Sie darin entweder\n a) drei der folgenden Punkte\noder\n b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+            "instruction": "Sie haben eine Zeitschrift abonniert, sind aber nicht zufrieden. Schreiben Sie eine Beschwerde an den Zeitschriften-Abonnentenservice, aber drohen Sie nicht gleich mit dem Anwalt.\n\nBehandeln Sie darin entweder\na) drei der folgenden Punkte\noder\nb) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
             "points": [
               "Schildern Sie, warum Sie welche Zeitschrift abonniert haben.",
               "Beschreiben Sie, warum Sie mit dem Service nicht zufrieden sind.",

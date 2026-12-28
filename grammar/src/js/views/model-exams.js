@@ -2,7 +2,7 @@ import { dictionaries, getLang, t, num } from '../i18n/index.js';
 import { button, crumbs, de, esc, link, meter, prose } from '../components/html.js';
 import { completionPercent, listingStatus, statusLabel } from '../components/listing.js';
 import { lessonTitle } from '../content.js';
-import { TAGS, draftOwner, examChoices, examMistakeId, examParts, examResult, hasInlineGaps, hasWork, isFinished, isListening, isMatching, isPlaceholder, isReading, isScorable, isWriting, lastReadingResult, modelTags, partOf, readyParts, savedDraft } from '../engine/model-exams.js';
+import { TAGS, draftOwner, examChoices, examFormat, examMistakeId, examParts, examResult, hasInlineGaps, hasWork, isFinished, isListening, isMatching, isPlaceholder, isReading, isScorable, isWriting, lastReadingResult, modelTags, partOf, readyParts, savedDraft } from '../engine/model-exams.js';
 import { dropGap, wordChips, mountDragDrop, focusAfterPlacing } from '../components/dragdrop.js';
 import { icons } from '../components/icons.js';
 import { currentLevel, examLevel, levelHasContent, modelProgress, modelsFor } from '../engine/areas.js';
@@ -303,10 +303,36 @@ function renderSample(part, sample, audioSource) {
     <details><summary>${t('examTranscript')}</summary><p lang="de" dir="ltr">${esc(transcript)}</p></details></section>`;
 }
 
+const isTextMatch = section => partOf(section) === 'lesen-1' && !section.worksheet && !section.scanOnly && Boolean(section.choices);
+const usedMap = (responses = {}) => new Map(Object.entries(responses).filter(([, code]) => code && code !== 'x').map(([n, code]) => [code, Number(n)]));
+const trackedItems = section => {
+  const scorable = section.items.filter(item => isScorable(section, item));
+  return scorable.length ? scorable : section.items;
+};
+const formatChoice = (code, label) => code === 'x' ? `X · ${t('examNoAd')}` : label ? `${code.toUpperCase()} · ${label}` : code.toUpperCase();
+const choiceText = (choices, code) => code === 'x' ? `<bdi dir="ltr">X</bdi> · ${t('examNoAd')}` : de(formatChoice(code, choices[code]));
+const usedTag = n => `<span class="exam-used-tag"${n ? '' : ' hidden'}>${n ? `→ ${num(n)}` : ''}</span>`;
+
+function renderPartBar(section, responses, score, checked) {
+  if (checked) {
+    const pct = Math.round((score.correct / score.total) * 100);
+    const label = t('examScore', num(score.correct), num(score.total));
+    return `<div class="exam-score-banner ${pct >= 75 ? 'good' : pct >= 50 ? 'warn' : 'bad'}" id="exam-result" tabindex="-1">
+      <div class="exam-score-head"><h2>${label}</h2><span class="exam-score-pill"><bdi dir="ltr">${num(pct)}%</bdi></span></div>${meter(score.correct, score.total, label)}</div>`;
+  }
+  const items = trackedItems(section);
+  const done = items.filter(item => responses[item.number]).length;
+  const guide = t('examPartGuide')[partOf(section)];
+  const label = t('examAnswered', num(done), num(items.length));
+  return `<div class="exam-part-bar">${guide ? `<p class="exam-part-guide">${esc(guide)}</p>` : ''}
+    ${items.length ? `<div class="exam-progress-wrap" data-exam-progress="${items.length}"><span class="exam-progress-label">${label}</span>${meter(done, items.length, label)}</div>` : ''}</div>`;
+}
+
 // The text of a part. In Sprachbausteine the gaps are filled in place: part 1
 // with a dropdown per gap, part 2 by dragging words from the list.
 function renderPassage(section, responses = {}, checked = false) {
   const gapText = hasInlineGaps(section);
+  const promoteTitle = partOf(section) === 'lesen-2' && !gapText && section.passage?.length > 1;
   const gap = number => {
     const item = section.items.find(entry => entry.number === number);
     if (!gapText || !item) return `<strong class="exam-gap">${num(number)}</strong>`;
@@ -321,19 +347,32 @@ function renderPassage(section, responses = {}, checked = false) {
       </button>`;
     }
     if (isMatching(section)) return dropGap({ key: String(number), number, value, label: value ? choices[value] : '' });
-      return `<span class="gap-slot"><span class="gap-no" aria-hidden="true">${num(number)}</span><select data-exam-item="${number}" name="exam-item-${number}" aria-label="${esc(t('blank', num(number)))}">
+    return `<span class="gap-slot"><span class="gap-no" aria-hidden="true">${num(number)}</span><select data-exam-item="${number}" name="exam-item-${number}" class="${value ? 'has-value' : ''}" aria-label="${esc(t('blank', num(number)))}">
       <option value="">—</option>${Object.entries(choices).map(([code, label]) => `<option value="${esc(code)}" ${value === code ? 'selected' : ''}>${esc(label)}</option>`).join('')}</select></span>`;
   };
-  return section.passage?.map(line => `<p>${line.split(/(\{\d+\})/g).map(piece => /^\{\d+\}$/.test(piece)
-    ? gap(Number(piece.slice(1, -1))) : esc(piece)).join('')}</p>`).join('') || '';
+  return section.passage?.map((line, i) => promoteTitle && !i
+    ? `<h3 class="exam-article-title">${esc(line)}</h3>`
+    : `<p>${line.split(/(\{\d+\})/g).map(piece => /^\{\d+\}$/.test(piece)
+      ? gap(Number(piece.slice(1, -1))) : esc(piece)).join('')}</p>`).join('') || '';
 }
 
-function renderAds(ads) {
-  return `<details class="panel exam-ads" open>
-    <summary>${t('examAds')}</summary>
-    <ul class="exam-ad-grid" lang="de" dir="ltr">${ads.map(ad => `<li class="exam-ad">
-      <h3><b>${esc(ad.code.toUpperCase())}</b> ${esc(ad.title)}</h3><p>${esc(ad.text)}</p></li>`).join('')}</ul>
-  </details>`;
+function renderHeadings(section, responses = {}) {
+  const used = usedMap(responses);
+  const entries = Object.entries(section.choices);
+  return `<details class="panel exam-bank-panel" open><summary>${t('examHeadings')} <span class="exam-bank-count" dir="ltr">(${num(entries.length)})</span></summary>
+    <ul class="exam-headings-grid" lang="de" dir="ltr">${entries.map(([code, label]) => {
+      const n = used.get(code);
+      return `<li class="exam-heading-chip${n ? ' used' : ''}" data-bank-code="${esc(code)}"><b class="exam-code">${esc(code.toUpperCase())}</b><span class="exam-heading-text">${esc(label)}</span>${usedTag(n)}</li>`;
+    }).join('')}</ul></details>`;
+}
+
+function renderAds(ads, responses = {}) {
+  const used = usedMap(responses);
+  return `<details class="panel exam-ads" open><summary>${t('examAds')} <span class="exam-bank-count" dir="ltr">(${num(ads.length)})</span></summary>
+    <ul class="exam-ad-grid" lang="de" dir="ltr">${ads.map(ad => {
+      const n = used.get(ad.code);
+      return `<li class="exam-ad${n ? ' used' : ''}" data-bank-code="${esc(ad.code)}"><h3><b class="exam-code">${esc(ad.code.toUpperCase())}</b><span>${esc(ad.title)}</span>${usedTag(n)}</h3><p>${esc(ad.text)}</p></li>`;
+    }).join('')}</ul></details>`;
 }
 
 function renderVariants(section) {
@@ -356,35 +395,36 @@ function renderPart(app, model, section) {
   const draft = savedSection(app, model, section);
   const listening = isListening(section);
   const gapText = hasInlineGaps(section);
-  const draftResponses = draft.responses || {};
-  const passage = renderPassage(section, draftResponses, draft.checked && examResult(section, draftResponses).total > 0);
-  const used = new Set(Object.values(draftResponses));
-  const bank = section.worksheet ? '' : section.choices && gapText && !draft.checked
-    ? wordChips(Object.entries(section.choices).map(([value, label]) => [value, label, used.has(value)]), t('wordBank'))
-    : section.choices ? `<ul class="exam-bank" lang="de" dir="ltr">${Object.entries(section.choices).map(([value, label]) => `<li><b>${value.toUpperCase()}</b> ${esc(label)}</li>`).join('')}</ul>` : '';
+  const textMatch = isTextMatch(section);
   const { responses = {} } = draft;
   const score = examResult(section, responses);
   const checked = score.total > 0 && draft.checked;
+  const passage = textMatch ? '' : renderPassage(section, responses, checked);
+  const used = new Set(Object.values(responses));
+  const bank = section.worksheet || textMatch ? '' : section.choices && gapText && !checked
+    ? wordChips(Object.entries(section.choices).map(([value, label]) => [value, label, used.has(value)]), t('wordBank'))
+    : section.choices ? `<ul class="exam-bank" lang="de" dir="ltr">${Object.entries(section.choices).map(([value, label]) => `<li><b>${value.toUpperCase()}</b> ${esc(label)}</li>`).join('')}</ul>` : '';
   const audio = section.scene ? app.ctx.sceneAudio(app.ctx.listeningScenes.get(section.scene)) : section.audio;
+  const actionBtn = score.total ? `<div class="actions study-actions">${button(checked ? 'exam-edit' : 'exam-check', t(checked ? 'examPracticeAgain' : 'examCheck'), 'primary')}</div>` : '';
   const exercise = `${gapText ? (checked ? `<div class="exam-questions exam-gap-feedback"><h3>${t('examWhy')}</h3>
     ${section.items.filter(item => isScorable(section, item)).map(item => renderGapFeedback(app, model, section, item, responses)).join('')}</div>` : '')
-    : `<div class="exam-questions">${section.items.map(item => renderItem(section, item, responses, checked)).join('')}</div>`}
-    ${score.total ? `<div class="actions study-actions">${button(checked ? 'exam-edit' : 'exam-check', t(checked ? 'examPracticeAgain' : 'examCheck'), 'primary')}</div>` : ''}`;
-  const tip = section.ads ? 'examMatchAds' : 'examMatchHelp';
-  const result = checked ? `<h2 id="exam-result" tabindex="-1">${t('examScore', num(score.correct), num(score.total))}</h2>` : '';
-  const reader = section.worksheet ? sourcePages(section.worksheet.pages, section.worksheet.edition)
-    : section.ads ? renderAds(section.ads)
+    : textMatch ? `<div class="exam-text-list">${section.items.map((item, i) => renderTextCard(section, item, i, responses, checked)).join('')}</div>`
+    : `<div class="exam-questions">${section.items.map(item => renderItem(section, item, responses, checked)).join('')}</div>`}${actionBtn}`;
+  const bar = !section.worksheet && section.items.length ? renderPartBar(section, responses, score, checked) : '';
+  const reader = textMatch ? '' : section.worksheet ? sourcePages(section.worksheet.pages, section.worksheet.edition)
+    : section.ads ? renderAds(section.ads, responses)
     : isReading(section) && passage ? `<section class="panel exam-reading" aria-label="${esc(t('examReadingPassage'))}">${bank}<div class="exam-passage" lang="de" dir="ltr">${passage}</div></section>` : '';
   return `<div class="exam-part">
+      ${bar}
       ${section.partialBank ? `<p class="notice">${t('examPartialBank', num(Object.keys(section.choices).length))}</p>` : ''}
       ${audio ? `<audio controls preload="metadata" aria-label="${esc(partTitle(section))}" src="${esc(audio)}"></audio>`
         : listening ? `<p class="notice">${t('examNoAudio')}</p>` : ''}
-      ${isMatching(section) && !checked && !gapText ? `<p class="study-meta">${t(tip)}</p>` : ''}
-      ${reader ? `${!checked ? `<div class="exam-jump">${button('exam-goto-sheet', t('examToSheet'), 'quiet')}</div>` : ''}
+      ${textMatch ? `${renderHeadings(section, responses)}${exercise}`
+        : reader ? `${!checked ? `<div class="exam-jump">${button('exam-goto-sheet', t('examToSheet'), 'quiet')}</div>` : ''}
         <div class="exam-workspace"><div id="exam-task-text" tabindex="-1">${reader}</div>
-        <section class="panel exam-paper" id="exam-answer-sheet" tabindex="-1">${result || `<h2>${t('examAnswerSheet')}</h2>`}
+        <section class="panel exam-paper" id="exam-answer-sheet" tabindex="-1"><h2>${t('examAnswerSheet')}</h2>
           ${!checked ? `<div class="exam-jump">${button('exam-goto-text', t('examToText'), 'quiet')}</div>` : ''}${exercise}</section></div>`
-        : `<section class="panel exam-paper">${result}
+        : `<section class="panel exam-paper">
           ${gapText && !checked && isMatching(section) ? `<div class="drag-layout">${bank}<div class="exam-passage gap-text" lang="de" dir="ltr">${passage}</div></div>${exercise}`
             : `${passage ? `<div class="exam-passage ${gapText ? 'gap-text' : ''}" lang="de" dir="ltr">${passage}</div>` : ''}${bank}${exercise}`}
         </section>`}
@@ -415,32 +455,72 @@ function renderGapFeedback(app, model, section, item, responses) {
   </div></details>`;
 }
 
+function renderFeedback(section, item, choices, value, correct) {
+  if (!isScorable(section, item)) {
+    return `<div class="exam-mark">
+      <strong>${t('examNotScored')}</strong>
+      ${item.printedAnswer ? `<p>${t('examPrintedAnswer')} · ${choiceText(choices, item.printedAnswer)}</p>` : ''}
+      ${item.explain ? `<p lang="de" dir="ltr">${esc(item.explain)}</p>` : ''}
+    </div>`;
+  }
+  return `<div class="exam-mark ${correct ? 'good' : 'bad'}">
+    <strong>${t(correct ? 'examRight' : value ? 'examWrong' : 'examUnanswered')}</strong>
+    ${value && !correct ? `<p>${t('yourAnswer')} · ${choiceText(choices, value)}</p>` : ''}
+    <p>${t('examCorrectAnswer')} · ${choiceText(choices, item.answer)}</p>
+    ${item.printedAnswer && item.printedAnswer !== item.answer ? `<p>${t('examPrintedAnswer')} · ${choiceText(choices, item.printedAnswer)}</p>` : ''}
+    ${item.explain ? `<p lang="de" dir="ltr">${esc(item.explain)}</p>` : ''}
+  </div>`;
+}
+
+function renderSelect(section, item, choices, value, responses, id, placeholderKey = 'examChoose') {
+  return `<select class="exam-select${value ? ' has-value' : ''}" data-exam-item="${item.number}" name="exam-item-${item.number}" aria-labelledby="${id}" lang="de" dir="ltr">
+    <option value="" lang="${getLang()}" dir="auto">${esc(t(placeholderKey))}</option>${Object.entries(choices).map(([code, label]) => {
+      const disabled = isMatching(section) && code !== 'x' && Object.entries(responses).some(([n, answer]) => Number(n) !== item.number && code === answer);
+      return `<option value="${esc(code)}" ${code === 'x' ? `lang="${getLang()}" dir="auto"` : ''} ${value === code ? 'selected' : ''} ${disabled ? 'disabled' : ''}>${esc(formatChoice(code, label))}</option>`;
+    }).join('')}</select>`;
+}
+
+function renderChoiceRadios(item, choices, value, id, tf = false) {
+  return `<div class="exam-choice-list${tf ? ' is-tf' : ''}" role="radiogroup" aria-labelledby="${id}">${Object.entries(choices).map(([code, label]) => {
+    const selected = value === code;
+    return `<label class="exam-choice-option${selected ? ' selected' : ''}">
+      <input type="radio" data-exam-item="${item.number}" name="exam-item-${item.number}" value="${esc(code)}" ${selected ? 'checked' : ''}>
+      <span class="exam-choice-key" dir="ltr">${esc(tf ? (code === '+' ? '+' : '−') : code.toUpperCase())}</span>
+      <span class="exam-choice-text" ${tf ? '' : 'lang="de" dir="ltr"'}>${tf ? t(code === '+' ? 'correctWord' : 'incorrectWord') : esc(label)}</span>
+    </label>`;
+  }).join('')}</div>`;
+}
+
+function renderTextCard(section, item, index, responses, checked) {
+  const id = `exam-question-${item.number}`;
+  const choices = examChoices(section, item);
+  const value = responses[item.number];
+  const correct = value === item.answer;
+  const scorable = isScorable(section, item);
+  const status = checked
+    ? `<span class="exam-status-chip ${scorable ? (correct ? 'good' : 'bad') : ''}">${t(!scorable ? 'examNotScored' : correct ? 'examRight' : value ? 'examWrong' : 'examUnanswered')}</span>`
+    : `<span class="exam-picked-pill${value ? ' has-value' : ''}" data-picked-for="${item.number}" dir="ltr">${value ? esc(value.toUpperCase()) : '—'}</span>`;
+  return `<article class="panel exam-text-card${checked ? (correct ? ' is-good' : ' is-bad') : ''}" data-exam-card="${item.number}" aria-labelledby="${id}">
+    <header class="exam-text-card-head"><bdi class="exam-number-badge">${num(item.number)}</bdi><h3 id="${id}">${t('examTextLabel', num(item.number))}</h3>${status}</header>
+    <p class="exam-text-body" lang="de" dir="ltr">${esc((section.passage?.[index] ?? item.prompt ?? '').replace(/^\d+\s*·\s*/, ''))}</p>
+    <div class="exam-text-card-control">${!checked ? renderSelect(section, item, choices, value, responses, id, 'examChooseHeading') : renderFeedback(section, item, choices, value, correct)}</div>
+  </article>`;
+}
+
 function renderItem(section, item, responses, checked) {
   const id = `exam-question-${item.number}`;
   const choices = examChoices(section, item);
   const value = responses[item.number];
-  const formatChoice = (code, label) => code === 'x' ? `X · ${t('examNoAd')}` : label ? `${code.toUpperCase()} · ${label}` : code.toUpperCase();
-  const choiceText = code => code === 'x' ? `<bdi dir="ltr">X</bdi> · ${t('examNoAd')}` : de(formatChoice(code, choices[code]));
-  const correct = value === item.answer;
+  const sheetOnly = section.scanOnly || section.worksheet;
+  const tf = !sheetOnly && examFormat(section) === 'true-false';
+  const control = tf || (!sheetOnly && partOf(section) === 'lesen-2' && !hasInlineGaps(section))
+    ? renderChoiceRadios(item, choices, value, id, tf)
+    : renderSelect(section, item, choices, value, responses, id);
   return `<section class="exam-item" aria-labelledby="${id}">
-    <p class="exam-question" id="${id}"><bdi class="exam-number">${num(item.number)}</bdi>
+    <p class="exam-question" id="${id}"><bdi class="${sheetOnly ? 'exam-number' : 'exam-number-badge'}">${num(item.number)}</bdi>
       ${item.prompt ? `<span lang="de" dir="ltr">${esc(item.prompt)}</span>` :
-        `<span class="${section.scanOnly || section.worksheet ? 'sr-only' : ''}">${t(section.scanOnly || section.worksheet ? 'examQuestionLabel' : 'blank', num(item.number))}</span>`}</p>
-    ${!checked ? `<select data-exam-item="${item.number}" name="exam-item-${item.number}" aria-labelledby="${id}" lang="de" dir="ltr">
-      <option value="" lang="${getLang()}" dir="auto">${esc(t('examChoose'))}</option>${Object.entries(choices).map(([code, label]) => {
-        const disabled = isMatching(section) && code !== 'x' && Object.entries(responses).some(([n, answer]) => Number(n) !== item.number && code === answer);
-        return `<option value="${esc(code)}" ${code === 'x' ? `lang="${getLang()}" dir="auto"` : ''} ${value === code ? 'selected' : ''} ${disabled ? 'disabled' : ''}>${esc(formatChoice(code, label))}</option>`;
-      }).join('')}</select>` : !isScorable(section, item) ? `<div class="exam-mark">
-      <strong>${t('examNotScored')}</strong>
-      ${item.printedAnswer ? `<p>${t('examPrintedAnswer')} · ${choiceText(item.printedAnswer)}</p>` : ''}
-      ${item.explain ? `<p lang="de" dir="ltr">${esc(item.explain)}</p>` : ''}
-      </div>` : `<div class="exam-mark ${correct ? 'good' : 'bad'}">
-      <strong>${t(correct ? 'examRight' : value ? 'examWrong' : 'examUnanswered')}</strong>
-      ${value && !correct ? `<p>${t('yourAnswer')} · ${choiceText(value)}</p>` : ''}
-      <p>${t('examCorrectAnswer')} · ${choiceText(item.answer)}</p>
-      ${item.printedAnswer && item.printedAnswer !== item.answer ? `<p>${t('examPrintedAnswer')} · ${choiceText(item.printedAnswer)}</p>` : ''}
-      ${item.explain ? `<p lang="de" dir="ltr">${esc(item.explain)}</p>` : ''}
-    </div>`}</section>`;
+        `<span class="${sheetOnly ? 'sr-only' : ''}">${t(sheetOnly ? 'examQuestionLabel' : 'blank', num(item.number))}</span>`}</p>
+    ${!checked ? control : renderFeedback(section, item, choices, value, value === item.answer)}</section>`;
 }
 
 const openSection = app => app.ctx.modelTests.get(app.route.key).sections.find(part => part.id === app.route.section);
@@ -461,19 +541,59 @@ export function onInput(app, event) {
   updateWritingMeter(input);
 }
 
+function syncProgress(section, responses) {
+  const wrap = document.querySelector('[data-exam-progress]');
+  if (!wrap) return;
+  const items = trackedItems(section);
+  const done = items.filter(item => responses[item.number]).length;
+  const total = Number(wrap.dataset.examProgress) || items.length;
+  const label = t('examAnswered', num(done), num(total));
+  const bar = wrap.querySelector('progress');
+  wrap.querySelector('.exam-progress-label').textContent = label;
+  bar.value = done;
+  bar.setAttribute('aria-label', label);
+}
+
+function syncBank(responses) {
+  const used = usedMap(responses);
+  for (const el of document.querySelectorAll('[data-bank-code]')) {
+    const n = used.get(el.dataset.bankCode);
+    el.classList.toggle('used', Boolean(n));
+    const tag = el.querySelector('.exam-used-tag');
+    if (tag) { tag.textContent = n ? `→ ${num(n)}` : ''; tag.hidden = !n; }
+  }
+  for (const pill of document.querySelectorAll('[data-picked-for]')) {
+    const code = responses[pill.dataset.pickedFor];
+    pill.textContent = code ? code.toUpperCase() : '—';
+    pill.classList.toggle('has-value', Boolean(code));
+  }
+}
+
 export function onChange(app, event) {
-  const select = event.target;
-  if (!select.matches('[data-exam-item]')) return;
+  const control = event.target;
+  if (!control.matches('[data-exam-item]')) return;
   const section = openSection(app);
+  const key = control.dataset.examItem;
+  const isRadio = control.type === 'radio';
   updateDraft(app, draft => {
     const responses = draft.responses ||= {};
-    if (select.value) responses[select.dataset.examItem] = select.value;
-    else delete responses[select.dataset.examItem];
-    if (!isMatching(section)) return;
-    const used = new Set(Object.values(responses));
-    for (const sibling of document.querySelectorAll('[data-exam-item]')) {
-      for (const option of sibling.options) option.disabled = option.value !== 'x' && option.value !== sibling.value && used.has(option.value);
+    if (control.value) responses[key] = control.value;
+    else delete responses[key];
+    if (isRadio) {
+      for (const input of document.querySelectorAll(`input[name="${control.name}"]`)) {
+        input.closest('.exam-choice-option')?.classList.toggle('selected', input.checked);
+      }
+    } else {
+      control.classList.toggle('has-value', Boolean(control.value));
+      if (isMatching(section)) {
+        const used = new Set(Object.values(responses));
+        for (const sibling of document.querySelectorAll('select[data-exam-item]')) {
+          for (const option of sibling.options) option.disabled = option.value !== 'x' && option.value !== sibling.value && used.has(option.value);
+        }
+        syncBank(responses);
+      }
     }
+    syncProgress(section, responses);
   });
 }
 
@@ -512,18 +632,25 @@ function check(app, checked) {
   document.querySelector(checked ? '#exam-result' : '[data-exam-item]')?.focus();
 }
 
+const focusScroll = (app, el, block = 'start') => {
+  if (!el) return;
+  el.focus({ preventScroll: true });
+  el.scrollIntoView?.({ block, behavior: app.reduceMotion() ? 'auto' : 'smooth' });
+};
+
 export const actions = {
   'exam-index': () => toggleExamIndex(),
   'exam-explain'(app, target) {
     const feedback = document.getElementById(`exam-feedback-${target.dataset.gap}`);
     if (!feedback) return;
     feedback.open = true;
-    feedback.querySelector('summary').focus();
+    feedback.querySelector('summary')?.focus({ preventScroll: true });
+    feedback.scrollIntoView?.({ block: 'nearest', behavior: app.reduceMotion() ? 'auto' : 'smooth' });
   },
   'exam-check': app => check(app, true),
   'exam-edit': app => check(app, false),
-  'exam-goto-sheet': () => document.querySelector('#exam-answer-sheet')?.focus(),
-  'exam-goto-text': () => document.querySelector('#exam-task-text')?.focus(),
+  'exam-goto-sheet': app => focusScroll(app, document.querySelector('#exam-answer-sheet')),
+  'exam-goto-text': app => focusScroll(app, document.querySelector('#exam-task-text')),
   'exam-self-review'(app) {
     updateDraft(app, draft => { draft.reviewed = !draft.reviewed; });
     app.rerender();

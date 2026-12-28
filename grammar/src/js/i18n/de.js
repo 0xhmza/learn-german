@@ -123,6 +123,21 @@ export default {
   examAds: "Anzeigen",
   examMatchAds: "Ordne jeder Situation eine passende Anzeige zu. Verwende jede Anzeige höchstens einmal. Wähle X, wenn keine Anzeige passt.",
   examMatchHelp: "Ordne jeder Aufgabe die passende Option zu. Verwende jede Option höchstens einmal.",
+  examHeadings: 'Überschriften',
+  examTextLabel: n => `Text ${n}`,
+  examChooseHeading: 'Überschrift wählen',
+  examAnswered: (done, total) => `${done} / ${total} beantwortet`,
+  examPartGuide: (() => {
+    const h = 'Entscheide nach dem Hören, ob jede Aussage richtig oder falsch ist.';
+    return {
+      'lesen-1': 'Lies die Texte 1–5 und ordne jedem Text die passende Überschrift (A–J) zu.',
+      'lesen-2': 'Lies den Artikel und wähle für jede Aufgabe die richtige Lösung (A, B oder C).',
+      'lesen-3': 'Ordne jeder Situation die passende Anzeige (A–L) zu. Wähle X, wenn keine passt.',
+      'sprache-1': 'Lies den Text und wähle für jede Lücke das passende Wort.',
+      'sprache-2': 'Ziehe für jede Lücke ein passendes Wort aus der Wortliste oder tippe darauf.',
+      'hoeren-1': h, 'hoeren-2': h, 'hoeren-3': h
+    };
+  })(),
   examCheck: "Auswertung anzeigen",
   examPracticeAgain: "Zurück zu meinen Antworten",
   examChoose: "Antwort wählen",

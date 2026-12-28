@@ -253,3 +253,47 @@ test('switching the level changes the dashboard and the area pages', () => {
   state.settings.level = 'C2';
   assert.match(grammar.render(app, parse('#grammatik', ctx)), /Inhalte in Vorbereitung/);
 });
+
+test('B1 and B2 Lesen 1 share the unified text-card UI and Lesen 2/3/Hören use unified controls', () => {
+  const ctx = context();
+  const b1 = [...ctx.modelTests.values()].find(model => (model.level ?? 'B1') === 'B1');
+  const b2 = [...ctx.modelTests.values()].find(model => model.level === 'B2' && !model.archive);
+  for (const lang of ['de', 'ar']) {
+    setLang(lang);
+    const state = freshState(ctx, day);
+    const app = fakeApp(ctx, state);
+    const renderExam = (model, part, checked = false) => {
+      state.settings.level = model.level ?? 'B1';
+      state.modelExams[model.id] = checked ? { [part]: { checked: true, responses: {} } } : {};
+      const route = parse(`#model-exams/${model.id}/${part}`, ctx);
+      app.route = route;
+      return modelExams.render(app, route);
+    };
+    for (const model of [b1, b2]) {
+      const l1 = renderExam(model, 'lesen-1');
+      assert.match(l1, /class="exam-part-bar"/, `${model.id} ${lang}`);
+      assert.match(l1, /data-exam-progress="5"/, `${model.id} ${lang}`);
+      assert.match(l1, /class="panel exam-bank-panel" open/, `${model.id} ${lang}`);
+      assert.equal((l1.match(/class="panel exam-text-card"/g) || []).length, 5, `${model.id} ${lang}`);
+      assert.equal((l1.match(/<select class="exam-select"/g) || []).length, 5, `${model.id} ${lang}`);
+      assert.equal((l1.match(/data-bank-code="/g) || []).length, 10, `${model.id} ${lang}`);
+      assert.equal((l1.match(/data-picked-for="/g) || []).length, 5, `${model.id} ${lang}`);
+      assert.doesNotMatch(l1, /class="exam-workspace"/, `${model.id} ${lang}: no split workspace`);
+      const l1Checked = renderExam(model, 'lesen-1', true);
+      assert.match(l1Checked, /class="exam-score-banner (good|warn|bad)" id="exam-result" tabindex="-1"/, `${model.id} ${lang}`);
+
+      const l2 = renderExam(model, 'lesen-2');
+      assert.match(l2, /<h3 class="exam-article-title">/, `${model.id} ${lang}`);
+      assert.equal((l2.match(/<input type="radio" data-exam-item="/g) || []).length, 15, `${model.id} ${lang}`);
+      assert.doesNotMatch(l2, /<select data-exam-item="/, `${model.id} ${lang}`);
+
+      const l3 = renderExam(model, 'lesen-3');
+      assert.equal((l3.match(/class="exam-ad" data-bank-code="/g) || []).length, 12, `${model.id} ${lang}`);
+      assert.equal((l3.match(/<select class="exam-select"/g) || []).length, 10, `${model.id} ${lang}`);
+    }
+    const h1 = renderExam(b1, 'hoeren-1');
+    assert.equal((h1.match(/class="exam-choice-list is-tf"/g) || []).length, 5, lang);
+    assert.equal((h1.match(/<input type="radio" data-exam-item="/g) || []).length, 10, lang);
+    assert.doesNotMatch(h1, /<select data-exam-item="/, lang);
+  }
+});

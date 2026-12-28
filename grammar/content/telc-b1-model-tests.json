@@ -95,7 +95,7 @@
             },
             {
               "number": 9,
-              "prompt": "Die dritte Leipzigerin, die in die USA gereist ist",
+              "prompt": "Die dritte Leipzigerin, die in die USA gereist ist,",
               "choices": {
                 "a": "kommt eigentlich aus Österreich.",
                 "b": "wollte dort ihr Abitur machen und dann studieren.",
@@ -1107,7 +1107,7 @@
           "passage": [
             "Die Sendung mit der Maus",
             "Eine Ausstellung über die berühmte Fernsehserie",
-            "SPEYER. Mit dem Fragebogen in der Hand marschieren die Grundschüler durch das Historische Museum in Speyer. „Wie heißt doch noch mal der, der die Maus gezeichnet hat?“, fragt Anna. Lisa entdeckt den Namen neben dem Zeichenpult. „Friedrich Streich“ kritzelt sie auf ihr Blatt. Allerdings erst, nachdem sie sich bei einem erwachsenen Ausstellungsbesucher vergewissert hat, dass diese Information auch richtig ist.",
+            "SPEYER. Mit dem Fragebogen in der Hand marschieren die Grundschüler durch das Historische Museum in Speyer. „Wie heißt doch noch mal der, der die Maus gezeichnet hat?“, fragt Anna. Lisa entdeckt den Namen neben dem Zeichenpult. „Friedrich Streich“, kritzelt sie auf ihr Blatt. Allerdings erst, nachdem sie sich bei einem erwachsenen Ausstellungsbesucher vergewissert hat, dass diese Information auch richtig ist.",
             "„Maus Oleum“ heißt die Ausstellung im Jungen Museum, die sich mit einem Stück Fernsehgeschichte beschäftigt. Sie zeigt mehr als 30 Jahre Geschichte der „Sendung mit der Maus“. In den farbenfrohen Räumen wird gezeigt, was und wer hinter den Lach- und Sachgeschichten steckt. Eine Weltkarte beweist, dass die Maus international bekannt ist. Es gibt kaum ein Land, in dem die beliebte Kindersendung nicht zu sehen ist. Die orangefarbene Maus erklärt die Welt, indem sie selbstverständlich gewordene Dinge hinterfragt.",
             "Mit welchen Mitteln dies geschieht, das zeigt die Ausstellung. Was steckt in einer Parkuhr? Wie funktioniert eine Luftpumpe? Woraus wird Creme gemacht? Wie kommen die Löcher in den Käse? Mit solchen und anderen Fragen verblüfft und fasziniert die Maus auch ihre großen Zuschauer, die sich schlagartig daran erinnern, dass sie einst entscheidend neugieriger waren. Wie Detektive, die im Auftrag der Kinder ganz genau hingucken, gehen die Macher an jede Sendung heran.",
             "Sie wollen genauso viel wissen und verstehen wie die Kinder selbst. Deshalb wird zum Beispiel die Parkuhr einfach aufgeschraubt oder das Innere einer Fahrradpumpe gezeigt. An Vorschlägen dazu, was die Maus erklären könnte, fehlt es nicht. Woche für Woche kommen Briefe aus aller Welt. Einige davon sind auch in der Ausstellung zu lesen. „Liebe Maus“, heißt es da, „wir sind heute an einem Druckzentrum vorbeigefahren. Bitte sage uns doch, wie eine Zeitung gemacht wird.“ Seit 1971 ist die Maus aktiv: Sie reist in die Vergangenheit oder blickt in die Zukunft, sie beantwortet Fragen und lässt Kinder aus verschiedenen Ländern selbst erzählen.",
@@ -2777,7 +2777,7 @@
               "choices": {
                 "a": "es eine klare Ursache für Linkshändigkeit gibt.",
                 "b": "Linkshänder besser im Lesen und Schreiben sind.",
-                "c": "Linkshänder das Schreiben mit der rechten Hand schadet."
+                "c": "Linkshändern das Schreiben mit der rechten Hand schadet."
               },
               "answer": "c"
             },
@@ -3253,7 +3253,7 @@
             },
             {
               "number": 2,
-              "prompt": "Die Metropole Wien lädt zum winterlichen Eisvergnügen vor dem Wiener Rathaus ein: vom 22. Januar bis 7. März kann man auf 1800 Quadratmetern übers Eis fahren. Die Musik dazu bestimmt den Fahrstil und reicht vom klassischen Walzer bis zur Diskomusik. Nachts werden auf der Eisbahn Partys veranstaltet, vom Samba-Fest bis zum Hip-Hop-Event. Speisen und Getränke gibt es an verschiedenen Ständen, Schlittschuhe und Stiefel kann man leihen. Informationen: Wiener Tourismusverband.",
+              "prompt": "Die Metropole Wien lädt zum winterlichen Eisvergnügen vor dem Wiener Rathaus ein: Vom 22. Januar bis 7. März kann man auf 1800 Quadratmetern übers Eis fahren. Die Musik dazu bestimmt den Fahrstil und reicht vom klassischen Walzer bis zur Diskomusik. Nachts werden auf der Eisbahn Partys veranstaltet, vom Samba-Fest bis zum Hip-Hop-Event. Speisen und Getränke gibt es an verschiedenen Ständen, Schlittschuhe und Stiefel kann man leihen. Informationen: Wiener Tourismusverband.",
               "answer": "b"
             },
             {
@@ -3560,7 +3560,7 @@
           "id": "sprache-2",
           "passage": [
             "Sehr geehrte Damen und Herren,",
-            "seit längerem plane ich eine Wanderreise in die Sahara-Länder. Nun ist mir beim Lesen der Zeitschrift „Berge“ die Anzeige von Geo-Tours aufgefallen, denn {31} steht, dass Sie auf Erlebnisreisen in Wüstenregionen spezialisiert sind. Vielleicht haben Sie das richtige Angebot für uns - {32} für mich und meine 17-jährige Tochter. Unsere Vorstellungen sind im Einzelnen diese:",
+            "seit Längerem plane ich eine Wanderreise in die Sahara-Länder. Nun ist mir beim Lesen der Zeitschrift „Berge“ die Anzeige von Geo-Tours aufgefallen, denn {31} steht, dass Sie auf Erlebnisreisen in Wüstenregionen spezialisiert sind. Vielleicht haben Sie das richtige Angebot für uns – {32} für mich und meine 17-jährige Tochter. Unsere Vorstellungen sind im Einzelnen diese:",
             "Zuerst eine Wanderreise, etwa 10 Tage, möglichst leichte Tageswanderungen (ca. vier bis fünf Stunden), und {33} ein Erholungsurlaub am Meer. Bieten Sie solche Kombinationen an? Und {34} ja, zu welchem Preis? Zur Wanderreise {35} ich noch folgende Fragen: Wird das Gepäck von einem Übernachtungsort zum nächsten transportiert? Schläft man immer {36} freiem Himmel? Ich {37} auch wissen, wie die Reisegruppen zusammengesetzt sind, {38} Sprache die Reiseleitung spricht und ob ein Arzt {39} ist.",
             "Ich freue mich auf Ihr {40}.",
             "Mit freundlichen Grüßen",
@@ -3729,7 +3729,7 @@
             "body": [
               "wie geht’s dir? Hattest du ein schönes Wochenende? Hier hat es die ganze Zeit geregnet, deshalb bin ich zuhause geblieben.",
               "Du hattest vorgeschlagen, dass wir im Sommer zusammen verreisen könnten. Die Idee finde ich super! An welches Reiseziel denkst du? Ich bin gerne am Meer, mag aber auch Städtereisen. Wichtig ist für mich nur, dass ich auch ein bisschen Sport machen kann. Die Reise sollte aber nicht zu viel kosten, denn ich habe vor Kurzem schon viel für eine Autoreparatur bezahlen müssen. Was meinst du: Wie können wir günstig Urlaub machen? Es muss ja kein Luxushotel sein.",
-              "Schreib mir bald, dann können wir anfangen, zu planen."
+              "Schreib mir bald, dann können wir anfangen zu planen."
             ],
             "closing": [
               "Viele Grüße",
@@ -4310,7 +4310,7 @@
             },
             {
               "number": 2,
-              "prompt": "Die Metropole Wien lädt zum winterlichen Eisvergnügen vor dem Wiener Rathaus ein: vom 22. Januar bis 7. März kann man auf 1800 Quadratmetern übers Eis fahren. Die Musik dazu bestimmt den Fahrstil und reicht vom klassischen Walzer bis zur Diskomusik. Nachts werden auf der Eisbahn Partys veranstaltet, vom Samba-Fest bis zum Hip-Hop-Event. Speisen und Getränke gibt es an verschiedenen Ständen, Schlittschuhe und Stiefel kann man leihen. Informationen: Wiener Tourismusverband.",
+              "prompt": "Die Metropole Wien lädt zum winterlichen Eisvergnügen vor dem Wiener Rathaus ein: Vom 22. Januar bis 7. März kann man auf 1800 Quadratmetern übers Eis fahren. Die Musik dazu bestimmt den Fahrstil und reicht vom klassischen Walzer bis zur Diskomusik. Nachts werden auf der Eisbahn Partys veranstaltet, vom Samba-Fest bis zum Hip-Hop-Event. Speisen und Getränke gibt es an verschiedenen Ständen, Schlittschuhe und Stiefel kann man leihen. Informationen: Wiener Tourismusverband.",
               "answer": "b"
             },
             {
@@ -6490,7 +6490,7 @@
               "choices": {
                 "a": "es eine klare Ursache für Linkshändigkeit gibt.",
                 "b": "Linkshänder besser im Lesen und Schreiben sind.",
-                "c": "Linkshänder das Schreiben mit der rechten Hand schadet."
+                "c": "Linkshändern das Schreiben mit der rechten Hand schadet."
               },
               "answer": "c"
             },
@@ -6965,7 +6965,7 @@
           "items": [
             {
               "number": 1,
-              "prompt": "Das fängt ja gut an: Schon im Kinderzimmer werden Jungs bevorzugt – sie bekommen mehr geschenkt als Mädchen. Das ist das Ergebnis einer Untersuchung vom Bundesverband des Spielwaren-Einzelhandels. Bundesweit wurden 6500 Familien nach ihren Schenkgewohnheiten befragt. Fast immer wurden für die Söhne – auch schon im Babyalter – mehr gekauft. Zuständig für die Geschenke sind übrigens meist die Mütter.",
+              "prompt": "Das fängt ja gut an: Schon im Kinderzimmer werden Jungs bevorzugt – sie bekommen mehr geschenkt als Mädchen. Das ist das Ergebnis einer Untersuchung vom Bundesverband des Spielwaren-Einzelhandels. Bundesweit wurden 6500 Familien nach ihren Schenkgewohnheiten befragt. Fast immer wurde für die Söhne – auch schon im Babyalter – mehr gekauft. Zuständig für die Geschenke sind übrigens meist die Mütter.",
               "answer": "i"
             },
             {
@@ -8871,7 +8871,7 @@
           "passage": [
             "Sehr geehrte Frau Campe,",
             "mein Deutschlehrer hat mich {31} informiert, dass Sie in St. Andreasburg Intensivkurse in Deutsch anbieten.",
-            "Ich lerne {32} zwei Jahren Deutsch in Yverdon, einer kleinen Stadt in der Westschweiz. Es gefällt mir hier, aber ich lebe in einer französischsprachigen Region und auch meine Arbeitskollegen {33} nur Französisch (oder Englisch) mit mir. So habe ich einfach zu {34} Gelegenheit, Deutsch zu sprechen. Deshalb interessiere ich mich {35} für Ihre Intensivkurse. Die Oberpfalz {36} ich schon seit langem einmal kennenlernen. Ich habe schon viel darüber gehört und gelesen, war aber selber noch nie dort.",
+            "Ich lerne {32} zwei Jahren Deutsch in Yverdon, einer kleinen Stadt in der Westschweiz. Es gefällt mir hier, aber ich lebe in einer französischsprachigen Region und auch meine Arbeitskollegen {33} nur Französisch (oder Englisch) mit mir. So habe ich einfach zu {34} Gelegenheit, Deutsch zu sprechen. Deshalb interessiere ich mich {35} für Ihre Intensivkurse. Die Oberpfalz {36} ich schon seit Langem einmal kennenlernen. Ich habe schon viel darüber gehört und gelesen, war aber selber noch nie dort.",
             "Bevor ich mich für einen Sprachkurs in St. Andreasburg entscheide, {37} ich noch einige Fragen. Bieten Sie auch Sprachkurse an, in denen man international anerkannte Diplome erwerben kann? {38} Studenten nehmen an einem Kurs teil? Kann man abends auch noch individuell mit dem Computer weiterlernen? Muss man für die Exkursionen extra bezahlen oder sind die Kosten {39} schon im Kursgeld enthalten?",
             "Für Ihre Antwort {40} meine Fragen bedanke ich mich vielmals.",
             "Mit freundlichen Grüßen",
