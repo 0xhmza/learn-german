@@ -209,9 +209,7 @@ button.exam-filled:hover { outline: 1px solid currentColor; }
 .exam-heading-chip.used .exam-heading-text { text-decoration: line-through; }
 .exam-heading-chip.used .exam-code { background: var(--line); color: var(--muted); }
 .exam-text-list { display: grid; gap: 14px; }
-.exam-text-card { display: grid; gap: 12px; border-inline-start: 4px solid var(--brand); }
-.exam-text-card.is-good { border-inline-start-color: var(--good); }
-.exam-text-card.is-bad { border-inline-start-color: var(--bad); }
+.exam-text-card { display: grid; gap: 12px; }
 .exam-text-card-head { display: flex; align-items: center; gap: 10px; }
 .exam-text-card-head h3 { margin: 0; font-size: 1.02rem; }
 .exam-picked-pill {
